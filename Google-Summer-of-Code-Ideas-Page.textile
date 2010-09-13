@@ -1,4 +1,10 @@
-This page is a list of suggested ThinkTank projects for "Google Summer of Code 2010":http://socghop.appspot.com/site/home/site applicants. Students, "our guiding application questions are here":https://spreadsheets.google.com/viewform?formkey=dG8tVzZMem5iZWl5d1VwbXVqQU5MSHc6MA.
+"Expert Labs":http://expertlabs.org has been accepted as a mentor organization in "Google Summer of Code 2010":http://socghop.appspot.com/ !
+
+Students, if you're interested in applying to work on ThinkTank this summer, first download and install the application on your server. Then, review the list of suggested ThinkTank projects and choose the one you're most interested in. Then, please fill out "our application questions here":https://spreadsheets.google.com/viewform?formkey=dG8tVzZMem5iZWl5d1VwbXVqQU5MSHc6MA. 
+
+Thanks for your interest!
+
+Suggested ThinkTank-related Google Summer of Code projects:
 
 h1. Response Smart Filters and News Feed
 
