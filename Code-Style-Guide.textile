@@ -6,7 +6,7 @@ This document is a work in progress. When in doubt, follow the same style as exi
 
 h1. All Code
 
-* *Readability trumps brevity:* Name your variables something descriptive, with the next programmer who will be updating your code in mind. CPU and memory is cheap; human hours are not.
+* *Readability trumps brevity:* Name your variables and methods something descriptive and readable. The next programmer who is reading yoru code should be able to understand what's happening with minimal effort. CPU and memory is cheap; human hours are not.
 ** *Avoid short names that don't read well*  Instead of naming an instantiation of the OwnerInstanceDAO $oid, name it $owner_instance_dao. The extra characters and typing will save future programmers time. 
 ** *Avoid overly-generic variable names that don't indicate what they contain.* Never name a variable $var; avoid overly generic names like $data. 
 
