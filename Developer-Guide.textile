@@ -1,6 +1,6 @@
-h1. ThinkUp Developer Guide: Welcome! You Are a Programmer!
+h1. ThinkUp Developer Guide
 
-p. The ThinkUp project eagerly welcomes new contributors from all communities, even if you don't think of yourself as a programmer. (Yet!)
+p. *Welcome! You are a programmer!* The ThinkUp project eagerly welcomes new contributors from all communities, even if you don't think of yourself as a programmer. (Yet!)
 
 p. By helping ThinkUp, you can help government run better. While anybody can use ThinkUp, the very first customer for the platform is the White House, which will use responses collected on the platform to make better policy decisions.
 
