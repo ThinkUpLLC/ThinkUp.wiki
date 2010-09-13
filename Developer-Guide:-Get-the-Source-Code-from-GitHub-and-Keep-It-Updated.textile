@@ -2,7 +2,7 @@ If you're a developer who wants to work on the ThinkTank source code and submit 
 
 h1. Fork the Repository to Contribute Code
 
-p. *Create an account on GitHub and establish connectivity between your GitHub account and your hosting server.*
+p. Create an account on GitHub and establish connectivity between your GitHub account and your hosting server.
 
 # Create a free account on GitHub. 
 # Fork the project from "ginatrapani/thinktank":http://github.com/ginatrapani/thinktank 
@@ -15,7 +15,7 @@ $ ssh git@github.com
 </code>
 </pre> 
 
-p. *Clone your GitHub fork to your development server and install ThinkTank.*
+p. Clone your GitHub fork to your development server and install ThinkTank.
 
 # Create a directory on your development server outside your web root (probably one level up) called thinktank and cd into that directory. 
 # Run a clone command against your github fork. It will look something like this except that it will use your GitHub account name in the place of dash30:  
@@ -30,7 +30,9 @@ p. That will download all your forked GitHub files to a git repository on your d
 
 p. Install a running instance of ThinkTank on your development server using any of a number of installation guides.
 
-p. *Create your own new branch to start working on a feature or bugfix.* If you're working on Issue #100, a retweet bugfix, create a new branch with the issue number and description, like this:
+h2. Create Your Development Branch Named Issue#-Description
+
+p. Before you start working on a new feature or bugfix, create a new branch dedicated to that one change named by issue number and description. If you're working on Issue #100, a retweet bugfix, create a new branch with the issue number and description, like this:
 
 <pre>
 <code>
@@ -39,7 +41,7 @@ $ git checkout 100-retweet-bugfix
 </code>
 </pre>
 
-p. *Edit and test the files on your development server.* When you've got something the way you want and established that it works, commit the changes to your branch on your development server's git repo. 
+p. Edit and test the files on your development server. When you've got something the way you want and established that it works, commit the changes to your branch on your development server's git repo. 
 
 <pre>
 <code>
