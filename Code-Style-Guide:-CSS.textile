@@ -102,7 +102,11 @@ body {
 
 For properties with multiple values, separate each value with a single space following the comma(s).
 
-<pre>  font-family: "Helvetica", sans-serif;</pre>
+<pre>  font-family: Helvetica, sans-serif;</pre>
+
+If a single value contains any spaces, that value must be enclosed within double quotation marks.
+
+<pre>  font-family: "Lucida Grande", Helvetica, sans-serif;</pre>
 
 h3. Colors
 
