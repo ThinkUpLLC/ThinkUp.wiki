@@ -18,7 +18,7 @@ Thanks for your interest!
 
 Suggested ThinkTank-related Google Summer of Code projects:
 
-h1. Response Smart Filters and News Feed
+h1. Reply "Smart Playlist" and News Feed
 
 **Must have JavaScript/jQuery/AJAX experience**
 
@@ -67,6 +67,17 @@ h1. Data Source Input Plugins
 
 * Create ThinkTank plugins that pull data from social networks like Buzz, LinkedIn, Flickr, Google Moderator, and YouTube
 
+h1. Code Cleanup and Upgrades
+
+**PHP, OOP, MVC, regression testing experience**
+
+* Expand regression test suite
+
+* MVC framework: Standardize web page controllers
+
+* Add PHPDoc-style code comments
+
+* "Relevant mailing list thread":http://groups.google.com/group/thinktankapp/browse_thread/thread/316a674e91c00298
 
 h1. OAuth Support/Proxy
 
