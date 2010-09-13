@@ -1,10 +1,10 @@
-If you're a developer who wants to work on the ThinkTank source code and submit your changes for consideration to be merged into the master branch, here's how.
+If you're a developer who wants to work on the ThinkUp source code and submit your changes for consideration to be merged into the master branch, here's how.
 
 h1. Quickfire Do's and Don't's
 
-p. If you're familiar with git and GitHub, here's the short version of what you need to know. Once you fork and download the ThinkTank code:
+p. If you're familiar with git and GitHub, here's the short version of what you need to know. Once you fork and download the ThinkUp code:
 
-*  *Don't develop on the master branch.* Always create a development branch specific to "the issue":http://github.com/ginatrapani/thinktank/issues you're working on. Name it by issue # and description. For example, if you're working on Issue #100, a retweet bugfix, your development branch should be called 100-retweet-bugfix. If you decide to work on another issue mid-stream, create a new branch for that issue--don't work on both in one branch.
+*  *Don't develop on the master branch.* Always create a development branch specific to "the issue":http://github.com/ginatrapani/thinkup/issues you're working on. Name it by issue # and description. For example, if you're working on Issue #100, a retweet bugfix, your development branch should be called 100-retweet-bugfix. If you decide to work on another issue mid-stream, create a new branch for that issue--don't work on both in one branch.
 
 * *Do not merge* the upstream master with your development branch; *rebase* your branch on top of the upstream master.
 
@@ -12,21 +12,21 @@ p. If you're familiar with git and GitHub, here's the short version of what you 
 
 * *Squash your commits.* After you rebase your work on top of the upstream master, you can squash multiple commits into one. Say, for instance, you've got three commits in related to Issue #100. Squash all three into one with the message "Issue #100 Description of the issue here." Gina won't accept pull requests for multiple commits related to a single issue; it's up to you to squash and clean your commit tree. (Remember, if you squash commits you've already pushed to GitHub, you won't be able to push that same branch again. Create a new local branch, squash, and push the new squashed branch.)
 
-* *Keep .gitignore clean.* Don't add test files to .gitignore that are specific to your ThinkTank setup. Only working config files, dot files, compiled view files, cache files, and logs should be listed in .gitignore.
+* *Keep .gitignore clean.* Don't add test files to .gitignore that are specific to your ThinkUp setup. Only working config files, dot files, compiled view files, cache files, and logs should be listed in .gitignore.
 
 h2. Workflow Diagram
 
-p. A visual representation of what a ThinkTank contributor's GitHub/git workflow should look like. (Click to enlarge.)
+p. A visual representation of what a ThinkUp contributor's GitHub/git workflow should look like. (Click to enlarge.)
 
 !http://farm5.static.flickr.com/4012/4702060815_a1a7357768.jpg!:http://www.flickr.com/photos/ginatrapani/4702060815/sizes/l/
 
 h3. Step-by-step (the short version)
 
 # Fork on GitHub (click Fork button)
-# Clone to computer ($ git clone git@github.com:you/thinktank.git )
-# Set up remote upstream ($ git remote add upstream git://github.com/ginatrapani/thinktank.git)
+# Clone to computer ($ git clone git@github.com:you/thinkup.git )
+# Set up remote upstream ($ git remote add upstream git://github.com/ginatrapani/thinkup.git)
 # Branch for new issue ($ git branch 100-new-feature;git checkout 100-new-feature)
-# Develop on issue branch. _[Time passes, the originating ThinkTank repository accumulates new commits]_
+# Develop on issue branch. _[Time passes, the originating ThinkUp repository accumulates new commits]_
 # Fetch upstream ($ git fetch upstream)
 # Rebase master ($ git checkout master; git rebase upstream)
 # Rebase issue branch ($ git checkout 100-new-feature; git rebase master)
@@ -40,12 +40,12 @@ p. If you're new to git and GitHub, here's the longer version of these instructi
 
 h1. Fork the Repository to Contribute Code
 
-p. Here's how to fork the ThinkTank repository to begin working on it.
+p. Here's how to fork the ThinkUp repository to begin working on it.
 
 p. Create an account on GitHub and establish connectivity between your GitHub account and your hosting server.
 
 # Create a free account on GitHub. 
-# Fork the project from "ginatrapani/thinktank":http://github.com/ginatrapani/thinktank 
+# Fork the project from "ginatrapani/thinkup":http://github.com/ginatrapani/thinkup 
 # Make sure you've got an SSH public key created on your server and recorded in your GitHub account. You can see your SSH Public Keys on the Account Overview section of your github account. Here's a "good guide":http://github.com/guides/providing-your-ssh-key.
 # To test the GitHub authentication run:
 
@@ -55,20 +55,20 @@ $ ssh git@github.com
 </code>
 </pre> 
 
-p. Clone your GitHub fork to your development server and install ThinkTank.
+p. Clone your GitHub fork to your development server and install ThinkUp.
 
-# Create a directory on your development server outside your web root (probably one level up) called thinktank and cd into that directory. 
+# Create a directory on your development server outside your web root (probably one level up) called thinkup and cd into that directory. 
 # Run a clone command against your github fork. It will look something like this except that it will use your GitHub account name in the place of dash30:  
 
 <pre>
 <code>
-$ git clone git@github.com:dash30/thinktank.git 
+$ git clone git@github.com:dash30/thinkup.git 
 </code>
 </pre>
 
-p. That will download all your forked GitHub files to a git repository on your development server. If you have problems, check the permissions on the newly created thinktank directory on your server.
+p. That will download all your forked GitHub files to a git repository on your development server. If you have problems, check the permissions on the newly created thinkup directory on your server.
 
-p. Install a running instance of ThinkTank on your development server using any of a number of installation guides.
+p. Install a running instance of ThinkUp on your development server using any of a number of installation guides.
 
 h2. Create an Issue-Specific Development Branch
 
@@ -100,7 +100,7 @@ $ git push origin 100-retweet-bugfix
 </code>
 </pre>
 
-p. You should be able to log into your GitHub account, switch to the branch, and see that your changes have been committed. Then click the Pull button to request that your commits get merged into the ThinkTank development trunk.  
+p. You should be able to log into your GitHub account, switch to the branch, and see that your changes have been committed. Then click the Pull button to request that your commits get merged into the ThinkUp development trunk.  
 
 p. *IMPORTANT*: Before you issue a pull request, make sure it gets accepted by running through the [[Developer Guide: Pull Request Checklist]] first.
 
@@ -110,7 +110,7 @@ p. In order to get the latest updates from the development trunk do a one-time s
 
 <pre>
 <code>
-$ git remote add upstream git://github.com/ginatrapani/thinktank.git
+$ git remote add upstream git://github.com/ginatrapani/thinkup.git
 </code>
 </pre>
 
@@ -186,7 +186,7 @@ $ git commit --amend
 
 h2. Some gotchas
 
-p. %{color:red}Be careful not to commit any of your configuration files, logs, or throwaway test files to your GitHub repo.% These files can contain information you wouldn't want publicly viewable and they will make it impossible to merge your contributions into the main development trunk of ThinkTank. 
+p. %{color:red}Be careful not to commit any of your configuration files, logs, or throwaway test files to your GitHub repo.% These files can contain information you wouldn't want publicly viewable and they will make it impossible to merge your contributions into the main development trunk of ThinkUp. 
 
 p. Most of these special files are listed in the <code>.gitignore</code> file and won't be included in any commit, but you should carefully review the files you have modified and added before staging them and committing them to your repo. The git status command will display detailed information about any new files, modifications and staged.
 
