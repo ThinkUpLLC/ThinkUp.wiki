@@ -31,6 +31,7 @@ h3. Reserved functions
 
 insert - takes an object as argument, and inserts it to the table.
 save - takes an object as an argument, and stores the data in it back to data backend
+poke - Takes an ID as argument, "pokes" the record (sets "last seen" or whatever to now), returns update count (usually 1)
 
 h3. Other things to remember
 
