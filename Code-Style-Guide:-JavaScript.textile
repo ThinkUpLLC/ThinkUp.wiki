@@ -1,4 +1,4 @@
-h1. JavaScript
+This is the Code Style guide for JavaScript. See the main [[Code Style Guide]] page for other languages.
 
 h3. Indentation
 
