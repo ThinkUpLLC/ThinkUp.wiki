@@ -26,6 +26,7 @@ h2. Welcome! You Are A Programmer!
 * The ThinkTank project eagerly welcomes new contributors from all communities, even if you don't think of yourself as a programmer. (Yet!)
 * By helping ThinkTank, you can help government run better. While anybody can use ThinkTank, the very first customer for the platform is the White House, which will use responses collected on the platform to make better policy decisions.
 * Get started improving the program by following a few simple steps:
+
 # Create a (free) GitHub account or sign in with your existing account
 # Create your own copy of ThinkTank by clicking "Source" and then the "Fork" button
 # Then, in your copy of the code, browse to the file you want to modify, and click "Edit"
