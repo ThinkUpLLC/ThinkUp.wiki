@@ -1,6 +1,18 @@
 "Expert Labs":http://expertlabs.org has been accepted as a mentor organization in "Google Summer of Code 2010":http://socghop.appspot.com/! GSoC students will tackle a ThinkTank task either listed on this page or submitted to us for approval.
 
-Students, if you're interested in applying to work on ThinkTank this summer, first download, install, and run the ThinkTank application on your server. If you have questions about the application, post them "on the project mailing list":http://groups.google.com/group/thinktankapp. Then, review the list of suggested ThinkTank projects below and choose the task you're most interested in working on this summer. Then, fill out "our application questions here":https://spreadsheets.google.com/viewform?formkey=dG8tVzZMem5iZWl5d1VwbXVqQU5MSHc6MA. 
+h1. Interested in applying? Here's what to do
+
+Students interested in applying to work on ThinkTank this summer should do the following:
+
+1. Download, install, and run the ThinkTank application on your server to get a feel for what stage the project is in (early) and what it does.
+
+2. Review the list of open "Issues":http://github.com/ginatrapani/thinktank/issues, as well as the list of suggested ThinkTank projects below. If you have a question about a specific issue, post it in the issue's comments.  
+
+3. Choose the task you're most interested in working on this summer. If you have questions about requirements or your plans for implementation, post them "on the project mailing list":http://groups.google.com/group/thinktankapp. If you have a proposal that is not on the suggested ideas list below, post it "on the project mailing list":http://groups.google.com/group/thinktankapp for community review.  *DO NOT post to the mailing list just to introduce yourself and ask what you need to do to apply to GSoC. If you do, your post won't make it through moderation.*
+
+4. Finally, fill out "our application questions here":https://spreadsheets.google.com/viewform?formkey=dG8tVzZMem5iZWl5d1VwbXVqQU5MSHc6MA. 
+
+Please, keep our project mailing list on topic. Don't post to the mailing list just to introduce yourself without a specific ThinkTank-related question or comment. 
 
 Thanks for your interest!
 
