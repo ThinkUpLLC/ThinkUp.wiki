@@ -6,7 +6,7 @@ The Twitter plugin requires a public URL to OAuth-authorize your ThinkTank insta
 
 h1. The Workaround Solution: Redirect from a Public Page
 
-A page on your public web server can redirect Twitter's OAuth token. If you've got a local ThinkTank installation, save "this one page":http://gist.github.com/345866 on your public web server and edit it to redirect to your local instance.
+A page on your public web server can redirect Twitter's OAuth token to your local computer. If you've got a local ThinkTank installation, save "this one page":http://gist.github.com/345866 on your public web server and edit it to redirect to your local instance.
 
 <pre>
 <?php
