@@ -37,13 +37,14 @@ There will be four installation steps and each step has it own method on ThinkTa
 <h3>Implement an Auto-Update Feature (Notification)</h3>
 To implement this feature ThinkTank must provide an API server that would respon latest version information against installed ThinkTank request. In case of Wordpress, there's an API site to check latest version against current installed wordpress' version, i.e., http://api.wordpress.org/core/version-check/1.3/?version=2.9.1, where 2.9.1 is the current version and since latest version of Wordpress (when I writing on this wiki) is 2.9.2, the API site returns something like:
 
-<pre><code>
-upgrade
+<pre><code>upgrade
 http://wordpress.org/download/
 http://wordpress.org/wordpress-2.9.2.zip
 2.9.2
 en_US
 </code></pre>
+
+And when we have 2.9.2 (current latest version) installed, it returns the first line as <code>latest</code> instead of <code>upgrade</code>. We could use the same approach, where update information retrieval is done via built-in PHP function, [3]<code>parse_url<code>.  The API update server could use plain-text as a response. I prefer using plain-text to reduce parsing time, since we're dealing with less-line using XML, YAML or JSON is inefficient. Fetching update should be done when user logged in as admin (is_admin = 1). 
 
 <h3>Implement an Auto-Update Feature (Upgrading)</h3>
 
@@ -78,3 +79,5 @@ Dwi Widiastuti <admin AT diazuwi.web.id>
 fn1. "Gunadarma Universtiy":http://gunadarma.ac.id
 
 fn2. "My Staff Site":http://dwidiastuti.staff.gunadarma.ac.id/
+
+fn3. "parse_url":http://php.net/manual/en/function.parse-url.php 
