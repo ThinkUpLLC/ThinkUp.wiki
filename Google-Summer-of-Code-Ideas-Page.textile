@@ -175,8 +175,8 @@ h2. GUI installer (Wamp/ Xampp) and Updates
 **Experience with Curl and ISS setup scripts**
 
 Solving installation issues by giving ThinkTank as a complete package. 
-"Relavant Wiki Page":http://wiki.github.com/ginatrapani/thinktank/gui-installer-wamp-xampp-and-updates
+
 
 h3. Current Student Proposals
 
-* Students, add a link to your proposal page here
+* [[GUI installer (Wamp/ Xampp) and Updates]] -- Hitesh
