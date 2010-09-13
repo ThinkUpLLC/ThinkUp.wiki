@@ -33,7 +33,7 @@ h3. Important Note on Mailing List Etiquette
 
 Knowing how to communicate well on an open source project mailing list is a required skill for this job. Your mailing list posts will be part of your GSoC application. Students with a track record of productive mailing list posts will have the best chances of getting accepted.
 
-First and foremost, keep the ThinkTank project mailing list on topic. Don't post to the mailing list just to introduce yourself or ask us to review your application or what you need to do to apply for GSoC or if your application is has been submitted correctly. Every mailing list post should be about a ThinkTank-related question or comment. We do and will ban users from the mailing list for off-topic posts. If you have a GSoC-related question, ask it on the GSoC mailing list. 
+First and foremost, keep the ThinkTank project mailing list on topic. Don't post to the mailing list just to introduce yourself or ask us to review your application or what you need to do to apply for GSoC or if your application has been submitted correctly. Every mailing list post should be about ThinkTank. We do and will ban users from the mailing list for off-topic posts. If you have a GSoC-related question, ask it on the GSoC mailing list. 
 
 Contribute productively to the ThinkTank mailing list by:
 
