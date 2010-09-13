@@ -16,6 +16,29 @@ h2(#assumptions). General Assumptions:
 # You have access to an SMTP (mail) server, either locally on your server or accessible via your network. Otherwise, ThinkTank can't send any email and much of its functionality will be disabled.
 
 
+h2(#short-setup). The short version:
+
+# Install Git for Windows (http://help.github.com/win-git-installation/)
+# Generate SSH Keys (http://help.github.com/msysgit-key-setup/)
+# Install XAMPP (http://www.apachefriends.org/en/xampp.html)
+# @git clone git://github.com/ginatrapani/thinktank.git@
+# Make a MySQL database
+# Edit httpd.conf to point to webapp directory
+# "Register the app with Twitter":twitternewapp:
+*Application Website:* @http://yourdomain.com/thinktank@
+*Application Type:* Browser
+*Callback URL:* @http://yourdomain.com/thinktank/account/oauth.php@
+Copy the *Consumer key* and *Consumer secret*
+# Rename <em>webapp/config.sample.inc.php</em> to <em>webapp/config.inc.php</em>, and enter the *oauth_consumer_key* and *oauth_consumer_secret* as above, plus:
+*log_location:* @/home/yourusername/thinktank/logs/@
+*site_root_path:* @/thinktank/@
+And the <strong>db_host</strong>, <strong>db_user</strong>, <strong>db_password</strong>, and <strong>db_name</strong> from Step 2.
+# Browse to @http://yourdomain.com/thinktank/session/register.php@ and create an account.
+# Wait for the activation email, click on the link it contains to activate your account and log in, then jump through the hoops to authorize ThinkTank to access your Twitter account.
+# Create a batch file to run crawler automatically
+
+
+
 h2. Additional Notes
 
 "Notes from Mark on the mailing list":http://groups.google.com/group/twitalytic/browse_thread/thread/50fbdb9b2700200b:
