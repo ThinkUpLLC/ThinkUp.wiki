@@ -21,7 +21,7 @@ h2(#short-setup). The short version:
 # Install Git for Windows ("http://help.github.com/win-git-installation/":http://help.github.com/win-git-installation/)
 # Generate SSH Keys ("http://help.github.com/msysgit-key-setup/":http://help.github.com/msysgit-key-setup/)
 # Install XAMPP ("http://www.apachefriends.org/en/xampp.html":http://www.apachefriends.org/en/xampp.html)
-# Get the latest ThinkUp files from GitHub @git clone git://github.com/ginatrapani/thinkup.git@
+# Get the latest ThinkUp files from GitHub @git clone git://github.com/ginatrapani/ThinkUp.git@
 # Make a MySQL database
 # Edit httpd.conf to point to webapp directory
 # "Register the app with Twitter":twitternewapp:
@@ -82,7 +82,7 @@ First, create a folder on your hard drive to store the files from git for ThinkU
 
 ... and type this command to get the ThinkUp files:
 
-@git clone git://github.com/ginatrapani/thinkup.git@
+@git clone git://github.com/ginatrapani/ThinkUp.git@
 
 You now have all of the latest ThinkUp files in the folder c:\git\thinkup .
 
