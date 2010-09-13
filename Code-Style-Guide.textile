@@ -12,8 +12,9 @@ All indentation should not use tabs; use 4 spaces instead.
 
 Comments, class, and variable names should use US English spelling.
 
-Each file should contain exactly one class or interface, with one exception:
-* DAO interfaces can include the access object in the interface file
+Each file should contain exactly one class or interface.
+
+Prefix filenames with <code>class.</code> for classes, and <code>interface.</code> for interfaces. For example, the CrawlerPlugin interface file is named <code>interface.CrawlerPlugin.php</code>. The User class file is named <code>class.User.php</code>.
 
 Require_once statements should use single quotes, no parentheses, ie, <code>require_once 'init.php';</code>
 
