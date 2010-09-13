@@ -4,7 +4,7 @@ h2. Installation Guides
 
 [[How To Install ThinkTank on DreamHost]]
 
-[[Installing Twitalytic on a Windows Server]]
+"Notes on Installing ThinkTank on Windows":http://groups.google.com/group/thinktankapp/browse_thread/thread/50fbdb9b2700200b/06a330d5f7047f10]
 
 
 h2. Updating ThinkTank
