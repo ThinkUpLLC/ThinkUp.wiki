@@ -182,4 +182,4 @@ cd $lytic &&
 set -- $(wc -l $log) &&
 tail -n $((lines - $1)) $log
 
-This is my first-ever attempt at a bash script, so be gentle. Basically what it does is count the lines in the log file, runs the crawler, counts the lines again and calculates the difference, then shows that number of lines from the end of the log.
+This is my first-ever attempt at a bash script, so be gentle. Basically what it does is count the lines in the log file, run the crawler, counts the lines again and calculates the difference, then shows that number of lines from the end of the log.
