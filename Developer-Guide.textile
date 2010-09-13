@@ -1,6 +1,6 @@
 Welcome, developers! Here you'll find a collection of material on best practices for contributing to ThinkTank.
 
-* [[Working with ThinkTank and GIT]] -- Here's how to install the ThinkTank app for use and for development.
+* [[Working with ThinkTank and git]] -- Here's how to install the ThinkTank app for use and for development.
 * [[Code Style Guide]] -- Here's what your PHP, Smarty, CSS, JavaScript, and HTML code should look like.
 * [[Developer Guide: Pull Request Checklist]] -- Got code you want merged into the ThinkTank master development tree? Run through this checklist before you issue a pull request.
 * [[Plugins: Developer Guide]]
