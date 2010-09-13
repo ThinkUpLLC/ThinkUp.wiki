@@ -15,25 +15,22 @@ h2(#short-setup). The short version:
 # @git clone git://github.com/ginatrapani/thinktank.git@
 # Make a "database":dhdatabases, then:
 @cd thinktank@
-@mysql -u ta_thinktank -p -h mysql.yourhostname.com ta_thinktank_db < build-db.sql@
-# @wget http://www.smarty.net/do_download.php?download_file=Smarty-2.6.26.tar.gz@
-@gunzip -c Smarty-2.6.26.tar.gz | tar -xf -@
+@mysql -u tt_thinktank -p -h mysql.yourhostname.com tt_thinktank_db < build-db.sql@
 # @ln -s ./webapp ~/yourdomain.com/thinktank@
 # "Register the app with Twitter":twitternewapp:
 *Application Website:* @http://yourdomain.com/thinktank@
 *Application Type:* Browser
 *Callback URL:* @http://yourdomain.com/thinktank/account/oauth.php@
 Copy the *Consumer key* and *Consumer secret*
-# Rename <em>common/config.sample.inc.php</em> to <em>common/config.inc.php</em>, and enter the *oauth_consumer_key* and *oauth_consumer_secret* as above, plus:
+# Rename <em>webapp/config.sample.inc.php</em> to <em>webapp/config.inc.php</em>, and enter the *oauth_consumer_key* and *oauth_consumer_secret* as above, plus:
 *log_location:* @/home/yourusername/thinktank/logs/@
 *site_root_path:* @/thinktank/@
-*smarty_path:* @/home/yoursusername/thinktank//Smarty-2.6.26/libs/@
 And the <strong>db_host</strong>, <strong>db_user</strong>, <strong>db_password</strong>, and <strong>db_name</strong> from Step 2.
 # Browse to @http://yourdomain.com/thinktank/session/register.php@ and create an account.
 # Wait for the activation email, click on the link it contains to activate your account and log in, then jump through the hoops to authorize ThinkTank to access your Twitter account.
-# Back in SSH, crawl your tweets: @/usr/local/php5/bin/php ~/thinktank/crawler/crawl.php@
-# Setup a "Cron Job":dhcron to run this command every hour:
-@cd /home/yourusername/thinktank && /usr/local/php5/bin/php /home/yourusername/thinktank/crawler/crawl.php@
+# Back in SSH, crawl your tweets: @/usr/local/php5/bin/php ~/thinktank/crawler/crawl.php you@example.com yourttpassword@
+# Set up a "Cron Job":dhcron to run this command every hour:
+@cd /home/yourusername/thinktank && /usr/local/php5/bin/php /home/yourusername/thinktank/extras/cron/cron@
 # Enjoy!
 
 h2(#long-setup). The long version:
@@ -60,35 +57,29 @@ h3. 5. Set up your database
 
 On the DreamHost Panel's "MySQL Databases":dhdatabases page scroll down to *Create a new MySQL database*. For *Database Name* choose something unique like @ta_thinktank_db@. In the *Use Hostname* drop-down either choose an existing hostname, if you have one, or choose *Create a new hostname now...* If you create a new hostname, just choose e.g. "yourdomainname.com" from the drop-down on the right and in the text box to its left enter "mysql," which will create a hostname called "mysql.yourhostname.com". Next to *First User* you can either choose an existing user or create a new one. If you create a new one you'll have to pick something unique, and of course come up with a new--strong!--password and enter it in both password boxes. Make note of all of these values (you'll need them later) and click on *Add new database now!*
 
-Back in SSH, change to the ThinkTank directory with @cd thinktank@. Then import the database structure from *build-db.sql* into the database with the following command:
+Back in SSH, change to the ThinkTank directory with @cd thinktank@. Then import the database structure from *sql/build-db_mysql.sql* into the database with the following command:
 
-bc. mysql -u username -p -h mysql.yourhostname.com ta_thinktank_db < sql/build-db_mysql.sql
+bc. mysql -u username -p -h mysql.yourhostname.com tt_thinktank_db < sql/build-db_mysql.sql
 
 Make sure you fill in the correct values for the database you just created, and enter the password when prompted.
 
-h3. 6. Install Smarty
-
-DreamHost doesn't provide "Smarty":smarty, the template system ThinkTank needs, so you have to download it and install it. First, download Smarty using wget: @wget http://www.smarty.net/do_download.php?download_file=Smarty-2.6.26.tar.gz@.
-
-Now unzip Smarty by typing @gunzip -c Smarty-2.6.26.tar.gz | tar -xf -@. This will unpack Smarty into a subdirectory, e.g. */home/username/thinktank/Smarty-2.6.26/*.
-
-h3. 7. Set up a symbolic link to _webapp_
+h3. 6. Set up a symbolic link to _webapp_
 
 Now it's time to make the *webapp* directory publicly accessible on the web. Let's say you want to access ThinkTank at *http://yourdomain.com/thinktank*, so you'll make a symbolic link or shortcut to */home/yourusername/thinktank/webapp* from */home/username/yourdomain.com/thinktank*. To do this, first switch to your home directory by typing @cd ~@ ("~" is synonymous with your home directory). Now make the link by typing @ln -s thinktank/webapp yourdomain.com/thinktank@.
 
 You can check to make sure the directory has been created by typing @cd ~/yourdomain.com/thinktank@. If you don't get a "No such file or directory" error, it worked.
 
-h3. 8. Register your app with Twitter
+h3. 7. Register your app with Twitter
 
 Since you're hosting ThinkTank yourself, you have to register it as an app with Twitter. Head over to Twitter's "Applications page":twitterapps and click on "Register a new application":twitternewapp. For *Application Name* put something unique like "John's ThinkTank." Enter anything in *Description* (it just can't be blank). For *Application Website* put the URL you set up in the previous step, e.g. @http://yourdomain.com/thinktank@. For *Application Type* choose *Browser*. For *Callback URL* put e.g. @http://yourdomain.com/thinktank/account/oauth.php@. For Default Access type, choose @Read-only@. Leave the checkbox next to @Use Twitter for login@ unchecked. Finally, click on *Save*.
 
 On the next page Twitter will give you some information. Copy down the *Consumer key* and the *Consumer secret* for later.
 
-h3. 9. Edit ThinkTank configuration files
+h3. 8. Edit ThinkTank configuration file
 
-h4. 9a. Rename _common/config.sample.inc.php_ to  _common/config.inc.php_ and edit it.
+ Rename _webapp/config.sample.inc.php_ to  _webapp/config.inc.php_ and edit it.
 
-Type @nano -w common/config.php@. This will give you a nice Notepad/TextEdit-like editor showing the configuration file. An important thing to remember here is that the values you enter here must be enclosed in quotation marks (single or double, but they must match), and each line must end with a semicolon (@;@). Find the following lines.
+Type @nano -w webapp/config.php@. This will give you a nice Notepad/TextEdit-like editor showing the configuration file. An important thing to remember here is that the values you enter here must be enclosed in quotation marks (single or double, but they must match), and each line must end with a semicolon (@;@). Find the following lines.
 
 bc. $THINKTANK_CFG['oauth_consumer_key'] = 'yourconsumerkey';
 $THINKTANK_CFG['oauth_consumer_secret'] = 'yourconsumersecret';
@@ -99,19 +90,13 @@ Now scroll down to this line:
 
 bc. $THINKTANK_CFG['log_location'] = '/your-path-to/thinktank/crawler/logs/';
 
-And replace */your-path-to/thinktank/crawler/logs/* with e.g. @/home/yourusername/thinktank/crawler/logs/@.
+And replace */your-path-to/thinktank/logs/* with e.g. @/home/yourusername/thinktank/logs/@.
 
 On this line:
 
 bc. $THINKTANK_CFG['site_root_path'] = '/';
 
 Replace */* with e.g. @/thinktank/@ (i.e. the part of the URL after "yourdomain.com").
-
-Next we have to tell it where we installed Smarty in Step 6. Find this line:
-
-bc. $THINKTANK_CFG['smarty_path'] = '/usr/local/php5/lib/php/smarty/libs/';
-
-And replace */usr/local/php5/lib/php/smarty/libs/* with e.g. @/home/yoursusername/thinktank/Smarty-2.6.26/libs/@.
 
 Now, remember the database we set up? Have those values ready. Scroll down to these lines:
 
@@ -124,46 +109,32 @@ Replace *localhost* with the hostname you chose, e.g. @mysql.yourdomain.com@. Re
 
 Finally, save the file by pressing *Ctrl+X*, then pressing *Y* when it asks you if you want to "Save modified buffer", and pressing enter when it asks for the "File Name to Write" (so it will save over the already-existing file).
 
-h4. 9b. Rename _crawler/config.crawler.sample.inc.php to _crawler/config.crawler.inc.php_ and edit it
-
-Type @nano -w crawler/config.crawler.inc.php@. On this line:
-
-bc. $INCLUDE_PATH = "/Users/gina/Sites/thinktank/common";
-
-Replace */Users/gina/Sites/thinktank/common* with e.g. @/home/yourusername/thinktank/common@
-
-Save the file by pressing *Ctrl+X* then *Y* then *enter*.
-
-h4. 9c. Rename _webapp/config.webapp.sample.inc.php_ to _webapp/config.webapp.inc.php_ and edit it
-
-Type @nano -w webapp/config.webapp.inc.php@ and then do exactly what you did in *9b*.
-
-h3. 10. Create an ThinkTank account
+h3. 9. Create an ThinkTank account
 
 Open your web browser and navigate to e.g. @http://yourdomain.com/thinktank/session/register.php@ Fill it out and submit it, whereupon you'll be sent an email with an activation link. Click on the link to set up your Twitter account and jump through the hoops to authorize ThinkTank to access your Twitter account.
 
-h3. 11. Crawl your tweets
+h3. 10. Crawl your tweets
 
 ThinkTank won't do anything until the crawler has run. To run it manually, go back to your SSH window (Step 4) and from the ThinkTank directory (e.g. @cd ~/thinktank@) run the crawler like this:
 
-bc. /usr/local/php5/bin/php crawler/crawl.php
+bc. /usr/local/php5/bin/php crawler/crawl.php yourttusername@example.com yourttpassword
 
 (We have to give the full path to PHP 5 because otherwise DreamHost defaults to PHP 4 and falls over.)
 
 Nothing will happen for a few minutes, and then you'll be returned to the command prompt. When you go back to ThinkTank in your web browser you should see some of your recent tweets. That means it's working!
 
-h3. 12. Set up a cron job to crawl your tweets periodically
+h3. 11. Set up a cron job to crawl your data periodically
 
 Because Twitter limits the number of data requests an app makes each hour, it probably won't be able to crawl all of your tweets and replies in one go. This means you'll have to crawl periodically to get all of your tweets, and to get new tweets. Instead of having to enter the crawl command every hour, you can tell DreamHost to do it automatically for you.
 
 Go to the DreamHost Panel and on the "Cron Jobs":dhcron page click *Add New Cron Job*. For *User* choose the same shell user you chose in Step 3. Give it a meaningful *Title* like "ThinkTank Crawler." For *Email output to* put in your email address---you'll want to remove this later, but for now it's useful to make sure everything is running smoothly. Make sure *Status* is "Enabled." For *Command to run* enter the following:
 
 bc. cd /home/yourusername/thinktank &&
-/usr/local/php5/bin/php /home/yourusername/thinktank/crawler/crawl.php 
+/usr/local/php5/bin/php /home/yourusername/thinktank/crawler/crawl.php yourttusername@example.com yourttpassword
 
 Check the *Use locking* box and for *When to run* choose *Hourly*. Then click on *Edit* to save your changes.
 
-h3. 12. Enjoy!
+h3. 11. Enjoy!
 
 [dhpanel]https://panel.dreamhost.com/
 [dhdomains]https://panel.dreamhost.com/index.cgi?tree=domain.manage
