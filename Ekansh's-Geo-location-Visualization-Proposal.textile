@@ -43,6 +43,12 @@ Also since the location is itself to be used as a filter, another tab shall be a
 <div style="text-align: center"><img src="http://nsitonline.in/ekansh/screenshot1.png" width="700"/></a><br />Screenshot 1: Under “Configuration”, a new tab named “Visualization” I plan to add. This shall be used to change the settings of google maps framework and the other “Data Visualization” plugins that shall be developed in the near future.
 </div>
 
+<h3>TIMELINE:</h3>
+1. Extend Twitter crawler to include goelocation data - <i>Completed</i>
+2. Create plugin to geoencode data collected from Twitter - <i>Completed</i>
+3. Create views to filter out replies/retweets of posts by location. Also sort replies/retweets by nearness - <i>Completed (Under review)</i>
+4. Create controller to generate map to create a visual of the replies/retweets to a post - <i>Started working on it. Expected to be completed by 9th August</i>.
+
 <h4>FRONT END:</h4>
 
 <div style="text-align: center"><img src="http://nsitonline.in/ekansh/screenshot2.png" width="700"/></a><br />Screenshot 2: Since the Location is also to be used as a filter, the location button above the “drop down” (shown as a red box here) menu allows a user to sort replies with respect to location. At the same time, the “drop down” menu allows a user to display replies only from a particular location. The “see MAP” link would take the user to the google maps visualization.
