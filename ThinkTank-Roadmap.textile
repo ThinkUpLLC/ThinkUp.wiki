@@ -57,7 +57,7 @@ Here's an update on the current state of the pluggable architecture:
 
 My vision is that ThinkTank plugins will work like WordPress: you drop a folder into the webapp/plugins/ directory, and it gets listed in the webapp as "Inactive." Click a link to activate the plugin (insert its row into the db, set is_active to 1, run any relevant installation routines) and the crawler and webapp will execute the methods it registers from there on in. 
 
-See also: [[ThinkTank Plugin Hooks Wish List]]
+See also: [[Plugins: Architecture Wishlist]]
 
 
 h1. Project: Expand Documentation
