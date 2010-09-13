@@ -32,7 +32,7 @@ Before instantiate ThinkTankInstaller, there's a conditional checking at common/
 <li>
   <div>Configure Site</div>
   <div>In step #3 the user fills account information for user admin (username, email, password) and site name (app_title). After user fills these information, ThinkTankInstaller begin populating build-db_mysql.sql and - optionally - show progress bar. After successfully : </div>
-  <div style="text-align: center">IMG<br />Pictue 3. Installation Step #3</div>
+  <div style="text-align: center"><a href="http://diazuwi.web.id/tt_install/step3.png"><img src="http://diazuwi.web.id/tt_install/step3.png" width="600" height="275"  /></a><br />Pictue 3. Installation Step #3</div>
 </li>
 <li>
   <div>Finish</div>
