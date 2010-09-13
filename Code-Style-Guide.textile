@@ -24,7 +24,7 @@ Use an indent of 2 spaces, with no tabs.
 
 h3. Names
 
-Functions and variables should be named using lowercase, and words should be separated with an underscore. 
+Functions and variables should be named using lowerCamelCase. 
 
 h3. Braces
 
@@ -45,7 +45,7 @@ Unary operators (operators that operate on only one value), such as ++, !, etc. 
 
 h3. Control Statements
 
-Control statements should have one space between the control keyword and opening parenthesis, to distinguish them from function calls.
+Control statements should be made with one space between the control keyword and opening parenthesis (to distinguish control statements from function calls); no spaces between the opening parenthesis and the first condition; spacing around any logical operators as previously described; no spaces between the last condition and the closing parenthesis; and . There should be a 
 
 <pre>if (condition1 || condition2) {
   action();
@@ -53,23 +53,23 @@ Control statements should have one space between the control keyword and opening
 
 h3. Functions
 
-Functions should be called with no spaces between the function name, the opening parenthesis, and the first parameter; spaces between commas and each parameter, and no space between the last parameter, the closing parenthesis, and the semicolon.
+Functions should be called with no spaces between the function name, the opening parenthesis, and the first parameter; spaces between commas and each parameter; and no space between the last parameter, the closing parenthesis, and the semicolon.
 
-<pre>foobar = foo(bar, baz, quux);</pre>
+<pre>myVar = myFunction(parameter1, parameter2, parameter3);</pre>
 
 Functions should be defined using the same spacing as function calls, except that there should be a single space between the function name and the opening parenthesis. This avoids confusion when dealing with anonymous functions (<code>function (e) {}</code>).
 
-<pre>function funStuff (parameter1, parameter2) {
+<pre>function myFunction (parameter1, parameter2) {
   alert("This JS file does fun message popups.");
-  return parameter1;
+  return false;
 }</pre>
 
 h3. Arrays
 
 Arrays should be formatted with a space separating each element and assignment operator, if applicable. Note that if the line spans longer than 80 characters, each element should be broken into its own line, and indented one level.
 
-<pre>shortArray = ['hello', 'world'];
-longArray = [
+<pre>var shortArray = ['hello', 'world'];
+var longArray = [
   'hello',
   'world',
   'foo',
