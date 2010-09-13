@@ -111,13 +111,18 @@ Installer class also provides repair functionalities. Right now, there are three
 # Repair database and create admin user
 
 If you have your ThinkTank accessible via http://localhost/thinktank, repair page can be visited by hitting http://localhost/thinktank/install/repair.php. Or, if you're trying to install ThinkTank from already installed ThinkTank enviroment (see figure 1.5.c) you'll find the repair's link.
-The repair page is looked like figure 2.1.
+The repair page is looked like figure 2.1.b. But before visiting repair page you must define <code>$THINKTANK_CFG['repair'] = true;</code> in config.inc.php (figure 2.1.a).
 
 <div style="text-align: center">
-<a href="http://www.flickr.com/photos/51376325@N04/4745685614/" title="ThinkTank :: Repairing by diazuwi, on Flickr"><img src="http://farm5.static.flickr.com/4140/4745685614_f1bd537246.jpg" width="500" height="308" alt="ThinkTank :: Repairing" /></a><p>Figure 2.1 Repairing</p>
+<a href="http://www.flickr.com/photos/51376325@N04/4745047437/" title="ThinkTank :: Repair Configuration Error by diazuwi, on Flickr"><img src="http://farm5.static.flickr.com/4081/4745047437_1072c26cc0.jpg" width="500" height="308" alt="ThinkTank :: Repair Configuration Error" /></a><p>Figure 2.1.a Repairing Configuration Error</p>
 </div>
 
-When you clicked the Repair database link (http://localhost/thinktank/install/repair.php?db=1), you'll get a page like below (figure 2.2). The <code>Installer::repairPage($params)</code> method will check if <code>$_GET['db']</code> is set or not, if it sets then execute the <code>Installer::repairTables()</code> method.
+<div style="text-align: center">
+<a href="http://www.flickr.com/photos/51376325@N04/4745685614/" title="ThinkTank :: Repairing by diazuwi, on Flickr"><img src="http://farm5.static.flickr.com/4140/4745685614_f1bd537246.jpg" width="500" height="308" alt="ThinkTank :: Repairing" /></a><p>Figure 2.1.b Repairing</p>
+</div>
+
+When you clicked the Repair database link (http://localhost/thinktank/install/repair.php?db=1), you'll get a page like below (figure 2.2). The <code>Installer::repairPage($params)</code> method will check if <code>$_GET['db']</code> is set or not, if it sets then execute the <code>Installer::repairTables()</code> method to check missing tables and INDEX KEY by calling <code>Installer::populateTables()</code>. After tables are complete, <code>Installer::repairTables()</code> will check every table by executing <code>REPAIR TABLE</code> query.
+Depending on your table condition you'll get a page after reparing looked like figure 2.3.a (tables are complete before repairing) or 2.3.b (there some missing tables and index).
 
 <div style="text-align: center">
 <a href="http://www.flickr.com/photos/51376325@N04/4745047615/" title="ThinkTank :: Repairing Attention by diazuwi, on Flickr"><img src="http://farm5.static.flickr.com/4077/4745047615_3d64cfe201.jpg" width="500" height="354" alt="ThinkTank :: Repairing Attention" /></a><p>Figure 2.2 Repairing Database (Attention)</p>
@@ -131,6 +136,8 @@ When you clicked the Repair database link (http://localhost/thinktank/install/re
 <div style="text-align: center">
 <a href="http://www.flickr.com/photos/51376325@N04/4745686104/" title="ThinkTank :: Repairing Finish 2 by diazuwi, on Flickr"><img src="http://farm5.static.flickr.com/4076/4745686104_f6f68973e2.jpg" width="500" height="273" alt="ThinkTank :: Repairing Finish 2" /></a><p>Figure 2.3.b Repairing Database on Missing Table and Index Key (Finish)</p>
 </div>
+
+Repair page also 
 
 <div style="text-align: center">
 <a href="http://www.flickr.com/photos/51376325@N04/4745085905/" title="ThinkTank :: Repairing Ask User by diazuwi, on Flickr"><img src="http://farm5.static.flickr.com/4142/4745085905_617e6f312b.jpg" width="500" height="256" alt="ThinkTank :: Repairing Ask User" /></a><p>Figure 2.4 Repairing to Create Admin User</p>
