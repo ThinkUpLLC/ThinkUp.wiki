@@ -151,6 +151,20 @@ Check the *Use locking* box and for *When to run* choose *Hourly*. Then click on
 
 h3. 12. Enjoy!
 
+h2. Cron enhancement
+
+If your cron job is successful there will be no output, so you won't get an email. If you want it to instead email you the log of the most recent crawl, you can instead paste the following in the *Command to run* box:
+
+bc. lytic=/home/yourusername/twitalytic &&
+log=$lytic/logs/crawler.log &&
+set -- $(wc -l $log) && lines=$1 &&
+cd $lytic &&
+/usr/local/php5/bin/php $lytic/crawler/crawl.php &&
+set -- $(wc -l $log) &&
+tail -n $((lines - $1)) $log
+
+This is my first-ever attempt at a bash script, so be gentle. Basically what it does is count the lines in the log file, runs the crawler, counts the lines again and calculates the difference, then shows that number of lines from the end of the log.
+
 [dhpanel]https://panel.dreamhost.com/
 [dhdomains]https://panel.dreamhost.com/index.cgi?tree=domain.manage
 [dhdatabases]https://panel.dreamhost.com/index.cgi?tree=goodies.mysql
