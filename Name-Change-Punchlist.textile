@@ -16,10 +16,12 @@ h2. Done
 * Set up thinkupapp.com
 
 h1. Anil
-* Update ThinkTank page on ExpertLabs.org
 * Update project README.md on GitHub
 ** Tweet new name/new handle on @anildash and on Facebook
 ** Tweet new name/new handle on @expertlabs and on Facebook
 * Update AAAS communications about rename
 * Update GroupSystems on name change
 * Ping WH OSTP on name change
+
+h3. Done
+* Update ThinkTank page on ExpertLabs.org
