@@ -1,3 +1,5 @@
+<link rel="stylesheet" title="Sunburst" href="http://script.aculo.us/github/styles/sunburst.css">
+
 This is the documentation of ThinkTank's Installer Process. This page is in-progress and will be updated frequently to reflect new changes on Dwi's work for ThinkTank's Installer. If you want to know what is being done and in-progress on ThinkTank's Installer see the <a href="#installer-roadmap">ThinkTank's Installer Milestones</a>. To know how the Installer works, read the <a href="#installer-overview">ThinkTank's Installer Overview</a> and <a href="#installer-structure">ThinkTank's Installer Structure</a>. On each ThinkTank's release there may be an update on table structure or new version of library requirements, in this case ThinkTank's Installer should be updated and there's a <a href="#installer-on-update">guide for this case</a>.
 
 h2(#installer-roadmap). ThinkTank's Installer Milestones
