@@ -65,6 +65,8 @@ The style guide requires you to append a email address wit the @author tag, if y
 
 h2. Example
 
-Here's a page that Gina's already added PHPDocumentor comments to: "http://github.com/ginatrapani/thinktank/blob/master/webapp/controller/class.PublicTimelineController.php":http://github.com/ginatrapani/thinktank/blob/master/webapp/controller/class.PublicTimelineController.php
+Here's a file that Gina's already added PHPDocumentor comments to: 
+"http://github.com/ginatrapani/thinktank/blob/master/webapp/controller/class.PublicTimelineController.php":http://github.com/ginatrapani/thinktank/blob/master/webapp/controller/class.PublicTimelineController.php
 
-This is what the documentation page that PHPDoc created looks like: "http://thinktankapp.com/docs/":http://thinktankapp.com/docs/
+This is what the documentation page that PHPDoc created looks like: 
+"http://thinktankapp.com/docs/ThinkTank/PublicTimelineController.html":http://thinktankapp.com/docs/ThinkTank/PublicTimelineController.html
