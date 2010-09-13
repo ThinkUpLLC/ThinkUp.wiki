@@ -9,6 +9,7 @@ h2. Get Set Up
 
 * [[Developer Guide: Get the Source Code from GitHub and Keep It Updated]] -- Here's how to install the ThinkTank app for use and development.
 * [[Developer Guide: Setting Up Eclipse PDT]] -- Not sure what IDE to use? Here's how to set up Eclipse to work with ThinkTank. It's free and cross-platform.
+* [[Developer Guide: Git Tips]]
 
 h2. Write Code
 
