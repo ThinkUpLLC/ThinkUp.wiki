@@ -21,6 +21,10 @@ h2. What's left TODO?
 * We're a Google Summer of Code project! That means we'll be getting help from some of the best and brightest new coders on the scene to help with items from the [[Google Summer of Code Ideas Page]]
 * Bug reports should get posted to the mailing list, then, once verified/discussed, added to the "project Issues tracker on GitHub":http://github.com/ginatrapani/thinktank/issues
 
+h2. Developer Documentation
+
+Developer documentation is growing fast. See the [[Developer Guide]] for information on how to contribute to the project.
+
 h2. Welcome! You Are A Programmer!
 
 * The ThinkTank project eagerly welcomes new contributors from all communities, even if you don't think of yourself as a programmer. (Yet!)
