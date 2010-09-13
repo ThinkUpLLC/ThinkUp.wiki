@@ -64,6 +64,11 @@ h2. Reply "Smart Playlists" and News Feed
 
 "Relevant Mailing List Thread":http://groups.google.com/group/thinktankapp/browse_thread/thread/f463eb319db05285
 
+h3. Current Student Proposals
+
+* Students, add a link to your proposal page here
+
+
 h2. Data Visualization Plugins
 
 **Web API experience**
@@ -71,6 +76,10 @@ h2. Data Visualization Plugins
 * Build plugins that create useful data visualization of conversations archived in ThinkTank's database. If the White House (or @aplusk) asks a question on Twitter, what are some good ways to visualize the responses?
 
 "Relevant mailing list thread":http://groups.google.com/group/thinktankapp/browse_thread/thread/80306a224f2ea5bd
+
+h3. Current Student Proposals
+
+* Students, add a link to your proposal page here
 
 
 h2. Installation Simplification and Auto-Updates
@@ -95,11 +104,21 @@ h2. Geo-Location Awareness and Visualizations
 
 "Relevant mailing list thread":http://groups.google.com/group/thinktankapp/browse_thread/thread/b202d039b1c76097
 
+h3. Current Student Proposals
+
+* Students, add a link to your proposal page here
+
+
 h2. Data Source Input Plugins
 
 **Web API experience**
 
 * Create ThinkTank plugins that pull data from social networks like Buzz, LinkedIn, Flickr, Google Moderator, and YouTube
+
+h3. Current Student Proposals
+
+* Students, add a link to your proposal page here
+
 
 h2. Code Cleanup and Upgrades
 
@@ -112,17 +131,32 @@ h2. Code Cleanup and Upgrades
 
 "Relevant mailing list thread":http://groups.google.com/group/thinktankapp/browse_thread/thread/316a674e91c00298
 
+h3. Current Student Proposals
+
+* Students, add a link to your proposal page here
+
+
 h2. OAuth Support/Proxy
 
 **OAuth API experience**
 
 * ThinkTank could become an endpoint for authentication for the Twitter API, to proxy calls to the Twitter service and route content to any connected networks.
 
+h3. Current Student Proposals
+
+* Students, add a link to your proposal page here
+
+
 h2. RSSCloud and PubSubHubBub support
 
 **Realtime feed experience**
 
 * By supporting these realtime feed formats, content from ThinkTank instances could be distributed immediately without relying on one of the connected social networks.
+
+h3. Current Student Proposals
+
+* Students, add a link to your proposal page here
+
 
 h2. Messaging plugins/framework
 **Web API experience**
@@ -131,9 +165,18 @@ h2. Messaging plugins/framework
 
 This is just a few ideas: ThinkTank's ongoing list of open TODO's and bugs is located in GitHub's "Issues Tracker":http://github.com/ginatrapani/thinktank/issues.
 
+h3. Current Student Proposals
+
+* Students, add a link to your proposal page here
+
+
 h2. GUI installer (Wamp/ Xampp) and Updates
 
 **Experience with Curl and ISS setup scripts**
 
 Solving installation issues by giving ThinkTank as a complete package. 
 "Relavant Wiki Page":http://wiki.github.com/ginatrapani/thinktank/gui-installer-wamp-xampp-and-updates
+
+h3. Current Student Proposals
+
+* Students, add a link to your proposal page here
