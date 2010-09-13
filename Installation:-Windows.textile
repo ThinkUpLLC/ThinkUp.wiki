@@ -29,12 +29,8 @@ h2(#short-setup). The short version:
 *Application Type:* Browser
 *Callback URL:* @http://yourdomain.com/thinkup/plugins/twitter/auth.php@
 Copy the *Consumer key* and *Consumer secret*
-# Rename <em>webapp/config.sample.inc.php</em> to <em>webapp/config.inc.php</em>, and enter the *oauth_consumer_key* and *oauth_consumer_secret* as above, plus:
-*log_location:* @/home/yourusername/thinkup/logs/@
-*site_root_path:* @/thinkup/@
-And the <strong>db_host</strong>, <strong>db_user</strong>, <strong>db_password</strong>, and <strong>db_name</strong> from Step 2.
-# Browse to @http://yourdomain.com/thinkup/session/register.php@ and create an account.
-# Wait for the activation email, click on the link it contains to activate your account and log in, then jump through the hoops to authorize ThinkUp to access your Twitter account.
+# Run the web-based install at @http://yourdomain.com/thinkup/install/@ and follow its steps
+# Authorize ThinkUp to use your Twitter account
 # Create a batch file to run crawler automatically
 
 
@@ -129,63 +125,31 @@ Since you're hosting ThinkUp yourself, you have to register it as an app with Tw
 On the next page Twitter will give you some information. Copy down the *Consumer key* and the *Consumer secret* for later.
 
 
-h3. 8. Edit ThinkUp configuration file
+h3. 8. Run the install
 
-_An important thing to remember here is that the values you enter here must be enclosed in quotation marks (single or double, but they must match), and each line must end with a semicolon (@;@). Find the following lines._
+Go to your ThinkUp installation website (i.e.: @http://yoursite.com/thinkup/install/@)
 
-In the ThinkUp directory, rename _webapp/config.sample.inc.php_ to  _webapp/config.inc.php_ and open it in your favorite text editor.
+Make sure "Check System Requirements" shows everything as green. If so, press "Next Step" to go to, well, the next step.
 
-bc. $THINKUP_CFG['oauth_consumer_key'] = 'yourconsumerkey';
-$THINKUP_CFG['oauth_consumer_secret'] = 'yourconsumersecret';
+Under "Create your ThinkUp Account," enter your name, your email address and a password for your ThinkUp webapp. Under "Connect ThinkUp to Your Database," enter your database information from step 5. Assuming you're using the installation defaults, you don't need to change the values under "Advanced Options." Press "Next Step."
 
-Replace *yourconsumerkey* with the *Consumer key* you copied down in the last step. Replace *yourconsumersecret* with the *Consumer secret* you got.
+If everything installed correctly, you received a congratulations message. Congratulations! You'll receive an email to activate your account. Activate it and log into your ThinkUp site (i.e.: @http://yoursite.com/thinkup/login.php@)
 
-Scroll down to this line:
-
-bc. $THINKUP_CFG['log_location'] = '/your-path-to/thinkup/crawler/logs/';
-
-And replace */your-path-to/thinkup/logs/* with e.g. @c:/git/thinkup/logs/crawler.log@.
-
-On this line:
-
-bc. $THINKUP_CFG['site_root_path'] = '/';
-
-Replace */* with e.g. @/thinkup/@ (i.e. the part of the URL after "yourdomain.com").
-
-On this line:
-
-bc. $THINKUP_CFG['source_root_path'] = '/your-path-to/thinkup';
-
-Replace */your-path-to/thinkup* with e.g. @'c:/git/thinkup/'@
-
-On this line:
-
-$THINKUP_CFG['sql_log_location'] = '/your-path-to/thinkup/logs/sql.log'; //Set to null to not log queries
-
-Replace */your-path-to/thinkup/logs/sql.log* with e.g. @'c:/git/thinkup/logs/sql.log'@
+Now, you'll want to enable the Twitter plugin. Click the "Configuration" button in the upper right corner, then click "Twitter" on the next page. This will bring up the configuration page for Twitter. Enter the *Consumer key* and the *Consumer secret* from step 7. Press "save options."
 
 
 
-Now, remember the database we set up? Have those values ready. Scroll down to these lines:
-
-bc. $THINKUP_CFG['db_host'] = "localhost";
-$THINKUP_CFG['db_user'] = "user";
-$THINKUP_CFG['db_password'] = "s3cret";
-$THINKUP_CFG['db_name'] ="thinkup";
-
-If you've been following our default locations, you can keep @db_host@ as *localhost*. Replace @user@ with the database username you created, e.g. @thinkup@, and replace *s3cret* with the corresponding password. Replace the database name, *thinkup*, with the database you chose, e.g. @ta_thinkup_db@.
-
-We've edited all the parameters we need to for now. Remember to save the file :).
 
 
-h3. 9. Create a ThinkUp account
 
-Open your web browser and navigate to e.g. @http://yourdomain.com/thinkup/session/register.php@ Click login; click register. Fill it out and submit it, whereupon you'll be sent an email with an activation link. Click on the link to set up your Twitter account and jump through the hoops to authorize ThinkUp to access your Twitter account.
+h3. 9. Link your Twitter account
+
+If you've entered your secret and key correctly, you should now see a page with a button that says "Authorize ThinkUp on Twitter." Click on the button to set up your Twitter account and jump through the hoops to authorize ThinkUp to access your Twitter account.
 
 
 h3. 10. Crawl your tweets
 
-ThinkUp won't do anything until the crawler has run. To run it manually, go back to your Git Bash window (Step 4) and from the ThinkUp crawler directory (e.g. @cd c:\git\thinkup\webapp\crawler\@) run the crawler like this:
+ThinkUp won't do anything until the crawler has run. To run it manually, go to a Windows Command Prompt and from the ThinkUp crawler directory (e.g. @cd c:\git\thinkup\webapp\crawler\@) run the crawler like this:
 
 bc. c:\xampp\php\php.exe crawl.php yourttusername@example.com yourttpassword
 
