@@ -45,9 +45,33 @@ The following installation guides are available:
 
 h1. How to use ThinkTank
 
-After installation, you'll need to register as a user of your installation. 
+h2. Registration
+
+After installation, you'll need to register as a user. You'll receive an activation link at the e-mail address you provided. Click on the link in your e-mail to complete the registration process. Be sure to check your spam folder in the event your e-mail client has routed the activation there.
 
 <a href="http://www.flickr.com/photos/62355492@N00/4467416376/" title="Screen shot 2010-03-27 at 11.39.23 AM by wfoxsitework, on Flickr"><img src="http://farm3.static.flickr.com/2791/4467416376_e359ecfc96.jpg" width="500" height="310" alt="Screen shot 2010-03-27 at 11.39.23 AM" /></a>
+
+You can register multiple users of a single ThinkTank installation. Each user can hook into one or more of their social media accounts.   
+
+h2. Login
+
+Login with the e-mail address and password you selected.
+
+<a href="http://www.flickr.com/photos/62355492@N00/4466704421/" title="Screen shot 2010-03-27 at 12.04.51 PM by wfoxsitework, on Flickr"><img src="http://farm3.static.flickr.com/2772/4466704421_e31c111f6f.jpg" width="500" height="136" alt="Screen shot 2010-03-27 at 12.04.51 PM" /></a>
+
+h2. Setting up Twitter accounts
+
+When first logging in, you should be directed to link ThinkTank to one of your Twitter accounts. 
+
+<a href="http://www.flickr.com/photos/62355492@N00/4467523818/" title="Screen shot 2010-03-27 at 12.25.47 PM by wfoxsitework, on Flickr"><img src="http://farm5.static.flickr.com/4057/4467523818_94eddb2dfd.jpg" width="500" height="42" alt="Screen shot 2010-03-27 at 12.25.47 PM" /></a>
+
+<a href="http://www.flickr.com/photos/62355492@N00/4466757655/" title="Screen shot 2010-03-27 at 12.29.33 PM by wfoxsitework, on Flickr"><img src="http://farm5.static.flickr.com/4061/4466757655_4dce345992.jpg" width="500" height="187" alt="Screen shot 2010-03-27 at 12.29.33 PM" /></a>
+
+Click the button to "Authorize ThinkTank on Twitter." You'll be taken to a Twitter page asking you to give ThinkTank access to one of your Twitter accounts. If you have multiple Twitter accounts, make sure you log into Twitter using the correct account before granting access.
+
+After clicking "Allow" Twitter will redirect you back to your ThinkTank installation where you will see a confirmation message.
+
+h2. 
 
 h3. Path forward 
 
