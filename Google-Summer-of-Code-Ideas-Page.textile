@@ -117,7 +117,6 @@ h2. Data Source Input Plugins
 * Create ThinkTank plugins that pull data from social networks like Buzz, LinkedIn, Flickr, Google Moderator, and YouTube
 
 h3. Current Student Proposals
-
 * "Data Source Plugin[nmudgal]":http://bit.ly/d5Br8Z   or "Data Source Plugin[nmudgal]":http://bit.ly/aggOzM 
 
 
