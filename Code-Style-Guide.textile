@@ -45,7 +45,12 @@ Unary operators (operators that operate on only one value), such as ++, !, etc. 
 
 h3. Control Statements
 
-Control statements should be made with one space between the control keyword and opening parenthesis (to distinguish control statements from function calls); no spaces between the opening parenthesis and the first condition; spacing around any logical operators as previously described; no spaces between the last condition and the closing parenthesis; and . There should be a 
+Control statements should be made with:
+* one space between the control keyword and opening parenthesis (to distinguish control statements from function calls);
+* no spaces between the opening parenthesis and the first condition; 
+* spacing around any logical operators as previously described; 
+* no spaces between the last condition and the closing parenthesis; and
+* one space between the closing parenthesis and the opening curly brace.
 
 <pre>if (condition1 || condition2) {
   action();
