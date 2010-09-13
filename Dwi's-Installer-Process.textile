@@ -20,11 +20,11 @@ h3. Milestone #3
 
 h2(#installer-overview). ThinkTank's Installer Overview
 
-The main class of ThinkTank's Installer is *class Installer* on <code>/thinktank/webapp/model/class.Installer.php</code> file. Actually there are three classes inside that file:
+There are three classes related to ThinkTank Installer:
+<strong style="background-color:yellow">Gina: As per the code style guide, each class should be in its own file.</strong><br>
+<strong style="background-color:green">Dwi: Done</strong>
 
-<strong style="background-color:yellow">Gina: As per the code style guide, each class should be in its own file.</strong>
-
-# *InstallerError*. This class extends Exception to handle errors related to Installation process. There's only one method defined on this class, it's <code>showError</code>. This method must be called after error has been thrown and catched. Here's a typical usage on how <code>InstallerError::showError()</code> should be used: <br>
+# *InstallerError* in <code>webapp/model/class.InstallerError.php</code>. This class extends Exception to handle errors related to Installation process. There's only one method defined on this class, it's <code>showError</code>. This method must be called after error has been thrown and catched. Here's a typical usage on how <code>InstallerError::showError()</code> should be used: <br>
 <pre><code class="php">try {
   Installer::$db->exec($query);
 } catch (InstallerError $e) {
@@ -33,13 +33,13 @@ The main class of ThinkTank's Installer is *class Installer* on <code>/thinktank
 
 <strong style="background-color:yellow">Gina: Should InstallerError "extend the PHP Exception class":http://www.php.net/manual/en/language.exceptions.extending.php?</strong>
 
-# *Loader*. A lazy loading approach to auto load classes on demand and remove a bunch of <code>require_once</code> calls. Probably this class will be placed on its own file and will be removed from <code>/thinktank/webapp/model/class.Installer.php</code> file. See <a href="http://github.com/ginatrapani/thinktank/issues/issue/115#issue/115">
+# *Loader* in <code>webapp/model/class.Loader.php</code>. A lazy loading approach to auto load classes on demand and remove a bunch of <code>require_once</code> calls. Probably this class will be placed on its own file and will be removed from <code>/thinktank/webapp/model/class.Installer.php</code> file. See <a href="http://github.com/ginatrapani/thinktank/issues/issue/115#issue/115">
 Create project-wide class autoloader issue</a>. Using the Loader is simply by adding one line:
 <pre><code class="php">Loader::register();</code></pre>Now we can instantiate classes reside inside the <code>/thinktank/webapp/model/</code> (and further version will add other class locations) without calling <code>require_once</code> to the class's file.
 
 <strong style="background-color:yellow">Gina: Let's definitely move the Loader class into its own file and use it project-wide.</strong>
 
-# *Installer*. This is the main class for installation process. This class implemented singleton pattern, so there's only one instance of Installer being instantiated by calling <code>Installer::getInstance()</code>. To know how the install page uses Installer class see <code>/thinktank/webapp/install/index.php</code> and <code>/thinktank/webapp/init.php</code>. To know how the repair page uses Installer class see <code>/thinktank/webapp/install/repair.php</code>. Here's an example on how install page uses the Installer class:
+# *Installer* in <code>webapp/model/class.Installer.php</code>. This is the main class for installation process. This class implemented singleton pattern, so there's only one instance of Installer being instantiated by calling <code>Installer::getInstance()</code>. To know how the install page uses Installer class see <code>/thinktank/webapp/install/index.php</code> and <code>/thinktank/webapp/init.php</code>. To know how the repair page uses Installer class see <code>/thinktank/webapp/install/repair.php</code>. Here's an example on how install page uses the Installer class:
 <pre><code class="php">define('DS', DIRECTORY_SEPARATOR);
 // Define absolute path to thinktank's directory
 define('THINKTANK_ROOT_PATH', dirname(dirname(dirname(__FILE__))) . DS);
@@ -51,9 +51,10 @@ require_once '../model/class.Installer.php';
 $installer = Installer::getInstance();
 ...</code></pre>Before using the Installer class, you must define three paths : <code>THINKTANK_ROOT_PATH</code>, <code>THINKTANK_WEBAPP_PATH</code> and <code>THINKTANK_BASE_URL</code>. Then instantiate the Installer class by calling <code>Installer::getInstance()</code>.
 
-Beside Installer class, there's SmartyInstaller that extends Smarty. It's pretty the same as SmartyThinkTank, except the caching is disabled on SmartyInstaller. The ThinkTank Installer uses SmartyInstaller to render the view. The view files for installer, repairer and upgrader pages will be named with installer.*.tpl convention, e.g., installation process on step 1 has a view named <code>installer.step.1.tpl</code> and repair page has a view named <code>installer.repair.tpl</code>. For more information of Installer files, see <a href="#installer-structure">ThinkTank's Installer Structure</a>. 
+Installer uses Smarty to render the view. The caching is disabled on Installer (see <code>Installer::getInstance</code> ) . The view files for installer, repairer and upgrader pages will be named with installer.*.tpl convention, e.g., installation process on step 1 has a view named <code>installer.step.1.tpl</code> and repair page has a view named <code>installer.repair.tpl</code>. For more information of Installer files, see <a href="#installer-structure">ThinkTank's Installer Structure</a>. 
 
-<strong style="background-color:yellow">Gina: This class is so similar to SmartyThinkTank, let's delete it, and overload the existing SmartyThinkTank constructor to take a $override_cache_setting parameter that defaults to false.</strong>
+<strong style="background-color:yellow">Gina: This class is so similar to SmartyThinkTank, let's delete it, and overload the existing SmartyThinkTank constructor to take a $override_cache_setting parameter that defaults to false.</strong><br>
+<strong style="background-color:yellow">Dwi: Done.</strong>
 
 The underlying works of ThinkTank Installer is much inspired by the famous WordPress “famous 5-minute install”. In fact, the Installer class borrows some Wordpress logic functions, e.g., <code>Installer::examineQueries</code> which is a modified wp's <code>dbDelta()</code> function. But, the ThinkTank Installer is stick to OOP way rather than the procedural way and in the further version ThinkTank and its installer are going to support multiple databases by using PDO. To know how the installer works, consider the following cases:
 
