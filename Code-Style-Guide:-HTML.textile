@@ -59,15 +59,17 @@ Before committing changes to template files, please make sure that the HTML stil
 
 One common gotcha: you must escape ampersands that appear in URL query strings written in HTML. In particular, a URL such as this:
 
-<pre>http://example.com/search?name=detail&uid=165</pre>
+<pre><!-- Not Okay -->
+http://example.com/search?name=detail&uid=165</pre>
 
 must become this:
 
-<pre>http://example.com/search?name=detail&amp;uid=15</pre>
+<pre><!-- Okay -->
+http://example.com/search?name=detail&amp;uid=15</pre>
 
 This is true even inside @href@ attributes of @a@ elements or @src@ attributes of @script@ elements:
 
-<pre>
+<pre><!-- Okay -->
 <a href="http://example.com/search?name=detail&amp;uid=16">Search</a>
 <script type="text/javascript" src="http://bit.ly/javascript-api.js?version=latest&amp;login={$cfg->bitly_login}&amp;apiKey={$cfg->bitly_api_key}"></script>
 </pre>
