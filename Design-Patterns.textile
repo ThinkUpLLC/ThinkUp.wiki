@@ -1,4 +1,4 @@
-At this early stage, ThinkUp's design is optimized for usability and performance, though we welcome improvements in the fundamental aesthetics as well. The design must make order out of large amounts of data and allow users to quickly identify the most important elements. The primary focus of Think Tank are the conversations prompted by the user and the responses of his friends and followers.
+At this early stage, ThinkUp's design is optimized for usability and performance, though we welcome improvements in the fundamental aesthetics as well. The design must make order out of large amounts of data and allow users to quickly identify the most important elements. The primary focus of ThinkUp are the conversations prompted by the user and the responses of his friends and followers.
 
 Colors, shapes and design elements should be used primarily to highlight key pieces of information and to improve usability.
 
