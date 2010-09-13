@@ -14,6 +14,8 @@ Comments, class, and variable names should use US English spelling.
 
 h2. File naming conventions
 
+When organizing and naming new files, keep the following guidelines in mind.
+
 h3. Views
 
 View filenames should match the names of the controllers they correspond with. For example, the <code>public.tpl</code> view goes with the <code>public.php</code> controller.
