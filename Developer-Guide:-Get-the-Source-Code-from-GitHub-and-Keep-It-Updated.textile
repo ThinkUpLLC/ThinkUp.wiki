@@ -2,17 +2,17 @@ If you're a developer who wants to work on the ThinkTank source code and submit 
 
 h1. Quickfire Do's and Don't's
 
-p. If you're familiar with git and GitHub, here are a few things to know.
+p. If you're familiar with git and GitHub, here are a few things to know. Once you fork and download the ThinkTank code:
 
-* Once you fork and download the ThinkTank code, don't develop on the master branch. Always create a development branch specific to "the issue":http://github.com/ginatrapani/thinktank/issues you're working on. Name it by issue # and description. For example, if you're working on Issue #100, a retweet bugfix, your development branch should be called 100-retweet-bugfix.
+*  *Don't develop on the master branch.* Always create a development branch specific to "the issue":http://github.com/ginatrapani/thinktank/issues you're working on. Name it by issue # and description. For example, if you're working on Issue #100, a retweet bugfix, your development branch should be called 100-retweet-bugfix.
 
-* Do not merge the upstream master with your development branch; *rebase* your branch on top of the upstream master.
+* *Do not merge* the upstream master with your development branch; *rebase* your branch on top of the upstream master.
 
-* A single development branch should represent changes related to a single issue. If you decide to work on another issue, create another branch.
+* *A single development branch should represent changes related to a single issue.* If you decide to work on another issue, create another branch.
 
-* After you rebase your work on top of the upstream master, squash your commits into one with the message "Issue #100 Description of the issue here." Gina won't accept pull requests for multiple commits related to a single issue; it's up to you to squash and clean your commit tree.
+* *Squash your commits.* After you rebase your work on top of the upstream master, squash your commits into one with the message "Issue #100 Description of the issue here." Gina won't accept pull requests for multiple commits related to a single issue; it's up to you to squash and clean your commit tree.
 
-* Don't add test files to .gitignore that are specific to your ThinkTank setup. Only working config files, dot files, and logs should be listed in .gitignore.
+* *Keep .gitignore clean.* Don't add test files to .gitignore that are specific to your ThinkTank setup. Only working config files, dot files, and logs should be listed in .gitignore.
 
 If you're new to git and GitHub, here's the longer version of these instructions.
 
