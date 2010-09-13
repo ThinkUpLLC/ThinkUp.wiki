@@ -2,6 +2,8 @@ _*NOTE:* Every instance of "yourusername" and "yourdomain.com" you'll have to re
 
 _I picked "tweets" and not "twitalytic" for the path to reduce confusion between directory names on the server and the path in the URL. I'm sure there are errors to be found and clarifications to be made--please help me clean this up!_
 
+_I'm not sure the cron job instructions are working correctly._
+
 h2. The short version:
 
 # Set your "domain":dhdomains to PHP5.
@@ -161,8 +163,7 @@ bc. cd /home/yourusername/twitalytic && /usr/local/php5/bin/php /home/youruserna
 
 Check the *Use locking* box and for *When to run* choose *Hourly*. Then click on *Edit* to save your changes.
 
-bq. <p>*NOTE: This does not work right now.* The following error happens when DreamHost attempts to run the cron job:</p><pre>Warning: fopen(/home/yourusername/logs/crawler.log): failed to open stream: Permission denied in /home/yourusername/yourdomain.com/twitalytic/common/class.Logger.php on line 41
-can't open file /home/yourusername/logs/crawler.log</pre>This appears to be related to how realpath() is handled when 
+h3. 12. Enjoy!
 
 [dhpanel]https://panel.dreamhost.com/
 [dhdomains]https://panel.dreamhost.com/index.cgi?tree=domain.manage
