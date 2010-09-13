@@ -1,16 +1,25 @@
 Welcome, developers! Here you'll find a collection of resources to help you contribute to ThinkTank.
 
+h2. Getting Set Up
+
 * [[Developer Guide: Get the Source Code from GitHub and Keep It Updated]] -- Here's how to install the ThinkTank app for use and development.
 * [[Developer Guide: Setting Up Eclipse PDT]] -- Not sure what IDE to use? Here's how to set up Eclipse to work with ThinkTank. It's free and cross-platform.
 * "ThinkTank Source Code Documentation":http://thinktankapp.com/docs/ -- PHPDocumentor-based, auto-generated source code docs.
-* [[Developer Guide: How to Write Great Unit Tests]] -- Test-driven ThinkTank development best practices.
-* [[Code Style Guide]] -- Here's what your PHP, Smarty, CSS, JavaScript, and HTML code should look like.
-* [[Developer Guide: Data Access Objects (DAO's)]] - A few words on Data Access Object design
-* [[Developer Guide: Pull Request Checklist]] -- Got code you want merged into the ThinkTank master development tree? Run through this checklist before you issue a pull request.
+
+h2. Writing Code
+
 * [[Developer Guide: File Naming Conventions]]
 * [[Developer Guide: How to Change the Database Structure]]
+* [[Developer Guide: Data Access Objects (DAO's)]] - A few words on Data Access Object design
+* [[Developer Guide: How to Write Great Unit Tests]] -- Test-driven ThinkTank development best practices.
+* [[Code Style Guide]] -- Here's what your PHP, Smarty, CSS, JavaScript, and HTML code should look like.
 * [[Plugins: Developer Guide]]
-* [[Design Patterns]]
+* [[Design Patterns]] -- Frontend design/UI patterns to follow.
+
+h2. Submitting Your Contributions
+
+* [[Developer Guide: Pull Request Checklist]] -- Got code you want merged into the ThinkTank master development tree? Run through this checklist before you issue a pull request.
+
 
 h1(#mvc). ThinkTank's Model-View-Controller Implementation
 
