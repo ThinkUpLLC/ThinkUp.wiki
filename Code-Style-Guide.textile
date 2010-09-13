@@ -8,6 +8,8 @@ h1. All Code
 
 Lines should have no trailing whitespace at their end.
 
+All indentation should not use tabs; use 4 spaces instead.
+
 Comments, class, and variable names should use US English spelling.
 
 ThinkTank implements the "Model-View-Controller":http://wiki.github.com/ginatrapani/thinktank/developer-guide#mvc design pattern. All new code should follow suit. Read more about ThinkTank's "MVC implementation":http://wiki.github.com/ginatrapani/thinktank/developer-guide#mvc.
