@@ -63,6 +63,6 @@ The @author tag is used to document the author of any element that can be docume
 
 h2. Example
 
-Here's a page that Gina's already added PHPDocumentor comments to: "http://github.com/ginatrapani/thinktank/blob/master/webapp/model/class.Config.php":http://github.com/ginatrapani/thinktank/blob/master/webapp/model/class.Config.php
+Here's a page that Gina's already added PHPDocumentor comments to: "http://github.com/ginatrapani/thinktank/blob/master/webapp/controller/class.PublicTimelineController.php":http://github.com/ginatrapani/thinktank/blob/master/webapp/controller/class.PublicTimelineController.php
 
-This is what the documentation page that PHPDoc created looks like: "http://ginatrapani.github.com/thinktank/docs/ThinkTank/Config.html":http://ginatrapani.github.com/thinktank/docs/ThinkTank/Config.html
+This is what the documentation page that PHPDoc created looks like: "http://ginatrapani.github.com/thinktank/docs/ThinkTank/PublicTimelineController.html":http://ginatrapani.github.com/thinktank/docs/ThinkTank/PublicTimelineController.html
