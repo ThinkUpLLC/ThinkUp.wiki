@@ -66,6 +66,22 @@ h3. Braces
 
 Always use curly braces, even in situations where they are technically optional. Having them increases readability and decreases the likelihood of logic errors being introduced when new lines are added.
 
+h3. Syntax Examples
+
+h5. Arrays
+
+Arrays should be formatted with a space separating each element and assignment operator, if applicable. Note that if the line spans longer than 80 characters, each element should be broken into its own line, and indented one level.
+
+<pre>shortArray = ['hello', 'world'];
+longArray = [
+  'hello',
+  'world',
+  'foo',
+  'bar',
+  'baz'
+];
+</pre>
+
 =======================
 
 h1. HTML and Smarty
