@@ -12,7 +12,7 @@ Eligible GSoC students interested in applying to work on ThinkTank this summer s
 
 4. Refine and complete your project proposal based on the feedback and research you did in Step 3. Include screenshots, mockups, and reference links, either to external documentation or relevant mailing list threads. To publish your proposal for community review, create a new page on this wiki, add all the text and relevant images and links to it. Then, add a link to your new page beneath the idea listed here. Impress us!
 
-5. Finally, fill out your application on "the GSoC web site":http://socghop.appspot.com/. As per "the program timeline":http://socghop.appspot.com/document/show/gsoc_program/google/gsoc2010/timeline, we will review applications betwee on April 10th to the 15th.
+5. Finally, fill out your application on "the GSoC web site":http://socghop.appspot.com/. As per "the program timeline":http://socghop.appspot.com/document/show/gsoc_program/google/gsoc2010/timeline, application review will begin mid-April.
 
 
 h2. We will review all GSoC applications starting April 15th.
