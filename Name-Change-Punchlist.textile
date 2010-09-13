@@ -1,4 +1,4 @@
-==Gina==
+h1. Gina
 * Rename project on GitHub
 ** [later] Rename source files with ThinkTank in the name
 * Rename Google Group
@@ -9,7 +9,7 @@
 * Redirect thinktankapp.com to new domain
 * Set up thinktankapp.com/docs/ on new domain
 
-==Anil==
+h1. Anil
 * Register trademark
 * Update ThinkTank page on ExpertLabs.org
 * Update README.md using GitHub interface
