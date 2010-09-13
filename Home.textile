@@ -1,6 +1,13 @@
 Welcome to the "ThinkTank":http://thinktankapp.com wiki! If you're testing or developing on ThinkTank and have information to share, please add to and update pages here. If you have questions or want to discuss ThinkTank with its developers and other users, please "post to the mailing list":http://groups.google.com/group/thinktankapp.
 
-h2. How to Install and Update ThinkTank
+h2. Contents
+
+# "How to Install ThinkTank":#install
+# "How to Use ThinkTank":#use
+# "How to Contribute to ThinkTank":#contribute
+# "What's left TODO?":#todo
+
+h2(#install). How to Install and Update ThinkTank
 
 To install ThinkTank, you'll need a public web server, shell access, and, ideally but not necessarily, git.
 
@@ -24,11 +31,11 @@ to get updates.
 
 If there's been a database migration since the last time you built your database (check the db_migrations folder), run the SQL script in your database to update it.
 
-h2. How to Use ThinkTank
+h2(#use). How to Use ThinkTank
 
 ThinkTank's [[User Guide]] has step-by-step instructions with screenshots.
 
-h2. How to Contribute to ThinkTank
+h2(#contribute). How to Contribute to ThinkTank
 
 If you're already a developer, go directly to ThinkTank's [[Developer Guide]]. If not, then:
 
@@ -48,7 +55,7 @@ Get started improving the program by following a few simple steps:
 
 Congratulations! You're part of the ThinkTank community, and your contribution will be immortalized in the history of improvements and changes to the application.
 
-h2. What's left TODO?
+h2(#todo). What's left TODO?
 
 There is much to do. Here's a list of ThinkTank projects and tasks:
 
