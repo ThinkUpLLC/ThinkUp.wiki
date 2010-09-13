@@ -34,5 +34,6 @@ The placemarkers can be changed to represent the originating network, so multipl
 > There will need to be multiple views of this -- tweets from a certain location / tweets in response to a certain tweet / tweets during a certain time period. -- This will need some figuring out.
 
 **Author Notes:**
-This is 1 of 2 projects that I'd like to propose for ThinkTank as part of GSoC. (personally I prefer the other one -- write up coming soon!)
+This is 1 of 2 projects that I'd like to propose for ThinkTank as part of GSoC. (personally I prefer the other one, found here: http://wiki.github.com/ginatrapani/thinktank/gsoc-ankit-guglani-social-network-analysis )
+
 More about me, here: http://ankitguglani.wordpress.com (in dire need of an update).
