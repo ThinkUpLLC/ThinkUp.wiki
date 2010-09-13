@@ -1,13 +1,13 @@
+h3. Applies to ThinkTank ver. 0.002
+
 Last revised: 3/28/2010
-Authors: dash30
-Documentation currently applies to ThinkTank ver.: 0.002
+Authors: dash30,
 
 Revision history:
-3/28/2010 - Fleshed out section on How to Use Thinktank, included addition of screenshots.
-
+* 3/27 - 3/28/2010: Fleshed out section on How to Use Thinktank, included addition of screenshots, added references to Expert Labs and Google Summer of Code.
+* 2/1 - 2/6/2010: Sketched out introductory information, including history and some broad concepts. 
 
 h1. Introduction
-
 
 h2. What is ThinkTank?
 
@@ -118,15 +118,34 @@ The Private Dashboard is made up of a number of components:
 
 h3. The Status Bar
 
-The status bar across the top of each page provides a way to switch between your social media accounts on the left. To the right, you'll see your current user login, a link to log out and a listing of installed plug-ins.
+The status bar across the top of each page consists of two sections.
+
+On the left, is a way to switch between your social media accounts. Switching between social media accounts filters the view below to show data from that particular account. In other words, if you have two Twitter accounts, you can use the Status Bar switcher to toggle between them.
+
+To the right, you'll see a section displaying your current user login, a Log Out link and a listing of your installed plug-ins.
 
 h3. The Menu
 
-Beneath the status bar you'll find a menu of ThinkTank pages. When viewing your Private Dashboard, the menu displays a link to the dashboard home, a link to the Public Timeline and a link to the Configuration screen. When viewing your Public Timeline while logged in, the menu will display links to your Private Dashboard and Configuration. 
+Beneath the status bar you'll find a menu of ThinkTank pages. The menu is your primary means of navigating through the application.
+
+When viewing your Private Dashboard, the menu displays a link to the dashboard home, a link to the Public Timeline and a link to the Configuration screen. When viewing your Public Timeline while logged in, the menu will display links to your Private Dashboard and Configuration. 
 
 h3. ThinkTank Canvas
 
-This is the content area of the application. Here, you will find ...
+This is the main content area of the application. The dashboard page includes a row of key statistics across the top displaying the number of posts, replies, followers, friends and links. Each number represents a tab and can be clicked to display detailed views. 
+
+h4. Posts
+
+This represents how many posts you have generated in the selected account. When viewing this tab, the canvas displays all posts ingested by the crawler. Other links give you options to sort by Most Replied-To, Most Shared and Conversations.  
+
+h4. Replies
+
+h4. Followers
+
+h4. Friends
+
+h4. Links
+
 
 h2. Path forward 
 
