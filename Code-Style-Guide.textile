@@ -6,16 +6,6 @@ h1. All Code
 
 Lines should have no trailing whitespace at their end.
 
-h1. PHP
-
-Always use <?php ?> to delimit PHP code, not the shorthand, <? ?>, as this is the most portable way to include PHP code on differing operating systems and set-ups.
-
-h1. CSS
-
-h3. Indentation
-
-Use an indent of 2 spaces, with no tabs.
-
 h1. JavaScript
 
 h3. Indentation
@@ -34,9 +24,9 @@ Do not put an opening curly brace on a new line.
 
 h3. Comments
 
-Non-documentation comments are strongly encouraged. Comments can be removed by JS compression utilities on production servers, so they don't negatively impact the file download size.
+Non-documentation comments -- that is, explanatory "what does this block of code do?"-type comments -- are strongly encouraged. They can be removed by JS compression utilities on production servers so they don't negatively impact the file download size.
 
-Non-documentation comments should use capitalized sentences with punctuation. All caps are used in comments only when referencing constants, e.g., TRUE. Comments should be on a separate line immediately before the code line or block they reference.
+Comments should use capitalized sentences with punctuation. All caps are used in comments only when referencing constants, e.g., TRUE. Comments should be on a separate line immediately before the code line or block they reference.
 
 <pre>// Unselect all checkboxes.
 result = unselectCheckboxes(myArray);
@@ -159,3 +149,14 @@ Use an indent of 2 spaces, with no tabs.
 h3. Doctype
 
 Use the HTML5 doctype and HTML-style syntax rather than XHTML-style syntax.
+
+
+h1. PHP
+
+Always use <?php ?> to delimit PHP code, not the shorthand, <? ?>, as this is the most portable way to include PHP code on differing operating systems and set-ups.
+
+h1. CSS
+
+h3. Indentation
+
+Use an indent of 2 spaces, with no tabs.
