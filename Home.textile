@@ -15,7 +15,8 @@ to get ThinkTank files initially, use
 <code>git pull origin master</code> 
 to get updates. If there's been a database migration since the last time you built your database (check the db_migrations folder), run the SQL script in your database to update it.
 
-h2. Project TODO list
+h2. What's left TODO?
 
 * [[ThinkTank Roadmap]] -- includes planned new features, and needed upgrades
+* We're a Google Summer of Code project! That means we'll be getting help from some of the best and brightest new coders on the scene to help with items from the [[Google Summer of Code Ideas Page]]
 * Bug reports should get posted to the mailing list, then, once verified/discussed, added to the "project Issues tracker on GitHub":http://github.com/ginatrapani/thinktank/issues
