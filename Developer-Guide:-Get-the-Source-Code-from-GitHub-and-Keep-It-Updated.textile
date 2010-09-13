@@ -6,7 +6,7 @@ Quick-start guides for those who are familiar with git and GitHub:
 
 * Do not merge the upstream master with your development branch; *rebase* your branch on top of the upstream master.
 
-* Your one development branch should represent changes related to an individual issue. If you decide to work on another issue, create another branch.
+* A single development branch should represent changes related to a single issue. If you decide to work on another issue, create another branch.
 
 * After you rebase your work on top of the upstream master, squash your commits into one with the message "Issue #100 Description of the issue here."
 
