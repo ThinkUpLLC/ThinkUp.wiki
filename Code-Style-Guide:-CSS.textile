@@ -4,7 +4,7 @@ h3. Indentation
 
 Use an indent of 2 spaces, with no tabs.
 
-h3. Names
+h3. Names & Capitalization
 
 ID names should be in lowerCamelCase.
 
@@ -13,6 +13,10 @@ ID names should be in lowerCamelCase.
 Class names should be in lowercase, with words separated by underscores.
 
 <pre>.my_class_name {</pre>
+
+HTML elements should be in lowercase.
+
+<pre>body, div {</pre>
 
 h3. Use External Stylesheets
 
