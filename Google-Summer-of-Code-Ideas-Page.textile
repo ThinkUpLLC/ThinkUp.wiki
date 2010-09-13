@@ -41,5 +41,22 @@ h1. Data Source Input Plugins
 * Create ThinkTank plugins that pull data from social networks like Buzz, LinkedIn, Flickr, Google Moderator, and YouTube
 
 
+h1. OAuth Support/Proxy
+
+**OAuth API experience**
+
+* ThinkTank could become an endpoint for authentication for the Twitter API, to proxy calls to the Twitter service and route content to any connected networks.
+
+h1. RSSCloud and PubSubHubBub support
+
+**Realtime feed experience**
+
+* By supporting these realtime feed formats, content from ThinkTank instances could be distributed immediately without relying on one of the connected social networks.
+
+h1. Messaging plugins/framework
+**Web API experience**
+
+* Create a system for direct messaging people who respond to a ThinkTank question, using the DM API on Twitter, messaging API on Facebook, or other network-appropriate systems.
+
 
 This is just a few ideas: ThinkTank's ongoing list of open TODO's and bugs is located in GitHub's "Issues Tracker":http://github.com/ginatrapani/thinktank/issues.
