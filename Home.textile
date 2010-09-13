@@ -4,7 +4,7 @@ h1. ThinkTank Vitals
 
 Where to find everything you need to know about ThinkTank:
 
-* "ThinkTank Homepage":http://thinktankapp.com
+* "ThinkTank application homepage":http://thinktankapp.com
 * "ThinkTank mailing list":http://groups.google.com/group/thinktankapp
 * "ThinkTank code repository":http://github.com/ginatrapani/thinktank
 * "ThinkTank bug tracker":http://github.com/ginatrapani/thinktank/issues
