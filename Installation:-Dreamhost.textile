@@ -1,4 +1,4 @@
-_*NOTE:* Every instance of "yourusername" and "yourdomain.com" you'll have to replace with the values appropriate to you. "yourusername" always refers to your DreamHost username, *not* your Twitter username. I'm making certain assumptions about what your DreamHost environment looks like and your mileage may vary. If you want to access ThinkTank at a URL other than yourdomain.com/thinktank, or on a subdomain, you'll have to adjust accordingly._
+_*NOTE:* Every instance of "yourusername" and "yourdomain.com" you'll have to replace with the values appropriate to you. "yourusername" always refers to your DreamHost username, *not* your Twitter username. I'm making certain assumptions about what your DreamHost environment looks like and your mileage may vary. If you want to access ThinkUp at a URL other than yourdomain.com/thinkup, or on a subdomain, you'll have to adjust accordingly._
 
 _I'm sure there are errors to be found and clarifications to be made--please help clean this page up!_
 
@@ -12,33 +12,33 @@ h2(#short-setup). The short version:
 
 # In the DreamHost Panel set your "domain":dhdomains to use PHP5.
 # Get "shell access":dhusers and SSH in.
-# @git clone git://github.com/ginatrapani/thinktank.git@
+# @git clone http://github.com/ginatrapani/ThinkUp.git@
 # Make a "database":dhdatabases, then:
-@cd thinktank@
-@mysql -u tt_thinktank -p -h mysql.yourhostname.com tt_thinktank_db < sql/build-db_mysql.sql@
-# @ln -s ~/thinktank/webapp ~/yourdomain.com/thinktank@
+@cd thinkup@
+@mysql -u tt_thinkup -p -h mysql.yourhostname.com tt_thinkup_db < sql/build-db_mysql.sql@
+# @ln -s ~/thinkup/webapp ~/yourdomain.com/thinkup@
 # "Register the app with Twitter":twitternewapp:
-*Application Website:* @http://yourdomain.com/thinktank@
+*Application Website:* @http://yourdomain.com/thinkup@
 *Application Type:* Browser
-*Callback URL:* @http://yourdomain.com/thinktank/plugins/twitter/auth.php@
+*Callback URL:* @http://yourdomain.com/thinkup/plugins/twitter/auth.php@
 Copy the *Consumer key* and *Consumer secret*
 # Rename <em>webapp/config.sample.inc.php</em> to <em>webapp/config.inc.php</em>, and enter the *oauth_consumer_key* and *oauth_consumer_secret* as above, plus:
-*log_location:* @/home/yourusername/thinktank/logs/@
-*site_root_path:* @/thinktank/@
+*log_location:* @/home/yourusername/thinkup/logs/@
+*site_root_path:* @/thinkup/@
 And the <strong>db_host</strong>, <strong>db_user</strong>, <strong>db_password</strong>, and <strong>db_name</strong> from Step 2.
-# Browse to @http://yourdomain.com/thinktank/session/register.php@ and create an account.
+# Browse to @http://yourdomain.com/thinkup/session/register.php@ and create an account.
 # Wait for the activation email, click on the link it contains to activate your account and log in.
-# Jump through the hoops to authorize ThinkTank to access your Twitter and other social networking accounts.
-# Back in SSH, crawl your tweets: @cd ~/thinktank/webapp/crawler/ && /usr/local/php5/bin/php ~/thinktank/webapp/crawler/crawl.php yourttemail yourttpassword@
+# Jump through the hoops to authorize ThinkUp to access your Twitter and other social networking accounts.
+# Back in SSH, crawl your tweets: @cd ~/thinkup/webapp/crawler/ && /usr/local/php5/bin/php ~/thinkup/webapp/crawler/crawl.php yourttemail yourttpassword@
 # Set up a "Cron Job":dhcron to run this command every hour:
-@cd /home/yourusername/thinktank && /usr/local/php5/bin/php /home/yourusername/thinktank/extras/cron/cron@
+@cd /home/yourusername/thinkup && /usr/local/php5/bin/php /home/yourusername/thinkup/extras/cron/cron@
 # Enjoy!
 
 h2(#long-setup). The long version:
 
 h3. 1. Set your domain to use PHP 5
 
-Go to "Manage Domains":dhdomains on the "DreamHost Panel":dhpanel. Click on *Edit* next to the domain you want to use (we'll call it *yourdomain.com* from now on) and scroll down to *PHP mode* under *Web Options*. If it doesn't say *PHP 5 CGI* or *PHP 5 FastCGI*, change it so it does (either will work; DreamHost recommends FastCGI). If you're afraid this will break some of your existing scripts, you could create a new subdomain for ThinkTank instead and set that to PHP 5. Scroll down and click on *Change settings*.
+Go to "Manage Domains":dhdomains on the "DreamHost Panel":dhpanel. Click on *Edit* next to the domain you want to use (we'll call it *yourdomain.com* from now on) and scroll down to *PHP mode* under *Web Options*. If it doesn't say *PHP 5 CGI* or *PHP 5 FastCGI*, change it so it does (either will work; DreamHost recommends FastCGI). If you're afraid this will break some of your existing scripts, you could create a new subdomain for ThinkUp instead and set that to PHP 5. Scroll down and click on *Change settings*.
 
 h3. 2. Make sure you have shell access
 
@@ -50,33 +50,33 @@ On Linux, Unix or OS X you can just type *ssh yourusername@yourdomain.com* in a 
 
 h3. 4. Clone the GitHub repository
 
-Inside your home directory you will have a subdirectory for each of your domains and subdomains (type @ls@ if you want to see them listed). Your first impulse may be to switch to one of those subdirectories (domains) to install ThinkTank there, but I recommend putting it its own subdirectory so that not all of its files will be accessible from the web (later I'll show you how to make the "webapp" directory publicly accessible). So, to download the ThinkTank source, type @git clone git://github.com/ginatrapani/thinktank.git@. Git will work its magic and put its files in a subdirectory called *thinktank*, e.g. */home/yourusername/thinktank*.
+Inside your home directory you will have a subdirectory for each of your domains and subdomains (type @ls@ if you want to see them listed). Your first impulse may be to switch to one of those subdirectories (domains) to install ThinkUp there, but I recommend putting it its own subdirectory so that not all of its files will be accessible from the web (later I'll show you how to make the "webapp" directory publicly accessible). So, to download the ThinkUp source, type @git clone http://github.com/ginatrapani/ThinkUp.git@. Git will work its magic and put its files in a subdirectory called *ThinkUp*, e.g. */home/yourusername/ThinkUp*.
 
-(If you want the subdirectory to be called something different, you can instead type @git clone git://github.com/ginatrapani/thinktank.git somedirectory@.)
+(If you want the subdirectory to be called something different, you can instead type @git clone http://github.com/ginatrapani/ThinkUp.git somedirectory@.)
 
 h3. 5. Set up your database
 
-On the DreamHost Panel's "MySQL Databases":dhdatabases page scroll down to *Create a new MySQL database*. For *Database Name* choose something unique like @ta_thinktank_db@. In the *Use Hostname* drop-down either choose an existing hostname, if you have one, or choose *Create a new hostname now...* If you create a new hostname, just choose e.g. "yourdomainname.com" from the drop-down on the right and in the text box to its left enter "mysql," which will create a hostname called "mysql.yourhostname.com". Next to *First User* you can either choose an existing user or create a new one. If you create a new one you'll have to pick something unique, and of course come up with a new--strong!--password and enter it in both password boxes. Make note of all of these values (you'll need them later) and click on *Add new database now!*
+On the DreamHost Panel's "MySQL Databases":dhdatabases page scroll down to *Create a new MySQL database*. For *Database Name* choose something unique like @tt_thinkup_db@. In the *Use Hostname* drop-down either choose an existing hostname, if you have one, or choose *Create a new hostname now...* If you create a new hostname, just choose e.g. "yourdomainname.com" from the drop-down on the right and in the text box to its left enter "mysql," which will create a hostname called "mysql.yourhostname.com". Next to *First User* you can either choose an existing user or create a new one. If you create a new one you'll have to pick something unique, and of course come up with a new--strong!--password and enter it in both password boxes. Make note of all of these values (you'll need them later) and click on *Add new database now!*
 
-Back in SSH, change to the ThinkTank directory with @cd thinktank@. Then import the database structure from *sql/build-db_mysql.sql* into the database with the following command:
+Back in SSH, change to the ThinkUp directory with @cd ThinkUp@. Then import the database structure from *sql/build-db_mysql.sql* into the database with the following command:
 
-bc. mysql -u username -p -h mysql.yourhostname.com tt_thinktank_db < sql/build-db_mysql.sql
+bc. mysql -u username -p -h mysql.yourhostname.com tt_thinkup_db < sql/build-db_mysql.sql
 
 Make sure you fill in the correct values for the database you just created, and enter the password when prompted.
 
 h3. 6. Set up a symbolic link to _webapp_
 
-Now it's time to make the *webapp* directory publicly accessible on the web. Let's say you want to access ThinkTank at *http://yourdomain.com/thinktank*, so you'll make a symbolic link or shortcut to */home/yourusername/thinktank/webapp* from */home/username/yourdomain.com/thinktank*. To do this, first switch to your home directory by typing @cd ~@ ("~" is synonymous with your home directory). Now make the link by typing @ln -s thinktank/webapp yourdomain.com/thinktank@.
+Now it's time to make the *webapp* directory publicly accessible on the web. Let's say you want to access ThinkUp at *http://yourdomain.com/thinkup*, so you'll make a symbolic link or shortcut to */home/yourusername/ThinkUp/webapp* from */home/username/yourdomain.com/thinkup*. To do this, first switch to your home directory by typing @cd ~@ ("~" is synonymous with your home directory). Now make the link by typing @ln -s ThinkUp/webapp yourdomain.com/thinktank@.
 
-You can check to make sure the directory has been created by typing @cd ~/yourdomain.com/thinktank@. If you don't get a "No such file or directory" error, it worked.
+You can check to make sure the directory has been created by typing @cd ~/yourdomain.com/thinkup@. If you don't get a "No such file or directory" error, it worked.
 
 h3. 7. Register your app with Twitter
 
-Since you're hosting ThinkTank yourself, you have to register it as an app with Twitter. Head over to Twitter's "Applications page":twitterapps and click on "Register a new application":twitternewapp. For *Application Name* put something unique like "John's ThinkTank." Enter anything in *Description* (it just can't be blank). For *Application Website* put the URL you set up in the previous step, e.g. @http://yourdomain.com/thinktank@. For *Application Type* choose *Browser*. For *Callback URL* put e.g. @http://yourserver.com/path-to-thinktank-webapp/plugins/twitter/auth.php@. For Default Access type, choose @Read-only@. Leave the checkbox next to @Use Twitter for login@ unchecked. Finally, click on *Save*.
+Since you're hosting ThinkUp yourself, you have to register it as an app with Twitter. Head over to Twitter's "Applications page":twitterapps and click on "Register a new application":twitternewapp. For *Application Name* put something unique like "John's ThinkUp." Enter anything in *Description* (it just can't be blank). For *Application Website* put the URL you set up in the previous step, e.g. @http://yourdomain.com/thinkup@. For *Application Type* choose *Browser*. For *Callback URL* put e.g. @http://yourserver.com/path-to-thinkup-webapp/plugins/twitter/auth.php@. For Default Access type, choose @Read-only@. Leave the checkbox next to @Use Twitter for login@ unchecked. Finally, click on *Save*.
 
 On the next page Twitter will give you some information. Copy down the *Consumer key* and the *Consumer secret* for later.
 
-h3. 8. Edit ThinkTank configuration file
+h3. 8. Edit ThinkUp configuration file
 
  Rename _webapp/config.sample.inc.php_ to  _webapp/config.inc.php_ and edit it.
 
@@ -91,13 +91,13 @@ Now scroll to this line:
 
 bc. $THINKTANK_CFG['site_root_path'] = '/';
 
-Replace */* with e.g. @/thinktank/@ (i.e. the part of the URL after "yourdomain.com").
+Replace */* with e.g. @/thinkup/@ (i.e. the part of the URL after "yourdomain.com").
 
 And on this line:
 
-bc. $THINKTANK_CFG['source_root_path']          = '/your-server-path-to/thinktank/';
+bc. $THINKTANK_CFG['source_root_path']          = '/your-server-path-to/ThinkUp/';
 
-Replace */your-server-path-to/thinktank/* with e.g. @/home/your_dreamhost_username/path-to-thinktank/@
+Replace */your-server-path-to/ThinkUp/* with e.g. @/home/your_dreamhost_username/path-to-thinkup/@
 
 Now, remember the database we set up? Have those values ready. Scroll down to these lines:
 
@@ -105,38 +105,38 @@ bc. $THINKTANK_CFG['db_host']                   = 'localhost';
 $THINKTANK_CFG['db_type']                   = 'mysql';
 $THINKTANK_CFG['db_user']                   = 'your_database_username';
 $THINKTANK_CFG['db_password']               = 'your_database_password';
-$THINKTANK_CFG['db_name']                   = 'your_thinktank_database_name';
+$THINKTANK_CFG['db_name']                   = 'your_thinkup_database_name';
 
-Replace *localhost* with the hostname you chose, e.g. @mysql.yourdomain.com@. Replace @your_database_username@ with the username you chose, e.g. @ta_thinktank@, and replace *your_database_password* with the corresponding password. Replace the database name, *your_thinktank_database_name*, with the database you chose, e.g. @ta_thinktank_db@.
+Replace *localhost* with the hostname you chose, e.g. @mysql.yourdomain.com@. Replace @your_database_username@ with the username you chose, e.g. @tt_thinkup@, and replace *your_database_password* with the corresponding password. Replace the database name, *your_thinkup_database_name*, with the database you chose, e.g. @tt_thinkup_db@.
 
 Finally, save the file by pressing *Ctrl+X*, then pressing *Y* when it asks you if you want to "Save modified buffer", and pressing enter when it asks for the "File Name to Write" (so it will save over the already-existing file).
 
-h3. 9. Create a ThinkTank account
+h3. 9. Create a ThinkUp account
 
-Open your web browser and navigate to e.g. @http://yourdomain.com/thinktank/webapp/session/register.php@ Fill it out and submit it, whereupon you'll be sent an email with an activation link. (If your activation link doesn't arrive quickly, check your spam folder.) Click on the link to finish setting up your ThinkTank account. 
+Open your web browser and navigate to e.g. @http://yourdomain.com/thinkup/webapp/session/register.php@ Fill it out and submit it, whereupon you'll be sent an email with an activation link. (If your activation link doesn't arrive quickly, check your spam folder.) Click on the link to finish setting up your ThinkUp account. 
 
 h3. 10. Set up social networking plugins
 
-[Instructions TBD; basically, authorize ThinkTank to access your Twitter, Facebook, etc. accounts.]
+[Instructions TBD; basically, authorize ThinkUp to access your Twitter, Facebook, etc. accounts.]
 
 h3. 11. Crawl your tweets
 
-ThinkTank won't do anything until the crawler has run. To run it manually, go back to your SSH window (Step 4) and from the ThinkTank directory (e.g. @cd ~/thinktank/webapp/crawler/@) run the crawler like this:
+ThinkUp won't do anything until the crawler has run. To run it manually, go back to your SSH window (Step 4) and from the ThinkUp directory (e.g. @cd ~/ThinkUp/webapp/crawler/@) run the crawler like this:
 
 bc. /usr/local/php5/bin/php crawl.php yourttusername@example.com yourttpassword
 
 (We have to give the full path to PHP 5 because otherwise DreamHost defaults to PHP 4 and falls over.)
 
-Nothing will happen for a few minutes, and then you'll be returned to the command prompt. When you go back to ThinkTank in your web browser you should see some of your recent tweets. That means it's working!
+Nothing will happen for a few minutes, and then you'll be returned to the command prompt. When you go back to ThinkUp in your web browser you should see some of your recent tweets. That means it's working!
 
 h3. 12. Set up a cron job to crawl your data periodically
 
 Because Twitter limits the number of data requests an app makes each hour, it probably won't be able to crawl all of your tweets and replies in one go. This means you'll have to crawl periodically to get all of your tweets, and to get new tweets. Instead of having to enter the crawl command every hour, you can tell DreamHost to do it automatically for you.
 
-Go to the DreamHost Panel and on the "Cron Jobs":dhcron page click *Add New Cron Job*. For *User* choose the same shell user you chose in Step 3. Give it a meaningful *Title* like "ThinkTank Crawler." For *Email output to* put in your email address---you'll want to remove this later, but for now it's useful to make sure everything is running smoothly. Make sure *Status* is "Enabled." For *Command to run* enter the following:
+Go to the DreamHost Panel and on the "Cron Jobs":dhcron page click *Add New Cron Job*. For *User* choose the same shell user you chose in Step 3. Give it a meaningful *Title* like "ThinkUp Crawler." For *Email output to* put in your email address---you'll want to remove this later, but for now it's useful to make sure everything is running smoothly. Make sure *Status* is "Enabled." For *Command to run* enter the following:
 
-bc. cd /home/yourusername/thinktank &&
-/usr/local/php5/bin/php /home/yourusername/path-to-thinktank/webapp/crawler/crawl.php yourttusername@example.com yourttpassword
+bc. cd /home/yourusername/ThinkUp &&
+/usr/local/php5/bin/php /home/yourusername/path-to-thinkup/webapp/crawler/crawl.php yourtuusername@example.com yourtupassword
 
 Check the *Use locking* box and for *When to run* choose *Hourly*. Then click on *Edit* to save your changes.
 
@@ -158,7 +158,7 @@ h2(#cron-tip). Cron enhancement
 
 If your cron job is successful there will be no output, so you won't get an email. If you want it to email you the log of the most recent crawl, you can instead paste the following in the *Command to run* box (replacing *yourusername*, of course):
 
-bc. lytic=/home/yourusername/thinktank &&
+bc. lytic=/home/yourusername/ThinkUp &&
 log=$lytic/logs/crawler.log &&
 set -- $(wc -l $log) && lines=$1 &&
 cd $lytic &&
