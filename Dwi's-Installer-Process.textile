@@ -22,19 +22,17 @@ h2(#installer-overview). ThinkTank's Installer Overview
 
 There are three classes related to ThinkTank Installer:
 <strong style="background-color:yellow">Gina: As per the code style guide, each class should be in its own file.</strong><br>
-<strong style="background-color:green">Dwi: Done</strong>
+<strong style="background-color:green;color: white">Dwi: Done</strong>
 
 # *InstallerError* in <code>webapp/model/class.InstallerError.php</code>. This class extends Exception to handle errors related to Installation process. There's only one method defined on this class, it's <code>showError</code>. This method must be called after error has been thrown and catched. Here's a typical usage on how <code>InstallerError::showError()</code> should be used: <br>
 <pre><code class="php">try {
   Installer::$db->exec($query);
 } catch (InstallerError $e) {
   $e->showError();
-}</code></pre><br><strong style="background-color:yellow">Gina: Should InstallerError "extend the PHP Exception class":http://www.php.net/manual/en/language.exceptions.extending.php?</strong><br><strong style="background-color:green">Dwi: Absolutely yes.</strong>
-
+}</code></pre><strong style="background-color:yellow">Gina: Should InstallerError "extend the PHP Exception class":http://www.php.net/manual/en/language.exceptions.extending.php?</strong><br><strong style="background-color:green;color: white">Dwi: Absolutely yes.</strong>
 # *Loader* in <code>webapp/model/class.Loader.php</code>. A lazy loading approach to auto load classes on demand and remove a bunch of <code>require_once</code> calls. Probably this class will be placed on its own file and will be removed from <code>/thinktank/webapp/model/class.Installer.php</code> file. See <a href="http://github.com/ginatrapani/thinktank/issues/issue/115#issue/115">
 Create project-wide class autoloader issue</a>. Using the Loader is simply by adding one line:
-<pre><code class="php">Loader::register();</code></pre>Now we can instantiate classes reside inside the <code>/thinktank/webapp/model/</code> (and further version will add other class locations) without calling <code>require_once</code> to the class's file.<br><strong style="background-color:yellow">Gina: Let's definitely move the Loader class into its own file and use it project-wide.</strong><br><strong style="background-color:green">Dwi: Done. The init.php now is clean enough from require_once calls.</strong>
-
+<pre><code class="php">Loader::register();</code></pre>Now we can instantiate classes reside inside the <code>/thinktank/webapp/model/</code> (and further version will add other class locations) without calling <code>require_once</code> to the class's file.<br><strong style="background-color:yellow">Gina: Let's definitely move the Loader class into its own file and use it project-wide.</strong><br><strong style="background-color:green;color: white">Dwi: Done. The init.php now is clean enough from require_once calls.</strong>
 # *Installer* in <code>webapp/model/class.Installer.php</code>. This is the main class for installation process. This class implemented singleton pattern, so there's only one instance of Installer being instantiated by calling <code>Installer::getInstance()</code>. To know how the install page uses Installer class see <code>/thinktank/webapp/install/index.php</code> and <code>/thinktank/webapp/init.php</code>. To know how the repair page uses Installer class see <code>/thinktank/webapp/install/repair.php</code>. Here's an example on how install page uses the Installer class:
 <pre><code class="php">define('DS', DIRECTORY_SEPARATOR);
 // Define absolute path to thinktank's directory
