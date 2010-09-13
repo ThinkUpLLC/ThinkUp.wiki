@@ -6,153 +6,39 @@ h1. Misc Developer Documentation
 * [[Code Style Guide]] covers what your PHP, Smarty, CSS, JavaScript and HTML should look like.
 
 
-h1. ThinkTank Folder Structure
+h1. ThinkTank's Model-View-Controller Implementation
 
-A rundown of the directories, files and classes that make up ThinkTank.
+ThinkTank does not use a specific MVC framework, but it does employ the "Model-View-Controller design pattern":http://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93controller.
 
-TODO: Add PHPDocumentor style tags to auto-generate class documentation.
+* *Model* - ThinkTank's model objects live in <code>/thinktank/webapp/common/</code> Model object filenames start with the word <code>class.</code>. For example, the Post object and Post DAO (Data Access Object) filename is called <code>class.Post.php</code>
 
-h2. Directories
+* *View* - ThinkTank's views are Smarty templates, files with the <code>.tpl</code> extension, located in the <code>/thinktank/webapp/templates/</code> directory. HTML markup should never appear in a PHP file; only in a template file.
 
-p(. The ThinkTank installation includes the following files and directories:
+* *Controller* - ThinkTank's controllers are the PHP files which retrieve data by instantiating DAO's and Model objects, assign them to the templating engine, and render those views. They are located in the various folders in <code>/thinktank/webapp/</code>. For example, <code>/thinktank/webapp/public.php</code> is the controller for the public timeline.
 
-h3. common
+h2. ThinkTank's Classes
 
-* config.inc.php - contains the main application configuration settings
-* init.php - loads the configuration file as well as the necessary classes
-* OAuth.php & twitterOAuth.php 
-* class.Captcha.php - The abstraction layer for implementing different captchas  
-* class.Config.php
-* class.Crawler.php
-* class.Database.php
-* class.FlickrAPIAccessor.php
-* class.follow.php
-* class.Instance.php
-* class.Link.php
-* class.Logger.php
-* class.LongUrlAPIAccessor.php
-* class.MySQLDAO.php
-* class.Owner.php
-* class.OwnerInstance.php
-* class.SmartyThinkTank.php
-* class.Tweet.php
-* class.TwitterAPIAccessorOAuth.php
-* class.User.php
-* class.Utils.php
+TODO: Auto-generate class documentation using PHPDocumentor, and add a link here
 
-h3. crawler
+h2. ThinkTank's Folder Structure
 
-p(. Contains the files related to the crawler, including the log file.
-* config.crawler.inc.php
-* crawl.php
+Wondering what a folder is and contains? Here's a rundown.
 
-h3. extras
+* */thinktank/extlib/* - Contains external libraries that ThinkTank depends on, like Smarty
+* */thinktank/extras/* - Contains "extra" ThinkTank helper scripts, like cron scripts, the WordPress plugin, and more
+* */thinktank/logs/* - ThinkTank's crawler and slow SQL logs
+* */thinktank/sql/* - Database build and migration scripts
+* */thinktank/tests/* - ThinkTank's regression tests
+* */thinktank/webapp/* - ThinkTank's main application folder, which should be exposed on the web via copy or symlink
 
-p(. Contains a Wordpress ThinkTank plug-in for displaying Twitter data via ThinkTank in a post or page via a shortcode.
+The webapp folder contains several key folders:
 
-h3. sql
+* */webapp/common/* - Contains ThinkTank's model objects
+* */webapp/plugins/* - Contains ThinkTank's plugin files
+* */webapp/crawler/* - Contains ThinkTank's data crawler
+* */webapp/templates/* - Contains ThinkTank's view files, its Smarty templates
 
-* build-db.sql - The sql for creating your MySQL ThinkTank tables.
-* mysql_migrations - Various SQL updates for amending the database schema.
-** incremental patches to the sql schema
+In the webapp folder, there are two key files:
 
-h3. tests
-
-p(. Contains various files for regression testing.
-
-h3. webapp
-
-p(. Contains files required for the user-facing Web site. This directory should be symbolically linked to a directory inside the document root of your Web server.
-
-* config.webapp.inc.php
-* favicon.ico
-* index.php
-* inline.view.php
-* public.php
-* account
-* cssjs
-* session
-* status
-* templates
-* templates_c
-* user
-
-h2. Classes
-
-h3. Owner
-
-id
-user_name
-full_name
-user_email
-is_admin
-last_login
-instances
-
-h3. User
-
-id
-username
-full_name
-avatar
-location
-description
-url
-is_protected
-follower_count
-friend_count
-post_count
-found_in
-last_post
-joined
-last_post_id
-
-h3. Instance
-
-id
-network_username
-network_user_id
-last_status_id
-last_page_fetched_replies
-last_page_fetched_tweets
-total_posts_in_system
-total_replies_in_system
-total_follows_in_system
-total_friends_in_system
-total_users_in_system
-is_archive_loaded_replies
-is_archive_loaded_follows
-is_archive_loaded_friends
-crawler_last_run
-earliest_reply_in_system
-api_calls_to_leave_unmade_per_minute
-avg_replies_per_day
-is_public
-is_active
-
-h3. Post
-
-id
-post_id
-author_user_id
-author_fullname
-author_username
-author_avatar
-post_text
-source
-pub_date
-adj_pub_date
-in_reply_to_user_id
-in_reply_to_post_id
-mention_count_cache
-in_retweet_of_post_id
-retweet_count_cache
-
-h3. Link
-
-url
-expanded_url
-title
-clicks
-post_id
-is_image
+* */webapp/config.inc.php* - ThinkTank's single, main, configuration file
+* */webapp/common/init.php* - Every controller page includes this file, which includes all the model objects and initializes global variables
