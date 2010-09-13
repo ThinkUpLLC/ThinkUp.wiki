@@ -125,3 +125,10 @@ h2. Messaging plugins/framework
 * Create a system for direct messaging people who respond to a ThinkTank question, using the DM API on Twitter, messaging API on Facebook, or other network-appropriate systems.
 
 This is just a few ideas: ThinkTank's ongoing list of open TODO's and bugs is located in GitHub's "Issues Tracker":http://github.com/ginatrapani/thinktank/issues.
+
+h2. GUI installer (Wamp/ Xampp) and Updates
+
+**Experience with Curl and ISS setup scripts**
+
+Solving installation issues by giving ThinkTank as a complete package. 
+"Relavant Wiki Page" : http://wiki.github.com/ginatrapani/thinktank/gui-installer-wamp-xampp-and-updates
