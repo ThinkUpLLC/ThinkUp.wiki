@@ -46,3 +46,28 @@ The following elements have been deprecated in HTML 5. Please do not use them in
 The following elements are new in HTML 5 and browser support for them is spotty or nonexistent. _For now_, please do not use them in ThinkTank's templates:
 
 @<article>@, @<aside>@, @<audio>@, @<canvas>@, @<command>@, @<datagrid>@, @<datalist>@, @<datatemplate>@, @<details>@, @<dialog>@, @<embed>@, @<eventsource>@, @<figure>@, @<footer>@, @<header>@, @<mark>@, @<meter>@, @<nav>@, @<nest>@, @<output>@, @<progress>@, @<ruby>@, @<rp>@, @<rt>@, @<rule>@, @<section>@, @<source>@, @<time>@, @<video>@
+
+h3. Validation
+
+Before committing changes to template files, please make sure that the HTML still validates:
+
+1. Go to http://validator.nu/
+2. If the template or page you're modifying is public, select *Address* from the dropdown menu and enter the page URL in the text field to the right. If the template or page you're modifying is password-protected, select *Text field* from the dropdown menu, view source of the template or page you're modifying, select all and copy, then paste into the textarea to the right.
+3. Optional: Select *Pedagogical: suitable for teaching purposes" from the dropdown menu to the right of *Profile*.
+4. Optional: Check the box next to *Show Source*.
+5. Click the *Validate* button.
+
+One common gotcha: do not forget to escape ampersands that appear in URL query strings. In particular, a URL such as this:
+
+<pre>http://example.com/search?name=detail&uid=165</pre>
+
+must become this:
+
+<pre>http://example.com/search?name=detail&amp;uid=15</pre>
+
+This is true even inside @href@ attributes of @a@ elements or @src@ attributes of @script@ elements:
+
+<pre>
+<a href="http://example.com/search?name=detail&amp;uid=16">Search</a>
+<script type="text/javascript" src="http://bit.ly/javascript-api.js?version=latest&amp;login={$cfg->bitly_login}&amp;apiKey={$cfg->bitly_api_key}"></script>
+</pre>
