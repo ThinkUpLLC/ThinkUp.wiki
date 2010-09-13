@@ -24,6 +24,7 @@ add* (e.g. insertUser) INSERT Queries - It is encouraged that you try to use the
 delete* (e.g. deleteUser) DELETE queries
 is* (e.g. isActive) IF check returns boolean,  i.e., <code>if ($user_dao->isUserActive($id))</code>
 does* (e.g. doesExist) IF check returns boolean, i.e., <code>if ($post_dao->doesPostExist($id))</code>
+count* (e.g. countUsers) Returns integer with the item count.
 
 insert - takes an object as argument, and inserts it to the table.
 save - takes an object as an argument, and stores the data in it back to data backend
