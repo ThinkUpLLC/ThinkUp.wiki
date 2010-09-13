@@ -20,7 +20,7 @@ h3. Path forward
 
 Going forward, ThinkTank will make use of new features like Twitter lists and geolocation. Imagine asking your friends what the line is like at the Apple Store on Fifth Avenue in Manhattan on Christmas Eve, and only seeing replies by folks who are in New York City at the moment.
 
-Newsrooms employing new channels to publish content into the social media stream will be able to easily track the path of that content and measure its dissemination. Marketers could measure the effectiveness of campaigns and draw conclusions about key influencers.
+Newsrooms employing new channels to publish content into the social media stream will be able to track the path of that content and measure its dissemination. Marketers could measure the effectiveness of campaigns and draw conclusions about key influencers.
 
 h1. Some key concepts
 
@@ -28,7 +28,7 @@ h2. People
 
 ThinkTank collects publicly accessible profile information about the user as well as the people connected with the user. For instance, that includes the user's Twitter followers and those he follows on Twitter. ThinkTank collects only information that is accessible to the user and that which the user grants explicit permission.
 
-For each of your friends or followers, you can see:
+For each of your Twitter friends and followers, users can see:
 
 * mutual friends
 * conversations you've had
@@ -38,11 +38,13 @@ For each of your friends or followers, you can see:
 
 h2. Accounts
 
-Once installed, the ThinkTank user can register various accounts with the application. Users can have one or more accounts, including one or more accounts of a specific type, such as two Twitter accounts.
+Once installed, the ThinkTank user can register one or more Twitter accounts with the application. As time goes on, additional services will be added and available.
 
 h2. Relationships
 
-When collecting data, ThinkTank attempts to define as many relationships as possible between the user and those who are interacting with the content they've generated. Some relationships may be one-way and others may be two-way. For instance, a ThinkTank user may follower a person on Twitter but that person does not follow them. Relationships on services such as Facebook are by definition two-way. 
+When collecting data, ThinkTank attempts to define as many relationships as possible between the user and those who are interacting with the content they've generated. 
+
+Some relationships may be one-way and others may be two-way. For instance, a ThinkTank user may follower a person on Twitter but that person does not follow them. Relationships on services such as Facebook are by definition two-way. 
 
 <i>Not sure how far we want to take the degrees of separation. If first-degree is the user/owner, and second-degree is anyone they have direct contact with (either one-way or two-way), third-degree becomes the friends of friends. A relationship could also be created merely by someone retweeting a user's content. They don't have a Twitter following/follower connection, but they have interacted with the owner/user's content.
 
@@ -50,7 +52,7 @@ We would probably want a way of representing historical relationships, as in thi
 
 h2. Content
 
-Content is most commonly thought of as status updates such as tweets or Facebook updates, but it also can be Wordpress blog posts, Flickr photos or links to such things as articles, web sites, photos, video, podcasts, etc. 
+Content is most commonly thought of as status updates such as tweets or Facebook updates, but it also could be Wordpress blog posts, Flickr photos or links to such things as articles, web sites, photos, video, podcasts, etc. As the ThinkTank application is extended to contemplate additional services, it will recognize different kinds of content.
 
 h2. Activity
 
@@ -58,11 +60,11 @@ Activity defines the ways in which a user interacts with a given piece of conten
 
 h2. Rank
 
-ThinkTank applies a calculation to a person's measure of influence. The rank is a measure of what happens to content they create, how many people consume it, how many link to it or comment on it or forward it.  
+ThinkTank currently ranks users based on a variety of single-dimension measurements, such as the number of followers, or their followers to friends ratio. Going forward, ThinkTank could be extended to calculate a person's measure of influence. The rank could be a measure of what happens to content they create, how many people consume it, how many link to it or comment on it or forward it.  
 
 h1. How to use ThinkTank
 
-To be written
+To be written.
 
 h1. Additional references
 
