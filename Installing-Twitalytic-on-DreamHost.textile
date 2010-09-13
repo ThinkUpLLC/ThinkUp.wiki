@@ -145,8 +145,6 @@ Because Twitter limits the number of data requests an app makes each hour, it pr
 
 Go to the DreamHost Panel and on the "Cron Jobs":dhcron page click *Add New Cron Job*. For *User* choose the same shell user you chose in Step 3. Give it a meaningful *Title* like "Twitalytic Crawler." For *Email output to* put in your email address---you'll want to remove this later, but for now it's useful to make sure everything is running smoothly. Make sure *Status* is "Enabled." For *Command to run* enter the following:
 
-bc. /usr/local/php5/bin/php /home/yourusername/yourdomain.com/twitalytic/crawler/crawl.php
-
 bc. cd /home/yourusername/twitalytic && /usr/local/php5/bin/php /home/yourusername/twitalytic/crawler/crawl.php 
 
 Check the *Use locking* box and for *When to run* choose *Hourly*. Then click on *Edit* to save your changes.
