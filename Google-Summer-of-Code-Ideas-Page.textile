@@ -18,7 +18,7 @@ Thanks for your interest!
 
 Suggested ThinkTank-related Google Summer of Code projects:
 
-h1. Reply "Smart Playlist" and News Feed
+h1. Reply "Smart Playlists" and News Feed
 
 **Must have JavaScript/jQuery/AJAX experience**
 
@@ -60,6 +60,7 @@ h1. Geo-Location Awareness and Visualizations
 
 * Capture geolocation information from Twitter, Buzz, and Facebook and create Google Map visualizations of responses by location 
 
+* "Relevant mailing list thread":http://groups.google.com/group/thinktankapp/browse_thread/thread/b202d039b1c76097
 
 h1. Data Source Input Plugins
 
