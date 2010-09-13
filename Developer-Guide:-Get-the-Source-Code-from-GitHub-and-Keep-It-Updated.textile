@@ -82,9 +82,9 @@ $ git remote
 </code>
 </pre>
 
-h2. Rebase Your Development Branch on the Latest Version of Gina's Master Branch
+h2. Rebase Your Development Branch on the Latest Master
 
-p. To rebase your changes on top of the current state of the upstream master:
+p. To keep your development branch up to date, rebase your changes on top of the current state of the upstream master. If you've set up an upstream branch as detailed above, and a development branch called 100-retweet-bugfix, you'd update upstream and rebase your branch like so:
 
 <pre> 
 <code>
