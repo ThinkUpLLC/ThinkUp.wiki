@@ -6,7 +6,7 @@ This document is a work in progress. When in doubt, follow the same style as exi
 
 h1. All Code
 
-* *Readability trumps compactness:* Name your variables something descriptive, with the next coder who will be updating it in mind. Instead of naming an instantiation of the OwnerInstanceDAO $oid, name it $owner_instance_dao. The extra characters and typing will save future programmers time. CPU and memory is cheap; human hours are not.
+* *Readability trumps compactness:* Name your variables something descriptive, with the next programmer who will be updating your code in mind. Never name a variable $var; avoid overly generic names like $data. Instead of naming an instantiation of the OwnerInstanceDAO $oid, name it $owner_instance_dao. The extra characters and typing will save future programmers time. CPU and memory is cheap; human hours are not.
 
 * *Never say die:* Never ever use the die() method. If there's an error or exception, throw that Exception and let the app handle the exception appropriately.
 
