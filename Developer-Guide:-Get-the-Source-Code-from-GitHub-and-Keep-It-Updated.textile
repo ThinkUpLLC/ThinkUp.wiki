@@ -8,7 +8,9 @@ Quick-start guides for those who are familiar with git and GitHub:
 
 * A single development branch should represent changes related to a single issue. If you decide to work on another issue, create another branch.
 
-* After you rebase your work on top of the upstream master, squash your commits into one with the message "Issue #100 Description of the issue here."
+* After you rebase your work on top of the upstream master, squash your commits into one with the message "Issue #100 Description of the issue here." Gina won't accept pull requests for multiple commits related to a single issue; it's up to you to squash and clean your commit tree.
+
+* Don't add test files to .gitignore that are specific to your ThinkTank setup. Only working config files, dot files, and logs should be listed in .gitignore.
 
 Here's the longer version of these instructions.
 
