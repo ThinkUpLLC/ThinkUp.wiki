@@ -4,7 +4,7 @@ h1. Misc Developer Documentation
 
 * [[Working with ThinkTank and GIT]] covers how to get the code, and issue a pull request
 * [[Code Style Guide]] covers what your PHP, Smarty, CSS, JavaScript and HTML should look like.
-
+* [[Plugins: Developer Architecture]]
 
 h1. ThinkTank's Model-View-Controller Implementation
 
