@@ -1,14 +1,18 @@
 Welcome, developers! Here you'll find a collection of resources to help you contribute to ThinkTank.
 
-h2. Get Set Up
+h1. Get Acquainted
+
+* "Familiarize Yourself with ThinkTank's Objects and Interfaces":http://thinktankapp.com/docs/ -- Browse our PHPDocumentor-based, auto-generated source code docs.
+* [[Developer Guide: ThinkTank's Model-View-Controller Implementation]] -- See how ThinkTank implements the MVC design pattern.
+
+h1. Get Set Up
 
 * [[Developer Guide: Get the Source Code from GitHub and Keep It Updated]] -- Here's how to install the ThinkTank app for use and development.
 * [[Developer Guide: Setting Up Eclipse PDT]] -- Not sure what IDE to use? Here's how to set up Eclipse to work with ThinkTank. It's free and cross-platform.
-* "Familiarize Yourself with ThinkTank's Objects and Interfaces":http://thinktankapp.com/docs/ -- Browse our PHPDocumentor-based, auto-generated source code docs.
 
-h2. Write Code
+h1. Write Code
 
-* [[Developer Guide: File Naming Conventions]] -- Name your files.
+* [[Developer Guide: File Naming Conventions]] -- Know where to save and how to name your files.
 * [[Developer Guide: How to Change the Database Structure]] -- Modify the data structure.
 * [[Developer Guide: Data Access Objects (DAO's)]] - Design your data access objects.
 * [[Developer Guide: How to Write Great Unit Tests]] -- Test-driven ThinkTank development best practices.
@@ -16,45 +20,6 @@ h2. Write Code
 * [[Plugins: Developer Guide]] -- Get started with plugins.
 * [[Design Patterns]] -- Frontend design/UI patterns to follow.
 
-h2. Submit Your Changes
+h1. Submit Your Changes
 
 * [[Developer Guide: Pull Request Checklist]] -- All done? Run through this checklist before you issue a pull request.
-
-
-h1(#mvc). ThinkTank's Model-View-Controller Implementation
-
-ThinkTank does not use an MVC framework, but it does employ the "Model-View-Controller design pattern":http://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93controller.
-
-* *Model* - ThinkTank's model objects live in <code>/thinktank/webapp/model/</code>. Model object filenames start with the word <code>class.</code>. For example, the Post object is located in the <code>class.Post.php</code> file.
-
-* *View* - ThinkTank's views are Smarty templates, files with the <code>.tpl</code> extension, located in the <code>/thinktank/webapp/view/</code> directory. As a general rule, HTML markup should never appear in a PHP file; only in a template file.
-
-* *Controller* - ThinkTank's controllers live in <code>/thinktank/webapp/controller/</code>. Each controller should extend either ThinkTankController or ThinkTankAuthController. Extend ThinkTankAuthController only if the user should be logged in to perform the action. The PHP pages which the user requests in the browser only instantiate the appropriate controller, and echo the results of its <code>go()</code> method. 
-
-h2. ThinkTank's Classes
-
-"ThinkTank Source Code Documentation":http://ginatrapani.github.com/thinktank/docs/ -- PHPDocumentor-based, auto-generated source code docs.
-
-h2. ThinkTank's Folder Structure
-
-Wondering what a folder is and contains? Here's a rundown.
-
-* */thinktank/extlib/* - Contains external libraries that ThinkTank depends on, like Smarty
-* */thinktank/extras/* - Contains "extra" ThinkTank helper scripts, like cron scripts, the WordPress plugin, and more
-* */thinktank/logs/* - ThinkTank's crawler and slow SQL logs
-* */thinktank/sql/* - Database build and migration scripts
-* */thinktank/tests/* - ThinkTank's regression tests
-* */thinktank/webapp/* - ThinkTank's main application folder, which should be exposed on the web via copy or symlink
-
-The webapp folder contains several key folders:
-
-* */webapp/controller/* - Contains ThinkTank's controllers
-* */webapp/model/* - Contains ThinkTank's model objects
-* */webapp/plugins/* - Contains ThinkTank's plugin files
-* */webapp/crawler/* - Contains ThinkTank's data crawler
-* */webapp/view/* - Contains ThinkTank's view files, its Smarty templates
-
-In the webapp folder, there are two key files:
-
-* *config.inc.php* - ThinkTank's single, main, configuration file
-* *init.php* - Every controller page includes this file, which includes all the model objects and initializes global variables
