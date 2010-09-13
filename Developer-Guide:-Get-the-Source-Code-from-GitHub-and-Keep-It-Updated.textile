@@ -1,5 +1,17 @@
 If you're a developer who wants to work on the ThinkTank source code and submit your changes for consideration to be merged into the master branch, here's how to obtain the source and keep it up to date with Gina's master.
 
+Quick-start guides for those who are familiar with git and GitHub:
+
+* Don't develop on the master branch. Always create a development branch specific to the issue you're working on. Name it by issue # and description. For example, if you're working on Issue #100, a retweet bugfix, your development branch should be called 100-retweet-bugfix.
+
+* Do not merge the upstream master with your development branch; *rebase* your branch on top of the upstream master.
+
+* Your one development branch should represent changes related to an individual issue. If you decide to work on another issue, create another branch.
+
+* After you rebase your work on top of the upstream master, squash your commits into one with the message "Issue #100 Description of the issue here."
+
+Here's the longer version of these instructions.
+
 h1. Fork the Repository to Contribute Code
 
 p. Create an account on GitHub and establish connectivity between your GitHub account and your hosting server.
