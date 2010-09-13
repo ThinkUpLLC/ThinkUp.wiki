@@ -22,6 +22,7 @@ h1. Data Visualization Plugins
 **Web API experience**
 
 * Build plugins that create useful data visualization of conversations archived in ThinkTank's database. If the White House (or @aplusk) asks a question on Twitter, what are some good ways to visualize the responses?
+* "Relevant mailing list thread":http://groups.google.com/group/thinktankapp/browse_thread/thread/80306a224f2ea5bd
 
 
 h1. Installation Simplification and Auto-Updates
