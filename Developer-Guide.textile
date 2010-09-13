@@ -16,6 +16,10 @@ p. Get started improving the program by following a few simple steps:
 
 p. Congratulations! You're part of the ThinkUp community, and your contribution will be immortalized in the history of improvements and changes to the application.
 
+h1. How to Contribute to ThinkUp
+
+p. Whether you're a beginner programmer or experienced veteran, here's a collection of resources to get you started contributing to ThinkUp.
+
 h2. Get Acquainted
 
 * "Familiarize Yourself with ThinkUp's Objects and Interfaces":http://thinkupapp.com/docs/ -- Browse our PHPDocumentor-based, auto-generated source code docs.
@@ -29,7 +33,7 @@ h2. Get Set Up
 * [[Installation: Local Computer]] - Notes on how to run ThinkUp on a local computer behind a firewall that's accessible on the public web.
 * [[Working with ThinkUp and Git]] -- There are lots of good tips here for getting started.
 
-h2. Updating ThinkUp
+h3. Update Your Dev ThinkUp Installation
 
 ThinkUp is under rapid development right now, so files change fast. If you used 
 <code>git clone git://github.com/ginatrapani/ThinkUp.git</code> 
