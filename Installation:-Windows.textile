@@ -1,3 +1,20 @@
+_*NOTE:* We're making certain assumptions about what your environment looks like and your mileage may vary. If you want to access ThinkTank at a URL other than yourdomain.com/thinktank, or on a subdomain, you'll have to adjust accordingly._
+
+_I'm sure there are errors to be found and clarifications to be made--please help clean this page up!_
+
+h3. Contents
+
+# "General Assumptions":#assumptions
+# "The short version":#short-setup
+# "The long version":#long-setup
+# "Cron enhancement":#cron-tip
+
+
+h2(#assumptions). General Assumptions:
+
+# You have a Windows computer that is accessible from the internet. For best security, your computer should be up to date with all available patches and updates.
+# You have access to an SMTP (mail) server, either locally on your server or accessible via your network. Otherwise, ThinkTank can't send any email and much of its functionality will be disabled.
+
 
 h2. Additional Notes
 
