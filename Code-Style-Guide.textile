@@ -78,8 +78,43 @@ Control statements should be made with:
 * no spaces between the last condition and the closing parenthesis; and
 * one space between the closing parenthesis and the opening curly brace.
 
+An example <code>if</code> statement:
+
 <pre>if (condition1 || condition2) {
-  action();
+  action1();
+}
+elseif (condition3 && condition4) {
+  action2();
+}
+else {
+  defaultAction();
+}</pre>
+
+An example <code>switch</code> statement:
+
+<pre>switch (condition) {
+  case 1:
+    action1();
+    break;
+
+  case 2:
+    action2();
+    break;
+
+  default:
+    defaultAction();
+}</pre>
+
+An example <code>try</code> statement:
+
+<pre>try {
+  // Statements.
+}
+catch (variable) {
+  // Error handling.
+}
+finally {
+  // Statements.
 }</pre>
 
 h3. Functions
