@@ -128,5 +128,5 @@ When denoting the dimensions -- that is, the width or height -- of an element or
   width: 12em; /* Okay */
   width: 12;   /* Not okay */
   width: 0;    /* Okay */
-  width: 0px; /* Not okay */
+  width: 0px;  /* Not okay */
 </pre>
