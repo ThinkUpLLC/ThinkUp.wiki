@@ -1,8 +1,10 @@
-p. *Welcome!* "ThinkUp":http://thinkupapp.com is an installable PHP/MySQL application that archives you and your friends' activity on Twitter and Facebook and helps you harvest new ideas from those conversations. If you're testing or developing on ThinkUp and have information to share, please add to and update the pages in this wiki. 
+h1. Welcome! 
 
-h1. ThinkUp for Users
+p."ThinkUp":http://thinkupapp.com is an installable PHP/MySQL application that archives you and your friends' activity on Twitter and Facebook and helps you harvest new ideas from those conversations. If you're testing or developing on ThinkUp and have information to share, please add to and update the pages in this wiki. 
 
-p. Interested in trying ThinkUp? Download the latest release, unzip into a web-accessible folder on your web server, and run the web-based installer to get started.
+h2. ThinkUp for Users
+
+p. Interested in trying ThinkUp? "Download the latest release":http://github.com/ginatrapani/thinkup/downloads, unzip into a web-accessible folder on your web server, and run the web-based installer to get started.
 
 h1. ThinkUp for Developers
 
@@ -13,6 +15,7 @@ h1. ThinkUp Vitals
 p. Where to find everything you need to know about ThinkUp:
 
 * "ThinkUp application homepage":http://thinkupapp.com
+* "ThinkUp downloads":http://github.com/ginatrapani/thinkup/downloads
 * "ThinkUp mailing list":http://groups.google.com/group/thinkupapp
 * "ThinkUp code repository":http://github.com/ginatrapani/thinkup
 * "ThinkUp bug tracker and to-do list":http://github.com/ginatrapani/thinkup/issues
