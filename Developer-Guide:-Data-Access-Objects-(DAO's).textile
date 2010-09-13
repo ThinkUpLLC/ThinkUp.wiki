@@ -22,8 +22,8 @@ get* (e.g. getUsersByID) SELECT queries - It is encouraged that you try to use t
 set* (e.g. setActive) UPDATE Queries
 add* (e.g. insertUser) INSERT Queries - It is encouraged that you try to use the noun in Singular or Plural according to single or multi-row insert.
 delete* (e.g. deleteUser) DELETE queries
-is* (e.g. isUserActive) IF check returns boolean,  i.e., <code>if ($user_dao->isUserAdmin($id))</code>
-does* (e.g. doesFollow) IF check returns boolean, i.e., <code>if ($follow_dao->doesFollowExist($uid, $fid))</code>
+is* (e.g. isActive) IF check returns boolean,  i.e., <code>if ($user_dao->isUserActive($id))</code>
+does* (e.g. doesExist) IF check returns boolean, i.e., <code>if ($post_dao->doesPostExist($id))</code>
 
 insert - takes an object as argument, and inserts it to the table.
 save - takes an object as an argument, and stores the data in it back to data backend
