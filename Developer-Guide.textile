@@ -2,7 +2,7 @@ Welcome, developers! Here you'll find a collection of material on best practices
 
 * [[Working with ThinkTank and GIT]] covers how to get the code, and issue a pull request
 * [[Code Style Guide]] covers what your PHP, Smarty, CSS, JavaScript and HTML should look like.
-* [[Plugins: Developer Architecture]]
+* [[Plugins: Developer Guide]]
 * [[Design Patterns]]
 
 h1. ThinkTank's Model-View-Controller Implementation
