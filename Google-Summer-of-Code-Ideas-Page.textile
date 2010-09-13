@@ -12,7 +12,9 @@ Students interested in applying to work on ThinkTank this summer should do the f
 
 4. Finally, fill out "our application questions here":https://spreadsheets.google.com/viewform?formkey=dG8tVzZMem5iZWl5d1VwbXVqQU5MSHc6MA. 
 
-Please, keep our project mailing list on topic. Don't post to the mailing list just to introduce yourself without a specific ThinkTank-related question or comment. 
+*We will review all GSoC applications by April 15th*
+
+*IMPORTANT:* Keep our project mailing list on topic. Don't post to the mailing list just to introduce yourself or ask us to review your GSoC application. Every mailing list post should be about a specific ThinkTank-related question or comment. We do ban users from the mailing list for off-topic posts.
 
 Thanks for your interest!
 
