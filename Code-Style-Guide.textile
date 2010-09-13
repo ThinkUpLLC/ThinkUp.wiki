@@ -12,7 +12,7 @@ Some general style guidelines:
 ** *Avoid short names that don't read well.*  Instead of naming an instantiation of the OwnerInstanceDAO $oid, name it $owner_instance_dao. The extra characters and typing will save future programmers time. 
 ** *Avoid overly-generic variable names that don't indicate what they contain.* Never name a variable $var; avoid overly generic names like $data. 
 
-* *Never say die:* Never ever use the die() method. If there's an error or exception, throw that Exception and let the app handle the exception appropriately.
+* *Never say die:* Never ever use the die() method. If there's an error or exception, throw that Exception and let the app catch and handle the exception appropriately up the stack.
 
 * *Never use global variables:* The global keyword is a red flag. Don't use it. Pass in your parameters or use singletons to access variables.
 
