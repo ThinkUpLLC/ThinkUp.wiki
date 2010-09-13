@@ -1,6 +1,8 @@
 If you're a developer who wants to work on the ThinkTank source code and submit your changes for consideration to be merged into the master branch, here's how to obtain the source and keep it up to date with Gina's master.
 
-Quick-start guides for those who are familiar with git and GitHub:
+h1. Quick-Start Guide for Those Familiar with Git and GitHub
+
+A quick-fire list of Do's and Don'ts:
 
 * Don't develop on the master branch. Always create a development branch specific to the issue you're working on. Name it by issue # and description. For example, if you're working on Issue #100, a retweet bugfix, your development branch should be called 100-retweet-bugfix.
 
