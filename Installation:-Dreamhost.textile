@@ -72,7 +72,7 @@ You can check to make sure the directory has been created by typing @cd ~/yourdo
 
 h3. 7. Register your app with Twitter
 
-Since you're hosting ThinkTank yourself, you have to register it as an app with Twitter. Head over to Twitter's "Applications page":twitterapps and click on "Register a new application":twitternewapp. For *Application Name* put something unique like "John's ThinkTank." Enter anything in *Description* (it just can't be blank). For *Application Website* put the URL you set up in the previous step, e.g. @http://yourdomain.com/thinktank@. For *Application Type* choose *Browser*. For *Callback URL* put e.g. @http://yourdomain.com/thinktank/account/oauth.php@. For Default Access type, choose @Read-only@. Leave the checkbox next to @Use Twitter for login@ unchecked. Finally, click on *Save*.
+Since you're hosting ThinkTank yourself, you have to register it as an app with Twitter. Head over to Twitter's "Applications page":twitterapps and click on "Register a new application":twitternewapp. For *Application Name* put something unique like "John's ThinkTank." Enter anything in *Description* (it just can't be blank). For *Application Website* put the URL you set up in the previous step, e.g. @http://yourdomain.com/thinktank@. For *Application Type* choose *Browser*. For *Callback URL* put e.g. @http://yourserver.com/path-to-thinktank-webapp/plugins/twitter/auth.php@. For Default Access type, choose @Read-only@. Leave the checkbox next to @Use Twitter for login@ unchecked. Finally, click on *Save*.
 
 On the next page Twitter will give you some information. Copy down the *Consumer key* and the *Consumer secret* for later.
 
