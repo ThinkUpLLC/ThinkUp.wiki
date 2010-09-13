@@ -20,7 +20,9 @@ ThinkTank is under rapid development right now, so files change fast. If you use
 <code>git clone git://github.com/ginatrapani/thinktank.git</code> 
 to get ThinkTank files initially, use 
 <code>git pull origin master</code> 
-to get updates. If there's been a database migration since the last time you built your database (check the db_migrations folder), run the SQL script in your database to update it.
+to get updates. 
+
+If there's been a database migration since the last time you built your database (check the db_migrations folder), run the SQL script in your database to update it.
 
 h2. How to Use ThinkTank
 
