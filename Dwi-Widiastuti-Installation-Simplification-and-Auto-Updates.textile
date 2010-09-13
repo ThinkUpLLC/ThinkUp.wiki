@@ -16,7 +16,7 @@ There will be four installation steps and each step has it own method on ThinkTa
   <div>Requirements check</div>
   <div>I'd like to create a method on ThinkTankInstaller class to check PHP version, cURL, GD lib and MySQL version. This is a mockup that I created to give a brief description when user hits step #1 : </div>
    <div style="text-align: center">IMG<br />Pictue 1. Installation Step #1</div>
-   <div>Other requirement to be verified is write permission on several directories (e.g., <code>thinktank/webapp/templates_c/</code> , <code>thinktank/webapp/templates_c/cache</code> and <code>thinktank/logs/</code> )</div>
+   <div>Other requirement to be verified is write permission on several directories (e.g., <code>thinktank/webapp/templates_c/</code> , <code>thinktank/webapp/templates_c/cache</code> and <code>thinktank/logs/</code>). When all required requirements are convenient clicking step #2' link would gives step #2 forms (database setup, see below), otherwise stuck in step #1 until all requirements are met</div>
 </li>
 <li>
   <div>Database Setup</div>
@@ -78,7 +78,7 @@ Fixing some bugs if exist. Refactoring some codes and reviewing documentation.
 <h2>About Me</h2>
 <p>My name is Dwi Widiastuti, I am 2nd-year undergraduate student at Gunadarma University[1]. I've been coding with PHP since 2006. Since I worked at my college[2], I've helped my friends developed internal web applications for my college. I'll admit that I am not a proficient PHP programmer, but I've learned a lot so that I knew about design patterns best practice (), well-structured (X)HTML layout, CSS, JavaScript and JQuery. My reason to choose ThinkTank is because its recent codebase is not too large neither complex. The developments has just started so that I could track some issues easily. Well, it's a benefit for a new contributor like to join the ThinkTank development team.
 
-Dwi Widiastuti <admin AT diazuwi.web.id>
+Dwi Widiastuti &lt;admin AT diazuwi.web.id&gt;
 </p>
 
 <h2>References</h2>
