@@ -5,11 +5,11 @@ Goal to this project is to simplify the ThinkTank installation process and imple
 
 <h2>Implementation Plan</h2>
 <h3>Simplify the ThinkTank installation process</h3>
-<p>I'll start by creating ThinkTankInstaller class which is singleton so that there's only one instance of ThinkTankInstaller. We could attach an unique identifier to ThinkTankInstaller's attribute to identify current user (browser) who is executing ThinkTankInstaller.
+<p>I'll start by creating ThinkTankInstaller class which is singleton so that there's only one instance of ThinkTankInstaller. We could attach an unique identifier to ThinkTankInstaller's attribute to identify current user (UserAgent and IP written to session maybe?) who is executing ThinkTankInstaller.
 </p>
 
 <p>
-There will be four installation steps and each step has it own method on ThinkTankInstaller class (from each step I also provide its mockup) :  
+Before instantiate ThinkTankInstaller, there's a conditional condition at common/init.php to check whether config.inc.php exists plus other conditions that indicate ThinkTank is already installed. When ThinkTank is downloaded or cloned (from repository) for the first time,  config.inc.php file shouldn't exists. config.inc.php will be created automatically (by ThinkTankInstaller)  or manually (when container directory is not writeable) based on config.sample.inc.php file. There will be four installation steps and each step has it own method on ThinkTankInstaller class (from each step I also provide its mockup) :  
 </p>
 <ol>
 <li>
