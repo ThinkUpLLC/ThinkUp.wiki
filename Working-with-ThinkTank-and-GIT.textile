@@ -1,8 +1,8 @@
-ThinkTank users have 3 options for installing ThinkTank and contributing code to it:
+ThinkTank users have three options for installing ThinkTank:
 
-# Download the files and install Thinktank as a standalone instance. 
-# Use git to install a clone of the main source and run updates to keep your installation current with the development trunk.
-# Fork the project in order to contribute to the codebase, then commit your changes and request they get merged into the development trunk.
+# Download the last tagged version of ThinkTank's files and install the app with no auto-update capabilities. (Users only)
+# Use git to install a clone of the main source and run updates to keep your installation current with the development trunk. (Users only)
+# Fork the project in order to contribute to the codebase, then commit your changes and request they get merged into the development trunk. (Users and developers)
 
 p. Each option gets progressively more involved. You may find it worthwhile to execute each one in order, advancing to the next as you get comfortable with each step. 
 
@@ -25,7 +25,7 @@ $ git pull origin
 
 h2. Option 3: Fork the Repository to Contribute Code
 
-p. Create an account on github and establish connectivity between your github account and your hosting server.
+p. Create an account on GitHub and establish connectivity between your GitHub account and your hosting server.
 
 # Create a free account on GitHub. 
 # Fork the project from "ginatrapani/thinktank":http://github.com/ginatrapani/thinktank 
@@ -135,7 +135,9 @@ h2. Tips for Clean Commit trees
 
 p. One of the great things about git (and similar tools) is that branching and merging is easy, cheap, and mostly just works. That gives us a lot of freedom to work asynchronously with only light coordination. But with great freedom comes great responsibility! And the thing we need to be responsible for is how messy the tree becomes over time. Messy trees are messy, but they also make it more difficult to do regression testing, manage tags/releases, and so on.
 
-p. One technique that really helps is using git-rebase. So let's say you're working on a new plugin in your own branch and you start with something like this:
+h3. Using git-rebase for Clean Commits and Merges
+
+p. One technique that really helps create clean commits is using <code>git-rebase</code>. Let's say you're working on a new plugin in your own branch and you start with something like this:
 
 <pre>
 <code>
@@ -145,7 +147,7 @@ p. One technique that really helps is using git-rebase. So let's say you're work
 </code>
 </pre>
 
-p. So you keep coding for a few days and then pull the latest upstream stuff and you end up like this:
+p. You keep coding for a few days and then pull the latest upstream stuff and you end up like this:
 
 <pre>
 <code>
