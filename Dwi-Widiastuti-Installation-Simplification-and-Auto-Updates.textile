@@ -82,7 +82,7 @@ Fixing some bugs if exist. Refactoring some codes and reviewing documentation.
 
 
 <h2>About Me</h2>
-<p>My name is Dwi Widiastuti, I am 2nd-year undergraduate student at Gunadarma University[1]. I've been coding with PHP since 2006. Since I worked at my college[2], I've helped my friends developed internal web applications for my college. I'll admit that I am not a proficient PHP programmer, but I've learned a lot so that I knew about design patterns best practice (), well-structured (X)HTML layout, CSS, JavaScript and JQuery. My reason to choose ThinkTank is because its recent codebase is not too large neither complex. The developments has just started so that I could track some issues easily. Well, it's a benefit for a new contributor like me to join the ThinkTank development team.
+<p>My name is Dwi Widiastuti, I am 2nd-year graduate student at Gunadarma University[1]. I've been coding with PHP since 2006. Since I worked at my college[2], I've helped my friends developed internal web applications for my college. I'll admit that I am not a proficient PHP programmer, but I've learned a lot so that I knew about design patterns best practice (), well-structured (X)HTML layout, CSS, JavaScript and JQuery. My reason to choose ThinkTank is because its recent codebase is not too large neither complex. The developments has just started so that I could track some issues easily. Well, it's a benefit for a new contributor like me to join the ThinkTank development team.
 
 Dwi Widiastuti &lt;admin AT diazuwi.web.id&gt;
 </p>
