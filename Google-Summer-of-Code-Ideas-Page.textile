@@ -107,7 +107,7 @@ h2. Geo-Location Awareness and Visualizations
 
 h3. Current Student Proposals
 
-* Students, add a link to your proposal page here
+* "Prateek Gupta's Proposal":http://wiki.github.com/ginatrapani/thinktank/prateek-guptas-proposal-for-geo-location-awareness-and-visualizations
 
 
 h2. Data Source Input Plugins
