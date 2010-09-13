@@ -2,7 +2,7 @@
 
 h2. Set up Eclipse PDT to work with ThinkTank
 
-* *Set indentation to spaces:* In your project's preferences panel, under PHP>Code Style>Formatter, set the "Tab Style" to spaces, and indentation size to 4.
+* *Set indentation to spaces:* To easily comply with ThinkTank's indentation-by-spaces (as per the [[Code Style Guide]]), in your project's preferences panel, under PHP>Code Style>Formatter, set the "Tab Style" to spaces, and indentation size to 4.
 * *Add word wrap:* Insane but true: Eclipse does not support word wrap natively. "Use this experimental add-on to enable it.":http://ahtik.com/blog/2006/06/18/first-alpha-of-eclipse-word-wrap-released/  (via "Stack Overflow":http://stackoverflow.com/questions/97663/how-can-i-get-word-wrap-to-work-in-eclipse-pdt-for-php-files). Once the plugin's installed and you've restarted, right-click on a file and select "Virtual word wrap" to enable it.
 * *Run regression tests in Eclipse:* Here's how to "install the SimpleTest plugin":http://www.thetricky.net/php/php-unit-testing-in-eclipse in Eclipse to run tests in the IDE. (Note from Gina: this plugin doesn't work on my Mac running 10.6; when I choose "Run as>SimpleTest" nothing happens.)
 
