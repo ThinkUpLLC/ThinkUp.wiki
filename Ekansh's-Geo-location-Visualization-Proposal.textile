@@ -43,7 +43,7 @@ Also since the location is itself to be used as a filter, another tab shall be a
 1. Extend Twitter crawler to include goelocation data - <i>Completed</i>
 2. Create plugin to geoencode data collected from Twitter - <i>Completed</i>
 3. Create views to filter out replies/retweets of posts by location. Also sort replies/retweets by nearness - <i>Under review</i>
-4. Create controller to generate map to create a visual of the replies/retweets to a post - <i>Started working on it. Expected to be completed by 9th August 2010</i>.
+4. Create controller to generate map to create a visual of the replies/retweets to a post - <i>Under review</i>.
 
 
 <h3>SCREENSHOTS:</h3>
