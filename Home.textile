@@ -2,9 +2,11 @@ Welcome to the twitalytic wiki!
 
 h1. To-do
 
+There is much to do.
+
 h2. Security
 
-* Store password in something other than plain text, that's horrible/scary
+* MUST store password in something other than plain text, current system is horrible/scary
 ** Web frontend for crawler config (encrypt password)
 ** Even better: OAuth
 
