@@ -1,7 +1,7 @@
 h2. Set up git tab completion
 
 Download 
-git-completion.bash at http://repo.or.cz/w/git.git?a=blob;f=contrib/completion/git-completion.bash;h=4ea727b14303e397117067993dbda446ed154ea1;hb=HEAD and put it in your ~/bin/ and do a:
+git-completion.bash at "http://repo.or.cz/w/git.git?a=blob;f=contrib/completion/git-completion.bash;h=4ea727b14303e397117067993dbda446ed154ea1;hb=HEAD":http://repo.or.cz/w/git.git?a=blob;f=contrib/completion/git-completion.bash;h=4ea727b14303e397117067993dbda446ed154ea1;hb=HEAD and put it in your ~/bin/ and do a:
 
 <code>echo "source ~/bin/git-completion.bash" >> ~/.bash_profile</code>
 
