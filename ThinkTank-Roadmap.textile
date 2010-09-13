@@ -3,6 +3,7 @@ Join the "project mailing list":http://groups.google.com/group/thinktankapp to p
 h1. New Features
 
 * Capture and display number of RT's per status update
+* Capture friends' favorites, add tab/sub-tab displaying those
 * Lists
 ** Capture all the lists owner's Twitter users are on, display this somehow (tag cloud?)
 ** Sort replies by list membership (show me only replies by people on "my best friends" list)
