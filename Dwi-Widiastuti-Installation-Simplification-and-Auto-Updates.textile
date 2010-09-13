@@ -9,8 +9,14 @@ Goal to this project is to simplify the ThinkTank installation process and imple
 </p>
 
 <p>
-There will be a 4 steps installation which is  
+There will be a 4 steps installation :  
 </p>
+<ol>
+<li>Requirements check</li>
+<li>Database Setup</li>
+<li>Configure Site</li>
+<li>Finish</li>
+</ol>
 
 <h3>Implement an Auto-Update Feature (Notification)</h3>
 
