@@ -1,30 +1,30 @@
-h3. Applies to ThinkTank ver. 0.002
+h3. Applies to ThinkUp ver. 0.002
 
 Last revised: 4/6/2010
 Authors: dash30, ginatrapani
 
 Revision history:
 * 4/6: Corrected Installation Guide links.
-* 3/27 - 3/28/2010: Fleshed out section on How to Use Thinktank, included addition of screenshots, added references to Expert Labs and Google Summer of Code.
+* 3/27 - 3/28/2010: Fleshed out section on How to Use ThinkUp, included addition of screenshots, added references to Expert Labs and Google Summer of Code.
 * 2/1 - 2/6/2010: Sketched out introductory information, including history and some broad concepts. 
 
 h1. Introduction
 
-h2. What is ThinkTank?
+h2. What is ThinkUp?
 
-ThinkTank is a self-hosted Web application designed to capture, organize and archive the ephemera of content that a user creates on a variety of Web services and platforms, as well as the ways in which others interact with that content whether by replying to it or redistributing  it. 
+ThinkUp is a self-hosted Web application designed to capture, organize and archive the ephemera of content that a user creates on a variety of Web services and platforms, as well as the ways in which others interact with that content whether by replying to it or redistributing  it. 
 
-ThinkTank collects and collates a deep level of public data about the content, its dissemination across various Web platforms and the users who interact with it.
+ThinkUp collects and collates a deep level of public data about the content, its dissemination across various Web platforms and the users who interact with it.
 
-With ThinkTank, you can ask your friends anything and easily synthesize the responses you get from a variety of channels. 
+With ThinkUp, you can ask your friends anything and easily synthesize the responses you get from a variety of channels. 
 
-By archiving the user's content, ThinkTank creates independent permalinks to those conversations and preserves a rich history of the content a user has created and the people who responded to it. For those approaching the 3,200 tweet mark, ThinkTank will back up your tweets and let you export them into a simple text file. 
+By archiving the user's content, ThinkUp creates independent permalinks to those conversations and preserves a rich history of the content a user has created and the people who responded to it. For those approaching the 3,200 tweet mark, ThinkUp will back up your tweets and let you export them into a simple text file. 
 
 h2. History
 
 Launched in June 2009 as Twitalytic, the application was extended in 2010 beyond Twitter to include additional services such as Facebook and other emergent status-based communication applications. See "Twitalytic Alpha Preview -- Archiving, Curating and Threading Tweets":http://smarterware.org/2877/twitalytic-alpha-preview-archiving-curating-and-threading-tweets
 
-In February 2010,  Expert Labs announced that its first major technology initiative would involve using ThinkTank as a platform to help the White House refine the list of Grand Challenges facing us in the 21st century. Grand Challenges is part of President Obama's Strategy for American Innovation in the realms of health, clean energy, national security and education. Expert Labs named Gina Trapani Project Director to lead the effort. 
+In February 2010,  Expert Labs announced that its first major technology initiative would involve using ThinkUp as a platform to help the White House refine the list of Grand Challenges facing us in the 21st century. Grand Challenges is part of President Obama's Strategy for American Innovation in the realms of health, clean energy, national security and education. Expert Labs named Gina Trapani Project Director to lead the effort. 
 
 bq.. Expert Labs will be working to create a technology platform to help refine this list of challenges, identify additional challenges, and to discover which leaders and communities will help address these challenges.
 
@@ -33,8 +33,8 @@ By sponsoring the platform, we hope to encourage its maturation into a robust to
 p. <b>Related links:</b>
 
 * "In Support of Grand Challenges":http://expertlabs.org/2010/02/in-support-of-grand-challenges.html
-* "Introducing ThinkTank on Expert Labs":http://expertlabs.org/2010/03/introducing-thinktank.html
-* "Thinktank Home at Expert Labs":http://expertlabs.org/thinktank.html
+* "Introducing ThinkUp on Expert Labs":http://expertlabs.org/2010/03/introducing-thinktank.html
+* "ThinkUp Home at Expert Labs":http://expertlabs.org/thinktank.html
 
 In March 2010, Google accepted Expert Labs as a mentoring organization in Google Summer of Code 2010 (GSoC), a global program that offers student developers stipends to write code for open source software projects. 
 
@@ -43,11 +43,11 @@ In March 2010, Google accepted Expert Labs as a mentoring organization in Google
 * "Expert Labs blog announcement":http://expertlabs.org/2010/03/thinktank-is-a-google-summer-of-code-2010-project.html 
 * "Wiki page of student project proposals":http://wiki.github.com/ginatrapani/thinktank/google-summer-of-code-ideas-page 
 
-h1. ThinkTank requirements
+h1. ThinkUp requirements
 
-Thinktank is self-hosted. You'll need a LAMP environment running PHP5.x with the php command-line interface (CLI), curl and the gd library enabled. You'll also need Smarty templates installed. Because some external applications such as Twitter need to authenticate against ThinkTank, it's highly recommended that you install ThinkTank on a server with a fully-qualified domain name reachable on the Internet.
+ThinkUp is self-hosted. You'll need a LAMP environment running PHP5.x with the php command-line interface (CLI), curl and the gd library enabled. You'll also need Smarty templates installed. Because some external applications such as Twitter need to authenticate against ThinkUp, it's highly recommended that you install ThinkUp on a server with a fully-qualified domain name reachable on the Internet.
 
-Some users have had success installing the domain on an external server to generate the Twitter authorization tokens, then cloning the database to an internal developmental server. See "Setting up ThinkTank locally":http://groups.google.com/group/thinktankapp/browse_thread/thread/94cb157df7ed1169
+Some users have had success installing the domain on an external server to generate the Twitter authorization tokens, then cloning the database to an internal developmental server. See "Setting up ThinkUp locally":http://groups.google.com/group/thinktankapp/browse_thread/thread/94cb157df7ed1169
 
 h1. Installation
 
@@ -58,7 +58,7 @@ The following installation guides are available:
 * [[Installation: Windows]]
 * [[Installation: Mac OS X]]
 
-h1. How to use ThinkTank
+h1. How to use ThinkUp
 
 h2. Registration
 
@@ -66,43 +66,43 @@ After installation, you'll need to register as a user by clicking on the Registr
 
 <a href="http://www.flickr.com/photos/62355492@N00/4467416376/" title="Screen shot 2010-03-27 at 11.39.23 AM by wfoxsitework, on Flickr"><img src="http://farm3.static.flickr.com/2791/4467416376_e359ecfc96.jpg" width="500" height="310" alt="Screen shot 2010-03-27 at 11.39.23 AM" /></a>
 
-You can register multiple users of a single ThinkTank installation. Each user can connect one or more of their social media accounts, including multiple accounts from the same service, i.e. Twitter.   
+You can register multiple users of a single ThinkUp installation. Each user can connect one or more of their social media accounts, including multiple accounts from the same service, i.e. Twitter.   
 
 h2. Authorizing social media accounts
 
-Log in with the e-mail address and password you selected. Upon first logging in, you will be directed to connect ThinkTank to one of your Twitter accounts. ThinkTank has built-in support for Twitter and Facebook along with the ability to accomodate custom plug-ins for additional services.
+Log in with the e-mail address and password you selected. Upon first logging in, you will be directed to connect ThinkUp to one of your Twitter accounts. ThinkUp has built-in support for Twitter and Facebook along with the ability to accomodate custom plug-ins for additional services.
 
 <a href="http://www.flickr.com/photos/62355492@N00/4467523818/" title="Screen shot 2010-03-27 at 12.25.47 PM by wfoxsitework, on Flickr"><img src="http://farm5.static.flickr.com/4057/4467523818_94eddb2dfd.jpg" width="500" height="42" alt="Screen shot 2010-03-27 at 12.25.47 PM" /></a>
 
-Click the button to "Authorize ThinkTank on Twitter." You will be taken to a Twitter page asking you to give ThinkTank access to one of your Twitter accounts. If you have multiple Twitter accounts, make sure you log into Twitter using the correct account before granting access.
+Click the button to "Authorize ThinkUp on Twitter." You will be taken to a Twitter page asking you to give ThinkUp access to one of your Twitter accounts. If you have multiple Twitter accounts, make sure you log into Twitter using the correct account before granting access.
 
 <a href="http://www.flickr.com/photos/62355492@N00/4466757655/" title="Screen shot 2010-03-27 at 12.29.33 PM by wfoxsitework, on Flickr"><img src="http://farm5.static.flickr.com/4061/4466757655_4dce345992.jpg" width="500" height="187" alt="Screen shot 2010-03-27 at 12.29.33 PM" /></a>
 
-After clicking "Allow" Twitter will redirect you back to your ThinkTank installation where you will see a confirmation message that the new "instance" has been created and that you have been added as an owner of that instance.
+After clicking "Allow" Twitter will redirect you back to your ThinkUp installation where you will see a confirmation message that the new "instance" has been created and that you have been added as an owner of that instance.
 
-Similarly, the Facebook plug-in provides a way to attach ThinkTank via Facebook Connect.
+Similarly, the Facebook plug-in provides a way to attach ThinkUp via Facebook Connect.
 
 <img src="http://farm3.static.flickr.com/2796/4463611904_d9f9f27531.jpg" />
 
 h2. Configuration
 
-From the Thinktank Configuration screen, you can access details for each installed plug-in. Clicking on Twitter, for example, gives you the ability to pause and restart the crawler for each Twitter account, as well as select whether that account appears on the Public Timeline. You also can connect additional Twitter accounts.
+From the ThinkUp Configuration screen, you can access details for each installed plug-in. Clicking on Twitter, for example, gives you the ability to pause and restart the crawler for each Twitter account, as well as select whether that account appears on the Public Timeline. You also can connect additional Twitter accounts.
 
-A second tab on the Configuration screen provides a way to change your password. _Note: Changing your ThinkTank password will not cause any authentication issues with social media services you already have added._
+A second tab on the Configuration screen provides a way to change your password. _Note: Changing your ThinkUp password will not cause any authentication issues with social media services you already have added._
 
-If you "own" the ThinkTank installation, you will see a third tab providing you access to all users and accounts in your installation.
+If you "own" the ThinkUp installation, you will see a third tab providing you access to all users and accounts in your installation.
 
 <a href="http://www.flickr.com/photos/62355492@N00/4469107447/" title="Screen shot 2010-03-28 at 8.32.56 AM by wfoxsitework, on Flickr"><img src="http://farm5.static.flickr.com/4065/4469107447_c99648c57e.jpg" width="500" height="195" alt="Screen shot 2010-03-28 at 8.32.56 AM" /></a>
 
 h2. Crawling
 
-Once you have authorized a social media account, ThinkTank will begin crawling content on that service at pre-arranged intervals depending on how cron'd the process. After the crawler has run once, you will begin seeing data on your pages. _Note: It may take more than one crawl for ThinkTank to collect detailed data on all of your posts and the users who have replied or forwarded those posts._
+Once you have authorized a social media account, ThinkUp will begin crawling content on that service at pre-arranged intervals depending on how cron'd the process. After the crawler has run once, you will begin seeing data on your pages. _Note: It may take more than one crawl for ThinkUp to collect detailed data on all of your posts and the users who have replied or forwarded those posts._
 
 h2. The Public Timeline
 
-The Public Timeline gives non-registered users of your ThinkTank installation a public view of the data you have chosen to make public. Keep in mind that you can remove social media accounts from your Public Timeline view by way of the Configuration screen.
+The Public Timeline gives non-registered users of your ThinkUp installation a public view of the data you have chosen to make public. Keep in mind that you can remove social media accounts from your Public Timeline view by way of the Configuration screen.
 
-The Public Timeline displays data for all social media accounts marked as public regardless of owner. In other words, if you have two or more registered users of your ThinkTank application, the Public Timeline will display posts to all social media account for each user.
+The Public Timeline displays data for all social media accounts marked as public regardless of owner. In other words, if you have two or more registered users of your ThinkUp application, the Public Timeline will display posts to all social media account for each user.
 
 <a href="http://www.flickr.com/photos/62355492@N00/4469092973/" title="Screen shot 2010-03-28 at 8.42.34 AM by wfoxsitework, on Flickr"><img src="http://farm5.static.flickr.com/4042/4469092973_f3afd2670f.jpg" width="500" height="341" alt="Screen shot 2010-03-28 at 8.42.34 AM" /></a>
 
@@ -114,7 +114,7 @@ Posts that have generated a reply or were forwarded will display numbers in the 
 
 h2. The Private Dashboard
 
-As a logged-in user, you have access to a private dashboard of your content. Here, you can drill deeper into the data and manually attach replies to posts in cases where ThinkTank has not automatically established the connection. 
+As a logged-in user, you have access to a private dashboard of your content. Here, you can drill deeper into the data and manually attach replies to posts in cases where ThinkUp has not automatically established the connection. 
 
 The Private Dashboard is made up of a number of components:
 
@@ -128,11 +128,11 @@ To the right, you'll see a section displaying your current user login, a Log Out
 
 h3. The Menu
 
-Beneath the status bar you'll find a menu of ThinkTank pages. The menu is your primary means of navigating through the application.
+Beneath the status bar you'll find a menu of ThinkUp pages. The menu is your primary means of navigating through the application.
 
 When viewing your Private Dashboard, the menu displays a link to the dashboard home, a link to the Public Timeline and a link to the Configuration screen. When viewing your Public Timeline while logged in, the menu will display links to your Private Dashboard and Configuration. 
 
-h3. ThinkTank Canvas
+h3. ThinkUp Canvas
 
 This is the main content area of the application. The dashboard page includes a row of key statistics across the top displaying the number of posts, replies, followers, friends and links. Each number represents a tab and can be clicked to display detailed views. 
 
@@ -151,14 +151,14 @@ h4. Links
 
 h2. Path forward 
 
-Going forward, ThinkTank will make use of new features like Twitter lists and geolocation. Imagine asking your friends what the line is like at the Apple Store on Fifth Avenue in Manhattan on Christmas Eve, and only seeing replies by folks who are in New York City at the moment.
+Going forward, ThinkUp will make use of new features like Twitter lists and geolocation. Imagine asking your friends what the line is like at the Apple Store on Fifth Avenue in Manhattan on Christmas Eve, and only seeing replies by folks who are in New York City at the moment.
 
 Newsrooms employing new channels to publish content into the social media stream will be able to track the path of that content and measure its dissemination. Marketers could measure the effectiveness of campaigns and draw conclusions about key influencers.
 
-It also will be possible to measure such things as the content's velocity and virality. How far has it traveled? How many touched it? How fast is it propagating? ThinkTank will be able to rank responses by relationship, rate of engagement or reputation of the people who made them. 
+It also will be possible to measure such things as the content's velocity and virality. How far has it traveled? How many touched it? How fast is it propagating? ThinkUp will be able to rank responses by relationship, rate of engagement or reputation of the people who made them. 
 
 h1. Additional references
 
-* "ThinkTank source code":http://github.com/ginatrapani/thinktank
-* "ThinkTank Web site":http://thinktankapp.com
-* "ThinkTank Google group":http://groups.google.com/group/thinktankapp
+* "ThinkUp source code":http://github.com/ginatrapani/thinktank
+* "ThinkUp Web site":http://thinktankapp.com
+* "ThinkUp Google group":http://groups.google.com/group/thinktankapp
