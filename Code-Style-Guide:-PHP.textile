@@ -10,7 +10,7 @@ h1. Use PHP5 style code conventions
 * Explicitly declare "visibility":http://www.php.net/manual/en/language.oop5.visibility.php (public, private, protected) for member variables and methods.
 * Do **NOT** use PHP closing tags for files that contain only PHP code:
 
-bq. The @?>@ at the end of code files is purposely omitted. This includes for module and include files. ... Removing it eliminates the possibility for unwanted whitespace at the end of files which can cause "header already sent" errors, XHTML/XML validation issues, and other problems.
+bq. The <code>?></code> at the end of code files is purposely omitted. This includes for module and include files. ... Removing it eliminates the possibility for unwanted whitespace at the end of files which can cause "header already sent" errors, XHTML/XML validation issues, and other problems.
 
 h1. Include Docblocks on All New Code
 
