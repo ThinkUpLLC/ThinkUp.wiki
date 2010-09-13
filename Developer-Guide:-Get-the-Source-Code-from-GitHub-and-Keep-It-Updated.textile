@@ -64,11 +64,11 @@ p. Edit and test the files on your development server. When you've got something
 <pre>
 <code>
 $ git add <filename>
-$ git commit -m 'some kind of message' 
+$ git commit -m 'Issue #100: Some kind of descriptive message' 
 </code>
 </pre>
 
-p. You'll need to use git add for each file that you created or modified. There are ways to add multiple files, but I highly recommend a more deliberative approach unless you know what you're doing.
+p. You'll need to use git add for each file that you created or modified. There are ways to add multiple files, but I highly recommend a more deliberate approach unless you know what you're doing.
 
 p. Then, you can push your new branch to GitHub, like this (replace 100-retweet-bugfix with your branch name):
 
