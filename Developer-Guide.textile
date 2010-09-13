@@ -1,3 +1,17 @@
+Welcome, developers! Here you'll find a collection of material on best practices for contributing to ThinkTank.
+
+h1. Developer Guides
+
+* [[Working with ThinkTank and GIT]] covers how to get the code, and issue a pull request
+* [[Code Style Guide]] covers what your PHP, Smarty, CSS, JavaScript and HTML should look like.
+
+
+h1. ThinkTank's Folder and File Guide
+
+A rundown of the directories, files and classes that make up ThinkTank.
+
+TODO: Add PHPDocumentor style tags to auto-generate class documentation.
+
 h2. Directories
 
 p(. The ThinkTank installation includes the following files and directories:
