@@ -38,6 +38,13 @@ Class names should be in lowercase, with words separated by underscores.
 
 <pre><div class="my_class_name"></pre>
 
+Attribute values must be enclosed in double quotation marks.
+
+<pre>
+<div class="my_class_name"><!-- Okay -->
+<div class=my_class_name><!-- Not Okay -->
+</pre>
+
 h3. Permitted Elements
 
 The following elements are valid in both HTML 4 and HTML 5, and hence can be used safely in ThinkTank's templates:
