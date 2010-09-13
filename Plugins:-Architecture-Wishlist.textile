@@ -14,9 +14,10 @@ h1. Proposed Plugin Types
 
 h1. Plugin Hooks to Build
 
+h2. TODO
 * Register Webapp Data View
 * Add Datafield - User, Post, Thread
 
-h1. Done
+h2. Done
 * <code>crawl</code> - Call per crawler run (like for follow trustrank calculating, and actual crawling)
 * <code>configuration</code> - Call in the plugin configuration screen for user to set plugin options
