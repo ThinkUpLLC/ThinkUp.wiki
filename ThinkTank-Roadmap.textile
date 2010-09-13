@@ -22,6 +22,7 @@ h1. User-facing upgrades
 
 h1. Code upgrades
 
+* Upgrade /session/ account management to objects/TPL design
 * Complete regression tests
 * More sanity checks for when objects aren't initialized, cover all cases
 * Update friends/follower ID fetching to use "cursor versus paging parameter":http://apiwiki.twitter.com/Twitter-REST-API-Method%3A-followers%C2%A0ids
