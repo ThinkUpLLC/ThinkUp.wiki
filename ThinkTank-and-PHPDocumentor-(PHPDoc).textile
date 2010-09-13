@@ -59,8 +59,9 @@ h3. @author authorname
 
 The @author tag is used to document the author of any element that can be documented. Also, phpDocumentor will take any text between angle brackets (< and >) and try to parse it as an email address. If successful, it will be displayed with a mailto link in the page. For example:
 
-<pre><code>@author Generic Person (gperson@fakedomain.com)</code></pre>
+<pre><code>@author Generic Person <gperson@fakedomain.com></code></pre>
 
+The style guide requires you to append a email address wit the @author tag, if you want to obscure it use gperson[at]fakedomain[dot]com
 
 h2. Example
 
