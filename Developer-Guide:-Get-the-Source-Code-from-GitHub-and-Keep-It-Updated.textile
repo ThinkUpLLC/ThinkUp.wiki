@@ -30,7 +30,7 @@ p. That will download all your forked GitHub files to a git repository on your d
 
 p. Install a running instance of ThinkTank on your development server using any of a number of installation guides.
 
-h2. Create a Development Branch Specifically for the Issue You're Working On
+h2. Create an Issue-Specific Development Branch
 
 p. Before you start working on a new feature or bugfix, create a new branch dedicated to that one change named by issue number and description. If you're working on Issue #100, a retweet bugfix, create a new branch with the issue number and description, like this:
 
