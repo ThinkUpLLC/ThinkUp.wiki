@@ -118,7 +118,7 @@ h2. Data Source Input Plugins
 
 h3. Current Student Proposals
 
-* "Data Source Plugin_nmudgal":http://wiki.github.com/ginatrapani/thinktank/data-source-input-plugingoogle-summer-of-code-2010-application-for-expert-labsnmudgal
+* "Data Source Plugin_nmudgal":http://github.com/ginatrapani/thinktank/wikis/data-source-input-plugingoogle-summer-of-code-2010-application-for-expert-labsnmudgal/
 
 
 
