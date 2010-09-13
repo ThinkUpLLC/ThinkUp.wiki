@@ -18,9 +18,9 @@ h2(#assumptions). General Assumptions:
 
 h2(#short-setup). The short version:
 
-# Install Git for Windows (http://help.github.com/win-git-installation/)
-# Generate SSH Keys (http://help.github.com/msysgit-key-setup/)
-# Install XAMPP (http://www.apachefriends.org/en/xampp.html)
+# Install Git for Windows ("http://help.github.com/win-git-installation/":http://help.github.com/win-git-installation/)
+# Generate SSH Keys ("http://help.github.com/msysgit-key-setup/":http://help.github.com/msysgit-key-setup/)
+# Install XAMPP ("http://www.apachefriends.org/en/xampp.html":http://www.apachefriends.org/en/xampp.html)
 # Get the latest ThinkTank files from GitHub @git clone git://github.com/ginatrapani/thinktank.git@
 # Make a MySQL database
 # Edit httpd.conf to point to webapp directory
