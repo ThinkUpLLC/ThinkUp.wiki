@@ -9,4 +9,4 @@ h2. Installation Guides
 
 h2. Updating Twitalytic
 
-If you used <code>git clone git://github.com/ginatrapani/twitalytic.git</code> to get Twitalytic files initially, use <code>git pull origin master</code> to get updates. If there's been a database migration since the last time you built your database (check the db_migrations folder), run that script to update your existing database.
+We're under pretty rapid development right now, so files change fast. If you used <code>git clone git://github.com/ginatrapani/twitalytic.git</code> to get Twitalytic files initially, use <code>git pull origin master</code> to get updates. If there's been a database migration since the last time you built your database (check the db_migrations folder), run the SQL script in your database to update it.
