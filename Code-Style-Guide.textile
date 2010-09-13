@@ -39,7 +39,7 @@ var parameter2 = 'barbaz';         // Parameter 2 comment goes here.
 var parameter3 = 'someothervalue'; // Parameter 3 comment goes here.
 </pre>
 
-C style comments (<code>/* */</code>) and C++ style comments (<code>//</code>) are both fine.
+C style comments (<code>/* Comment goes here. */</code>) and C++ style comments (<code>// Comment goes here.</code>) are both fine.
 
 h3. Operators
 
