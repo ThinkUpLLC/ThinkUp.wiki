@@ -14,6 +14,13 @@ p. If you're familiar with git and GitHub, here's the short version of what you 
 
 * *Keep .gitignore clean.* Don't add test files to .gitignore that are specific to your ThinkTank setup. Only working config files, dot files, compiled view files, cache files, and logs should be listed in .gitignore.
 
+h2. Workflow Diagram
+
+p. A visual representation of what a ThinkTank contributor's GitHub/git workflow should look like:
+
+!http://farm5.static.flickr.com/4012/4702060815_a1a7357768_b.jpg!
+
+
 If you're new to git and GitHub, here's the longer version of these instructions.
 
 h1. Fork the Repository to Contribute Code
