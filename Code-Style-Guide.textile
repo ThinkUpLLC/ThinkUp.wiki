@@ -30,6 +30,8 @@ h3. Braces
 
 Always use curly braces, even in situations where they are technically optional. Having them increases readability and decreases the likelihood of logic errors being introduced when new lines are added.
 
+Do not put a statement or function definition's opening brace on a new line.
+
 h3. Operators
 
 All binary operators (operators that come between two values), such as +, -, =, !=, ==, >, &&, ||, etc. should have a space before and after the operator, for readability.
