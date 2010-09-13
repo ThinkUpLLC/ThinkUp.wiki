@@ -37,9 +37,9 @@ In March 2010, Expert Labs was accepted as a mentoring organization in Google Su
 
 h1. Requirements
 
-Thinktank is self-hosted. You'll need a LAMP environment running PHP5.x with curl and the gd library enabled. Because external applications such as Twitter will need to authenticate against ThinkTank, it's highly recommended that you install on a server with a fully-qualified domain name reachable on the Internet.
+Thinktank is self-hosted. You'll need a LAMP environment running PHP5.x with the command-line interface (CLI), curl and the gd library enabled. You'll also need Smarty templates installed. Because some external applications such as Twitter need to authenticate against ThinkTank, it's highly recommended that you install on a server with a fully-qualified domain name reachable on the Internet.
 
-Some users have had success installing the domain on an external server and generating the authorization tokens, then cloning the database to an internal developmental server. 
+Some users have had success installing the domain on an external server to generate the Twitter authorization tokens, then cloning the database to an internal developmental server. 
 
 h1. Installation
 
@@ -53,15 +53,15 @@ h1. How to use ThinkTank
 
 h2. Registration
 
-After installation, you'll need to register as a user. You'll receive an activation link at the e-mail address you provided. Click on the link in your e-mail to complete the registration process. Be sure to check your spam folder.
+After installation, you'll need to register as a user. After doing so, you will receive an activation link at the e-mail address you provided. Click on the link in your e-mail to complete the registration process. If the authentication e-mail does not show up in your Inbox, be sure to check your spam folder.
 
 <a href="http://www.flickr.com/photos/62355492@N00/4467416376/" title="Screen shot 2010-03-27 at 11.39.23 AM by wfoxsitework, on Flickr"><img src="http://farm3.static.flickr.com/2791/4467416376_e359ecfc96.jpg" width="500" height="310" alt="Screen shot 2010-03-27 at 11.39.23 AM" /></a>
 
-You can register multiple users of a single ThinkTank installation. Each user can hook into one or more of their social media accounts.   
+You can register multiple users of a single ThinkTank installation. Each user can connect one or more of their social media accounts, including multiple accounts from the same service, i.e. Twitter.   
 
 h2. Authorizing social media accounts
 
-Login with the e-mail address and password you selected. When first logging in, you should be directed to link ThinkTank to one of your Twitter accounts. ThinkTank has built-in support for Twitter and Facebook and the ability to accomodate custom plug-ins for additional services.
+Log in with the e-mail address and password you selected. Upon first logging in, you will be directed to connect ThinkTank to one of your Twitter accounts. ThinkTank has built-in support for Twitter and Facebook and the ability to accomodate custom plug-ins for additional services.
 
 <a href="http://www.flickr.com/photos/62355492@N00/4467523818/" title="Screen shot 2010-03-27 at 12.25.47 PM by wfoxsitework, on Flickr"><img src="http://farm5.static.flickr.com/4057/4467523818_94eddb2dfd.jpg" width="500" height="42" alt="Screen shot 2010-03-27 at 12.25.47 PM" /></a>
 
@@ -70,6 +70,11 @@ Click the button to "Authorize ThinkTank on Twitter." You'll be taken to a Twitt
 <a href="http://www.flickr.com/photos/62355492@N00/4466757655/" title="Screen shot 2010-03-27 at 12.29.33 PM by wfoxsitework, on Flickr"><img src="http://farm5.static.flickr.com/4061/4466757655_4dce345992.jpg" width="500" height="187" alt="Screen shot 2010-03-27 at 12.29.33 PM" /></a>
 
 After clicking "Allow" Twitter will redirect you back to your ThinkTank installation where you will see a confirmation message that the new "instance" has been created and that you have been added as an owner of that instance.
+
+Similarly, the Facebook plug-in 
+
+<img src="http://farm3.static.flickr.com/2796/4463611904_d9f9f27531.jpg" />
+
 
 h2. Configuration
 
