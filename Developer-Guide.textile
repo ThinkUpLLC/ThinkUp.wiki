@@ -1,8 +1,6 @@
 h2. Directories
 
-The ThinkTank installation includes the following files and directories:
-
-* build-db.sql - The sql for creating your MySQL ThinkTank tables.
+p(. The ThinkTank installation includes the following files and directories:
 
 h3. common
 
@@ -30,23 +28,27 @@ h3. common
 
 h3. crawler
 
-Contains the files related to the crawler, including the log file.
+p(. Contains the files related to the crawler, including the log file.
 * config.crawler.inc.php
 * crawl.php
 
-h3. db_migrations
-
-Various SQL updates for amending the database schema.
-
 h3. extras
 
-Contains a Wordpress ThinkTank plug-in for displaying Twitter data via ThinkTank in a post or page via a shortcode.
+p(. Contains a Wordpress ThinkTank plug-in for displaying Twitter data via ThinkTank in a post or page via a shortcode.
+
+h3. sql
+
+* build-db.sql - The sql for creating your MySQL ThinkTank tables.
+* mysql_migrations - Various SQL updates for amending the database schema.
+** incremental patches to the sql schema
 
 h3. tests
 
+p(. Contains various files for regression testing.
+
 h3. webapp
 
-Contains the files required for the user-facing Web site. This directory should be symbolically linked to a directory inside the document root of your Web server.
+p(. Contains files required for the user-facing Web site. This directory should be symbolically linked to a directory inside the document root of your Web server.
 
 * config.webapp.inc.php
 * favicon.ico
@@ -60,3 +62,83 @@ Contains the files required for the user-facing Web site. This directory should 
 * templates
 * templates_c
 * user
+
+h2. Classes
+
+h3. Owner
+
+id
+user_name
+full_name
+user_email
+is_admin
+last_login
+instances
+
+h3. User
+
+id
+username
+full_name
+avatar
+location
+description
+url
+is_protected
+follower_count
+friend_count
+post_count
+found_in
+last_post
+joined
+last_post_id
+
+h3. Instance
+
+id
+network_username
+network_user_id
+last_status_id
+last_page_fetched_replies
+last_page_fetched_tweets
+total_posts_in_system
+total_replies_in_system
+total_follows_in_system
+total_friends_in_system
+total_users_in_system
+is_archive_loaded_replies
+is_archive_loaded_follows
+is_archive_loaded_friends
+crawler_last_run
+earliest_reply_in_system
+api_calls_to_leave_unmade_per_minute
+avg_replies_per_day
+is_public
+is_active
+
+h3. Post
+
+id
+post_id
+author_user_id
+author_fullname
+author_username
+author_avatar
+post_text
+source
+pub_date
+adj_pub_date
+in_reply_to_user_id
+in_reply_to_post_id
+mention_count_cache
+in_retweet_of_post_id
+retweet_count_cache
+
+h3. Link
+
+url
+expanded_url
+title
+clicks
+post_id
+is_image
