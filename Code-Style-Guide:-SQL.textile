@@ -1,9 +1,9 @@
 h3. General
 To improve readability of the SQL code these guidelines are used:
 * All SQL should have SQL keywords in Caps.
-* Table- and column names must be quote encapsulated.
+* Never ever use backticks, if you need to use them, there is a design problem somewhere, try fixing that instead.
 * when specifying a alias for a column or table name, use the AS keyword.
 Correct:
-<code>SELECT `n`.`name` AS `myname` FROM `names` AS `n` </code>
+<code>SELECT n.name AS myname FROM names AS n </code>
 Incorrect:
 <code>select n.name myname from names n </code>
