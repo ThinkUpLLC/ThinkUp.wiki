@@ -1,1 +1,20 @@
-This is the documentation of Dwi's Installer Process
+This is the documentation of Dwi's Installer Process. This page is in-progress and will be updated frequently to reflect new changes on Dwi's work for ThinkTank's Installer. If you want to know what is being done and in-progress on ThinkTank's Installer see the ThinkTank's Installer Milestones. To know how the Installer works, read the ThinkTank's Installer Overview and ThinkTank's Installer Structure. On each ThinkTank's release there may be an updated table structure and new version of library requirements, in this case ThinkTank's Installer should be updated and there's a guide for this case.
+
+h2(#installer-roadmap). ThinkTank's Installer Milestones
+
+Milestone #1
+* Able to install ThinkTank easily from fresh source &raquo; <strong style="color: green">DONE</strong>
+* Able to repair ThinkTank easily from existing ThinkTank &raquo; <strong style="color: green">DONE*</strong>
+* Unit test on install and repair &raquo; <strong style="color: #BD9537">In-progress</strong>
+
+h2(#installer-overview). ThinkTank's Installer Overview
+
+Overview of ThinkTank's installer process
+
+h2(#installer-files). ThinkTank's Installer Structure
+
+Files related to ThinkTank's Installer.
+
+h2(#installer-overview). ThinkTank's What-must-be-updated on Each Release of ThinkTank
+
+Document what files related on ThinkTank's Installer that must be modified on each release of ThinkTank
