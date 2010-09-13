@@ -4,7 +4,7 @@ h1. Quickfire Do's and Don't's
 
 p. If you're familiar with git and GitHub, here are a few things to know.
 
-* Don't develop on the master branch. Always create a development branch specific to the issue you're working on. Name it by issue # and description. For example, if you're working on Issue #100, a retweet bugfix, your development branch should be called 100-retweet-bugfix.
+* Once you fork and download the ThinkTank code, don't develop on the master branch. Always create a development branch specific to the issue you're working on. Name it by issue # and description. For example, if you're working on Issue #100, a retweet bugfix, your development branch should be called 100-retweet-bugfix.
 
 * Do not merge the upstream master with your development branch; *rebase* your branch on top of the upstream master.
 
