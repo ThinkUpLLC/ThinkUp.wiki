@@ -10,6 +10,39 @@ Lines should have no trailing whitespace at their end.
 
 Comments and names should use US English spelling.
 
+h1. CSS
+
+h3. Indentation
+
+Use an indent of 2 spaces, with no tabs.
+
+h3. Specification
+
+All CSS code should be valid CSS, preferably to CSS 2.1. CSS 3.0 is acceptable too, provided the use can be justified and the principles of graceful degradation are followed.
+
+h3. Selectors
+
+Selectors should be on a single line, with a space after the last selector, followed by an opening brace. A selector should end with a closing brace that is unindented and on a separate line. A blank line should be placed between each block of selectors.
+
+<pre>.book-navigation .page-next {
+  /* Rules here. */
+}
+
+.book-navigation .page-previous {
+  /* Rules here. */
+}</pre>
+
+Multiple selectors should each be on a single line, with no space after each comma.
+
+<pre>#forum td.posts,
+#forum td.topics,
+#forum td.replies,
+#forum td.pager {
+  /* Rules here. */
+}</pre>
+
+
+
 h1. JavaScript
 
 h3. Indentation
@@ -152,7 +185,7 @@ Functions should be defined using the same spacing as function calls, except tha
 
 h3. Arrays
 
-Arrays should be formatted with a space separating each element and assignment operator, if applicable. Note that if the line spans longer than 80 characters, each element should be broken into its own line, and indented one level.
+Arrays should be formatted with a space separating each element and assignment operator, if applicable. If the line spans longer than 80 characters, each element should be broken into its own line, and indented one level.
 
 <pre>var shortArray = ['hello', 'world'];
 var longArray = [
@@ -178,9 +211,3 @@ Use the HTML5 doctype and HTML-style syntax rather than XHTML-style syntax.
 h1. PHP
 
 Always use <?php ?> to delimit PHP code, not the shorthand, <? ?>, as this is the most portable way to include PHP code on differing operating systems and set-ups.
-
-h1. CSS
-
-h3. Indentation
-
-Use an indent of 2 spaces, with no tabs.
