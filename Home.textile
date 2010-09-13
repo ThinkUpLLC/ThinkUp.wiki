@@ -70,4 +70,4 @@ There is much to do. Here's a list of ThinkTank projects and tasks:
 * [[ThinkTank Roadmap]] -- This page describes planned new features, and needed upgrades.
 * [[Google Summer of Code Ideas Page]] -- We're a Google Summer of Code project! That means we'll be getting help from some of the best and brightest new coders on the scene to help with projects on the [[Google Summer of Code Ideas Page]].
 
-p. Thanks for your interest. It is nice to be nice. 
+p. Thanks for your interest. It is nice to be nice.
