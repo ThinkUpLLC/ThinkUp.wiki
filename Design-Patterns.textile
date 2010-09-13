@@ -1,8 +1,8 @@
-At this early stage, Thinktank's design is optimized for usability and performance, though we welcome improvements in the fundamental aesthetics as well. The design must make order out of large amounts of data and allow users to quickly identify the most important elements. The primary focus of Think Tank are the conversations prompted by the user and the responses of his friends and followers.
+At this early stage, ThinkUp's design is optimized for usability and performance, though we welcome improvements in the fundamental aesthetics as well. The design must make order out of large amounts of data and allow users to quickly identify the most important elements. The primary focus of Think Tank are the conversations prompted by the user and the responses of his friends and followers.
 
 Colors, shapes and design elements should be used primarily to highlight key pieces of information and to improve usability.
 
-ThinkTank design strives to be uncluttered and pleasing to the eye.
+ThinkUp design strives to be uncluttered and pleasing to the eye.
 
 h1. Page wireframe
 
@@ -12,7 +12,7 @@ h2. Grids
 
 h3. What problem does it solve?
 
-p(. The site has a need for consistency among common page elements, page width and division of space. Much of the information collected by Thinktank is best expressed in a tabular format that highlights key data and allows users to quickly scan information. 
+p(. The site has a need for consistency among common page elements, page width and division of space. Much of the information collected by ThinkUp is best expressed in a tabular format that highlights key data and allows users to quickly scan information. 
 
 h3. When to use the pattern
 
@@ -20,7 +20,7 @@ p(. The grid should be used throughout the every page of the application. All el
 
 h3. What's the solution?
 
-p(. Thinktank utilizes a 960-pixel 24-column fixed-width grid centered on the page. The grid is based on the "960 Grid System":http://960.gs/ 
+p(. ThinkUp utilizes a 960-pixel 24-column fixed-width grid centered on the page. The grid is based on the "960 Grid System":http://960.gs/ 
 
 h2. Color palette 
 
