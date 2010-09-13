@@ -30,7 +30,7 @@ Closing curly braces should always be on their own new line.
 
 h3. Semicolons
 
-To avoid unexpected semicolon insertion (Q: What's that? A: "See Wikipedia":http://en.wikipedia.org/wiki/JavaScript_syntax#Whitespace_and_semicolons), end all statements with a semicolon, except for the following: <code>for</code>, <code>function</code>, <code>if</code>, <code>switch</code>, <code>try</code>, <code>while</code>.
+To avoid semicolon insertion (Q: What's that? A: "See Wikipedia":http://en.wikipedia.org/wiki/JavaScript_syntax#Whitespace_and_semicolons), end all statements with a semicolon, except for the following: <code>for</code>, <code>function</code>, <code>if</code>, <code>switch</code>, <code>try</code>, <code>while</code>.
 
 For the same reason, a function's return value expression must start on the same line as the <code>return</code> keyword.
 
