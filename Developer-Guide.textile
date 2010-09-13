@@ -1,16 +1,16 @@
 Welcome, developers! Here you'll find a collection of resources to help you contribute to ThinkTank.
 
-h1. Get Acquainted
+h2. Get Acquainted
 
 * "Familiarize Yourself with ThinkTank's Objects and Interfaces":http://thinktankapp.com/docs/ -- Browse our PHPDocumentor-based, auto-generated source code docs.
 * [[Developer Guide: ThinkTank's Model-View-Controller Implementation]] -- See how ThinkTank implements the MVC design pattern.
 
-h1. Get Set Up
+h2. Get Set Up
 
 * [[Developer Guide: Get the Source Code from GitHub and Keep It Updated]] -- Here's how to install the ThinkTank app for use and development.
 * [[Developer Guide: Setting Up Eclipse PDT]] -- Not sure what IDE to use? Here's how to set up Eclipse to work with ThinkTank. It's free and cross-platform.
 
-h1. Write Code
+h2. Write Code
 
 * [[Developer Guide: File Naming Conventions]] -- Know where to save and how to name your files.
 * [[Developer Guide: How to Change the Database Structure]] -- Modify the data structure.
@@ -20,6 +20,6 @@ h1. Write Code
 * [[Plugins: Developer Guide]] -- Get started with plugins.
 * [[Design Patterns]] -- Frontend design/UI patterns to follow.
 
-h1. Submit Your Changes
+h2. Submit Your Work
 
 * [[Developer Guide: Pull Request Checklist]] -- All done? Run through this checklist before you issue a pull request.
