@@ -67,6 +67,8 @@ p. You'll need to use git add for each file that you created or modified. There 
 
 p. You should be able to log into your GitHub account and see that your changes have been committed. Then click the Pull button to request that your commits get merged into the ThinkTank development trunk.  
 
+p. *IMPORTANT* Before you issue a pull request, run through the [[Developer Guide: Pull Request Checklist]] first.
+
 p. In order to get the latest updates from the development trunk do a one-time setup to establish the main GitHub repo as a remote by entering: 
 
 <pre>
