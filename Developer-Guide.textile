@@ -6,7 +6,7 @@ Welcome, developers! Here you'll find a collection of material on best practices
 * [[Plugins: Developer Guide]]
 * [[Design Patterns]]
 
-h1. ThinkTank's Model-View-Controller Implementation
+h1(#mvc). ThinkTank's Model-View-Controller Implementation
 
 ThinkTank does not use an MVC framework, but it does employ the "Model-View-Controller design pattern":http://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93controller.
 
