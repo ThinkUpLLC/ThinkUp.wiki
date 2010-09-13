@@ -33,11 +33,11 @@ In short, prove you're a superstar.
 
 h3. Important Note on Mailing List Etiquette
 
-Knowing how to communicate well on an open source project mailing list is a required skill for this job. Your mailing list posts will be part of your GSoC application.
+Knowing how to communicate well on an open source project mailing list is a required skill for this job. _Your mailing list posts will be part of your GSoC application._
 
 Keep the ThinkTank project mailing list on topic. Don't post to the mailing list just to introduce yourself or ask us to review your GSoC application or what you need to do to apply for GSoC or asking what you can do to get into GSoC or ask if your application is has been submitted correctly. Every mailing list post should be about a specific ThinkTank-related question or comment. We do and will ban users from the mailing list for off-topic posts. If you have a GSoC-related question, ask it on the GSoC mailing list. 
 
-If you have a ThinkTank/GSoC related question that is not answered anywhere else, email gina at expertlabs.org directly. ONLY do this if your question is not answered elsewhere. Remember, your ability to read documentation is also a required skill for this job.
+If you have a ThinkTank/GSoC related question that is not answered anywhere else, email gina at expertlabs.org directly. ONLY do this if your question is not answered elsewhere. _Your ability to read documentation is a required skill for this job._
 
 Thanks for your interest!
 
