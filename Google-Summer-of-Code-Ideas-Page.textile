@@ -82,6 +82,11 @@ h2. Installation Simplification and Auto-Updates
 
 "Relevant mailing list thread":http://groups.google.com/group/thinktankapp/browse_thread/thread/fb63767116e6b0de
 
+h3. Current Student Proposals
+
+* [[Grigoruta Adrian Auto-Installer and Updater]]
+
+
 h2. Geo-Location Awareness and Visualizations
 
 **Must know PHP/MySQL**
