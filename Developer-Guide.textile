@@ -1,6 +1,7 @@
-Welcome, developers! Here you'll find a collection of material on best practices for contributing to ThinkTank.
+Welcome, developers! Here you'll find a collection of resources to help you contribute to ThinkTank.
 
 * [[Developer Guide: Get the Source Code from GitHub and Keep It Updated]] -- Here's how to install the ThinkTank app for use and development.
+* "ThinkTank Source Code Documentation":http://ginatrapani.github.com/thinktank/docs/ -- PHPDocumentor-based, auto-generated source code docs.
 * [[Developer Guide: Setting Up Eclipse PDT]] -- Not sure what IDE to use? Here's how to set up Eclipse to work with ThinkTank. It's free and cross-platform.
 * [[Code Style Guide]] -- Here's what your PHP, Smarty, CSS, JavaScript, and HTML code should look like.
 * [[Developer Guide: Data Access Objects (DAO's)]] - A few words on Data Access Object design
@@ -21,7 +22,7 @@ ThinkTank does not use an MVC framework, but it does employ the "Model-View-Cont
 
 h2. ThinkTank's Classes
 
-TODO: Auto-generate class documentation using PHPDocumentor, and add a link here to the resulting HTML files.
+"ThinkTank Source Code Documentation":http://ginatrapani.github.com/thinktank/docs/ -- PHPDocumentor-based, auto-generated source code docs.
 
 h2. ThinkTank's Folder Structure
 
