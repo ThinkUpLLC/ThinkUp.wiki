@@ -184,7 +184,7 @@ $ git commit -a
 
 h1(#gitrebase1). What's git-rebase?
 
-p. Using <code>git-rebase</code> helps create clean commits. Here's how it works.
+p. Using <code>git-rebase</code> helps create clean commit trees and makes keeping your code up-to-date with the current state of the upstream master easy. Here's how it works.
 
 p. Let's say you're working on Issue #212 a new plugin in your own branch and you start with something like this:
 
