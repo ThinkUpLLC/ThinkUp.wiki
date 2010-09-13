@@ -20,12 +20,12 @@ There will be four installation steps and each step has it own method on ThinkTa
 </li>
 <li>
   <div>Database Setup</div>
-  <div>In step #2 the user fills database credentials to be later used by a method on ThinkTankInstaller class to test database connection. Below is a mockup form in step #2: </div>
+  <div>In step #2 the user fills database credentials to be later used by a method on ThinkTankInstaller class to test database connection and populating build-db_mysql.sql. Below is a mockup form in step #2: </div>
   <div style="text-align: center">IMG<br />Pictue 2. Installation Step #2</div>
 </li>
 <li>
   <div>Configure Site</div>
-  <div>In step #3 the user fills database credentials to be later used by a method on ThinkTankInstaller class to test database connection. Below is a mockup form in step #3: </div>
+  <div>In step #3 the user fills account information for user admin (username, email, password) and site name (app_title). After user fills these information, ThinkTankInstaller begin populating build-db_mysql.sql and - optionally - show progress bar. After successfully : </div>
   <div style="text-align: center">IMG<br />Pictue 3. Installation Step #3</div>
 </li>
 <li>
