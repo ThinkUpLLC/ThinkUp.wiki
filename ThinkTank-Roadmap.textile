@@ -80,3 +80,7 @@ h1. Project: Code Upgrades
 * Develop code style guide for both PHP and Smarty/HTML/CSS
 * Complete regression tests
 * More sanity checks for when objects aren't initialized, cover all cases
+
+h1. Project: Optimize SQL Queries
+
+* Using the sql.log to track slow queries, optimize queries to make selects as fast as possible.
