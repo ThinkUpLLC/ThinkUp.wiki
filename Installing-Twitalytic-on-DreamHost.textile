@@ -153,7 +153,7 @@ h3. 12. Enjoy!
 
 h2. Cron enhancement
 
-If your cron job is successful there will be no output, so you won't get an email. If you want it to instead email you the log of the most recent crawl, you can instead paste the following in the *Command to run* box:
+If your cron job is successful there will be no output, so you won't get an email. If you want it to instead email you the log of the most recent crawl, you can instead paste the following in the *Command to run* box (replacing *yourusername*, of course):
 
 bc. lytic=/home/yourusername/twitalytic &&
 log=$lytic/logs/crawler.log &&
