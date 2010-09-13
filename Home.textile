@@ -1,12 +1,16 @@
-Welcome to the Twitalytic wiki! If you're testing or developing on Twitalytic, please add to and update pages here.
+Welcome to the ThinkTank wiki! If you're testing or developing on ThinkTank, please add to and update pages here.
 
 h2. Installation Guides
 
-[[Installing Twitalytic on DreamHost]]
+[[How To Install ThinkTank on DreamHost]]
 
 [[Installing Twitalytic on a Windows Server]]
 
 
-h2. Updating Twitalytic
+h2. Updating ThinkTank
 
-We're under pretty rapid development right now, so files change fast. If you used <code>git clone git://github.com/ginatrapani/twitalytic.git</code> to get Twitalytic files initially, use <code>git pull origin master</code> to get updates. If there's been a database migration since the last time you built your database (check the db_migrations folder), run the SQL script in your database to update it.
+We're under pretty rapid development right now, so files change fast. If you used 
+<code>git clone git://github.com/ginatrapani/thinktank.git</code> 
+to get Twitalytic files initially, use 
+<code>git pull origin master</code> 
+to get updates. If there's been a database migration since the last time you built your database (check the db_migrations folder), run the SQL script in your database to update it.
