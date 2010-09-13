@@ -47,20 +47,24 @@ en_US
 And when we have 2.9.2 (current latest version) installed, it returns the first line as <code>latest</code> instead of <code>upgrade</code>. We could use the same approach, where update information retrieval is done via built-in PHP function, [3]<code>parse_url</code>.  The API update server could use plain-text as a response. I prefer using plain-text to reduce parsing time, since we're dealing with less-line using XML, YAML or JSON is inefficient. Fetching latest version information should be done when user logged in as admin (is_admin = 1). When there's an upgrade, the page would show a message such as "New ThinkTank x.y is available. Click here to upgrade!". The process of upgrade is described below
 
 <h3>Implement an Auto-Update Feature (Upgrading)</h3>
-Upgrading happens when user has initiative to upgrade ThinkTank automatically right after 
+Upgrading happens when user has initiative to upgrade ThinkTank automatically or manually by clicking the "Click here to upgrade" link. To get latest core files populated inside thinktank directory we could use FTP or FTPS (ssh). If user doesn't have FTP access, then give information steps to download latest ThinkTank manually.
 
 <h2>Timeline and Deliverables</h2>
 <b>April 27 - May 23</b>
-If I accepted I would start by digging ThinkTank codebase. Reviewing other CMS' Installer script that will be used as a source inspiration. If I found
+If I got accepted I would start by digging ThinkTank codebase. Reviewing other CMS' Installer script that will be used as a source inspiration. If I found codes - with same license as ThinkTank - that could be reusable for ThinkTankInstaller, I'll use it. Since the timeline is very tight I'll avoid reinvent the wheel.
 
 <b>May 24 - June 20</b>
-Coding for "Simplify the ThinkTank installation process"
+Coding for "Simplify the ThinkTank installation process". 
+Starting to write ThinkTankInstaller class in first week.
+In second week I'll refine the GUI.
+In third week I'll refactor my code I've written.
+Last week is used as testing and start documenting the installation process. 
 
 <b>June 21 - July 15</b>
-Coding for
+Coding for "Implement an Auto-Update Feature (Notification)". 
 
 <b>July 16 - July 25</b>
-Finishing task #3, Port Existing JavaScript Code into JQuery Code.
+Coding for "Implement an Auto-Update Feature (Upgrading)". 
 
 <b>July 26 - August 12</b>
 Starting to write tests and documentation.
