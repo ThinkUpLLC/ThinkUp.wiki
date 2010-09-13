@@ -12,7 +12,7 @@ h2. Grids
 
 h3. What problem does it solve?
 
-p(. The site has a need for consistency amongst common page elements, page width and division of space. Much of the information collected by Thinktank is best expressed in a tabular format that highlights key data and allows users to quickly scan information. 
+p(. The site has a need for consistency among common page elements, page width and division of space. Much of the information collected by Thinktank is best expressed in a tabular format that highlights key data and allows users to quickly scan information. 
 
 h3. When to use the pattern
 
@@ -20,13 +20,46 @@ p(. The grid should be used throughout the every page of the application. All el
 
 h3. What's the solution?
 
-p(. Thinktank utilizes a 960-pixel fixed-width grid centered on the page.
+p(. Thinktank utilizes a 960-pixel 24-column fixed-width grid centered on the page. The grid is based on the "960 Grid System":http://960.gs/ 
 
 h2. Color palette 
+
+h3. What problem does it solve?
+
+p(. The site has a need for an uncluttered, clean presentation that helps users make sense of the presented data.
+
+h3. When to use the pattern
+
+p(. Color should be used sparingly and only to highlight key pieces of information and application functionality.
+
+h3. What's the solution?
+
+p(. The application's colors will rely heavily on white and shades of gray. Color will be used for clickable links and user feedback.
+
+Text: #222222
+Links: #0060E0
+Link hover: red 
+Application core background: #444444
+User navigation background: #222222 
+Dark gray: #666666
+Light gray: #999999
+Borders: #CCCCCC
 
 h1. Page components
 
 h2. Status bar
+
+h3. What problem does it solve?
+
+p(. Users need a consistant place in the application that provides certain core information and functionality regardless of what page they are on. 
+
+h3. When to use the pattern
+
+p(. Every page of the application.
+
+h3. What's the solution?
+
+p(. A thin strip across the top of all pages will be used. The status bar will be confined to displaying the latest crawler update time, functionality for switching between instances, the user's current login name and a link to log in or log out.
 
 h2. Application title/logo
 
