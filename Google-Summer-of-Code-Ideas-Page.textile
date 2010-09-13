@@ -1,4 +1,6 @@
-This page is a list of suggested projects for Google Summer of Code 2010 applicants. Students, "apply here":https://spreadsheets.google.com/viewform?formkey=dG8tVzZMem5iZWl5d1VwbXVqQU5MSHc6MA.
+This page is a list of suggested ThinkTank projects for Google Summer of Code 2010 applicants. Students, "apply here":https://spreadsheets.google.com/viewform?formkey=dG8tVzZMem5iZWl5d1VwbXVqQU5MSHc6MA.
+
+h1. Installation Simplification and Auto-Updates
 
 **Must know PHP/MySQL**
 
@@ -6,16 +8,28 @@ This page is a list of suggested projects for Google Summer of Code 2010 applica
 
 * Implement an auto-update feature so that current ThinkTank installations get a notification when a new version is available
 
+h1. ThinkTank Geo-Awareness
+
+**Must know PHP/MySQL**
+
 * Capture geolocation information from Twitter, Buzz, and Facebook and create Google Map visualizations of responses by location 
 
+
+h1. ThinkTank Response Smart Filters and News Feed
 
 **Must have JavaScript/jQuery/AJAX experience**
 
 * Create an iTunes smart playlist-inspired response filtering tool that lets users create "playlists" of responses based on certain criteria
 
-* Build plugins that create useful data visualization of conversations archived in ThinkTank's database. If the White House (or @aplusk) asks a question on Twitter, what are some good ways to visualize the responses?
+* Enable the ability for one user to copy another's filter ruleset and modify it
+
+* Display a news feed of ThinkTank users' smart filters as they create them, and generate lists of the most popular/useful/favorited filters
+
+h1. ThinkTank Data Visualization Plugins
 
 **Web-based API experience**
+
+* Build plugins that create useful data visualization of conversations archived in ThinkTank's database. If the White House (or @aplusk) asks a question on Twitter, what are some good ways to visualize the responses?
 
 * Create ThinkTank plugins that pull data from social networks like Buzz, LinkedIn, Flickr, Google Moderator, and YouTube
 
