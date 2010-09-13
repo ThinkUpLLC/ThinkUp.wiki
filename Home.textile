@@ -20,7 +20,7 @@ to get ThinkTank files initially, use
 <code>git pull origin master</code> 
 to get updates. If there's been a database migration since the last time you built your database (check the db_migrations folder), run the SQL script in your database to update it.
 
-h2. How to Use ThinkTank.
+h2. How to Use ThinkTank
 
 ThinkTank's [[User Guide]] has step-by-step instructions with screenshots.
 
