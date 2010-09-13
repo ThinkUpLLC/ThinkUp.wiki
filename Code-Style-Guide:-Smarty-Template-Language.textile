@@ -1,3 +1,6 @@
 This is the Code Style guide for the "Smarty":http://smarty.net Template Language. See the main [[Code Style Guide]] page for other languages.
 
 TODO
+
+* Refer to [[Code Style Guide: HTML]] for HTML style guide.
+* Unless debuging try to encapsulate as much of your code as possible into strip tags, to strip down whitespaces and bandwidth usage.
