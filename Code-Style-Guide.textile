@@ -28,7 +28,7 @@ Functions and variables should be named using lowerCamelCase.
 
 h3. Braces
 
-Always use curly braces, even in situations where they are technically optional. Having them increases readability and decreases the likelihood of logic errors being introduced when new lines are added.
+Always use curly braces, even in situations where they are technically optional. Having them increases readability and decreases the likelihood of logic errors being introduced as the codebase continues to evolve.
 
 Do not put a statement or function definition's opening brace on a new line.
 
