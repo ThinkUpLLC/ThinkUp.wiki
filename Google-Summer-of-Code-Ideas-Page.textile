@@ -22,6 +22,9 @@ Between now and April 15th, you'll increase your application's chances of accept
 You'll make a good impression by:
 
 * contributing to the conversation on the mailing list in a smart and meaningful way
+ ** researching an answer _before_ you ask a question
+ ** offering constructive criticism and feedback on others' posts
+ ** inline replying and quoting the parts of the message you're responding to
 * working on the code and issuing pull requests via GitHub
 * writing/editing project documentation on the wiki
 * creating and sharing professional-looking screenshots and mockups of your interface ideas
@@ -33,9 +36,9 @@ In short, prove you're a superstar.
 
 h3. Important Note on Mailing List Etiquette
 
-Knowing how to communicate well on an open source project mailing list is a required skill for this job. Your mailing list posts will be part of your GSoC application. Students with a track record of productive mailing list posts will make the best impression.
+Knowing how to communicate well on an open source project mailing list is a required skill for this job. Your mailing list posts will be part of your GSoC application. Students with a track record of productive mailing list posts will have the best chances at getting the position.
 
-Keep the ThinkTank project mailing list on topic. Don't post to the mailing list just to introduce yourself or ask us to review your GSoC application or what you need to do to apply for GSoC or asking what you can do to get into GSoC or ask if your application is has been submitted correctly. Every mailing list post should be about a specific ThinkTank-related question or comment. We do and will ban users from the mailing list for off-topic posts. If you have a GSoC-related question, ask it on the GSoC mailing list. 
+Keep the ThinkTank project mailing list on topic. Don't post to the mailing list just to introduce yourself or ask us to review your GSoC application or what you need to do to apply for GSoC or asking what you can do to get into GSoC or ask if your application is has been submitted correctly. Every mailing list post should be about a ThinkTank-related question or comment. We do and will ban users from the mailing list for off-topic posts. If you have a GSoC-related question, ask it on the GSoC mailing list. 
 
 If you have a ThinkTank/GSoC related question that is not answered anywhere else, email gina at expertlabs.org directly. ONLY do this if your question is not answered elsewhere. Your ability to read documentation is also a required skill for this job.
 
