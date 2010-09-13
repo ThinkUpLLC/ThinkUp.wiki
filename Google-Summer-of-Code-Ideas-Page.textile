@@ -10,7 +10,7 @@ Students interested in applying to work on ThinkTank this summer should do the f
 
 3. Choose the task you're most interested in working on this summer. If you have questions about requirements or your plans for implementation on a specific task, post them "on the project mailing list":http://groups.google.com/group/thinktankapp. If you have a proposal that is not on the suggested ideas list below, post it "on the project mailing list":http://groups.google.com/group/thinktankapp for community review.  *DO NOT post to the mailing list just to introduce yourself and ask what you need to do to apply to GSoC. If you do, your post won't make it through moderation.*
 
-4. Refine and complete your project proposal. Include screenshots, mockups, and reference links, either to external documentation or relevant mailing list threads. To publish your proposal for community review, create a new page on this wiki, add all the text and relevant images and links to it. Then, add a link to your proposal beneath the idea listed here. Impress us!
+4. Refine and complete your project proposal. Include screenshots, mockups, and reference links, either to external documentation or relevant mailing list threads. To publish your proposal for community review, create a new page on this wiki, add all the text and relevant images and links to it. Then, add a link to your new page beneath the idea listed here. Impress us!
 
 5. Finally, fill out your application on the GSoC web site. Be sure to include answers to "our application guiding questions":https://spreadsheets.google.com/viewform?formkey=dG8tVzZMem5iZWl5d1VwbXVqQU5MSHc6MA. 
 
