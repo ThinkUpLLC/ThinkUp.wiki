@@ -32,7 +32,7 @@ Semicolons must also follow functions declared in this manner:
   // Statements.
 };</pre>
 
-and
+and <code>do-while</code> control statements:
 
 <pre>do {
   // Statements.
