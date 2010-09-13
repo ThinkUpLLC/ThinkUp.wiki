@@ -1,6 +1,6 @@
 Welcome to the "ThinkTank":http://thinktankapp.com wiki! If you're testing or developing on ThinkTank and have information to share, please add to and update pages here. If you have questions or want to discuss ThinkTank with its developers and other users, please "post to the mailing list":http://groups.google.com/group/thinktankapp.
 
-h2. How to Install and Update ThinkTank
+h2. Install and Update ThinkTank
 
 To install ThinkTank, you'll need a public web server, shell access, and your life will be much easier if you have git installed.
 
@@ -20,17 +20,11 @@ to get ThinkTank files initially, use
 <code>git pull origin master</code> 
 to get updates. If there's been a database migration since the last time you built your database (check the db_migrations folder), run the SQL script in your database to update it.
 
-h2. What's left TODO?
+h2. Contribute to ThinkTank
 
-* [[ThinkTank Roadmap]] -- includes planned new features, and needed upgrades
-* We're a Google Summer of Code project! That means we'll be getting help from some of the best and brightest new coders on the scene to help with items from the [[Google Summer of Code Ideas Page]]
-* Bug reports should get posted to the mailing list, then, once verified/discussed, added to the "project Issues tracker on GitHub":http://github.com/ginatrapani/thinktank/issues
+If you're already a developer, go directly to ThinkTank's [[Developer Guide]]. If not, then:
 
-h2. For Developers
-
-Developer documentation is growing fast. See the [[Developer Guide]] for information on how to contribute to the project.
-
-h2. Welcome! You Are A Programmer!
+h3. Welcome! You Are A Programmer!
 
 The ThinkTank project eagerly welcomes new contributors from all communities, even if you don't think of yourself as a programmer. (Yet!)
 
@@ -45,3 +39,9 @@ Get started improving the program by following a few simple steps:
 # Go up to the top of the page and click the "Pull Request" button -- this tells our project leader Gina that you've helped make ThinkTank better!
 
 Congratulations! You're part of the ThinkTank community, and your contribution will be immortalized in the history of improvements and changes to the application.
+
+h3. What's left TODO?
+
+* [[ThinkTank Roadmap]] -- includes planned new features, and needed upgrades
+* We're a Google Summer of Code project! That means we'll be getting help from some of the best and brightest new coders on the scene to help with items from the [[Google Summer of Code Ideas Page]]
+* Bug reports should get posted to the mailing list, then, once verified/discussed, added to the "project Issues tracker on GitHub":http://github.com/ginatrapani/thinktank/issues
