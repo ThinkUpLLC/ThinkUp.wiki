@@ -8,6 +8,9 @@ h2. Set up Eclipse PDT to work with ThinkUp
 * *Set your author name:* In Project Properties>Code Style>Code Templates, expand Comments and choose "Types."  Click the edit button to set what the @author tag auto-fills when you're commenting your code.
 * *Show a max line length ruler:* In the Window menu, Preferences, under General, click Editors, then Text Editors. Check "Show print margin" and enter the max line length (currently 120 as per the style guide).
 * *Run regression tests in Eclipse:* Here's how to "install the SimpleTest plugin":http://www.thetricky.net/php/php-unit-testing-in-eclipse in Eclipse to run tests in the IDE. (Note from Gina: this plugin doesn't work on my Mac or PC; when I choose "Run as>SimpleTest" nothing happens.)
+* *Install Mylyn plugin for Github:* If you want to browse and update issues in Eclipse, install "this plugin":http://wiki.github.com/dgreen99/org.eclipse.mylyn.github/
+Server: *http://github.com/ginatrapani/ThinkUp*
+Find your GitHub API Key in "Account Settings":https://github.com/account under the *Account Admin* tab.
 
 h2. Useful Keyboard Shortcuts
 
