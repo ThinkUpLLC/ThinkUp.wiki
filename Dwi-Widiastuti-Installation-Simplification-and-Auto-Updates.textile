@@ -32,12 +32,12 @@ Before instantiate ThinkTankInstaller, there's a conditional checking at common/
 <li>
   <div>Configure Site</div>
   <div>In step #3 the user fills email for user admin and site name (app_title). After user fills these information, ThinkTankInstaller begin populating build-db_mysql.sql and - optionally - show progress bar. The password for user admin will be generated and sent to email provided before (the password also displayed on step #4, finish).</div>
-  <div style="text-align: center"><a href="http://diazuwi.web.id/tt_install/step3.png"><img src="http://diazuwi.web.id/tt_install/step3.png" width="600" height="275"  /></a><br />Pictue 3. Installation Step #3</div>
+  <div style="text-align: center"><a href="http://diazuwi.web.id/tt_install/step3.png"><img src="http://diazuwi.web.id/tt_install/step3.png" width="600" height="275"  /></a><br />Pictue 3. Installation Step #3 (Configure Site)</div>
 </li>
 <li>
   <div>Finish</div>
   <div>In step #4 the user is shown with admin password and a message notifying that the admin password also sent to the email. Below is a mockup form in step #4: </div>
-  <div style="text-align: center">IMG<br />Pictue 4. Installation Step #4</div>
+  <div style="text-align: center"><a href="http://diazuwi.web.id/tt_install/step4.png"><img src="http://diazuwi.web.id/tt_install/step4.png" width="600" height="270"  /></a><br />Picture 4. Installation Step #4 (Finish)</div>
 </li>
 </ol>
 
