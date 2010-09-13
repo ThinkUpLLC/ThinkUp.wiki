@@ -44,7 +44,9 @@ require_once '../model/class.Installer.php';
 $installer = Installer::getInstance();
 ...</code></pre>Before using the Installer class, you must define three paths : <code>THINKTANK_ROOT_PATH</code>, <code>THINKTANK_WEBAPP_PATH</code> and <code>THINKTANK_BASE_URL</code>. Then instantiate the Installer class by calling <code>Installer::getInstance()</code>.
 
-Beside Installer class, there's SmartyInstaller that extends Smarty. It's pretty the same as SmartyThinkTank, except the caching is disabled on SmartyInstaller. The ThinkTank Installer uses SmartyInstaller to render the view. The view files for installer, repairer and upgrader pages will be named with installer.*.tpl, e.g., installation process on step 1 has a view named <code>installer.step.1.tpl</code> and repair page has a view named <code>installer.repair.tpl</code>.
+Beside Installer class, there's SmartyInstaller that extends Smarty. It's pretty the same as SmartyThinkTank, except the caching is disabled on SmartyInstaller. The ThinkTank Installer uses SmartyInstaller to render the view. The view files for installer, repairer and upgrader pages will be named with installer.*.tpl convention, e.g., installation process on step 1 has a view named <code>installer.step.1.tpl</code> and repair page has a view named <code>installer.repair.tpl</code>. For more information of Installer files, see <a href="#installer-structure">ThinkTank's Installer Structure</a>. 
+
+The underlying works of ThinkTank Installer is much inspired by the famous WordPress “famous 5-minute install”. In fact, the Installer class borrows some Wordpress logic functions, e.g., <code>Installer::examineQueries</code> which is a modified wp's <code>dbDelta()</code> function. But, the ThinkTank Installer is stick to OOP way rather than the procedural way.
 
 h2(#installer-structure). ThinkTank's Installer Structure
 
