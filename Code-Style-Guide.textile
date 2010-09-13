@@ -304,9 +304,11 @@ Use the HTML5 doctype and the UTF-8 character encoding for all templates. Specif
   <title></title>
   ...</pre>
 
-h3. Permitted Elements & Syntax
+h3. Capitalization & Syntax
 
-Please use HTML-style syntax rather than XHTML-style syntax.
+Because we're using an HTML doctype rather than an XHTML doctype, please use HTML-style syntax rather than XHTML-style syntax.
+
+HTML elements should be set in lowercase, for readability. 
 
 <pre>
 <!-- Okay -->
@@ -315,7 +317,10 @@ Please use HTML-style syntax rather than XHTML-style syntax.
 <!-- Not Okay -->
 <br/>
 <br />
+<BR>
 </pre>
+
+h3. Permitted Elements
 
 The following elements are valid in both HTML 4 and HTML 5, and hence can be used safely in ThinkTank's templates:
 
