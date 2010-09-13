@@ -1,20 +1,5 @@
 This page is a list of suggested ThinkTank projects for "Google Summer of Code 2010":http://socghop.appspot.com/site/home/site applicants. Students, "apply here":https://spreadsheets.google.com/viewform?formkey=dG8tVzZMem5iZWl5d1VwbXVqQU5MSHc6MA.
 
-h1. Installation Simplification and Auto-Updates
-
-**Must know PHP/MySQL**
-
-* Simplify the ThinkTank installation process, ala WordPress' "famous 5-minute install"
-
-* Implement an auto-update feature so that current ThinkTank installations get a notification when a new version is available
-
-h1. Geo-Location Awareness and Visualizations
-
-**Must know PHP/MySQL**
-
-* Capture geolocation information from Twitter, Buzz, and Facebook and create Google Map visualizations of responses by location 
-
-
 h1. ThinkTank Response Smart Filters and News Feed
 
 **Must have JavaScript/jQuery/AJAX experience**
@@ -25,18 +10,36 @@ h1. ThinkTank Response Smart Filters and News Feed
 
 * Display a news feed of ThinkTank users' smart filters as they create them, and generate lists of the most popular/useful/favorited filters
 
-h1. Data Source Input Plugins
-
-**Web API experience**
-
-* Create ThinkTank plugins that pull data from social networks like Buzz, LinkedIn, Flickr, Google Moderator, and YouTube
-
 
 h1. Data Visualization Plugins
 
 **Web API experience**
 
 * Build plugins that create useful data visualization of conversations archived in ThinkTank's database. If the White House (or @aplusk) asks a question on Twitter, what are some good ways to visualize the responses?
+
+
+h1. Installation Simplification and Auto-Updates
+
+**Must know PHP/MySQL**
+
+* Simplify the ThinkTank installation process, ala WordPress' "famous 5-minute install"
+
+* Implement an auto-update feature so that current ThinkTank installations get a notification when a new version is available
+
+
+h1. Geo-Location Awareness and Visualizations
+
+**Must know PHP/MySQL**
+
+* Capture geolocation information from Twitter, Buzz, and Facebook and create Google Map visualizations of responses by location 
+
+
+h1. Data Source Input Plugins
+
+**Web API experience**
+
+* Create ThinkTank plugins that pull data from social networks like Buzz, LinkedIn, Flickr, Google Moderator, and YouTube
+
 
 
 This is just a few ideas: ThinkTank's ongoing list of open TODO's and bugs is located in GitHub's "Issues Tracker":http://github.com/ginatrapani/thinktank/issues.
