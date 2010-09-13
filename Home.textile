@@ -1,4 +1,4 @@
-Welcome to the ThinkTank wiki! If you're testing or developing on ThinkTank, please add to and update pages here.
+Welcome to the "ThinkTank":http://thinktankapp.com wiki! If you're testing or developing on ThinkTank and have information to share, please add to and update pages here. If you have questions or want to discuss ThinkTank with its developers and other users, please "post to the mailing list":http://groups.google.com/group/thinktankapp.
 
 h2. Installation Guides
 
