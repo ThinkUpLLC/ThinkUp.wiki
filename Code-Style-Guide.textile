@@ -1,8 +1,8 @@
-Welcome to the ThinkTank Code style guide. When submitting pull requests, please make sure that your changes conform to the styles below.
+Welcome to the ThinkUp Code style guide. When submitting pull requests, please make sure that your changes conform to the styles below.
 
 Styles loosely based upon Drupal's "coding standards":http://drupal.org/coding-standards, which are themselves loosely based on the "PEAR coding standards":http://pear.php.net/manual/en/standards.php.
 
-This document is a work in progress. When in doubt, follow the same style as existing ThinkTank code.
+This document is a work in progress. When in doubt, follow the same style as existing ThinkUp code.
 
 h1. All Code
 
@@ -16,7 +16,7 @@ Require_once statements should use single quotes, no parentheses, ie, <code>requ
 
 h2. File-naming conventions
 
-ThinkTank implements the "Model-View-Controller":http://wiki.github.com/ginatrapani/thinktank/developer-guide#mvc design pattern. All new code should follow suit. Read more about ThinkTank's "MVC implementation here":http://wiki.github.com/ginatrapani/thinktank/developer-guide#mvc.
+ThinkUp implements the "Model-View-Controller":http://wiki.github.com/ginatrapani/thinktank/developer-guide#mvc design pattern. All new code should follow suit. Read more about ThinkUp's "MVC implementation here":http://wiki.github.com/ginatrapani/thinktank/developer-guide#mvc.
 
 When organizing and naming new files, keep the following guidelines in mind.
 
