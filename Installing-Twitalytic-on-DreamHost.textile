@@ -11,11 +11,12 @@ h3. Contents
 h2(#short-setup). The short version:
 
 # In the DreamHost Panel set your "domain":dhdomains to use PHP5.
-# Make a "database":dhdatabases
-# Get "shell access":dhusers and SSH in
+# Get "shell access":dhusers and SSH in.
 # @git clone git://github.com/ginatrapani/twitalytic.git@
-# @cd twitalytic@
-@wget http://www.smarty.net/do_download.php?download_file=Smarty-2.6.26.tar.gz@
+# Make a "database":dhdatabases, then:
+@cd twitalytic@
+@mysql -u john_twitalytic -p -h mysql.yourhostname.com john_twitalytic_db < build-db.sql@
+# @wget http://www.smarty.net/do_download.php?download_file=Smarty-2.6.26.tar.gz@
 @gunzip -c Smarty-2.6.26.tar.gz | tar -xf -@
 # @ln -s ~/yourdomain.com/tweets ./webapp@
 # "Register the app with Twitter":twitternewapp:
@@ -41,27 +42,33 @@ h3. 1. Set your domain to use PHP 5
 
 Go to "Manage Domains":dhdomains on the "DreamHost Panel":dhpanel. Click on *Edit* next to the domain you want to use (we'll call it *yourdomain.com* from now on) and scroll down to *PHP mode* under *Web Options*. If it doesn't say *PHP 5 CGI* or *PHP 5 FastCGI*, change it so it does (either will work; DreamHost recommends FastCGI). If you're afraid this will break some of your existing scripts, you could create a new subdomain for Twitalytic instead and set that to PHP 5. Scroll down and click on *Change settings*.
 
-h3. 2. Setup your database
-
-On the DreamHost Panel's "MySQL Databases":dhdatabases page scroll down to *Create a new MySQL database*. For *Database Name* choose something unique like @john_twitalytic@. In the *Use Hostname* drop-down either choose an existing hostname, if you have one, or choose *Create a new hostname now...* If you create a new hostname, just choose e.g. "yourdomainname.com" from the drop-down on the right and in the text box to its left enter "mysql," which will create a hostname called "mysql.yourhostname.com". Next to *First User* you can either choose an existing user or create a new one. If you create a new one you'll have to pick something unique, and of course come up with a new--strong!--password and enter it in both password boxes. Make note of all of these values (you'll need them later) and click on *Add new database now!*
-
-h3. 3. Make sure you have shell access
+h3. 2. Make sure you have shell access
 
 On the DreamHost Panel's "Manage Users":dhusers page, find the username that you usually use to upload files to your site and click *Edit* next to it. Next to *User Account Type* check the *Shell account* radio button. Scroll to the bottom and click *Save changes*.
 
-h3. 4. SSH to your shell account
+h3. 3. SSH to your shell account
 
 On Linux, Unix or OS X you can just type *ssh yourusername@yourdomain.com* in a terminal window. In Windows you'll need to download an SSH client like "PuTTY":putty (free). Once you're connected you should be in your home directory (if you type @pwd@ ("print working directory") it should tell you something like */home/yourusername*).
 
-h3. 5. Clone the GitHub repository
+h3. 4. Clone the GitHub repository
 
 Inside your home directory you will have a subdirectory for each of your domains and subdomains (type @ls@ if you want to see them listed). Your first impulse may be to switch to one of those subdirectories (domains) to install Twitalytic there, but I recommend putting it its own subdirectory so that not all of its files will be accessible from the web (later I'll show you how to make the "webapp" directory publicly accessible). So, to download the Twitalytic source, type @git clone git://github.com/ginatrapani/twitalytic.git@. Git will work its magic and put its files in a subdirectory called *twitalytic*, e.g. */home/yourusername/twitalytic*.
 
 (If you want the subdirectory to be called something different, you can instead type @git clone git://github.com/ginatrapani/twitalytic.git somedirectory@.)
 
+h3. 5. Setup your database
+
+On the DreamHost Panel's "MySQL Databases":dhdatabases page scroll down to *Create a new MySQL database*. For *Database Name* choose something unique like @john_twitalytic_db@. In the *Use Hostname* drop-down either choose an existing hostname, if you have one, or choose *Create a new hostname now...* If you create a new hostname, just choose e.g. "yourdomainname.com" from the drop-down on the right and in the text box to its left enter "mysql," which will create a hostname called "mysql.yourhostname.com". Next to *First User* you can either choose an existing user or create a new one. If you create a new one you'll have to pick something unique, and of course come up with a new--strong!--password and enter it in both password boxes. Make note of all of these values (you'll need them later) and click on *Add new database now!*
+
+Back in SSH, change to the Twitalytic directory with @cd twitalytic@. Then import the database structure from *build-db.sql* into the database with the following command:
+
+bc. mysql -u john_twitalytic -p -h mysql.yourhostname.com john_twitalytic_db < build-db.sql
+
+Make sure you fill in the correct values for the database you just created, and enter the password when prompted.
+
 h3. 6. Install Smarty
 
-DreamHost doesn't provide "Smarty":smarty, the template system Twitalytic needs, so you have to download it and install it. First, switch to the new Twitalytic directory: @cd twitalytic@ Now, download Smarty using wget: @wget http://www.smarty.net/do_download.php?download_file=Smarty-2.6.26.tar.gz@.
+DreamHost doesn't provide "Smarty":smarty, the template system Twitalytic needs, so you have to download it and install it. First, download Smarty using wget: @wget http://www.smarty.net/do_download.php?download_file=Smarty-2.6.26.tar.gz@.
 
 Now unzip Smarty by typing @gunzip -c Smarty-2.6.26.tar.gz | tar -xf -@. This will unpack Smarty into a subdirectory, e.g. */home/username/twitalytic/Smarty-2.6.26*@.
 
@@ -113,7 +120,7 @@ $TWITALYTIC_CFG['db_user'] = "user";
 $TWITALYTIC_CFG['db_password'] = "s3cret";
 $TWITALYTIC_CFG['db_name'] ="twitalytic";
 
-Replace *localhost* with the hostname you chose, e.g. @mysql.yourdomain.com@. Replace @username@ with the username you chose, e.g. @john_twitalytic@, and replace *s3cret* with the corresponding password. Replace the database name, *twitalytic*, with the database you chose, e.g. @john_twitalytic@.
+Replace *localhost* with the hostname you chose, e.g. @mysql.yourdomain.com@. Replace @username@ with the username you chose, e.g. @john_twitalytic@, and replace *s3cret* with the corresponding password. Replace the database name, *twitalytic*, with the database you chose, e.g. @john_twitalytic_db@.
 
 Finally, save the file by pressing *Ctrl+X*, then pressing *Y* when it asks you if you want to "Save modified buffer", and pressing enter when it asks for the "File Name to Write" (so it will save over the already-existing file).
 
