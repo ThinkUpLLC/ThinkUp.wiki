@@ -3,7 +3,11 @@ All of ThinkTank's database interactions are encapsulated in DAO's (Data Access 
 h1. DAO Method Interfaces
 
 Let's draft what common DAO methods should return.
+Multiple *SELECT* formats exist:
+* "SELECT Single row" is for methods that expect only/exactly one result.
+* "SELECT Multiple rows" is for methods expecting any number of results.
 
+Method return format draft as of now is as follows:
 * *INSERT*: last inserted ID (where there is an AUTO_INCREMENT primary key)
 * *UPDATE/DELETE*: number of affected rows
 * *SELECT* Multiple rows:  array with objects, or arrays if no appropriate class exist, empty array on no rows returned.
