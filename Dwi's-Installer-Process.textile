@@ -122,6 +122,21 @@ h3(#case-repair). Repair ThinkTank from previous installed ThinkTank
 <a href="http://www.flickr.com/photos/51376325@N04/4745686104/" title="ThinkTank :: Repairing Finish 2 by diazuwi, on Flickr"><img src="http://farm5.static.flickr.com/4076/4745686104_f6f68973e2.jpg" width="500" height="273" alt="ThinkTank :: Repairing Finish 2" /></a><p>Figure 2.3.b Repairing Database on Missing Table and Index Key (Finish)</p>
 </div>
 
+<div style="text-align: center">
+<a href="http://www.flickr.com/photos/51376325@N04/4745085905/" title="ThinkTank :: Repairing Ask User by diazuwi, on Flickr"><img src="http://farm5.static.flickr.com/4142/4745085905_617e6f312b.jpg" width="500" height="256" alt="ThinkTank :: Repairing Ask User" /></a><p>Figure 2.4 Repairing to Create Admin User</p>
+</div>
+
+<div style="text-align: center">
+<a href="http://www.flickr.com/photos/51376325@N04/4745723484/" title="ThinkTank :: Repairing Finish 3 by diazuwi, on Flickr"><img src="http://farm5.static.flickr.com/4139/4745723484_8cbe0730c8.jpg" width="500" height="353" alt="ThinkTank :: Repairing Finish 3" /></a><p>Figure 2.5 Repairing to Create Admin User (Finish)</p>
+</div>
+
+<div style="text-align: center">
+<a href="http://www.flickr.com/photos/51376325@N04/4745794554/" title="ThinkTank :: Repairing Db an Admin by diazuwi, on Flickr"><img src="http://farm5.static.flickr.com/4078/4745794554_2325d21102.jpg" width="500" height="273" alt="ThinkTank :: Repairing Db an Admin" /></a><p>Figure 2.6 Repairing Database and Create Admin User</p>
+</div>
+
+<div style="text-align: center">
+<a href="http://www.flickr.com/photos/51376325@N04/4745794814/" title="ThinkTank :: Repairing Finish 4 by diazuwi, on Flickr"><img src="http://farm5.static.flickr.com/4114/4745794814_dbdc1e93ed.jpg" width="500" height="248" alt="ThinkTank :: Repairing Finish 4" /></a><p>Figure 2.7 Repairing Database and Create Admin User (Finish)</p>
+</div>
 
 h3(#case-upgrade-automatically). Upgrade existing ThinkTank to newer version automatically
 
