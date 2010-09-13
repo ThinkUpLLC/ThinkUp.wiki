@@ -38,16 +38,18 @@ I plan to have a simple uncluttered interface for the Google maps visualization.
 The map plugin shall have both a front end and a backend. The backend shall be used to turn the feature on or off, to enter the google maps api key, select the default central point on the map, the zoom level and the controls to be displayed with the map. This would allow the user to customize the map according to his or her needs. It shall be accessible from the “Configuration” page. I plan to add a new tab in the page labled “Visualizations” from where the various visualization settings can be changed, not just the google maps visualization. (see screenshot 1)
 To display and create the front end of the map, a wrapper using a jquery plugin like jmapping or jquery-googlemap. The default front view shall be a zoomed out view of the map. In this view, i.e. the zoomed out view, it wouldn’t show each marker separately but would rather show one marker per area. This combined marker may display the number of markers/replies present in the area which it represents (screenshot 3). As a person zooms into a particular area, the combined marker splits up to display the different markers separately (screenshot 4). Finally clicking on the marker displays the replies from that location (screenshot 5).
 Also since the location is itself to be used as a filter, another tab shall be added to the individual post’s page to show the location of the post and its replies. A dropdown shall also be added to show replies from a particular location only. It is at this page that a button shall be added to go to the maps visualization (“see MAP” in screenshot 2) hence maintaining a simple and neat interface.
-<h3>SCREENSHOTS:</h3>
-<h4>BACKEND:</h4>
-<div style="text-align: center"><img src="http://nsitonline.in/ekansh/screenshot1.png" width="700"/></a><br />Screenshot 1: Under “Configuration”, a new tab named “Visualization” I plan to add. This shall be used to change the settings of google maps framework and the other “Data Visualization” plugins that shall be developed in the near future.
-</div>
 
 <h3>TIMELINE:</h3>
 1. Extend Twitter crawler to include goelocation data - <i>Completed</i>
 2. Create plugin to geoencode data collected from Twitter - <i>Completed</i>
 3. Create views to filter out replies/retweets of posts by location. Also sort replies/retweets by nearness - <i>Completed (Under review)</i>
 4. Create controller to generate map to create a visual of the replies/retweets to a post - <i>Started working on it. Expected to be completed by 9th August</i>.
+
+
+<h3>SCREENSHOTS:</h3>
+<h4>BACKEND:</h4>
+<div style="text-align: center"><img src="http://nsitonline.in/ekansh/screenshot1.png" width="700"/></a><br />Screenshot 1: Under “Configuration”, a new tab named “Visualization” I plan to add. This shall be used to change the settings of google maps framework and the other “Data Visualization” plugins that shall be developed in the near future.
+</div>
 
 <h4>FRONT END:</h4>
 
