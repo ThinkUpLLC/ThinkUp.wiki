@@ -72,9 +72,9 @@ DreamHost doesn't provide "Smarty":smarty, the template system Twitalytic needs,
 
 Now unzip Smarty by typing @gunzip -c Smarty-2.6.26.tar.gz | tar -xf -@. This will unpack Smarty into a subdirectory, e.g. */home/username/twitalytic/Smarty-2.6.26*@.
 
-h3. 7. Set up a symbolic link to _webapps_
+h3. 7. Set up a symbolic link to _webapp_
 
-Now it's time to make the *webapps* directory publicly accessible on the web. Let's say you want to access Twitalytic at *http://yourdomain.com/tweets*, so you'll make a symbolic link or shortcut to */home/yourusername/twitalytic/webapps* from */home/username/yourdomain.com/tweets*. To do this, first switch to your home directory by typing @cd ~@ ("~" is synonymous with your home directory). Now make the link by typing @ln -s yourdomain.com/tweets twitalytic/webapp@.
+Now it's time to make the *webapp* directory publicly accessible on the web. Let's say you want to access Twitalytic at *http://yourdomain.com/tweets*, so you'll make a symbolic link or shortcut to */home/yourusername/twitalytic/webapp* from */home/username/yourdomain.com/tweets*. To do this, first switch to your home directory by typing @cd ~@ ("~" is synonymous with your home directory). Now make the link by typing @ln -s yourdomain.com/tweets twitalytic/webapp@.
 
 You can check to make sure the directory has been created by typing @cd ~/yourdomain.com/tweets@. If you don't get a "No such file or directory" error, it worked.
 
