@@ -6,10 +6,10 @@ Always use <code><?php</code> to delimit PHP code, not the shorthand, <code><?</
 
 h1. Use PHP5 style code conventions
 
-* Class constructors should be <code>public function __construct()</code>. Use "destructors":http://www.php.net/manual/en/language.oop5.decon.php when appropriate.
+* Class constructors should be <code>public function __construct()</code>, not the PHP4-style class name. Use "destructors":http://www.php.net/manual/en/language.oop5.decon.php when appropriate.
 * Explicitly declare "visibility":http://www.php.net/manual/en/language.oop5.visibility.php (public, private, protected) for member variables and methods.
 * As per "Zend framework style guide":http://framework.zend.com/manual/en/coding-standard.php-file-formatting.html, do NOT use PHP closing tags:
-    "For files that contain only PHP code, the closing tag ("?>") is never permitted. It is not required by PHP, and omitting it´ prevents the accidental injection of trailing white space into the response."
+    "For files that contain only PHP code, the closing tag (<code>?></code>) is never permitted. It is not required by PHP, and omitting it prevents the accidental injection of trailing white space into the response."
 
 h1. Include Docblocks on All New Code
 
