@@ -21,7 +21,7 @@ h2(#short-setup). The short version:
 # Install Git for Windows (http://help.github.com/win-git-installation/)
 # Generate SSH Keys (http://help.github.com/msysgit-key-setup/)
 # Install XAMPP (http://www.apachefriends.org/en/xampp.html)
-# @git clone git://github.com/ginatrapani/thinktank.git@
+# Get the latest ThinkTank files from GitHub @git clone git://github.com/ginatrapani/thinktank.git@
 # Make a MySQL database
 # Edit httpd.conf to point to webapp directory
 # "Register the app with Twitter":twitternewapp:
@@ -63,15 +63,28 @@ After the installation is finished, press 1 (start control panel). This opens up
 
 ThinkTank needs PHP's Curl extension to work. However, by default this extension is disabled. Enabling it is easy, though. Just open the php.ini file in your favorite text editor (located at c:\xampp\php\php.ini, if you're following the defaults. Just find this line:
 
-;extension=php_curl.dll
+@;extension=php_curl.dll@
 
 And replace it with this:
 
-extension=php_curl.dll
+@extension=php_curl.dll@
 
 Go back to the XAMPP Control Panel, and stop Apache. Then, start it again.
 
 One last thing - We highly recommend you read XAMPP's security notes http://www.apachefriends.org/en/xampp-windows.html#1221, especially if you're going to be live on the internet.
+
+
+h3. 4. Get the latest ThinkTank files from github
+
+First, create a folder on your hard drive to store the files from git for ThinkTank (say, c:\git). Then, start Git Bash. At the command line, change into your directory ...
+
+@cd c:\git@
+
+... and type this command to get the ThinkTank files:
+
+@git clone git://github.com/ginatrapani/thinktank.git@
+
+You now have all of the latest ThinkTank files in the folder c:\git\thinktank .
 
 
 
