@@ -61,17 +61,31 @@ h3(#case-install). Install ThinkTank from fresh source either by using git clone
 
 Say you've downloaded ThinkTank source either by using git clone or download from the archives. And you've setup your development environment and ThinkTank is accessible via <code>http://localhost/</code>. This will execute the <code>index.php</code> located in <code>/thinktank/webapp/index.php</code>. The <code>/thinktank/webapp/index.php</code> will include <code>/thinktank/webapp/init.php</code>. The installation process begin on the execution of <code>/thinktank/webapp/init.php</code>. First, the init.php is defined three paths needed by the Installer class and then instantiate the Installer class. Then it will include <code>/thinktank/webapp/model/class.Loader.php</code> and calls <code>Loader::register()</code>. There's nothing happened until a class is being instantiated. When a class is instantiated, a <code>Loader::load($class)</code> will handle file file inclusion for class <code>$class</code>. There are special classes that have different file name convention, class that reside inside other class' file, interface and Config class. Loader class handles Config class differently. When a Config class is being instantiated, Loader will try to load an instance of Installer and include <code>/thinktank/webapp/config.inc.php</code>. If the <code>/thinktank/webapp/config.inc.php</code> file doesn't exist, it will call Installer::diePage($message, 'Error') and the following error page will be shown:
 
-<a href="http://www.flickr.com/photos/51376325@N04/4725050144/" title="ThinkTank Error Page (Missing config.inc.php file) by diazuwi, on Flickr"><img src="http://farm2.static.flickr.com/1373/4725050144_daf6d0548e.jpg" width="500" height="234" alt="ThinkTank Error Page (Missing config.inc.php file)" /></a>
-
-Figure 1.1 Error page
+<div style="text-align: center">
+<a href="http://www.flickr.com/photos/51376325@N04/4725050144/" title="ThinkTank Error Page (Missing config.inc.php file) by diazuwi, on Flickr"><img src="http://farm2.static.flickr.com/1373/4725050144_daf6d0548e.jpg" width="500" height="234" alt="ThinkTank Error Page (Missing config.inc.php file)" /></a><p>Figure 1.1 Error page.</p></div>
 
 The diePage($message, $subtitle) method is a method to render a page when error on ThinkTank Installer occurs. In Figure 1.1, the error shown is triggered by a missing <code>config.inc.php</code> that happens when <code>init.php</code> tried to instantiate Config's class. When "Start Installation!" button is clicked, we enter installation step #1 (requirements check).
 
-<a href="http://www.flickr.com/photos/51376325@N04/4725050574/" title="ThinkTank Install Page Step #1 (Requirements Check) by diazuwi, on Flickr"><img src="http://farm2.static.flickr.com/1311/4725050574_5a37d01cb1.jpg" width="500" height="286" alt="ThinkTank Install Page Step #1 (Requirements Check)" /></a>
-
-Figure 1.2 Installation step #1
+<div style="text-align: center">
+<a href="http://www.flickr.com/photos/51376325@N04/4725050574/" title="ThinkTank Install Page Step #1 (Requirements Check) by diazuwi, on Flickr"><img src="http://farm2.static.flickr.com/1311/4725050574_5a37d01cb1.jpg" width="500" height="286" alt="ThinkTank Install Page Step #1 (Requirements Check)" /></a><p>Figure 1.2 Installation step #1 (requirements check).</p></div>
 
 Install pages (step 1 to 3) is located at <code>/thinktank/webapp/install/index.php</code>.The view rendered on install pages (step 1 to 3) are set by <code>Installer::installPage($step)</code> where <code>$step</code> being passed is an int type of a step context (1 to 3).
+
+<div style="text-align: center">
+<a href="http://www.flickr.com/photos/51376325@N04/4724567095/" title="ThinkTank Install Page Step #2 (Setup Database and Site Configuration) by diazuwi, on Flickr"><img src="http://farm2.static.flickr.com/1389/4724567095_b7c5c5d37a.jpg" width="455" height="500" alt="ThinkTank Install Page Step #2 (Setup Database and Site Configuration)" /></a><p> Figure 1.x Installation step #2 (setup database and site configuration).</p>
+</div>
+
+<div style="text-align: center">
+<a href="http://www.flickr.com/photos/51376325@N04/4725233492/" title="ThinkTank Install Error Page (File Configuration Error) by diazuwi, on Flickr"><img src="http://farm2.static.flickr.com/1064/4725233492_a2065626bf.jpg" width="500" height="234" alt="ThinkTank Install Error Page (File Configuration Error)" /></a><p>Figure 1.x Install error page (file configuration error)</p>
+</div>
+
+<div style="text-align: center">
+<a href="http://www.flickr.com/photos/51376325@N04/4725218720/" title="ThinkTank Install Error Page (ThinkTank already installed) by diazuwi, on Flickr"><img src="http://farm2.static.flickr.com/1096/4725218720_fe0670700f.jpg" width="500" height="234" alt="ThinkTank Install Error Page (ThinkTank already installed)" /></a><p>Figure 1.x Install error page (ThinkTank already installed)</p>
+</div>
+
+<div style="text-align: center">
+<a href="http://www.flickr.com/photos/51376325@N04/4725218974/" title="ThinkTank Install Page Step #3 (Finish) by diazuwi, on Flickr"><img src="http://farm2.static.flickr.com/1435/4725218974_132ab39f10.jpg" width="500" height="234" alt="ThinkTank Install Page Step #3 (Finish)" /></a><p>Figure 1.x Installation step #3 (finish).</p>
+</div>
 
 h3(#case-repair). Repair ThinkTank from previous installed ThinkTank
 
