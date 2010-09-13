@@ -1,6 +1,6 @@
 Join the "project mailing list":http://groups.google.com/group/thinktankapp to propose additions to this list.
 
-h1. New Features
+h1. Assorted New Features Already in the Issues List
 
 * Capture friends' Twitter favorites/Facebook likes, add tab/sub-tab displaying those ("Issue #20":http://github.com/ginatrapani/thinktank/issues#issue/20)
 * Lists ("Issue #17":http://github.com/ginatrapani/thinktank/issues#issue/17)
@@ -8,10 +8,10 @@ h1. New Features
 ** Sort replies by list membership (show me only replies by people on "my best friends" list or in a Facebook group)
 * Geo-location ("Issue #21":http://github.com/ginatrapani/thinktank/issues#issue/21)
 ** Capture geo tags on tweets when available, fuzz them to change them from a city block to a whole city
-* Hashtag/user tracking that's not the account owner
+* Hashtag/user tracking that's not the account owner ("Issue #23":http://github.com/ginatrapani/thinktank/issues#issue/23)
 ** Start/stop capture of hashtagged tweets
 ** Spy feature: Track users without authorizing (get replies via Search API)
-* Search/saved searches, evaluate Sphinx, Solr, MongoDB as possibilities ("Issue #16":http://github.com/ginatrapani/thinktank/issues#issue/16)
+** Keyword search/saved searches, evaluate Sphinx, Solr, MongoDB as possibilities ("Issue #16":http://github.com/ginatrapani/thinktank/issues#issue/16)
 
 h1. User-facing upgrades
 
