@@ -4,7 +4,7 @@ _I picked "tweets" and not "twitalytic" for the path to reduce confusion between
 
 h2. The short version:
 
-# Set your "domain":dhdomains to PHP5.
+# In the DreamHost Panel set your "domain":dhdomains to use PHP5.
 # Make a "database":dhdatabases
 # Get "shell access":dhusers and SSH in
 # @git clone git://github.com/ginatrapani/twitalytic.git@
