@@ -1,8 +1,6 @@
 h1. Gina
 * [later] Rename source files with ThinkTank in the name
-* Recreate Twitter handle lists (contributors, conferences, etc)
-** Follow everyone in project
-** Tweet new name/new handle on @ginatrapani
+* Tweet new name/new handle on @ginatrapani
 * Redirect thinktankapp.com to new domain
 * Fix cron script to generate thinkupapp.com/docs/
 * Check GAnalytics and CSS/JS got transferred from thinktankapp.com to thinkupapp.com
