@@ -12,5 +12,6 @@ h2. Useful Keyboard Shortcuts
 * *Ctrl+/* to comment a block of code (hit it again to uncomment)
 * *Ctrl+O* to hop to member 
 * *Ctrl+L* to go to line number
+* *Ctrl+Spacebar* for method completion
 * "More Eclipse keyboard shortcuts":http://www.rossenstoyanchev.org/write/prog/eclipse/eclipse3.html
 * "Boosting your productivity in Eclipse using shortcuts":http://blog.refactor.se/2007/07/05/boosting-you-productivity-in-eclipse-using-shortcuts/
