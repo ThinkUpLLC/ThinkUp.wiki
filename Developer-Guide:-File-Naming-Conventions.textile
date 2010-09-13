@@ -17,3 +17,15 @@ For example, the <code>public.php</code> file calls the <code>public.tpl</code> 
 The <code>account/index.php</code> file calls the <code>account.index.tpl</code> template.
 
 Included template filenames should start with an underscore. For example, the header template is named <code>_header.tpl</code>.
+
+h1. Tests
+
+There are three basic types of tests: DAO tests, Webapp tests, and plugin tests.
+
+TODO: Come up with naming convention for each.
+
+h2. Test Data
+
+Right now a dash represents a slash in test data file names.
+
+TODO: Come up with file name conventions with appropriate replacements for /, ?, &, and =
