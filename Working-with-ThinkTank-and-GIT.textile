@@ -159,7 +159,7 @@ p. So you keep coding for a few days and then pull the latest upstream stuff and
 
 p. So all these new things (C,D,..F) have happened since you started. Normally you would just keep going (let's say you're not finished with the plugin yet) and then deal with a merge later on, which becomes a commit, which get moved upstream and ends up grafted on the tree forever.
 
-p. A cleaner way to this is to use rebase to essentially rewrite your commits as if you had started at point F instead of point B. So just do:
+p. A cleaner way to do this is to use rebase to essentially rewrite your commits as if you had started at point F instead of point B. So just do:
 
 <pre>
 <code>
