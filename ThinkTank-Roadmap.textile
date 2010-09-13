@@ -34,10 +34,10 @@ h1. Project: Refine the plug-in architecture
 
 **IMMEDIATE TODO'S:**
 
-* Automatically read plugin meta details from PHP comments ala WordPress plugins
-* Add an enable/disable front-end for available plugins
-* Plugin-ify the account/oauth.php / FBsavesession.php pieces
 * Build plugin options interface so that configuration comes out of config.inc.php
+* Plugin-ify the account/oauth.php / FBsavesession.php pieces
+* Convert ReCAPTCH and Bit.ly support to plugins
+* Build URL expansion plugin (now that LongURL is gone)
 
 **BACKGROUND:**
 
