@@ -29,15 +29,11 @@ There are three classes related to ThinkTank Installer:
   Installer::$db->exec($query);
 } catch (InstallerError $e) {
   $e->showError();
-}</code></pre>
-
-<strong style="background-color:yellow">Gina: Should InstallerError "extend the PHP Exception class":http://www.php.net/manual/en/language.exceptions.extending.php?</strong>
+}</code></pre><br><strong style="background-color:yellow">Gina: Should InstallerError "extend the PHP Exception class":http://www.php.net/manual/en/language.exceptions.extending.php?</strong><br><strong style="background-color:green">Dwi: Absolutely yes.</strong>
 
 # *Loader* in <code>webapp/model/class.Loader.php</code>. A lazy loading approach to auto load classes on demand and remove a bunch of <code>require_once</code> calls. Probably this class will be placed on its own file and will be removed from <code>/thinktank/webapp/model/class.Installer.php</code> file. See <a href="http://github.com/ginatrapani/thinktank/issues/issue/115#issue/115">
 Create project-wide class autoloader issue</a>. Using the Loader is simply by adding one line:
-<pre><code class="php">Loader::register();</code></pre>Now we can instantiate classes reside inside the <code>/thinktank/webapp/model/</code> (and further version will add other class locations) without calling <code>require_once</code> to the class's file.
-
-<strong style="background-color:yellow">Gina: Let's definitely move the Loader class into its own file and use it project-wide.</strong>
+<pre><code class="php">Loader::register();</code></pre>Now we can instantiate classes reside inside the <code>/thinktank/webapp/model/</code> (and further version will add other class locations) without calling <code>require_once</code> to the class's file.<br><strong style="background-color:yellow">Gina: Let's definitely move the Loader class into its own file and use it project-wide.</strong><br><strong style="background-color:green">Dwi: Done. The init.php now is clean enough from require_once calls.</strong>
 
 # *Installer* in <code>webapp/model/class.Installer.php</code>. This is the main class for installation process. This class implemented singleton pattern, so there's only one instance of Installer being instantiated by calling <code>Installer::getInstance()</code>. To know how the install page uses Installer class see <code>/thinktank/webapp/install/index.php</code> and <code>/thinktank/webapp/init.php</code>. To know how the repair page uses Installer class see <code>/thinktank/webapp/install/repair.php</code>. Here's an example on how install page uses the Installer class:
 <pre><code class="php">define('DS', DIRECTORY_SEPARATOR);
@@ -54,7 +50,7 @@ $installer = Installer::getInstance();
 Installer uses Smarty to render the view. The caching is disabled on Installer (see <code>Installer::getInstance</code> ) . The view files for installer, repairer and upgrader pages will be named with installer.*.tpl convention, e.g., installation process on step 1 has a view named <code>installer.step.1.tpl</code> and repair page has a view named <code>installer.repair.tpl</code>. For more information of Installer files, see <a href="#installer-structure">ThinkTank's Installer Structure</a>. 
 
 <strong style="background-color:yellow">Gina: This class is so similar to SmartyThinkTank, let's delete it, and overload the existing SmartyThinkTank constructor to take a $override_cache_setting parameter that defaults to false.</strong><br>
-<strong style="background-color:yellow">Dwi: Done.</strong>
+<strong style="background-color:green;color: white">Dwi: Done.</strong>
 
 The underlying works of ThinkTank Installer is much inspired by the famous WordPress “famous 5-minute install”. In fact, the Installer class borrows some Wordpress logic functions, e.g., <code>Installer::examineQueries</code> which is a modified wp's <code>dbDelta()</code> function. But, the ThinkTank Installer is stick to OOP way rather than the procedural way and in the further version ThinkTank and its installer are going to support multiple databases by using PDO. To know how the installer works, consider the following cases:
 
