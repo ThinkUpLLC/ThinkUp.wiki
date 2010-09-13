@@ -105,9 +105,19 @@ If you're trying to Install ThinkTank in an environment that already have ThinkT
 
 h3(#case-repair). Repair ThinkTank from previous installed ThinkTank
 
+Installer class also provides repair functionalities. Right now, there are three types or repairs:
+# Repair database
+# Create admin user
+# Repair database and create admin user
+
+If you have your ThinkTank accessible via http://localhost/thinktank, repair page can be visited by hitting http://localhost/thinktank/install/repair.php. Or, if you're trying to install ThinkTank from already installed ThinkTank enviroment (see figure 1.5.c) you'll find the repair's link.
+The repair page is looked like figure 2.1.
+
 <div style="text-align: center">
 <a href="http://www.flickr.com/photos/51376325@N04/4745685614/" title="ThinkTank :: Repairing by diazuwi, on Flickr"><img src="http://farm5.static.flickr.com/4140/4745685614_f1bd537246.jpg" width="500" height="308" alt="ThinkTank :: Repairing" /></a><p>Figure 2.1 Repairing</p>
 </div>
+
+When you clicked the Repair database link (http://localhost/thinktank/install/repair.php?db=1), you'll get a page like below (figure 2.2). The <code>Installer::repairPage($params)</code> method will check if <code>$_GET['db']</code> is set or not, if it sets then execute the <code>Installer::repairTables()</code> method.
 
 <div style="text-align: center">
 <a href="http://www.flickr.com/photos/51376325@N04/4745047615/" title="ThinkTank :: Repairing Attention by diazuwi, on Flickr"><img src="http://farm5.static.flickr.com/4077/4745047615_3d64cfe201.jpg" width="500" height="354" alt="ThinkTank :: Repairing Attention" /></a><p>Figure 2.2 Repairing Database (Attention)</p>
