@@ -11,6 +11,5 @@ h1. Gina
 * Set up thinktankapp.com/docs/ on new domain
 
 h1. Anil
-* Register trademark
 * Update ThinkTank page on ExpertLabs.org
 * Update project README.md on GitHub
