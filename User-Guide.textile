@@ -8,59 +8,32 @@ ThinkTank collects and collates a deep level of public data about the content, i
 
 With ThinkTank, you can ask your friends anything and easily synthesize the responses you get from a variety of channels. 
 
-ThinkTank makes it possible to measure such things as the content's velocity and virality. How far has it traveled? How many touched it? How fast is it propagating? ThinkTank can rank responses by relationship, rate of engagement or reputation of the people who made them. 
-
 By archiving the user's content, ThinkTank creates independent permalinks to those conversations and preserves a rich history of the content a user has created and the people who responded to it. For those approaching the 3,200 tweet mark, ThinkTank will back up your tweets and let you export them into a simple text file. 
 
 h2. History
 
-Launched in June 2009 as Twitalytic, the application is being extended in 2010 to include additional services such as Facebook, blogs, and other emergent status-based communication apps. See "Twitalytic Alpha Preview -- Archiving, Curating and Threading Tweets":http://smarterware.org/2877/twitalytic-alpha-preview-archiving-curating-and-threading-tweets
+Launched in June 2009 as Twitalytic, the application was extended in 2010 to include additional services such as Facebook and other emergent status-based communication apps. See "Twitalytic Alpha Preview -- Archiving, Curating and Threading Tweets":http://smarterware.org/2877/twitalytic-alpha-preview-archiving-curating-and-threading-tweets
 
-h3. Path forward 
+In February 2010,  Expert Labs announced that its first major technology initiative would involve using ThinkTank as a platform to help the White House refine the list of Grand Challenges facing us in the 21st century in the realms of health, clean energy, national security, and education. Grand Challenges is part of President Obama's Strategy for American Innovation. Gina Trapani was named Project Director at Expert Labs to lead the effort. 
 
-Going forward, ThinkTank will make use of new features like Twitter lists and geolocation. Imagine asking your friends what the line is like at the Apple Store on Fifth Avenue in Manhattan on Christmas Eve, and only seeing replies by folks who are in New York City at the moment.
+<blockquote>
+Expert Labs will be working to create a technology platform to help refine this list of challenges, identify additional challenges, and to discover which leaders and communities will help address these challenges.
 
-Newsrooms employing new channels to publish content into the social media stream will be able to track the path of that content and measure its dissemination. Marketers could measure the effectiveness of campaigns and draw conclusions about key influencers.
+By sponsoring the platform, we hope to encourage its maturation into a robust tool appropriate for use in this effort and many others to come. - Anil Dash, director of Expert Labs
+</blockquote> 
 
-h1. Some key concepts
+<b>Related links:</b>
 
-h2. People
+"In Support of Grand Challenges":http://expertlabs.org/2010/02/in-support-of-grand-challenges.html
+"Introducing ThinkTank on Expert Labs":http://expertlabs.org/2010/03/introducing-thinktank.html
+"Thinktank Home at Expert Labs":http://expertlabs.org/thinktank.html
 
-ThinkTank collects publicly accessible profile information about the user as well as the people connected with the user. For instance, that includes the user's Twitter followers and those he follows on Twitter. ThinkTank collects only information that is accessible to the user and that which the user grants explicit permission.
+In March 2010, Expert Labs was accepted as a mentoring organization in Google Summer of Code 2010 (GSoC), a global program that offers student developers stipends to write code for various open source software projects. 
 
-For each of your Twitter friends and followers, users can see:
+<b>Related links:</b>
 
-* mutual friends
-* conversations you've had
-* how many followers they have
-* those who have the highest ratio of followers to friends
-* what Twitter client that person uses most
-
-h2. Accounts
-
-Once installed, the ThinkTank user can register one or more Twitter accounts with the application. As time goes on, additional services will be added and available.
-
-h2. Relationships
-
-When collecting data, ThinkTank attempts to define as many relationships as possible between the user and those who are interacting with the content they've generated. 
-
-Some relationships may be one-way and others may be two-way. For instance, a ThinkTank user may follower a person on Twitter but that person does not follow them. Relationships on services such as Facebook are by definition two-way. 
-
-<i>Not sure how far we want to take the degrees of separation. If first-degree is the user/owner, and second-degree is anyone they have direct contact with (either one-way or two-way), third-degree becomes the friends of friends. A relationship could also be created merely by someone retweeting a user's content. They don't have a Twitter following/follower connection, but they have interacted with the owner/user's content.
-
-We would probably want a way of representing historical relationships, as in this person followed me on Twitter at one time and now they don't.</i>
-
-h2. Content
-
-Content is most commonly thought of as status updates such as tweets or Facebook updates, but it also could be Wordpress blog posts, Flickr photos or links to such things as articles, web sites, photos, video, podcasts, etc. As the ThinkTank application is extended to contemplate additional services, it will recognize different kinds of content.
-
-h2. Activity
-
-Activity defines the ways in which a user interacts with a given piece of content. They could create it, link to it, comment on it (reply) or forward it (retweet). 
-
-h2. Rank
-
-ThinkTank currently ranks users based on a variety of single-dimension measurements, such as the number of followers, or their followers to friends ratio. Going forward, ThinkTank could be extended to calculate a person's measure of influence. The rank could be a measure of what happens to content they create, how many people consume it, how many link to it or comment on it or forward it.  
+"Expert Labs blog announcement":http://expertlabs.org/2010/03/thinktank-is-a-google-summer-of-code-2010-project.html 
+"Wiki page of student project proposals":http://wiki.github.com/ginatrapani/thinktank/google-summer-of-code-ideas-page 
 
 h1. Installation
 
@@ -72,7 +45,17 @@ The following installation guides are available:
 
 h1. How to use ThinkTank
 
-To be written.
+After installation, you'll need to register as a user of your installation. 
+
+<a href="http://www.flickr.com/photos/62355492@N00/4467416376/" title="Screen shot 2010-03-27 at 11.39.23 AM by wfoxsitework, on Flickr"><img src="http://farm3.static.flickr.com/2791/4467416376_e359ecfc96.jpg" width="500" height="310" alt="Screen shot 2010-03-27 at 11.39.23 AM" /></a>
+
+h3. Path forward 
+
+Going forward, ThinkTank will make use of new features like Twitter lists and geolocation. Imagine asking your friends what the line is like at the Apple Store on Fifth Avenue in Manhattan on Christmas Eve, and only seeing replies by folks who are in New York City at the moment.
+
+Newsrooms employing new channels to publish content into the social media stream will be able to track the path of that content and measure its dissemination. Marketers could measure the effectiveness of campaigns and draw conclusions about key influencers.
+
+Going forward, ThinkTank will make it possible to measure such things as the content's velocity and virality. How far has it traveled? How many touched it? How fast is it propagating? ThinkTank can rank responses by relationship, rate of engagement or reputation of the people who made them. 
 
 h1. Additional references
 
