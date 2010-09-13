@@ -30,16 +30,33 @@ Use an indent of 2 spaces, with no tabs.
 
 h3. Spacing
 
-All binary operators (operators that come between two values), such as +, -, =, !=, ==, >, etc. should have a space before and after the operator, for readability.
+All binary operators (operators that come between two values), such as +, -, =, !=, ==, >, &&, ||, etc. should have a space before and after the operator, for readability.
 
 <pre>var string = 'Foo' + bar;
 var string += 'Foo';</pre>
 
-Unary operators (operators that operate on only one value), such as ++, should not have a space between the operator and the variable or number they are operating on.
+Unary operators (operators that operate on only one value), such as ++, !, etc. should not have a space between the operator and the variable or number they are operating on.
 
-h3. Multi-word Names
+<pre>if (!condition) {
+  action();
+}</pre>
 
-Multi-word variables and functions in JavaScript should be lowerCamelCased. The first letter of each variable or function should be lowercase, while the first letter of subsequent words should be capitalized. There should be no underscores between the words.
+Control statements should have one space between the control keyword and opening parenthesis, to distinguish them from function calls.
+
+<pre>if (condition1 || condition2) {
+  action();
+}</pre>
+
+h3. Names
+
+Functions and variables should be named using lowercase, and words should be separated with an underscore. 
+
+h3. Control Statements
+
+
+
+Always use curly braces, even in situations where they are technically optional. Having them increases readability and decreases the likelihood of logic errors being introduced when new lines are added.
+
 
 
 h1. HTML and Smarty
