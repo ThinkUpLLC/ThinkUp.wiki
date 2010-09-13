@@ -1,13 +1,12 @@
-p. ThinkUp is an installable PHP/MySQL application that captures your conversations on Twitter and Facebook and helps you harvest new ideas from them. Welcome to the "ThinkUp":http://thinkupapp.com wiki! If you're testing or developing on ThinkUp and have information to share, please add to and update pages here. 
+p. *Welcome!* "ThinkUp":http://thinkupapp.com is an installable PHP/MySQL application that archives you and your friends' activity on Twitter and Facebook and helps you harvest new ideas from those conversations. If you're testing or developing on ThinkUp and have information to share, please add to and update the pages in this wiki. 
 
-h1. For Users
+h1. ThinkUp for Users
 
 p. Interested in trying ThinkUp? Download the latest release, unzip into a web-accessible folder on your web server, and run the web-based installer to get started.
 
-h1. For Developers
+h1. ThinkUp for Developers
 
 p. Want to contribute to ThinkUp? Head straight to the [[Developer Guide]].
-
 
 h1. ThinkUp Vitals
 
