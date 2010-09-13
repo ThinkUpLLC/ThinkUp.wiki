@@ -1,26 +1,26 @@
 <link rel="stylesheet" title="Sunburst" href="http://script.aculo.us/github/styles/sunburst.css">
 
-This is the documentation of ThinkTank's Installer Process. This page is in-progress and will be updated frequently to reflect new changes on Dwi's work for ThinkTank's Installer. If you want to know what is being done and in-progress on ThinkTank's Installer see the <a href="#installer-roadmap">ThinkTank's Installer Milestones</a>. To know how the Installer works, read the <a href="#installer-overview">ThinkTank's Installer Overview</a> and <a href="#installer-structure">ThinkTank's Installer Structure</a>. On each ThinkTank's release there may be an update on table structure or new version of library requirements, in this case ThinkTank's Installer should be updated and there's a <a href="#installer-on-update">guide for this case</a>.
+This is the documentation of ThinkUp's Installer Process. This page is in-progress and will be updated frequently to reflect new changes on Dwi's work for ThinkUp's Installer. If you want to know what is being done and in-progress on ThinkUp's Installer see the <a href="#installer-roadmap">ThinkUp's Installer Milestones</a>. To know how the Installer works, read the <a href="#installer-overview">ThinkUp's Installer Overview</a> and <a href="#installer-structure">ThinkUp's Installer Structure</a>. On each ThinkUp's release there may be an update on table structure or new version of library requirements, in this case ThinkUp's Installer should be updated and there's a <a href="#installer-on-update">guide for this case</a>.
 
-h2(#installer-roadmap). ThinkTank's Installer Milestones
+h2(#installer-roadmap). ThinkUp's Installer Milestones
 
 h3. Milestone #1
-* Able to install ThinkTank easily from fresh source &raquo; <strong style="color: green">DONE</strong>
-* Able to repair ThinkTank easily from existing ThinkTank &raquo; <strong style="color: green">DONE</strong>
+* Able to install ThinkUp easily from fresh source &raquo; <strong style="color: green">DONE</strong>
+* Able to repair ThinkUp easily from existing ThinkUp &raquo; <strong style="color: green">DONE</strong>
 * Unit tests on install and repair &raquo; <strong style="color: green">DONE</strong>
 
 h3. Milestone #2
-* Able to upgrade ThinkTank easily &raquo; <strong style="color: red">NOT YET</strong>
-* Update notification and automatically upgrade the ThinkTank to newer version without the need to touch the source &raquo; <strong style="color: red">NOT YET</strong>
+* Able to upgrade ThinkUp easily &raquo; <strong style="color: red">NOT YET</strong>
+* Update notification and automatically upgrade the ThinkUp to newer version without the need to touch the source &raquo; <strong style="color: red">NOT YET</strong>
 * Unit tests for upgrade, update notification and auto upgrade <strong style="color: red">NOT YET</strong>
 
 h3. Milestone #3
 * Port existing MySQL-only to DAO <strong style="color: red">NOT YET</strong>
 * update the unit test <strong style="color: red">NOT YET</strong>
 
-h2(#installer-overview). ThinkTank's Installer Overview
+h2(#installer-overview). ThinkUp's Installer Overview
 
-There are three classes related to ThinkTank Installer:
+There are three classes related to ThinkUp Installer:
 <strong style="background-color:yellow">Gina: As per the code style guide, each class should be in its own file.</strong><br>
 <strong style="background-color:green;color: white">Dwi: Done</strong>
 
@@ -30,152 +30,152 @@ There are three classes related to ThinkTank Installer:
 } catch (InstallerError $e) {
   $e->showError();
 }</code></pre><strong style="background-color:yellow">Gina: Should InstallerError "extend the PHP Exception class":http://www.php.net/manual/en/language.exceptions.extending.php?</strong><br><strong style="background-color:green;color: white">Dwi: Absolutely yes.</strong>
-# *Loader* in <code>webapp/model/class.Loader.php</code>. A lazy loading approach to auto load classes on demand and remove a bunch of <code>require_once</code> calls. See <a href="http://github.com/ginatrapani/thinktank/issues/issue/115#issue/115">
+# *Loader* in <code>webapp/model/class.Loader.php</code>. A lazy loading approach to auto load classes on demand and remove a bunch of <code>require_once</code> calls. See <a href="http://github.com/ginatrapani/thinkup/issues/issue/115#issue/115">
 Create project-wide class autoloader issue</a>. Using the Loader is simply by adding one line:
-<pre><code class="php">Loader::register();</code></pre>Now we can instantiate classes reside inside the <code>/thinktank/webapp/model/</code> (and further version will add other class locations) without calling <code>require_once</code> to the class's file.<br><strong style="background-color:yellow">Gina: Let's definitely move the Loader class into its own file and use it project-wide.</strong><br><strong style="background-color:green;color: white">Dwi: Done. The init.php now is clean enough from require_once calls.</strong>
-# *Installer* in <code>webapp/model/class.Installer.php</code>. This is the main class for installation process. This class implemented singleton pattern, so there's only one instance of Installer being instantiated by calling <code>Installer::getInstance()</code>. To know how the install page uses Installer class see <code>/thinktank/webapp/install/index.php</code> and <code>/thinktank/webapp/model/class.Loader.php</code>. To know how the repair page uses Installer class see <code>/thinktank/webapp/install/repair.php</code>. Here's an example on how install page uses the Installer class:
+<pre><code class="php">Loader::register();</code></pre>Now we can instantiate classes reside inside the <code>/thinkup/webapp/model/</code> (and further version will add other class locations) without calling <code>require_once</code> to the class's file.<br><strong style="background-color:yellow">Gina: Let's definitely move the Loader class into its own file and use it project-wide.</strong><br><strong style="background-color:green;color: white">Dwi: Done. The init.php now is clean enough from require_once calls.</strong>
+# *Installer* in <code>webapp/model/class.Installer.php</code>. This is the main class for installation process. This class implemented singleton pattern, so there's only one instance of Installer being instantiated by calling <code>Installer::getInstance()</code>. To know how the install page uses Installer class see <code>/thinkup/webapp/install/index.php</code> and <code>/thinkup/webapp/model/class.Loader.php</code>. To know how the repair page uses Installer class see <code>/thinkup/webapp/install/repair.php</code>. Here's an example on how install page uses the Installer class:
 <pre><code class="php">define('DS', DIRECTORY_SEPARATOR);
-// Define absolute path to thinktank's directory
-define('THINKTANK_ROOT_PATH', dirname(dirname(dirname(__FILE__))) . DS);
-// Define absolute path to thinktank's webapp directory
-define('THINKTANK_WEBAPP_PATH', dirname(dirname(__FILE__)) . DS);
-// Define base URL, the same as $THINKTANK_CFG['site_root_path']
-define('THINKTANK_BASE_URL', substr($_SERVER['PHP_SELF'], 0, strpos( $_SERVER['PHP_SELF'], basename(dirname(__FILE__)))));
+// Define absolute path to thinkup's directory
+define('THINKUP_ROOT_PATH', dirname(dirname(dirname(__FILE__))) . DS);
+// Define absolute path to thinkup's webapp directory
+define('THINKUP_WEBAPP_PATH', dirname(dirname(__FILE__)) . DS);
+// Define base URL, the same as $THINKUP_CFG['site_root_path']
+define('THINKUP_BASE_URL', substr($_SERVER['PHP_SELF'], 0, strpos( $_SERVER['PHP_SELF'], basename(dirname(__FILE__)))));
 require_once '../model/class.Installer.php';
 $installer = Installer::getInstance();
-...</code></pre>Before using the Installer class, you must define three paths : <code>THINKTANK_ROOT_PATH</code>, <code>THINKTANK_WEBAPP_PATH</code> and <code>THINKTANK_BASE_URL</code>. Then instantiate the Installer class by calling <code>Installer::getInstance()</code>. Why we need those three named constants? Because there's case, install freshly, where a config.inc.php file is not available yet, so we can't use global variable $THINKTANK_CFG or Config's class.
+...</code></pre>Before using the Installer class, you must define three paths : <code>THINKUP_ROOT_PATH</code>, <code>THINKUP_WEBAPP_PATH</code> and <code>THINKUP_BASE_URL</code>. Then instantiate the Installer class by calling <code>Installer::getInstance()</code>. Why we need those three named constants? Because there's case, install freshly, where a config.inc.php file is not available yet, so we can't use global variable $THINKUP_CFG or Config's class.
 
-Installer uses Smarty to render the view. The caching is disabled on Installer (see <code>Installer::getInstance</code> ) . The view files for installer, repairer and upgrader pages will be named with installer.*.tpl convention, e.g., installation process on step 1 has a view named <code>installer.step.1.tpl</code> and repair page has a view named <code>installer.repair.tpl</code>. For more information of Installer files, see <a href="#installer-structure">ThinkTank's Installer Structure</a>. 
+Installer uses Smarty to render the view. The caching is disabled on Installer (see <code>Installer::getInstance</code> ) . The view files for installer, repairer and upgrader pages will be named with installer.*.tpl convention, e.g., installation process on step 1 has a view named <code>installer.step.1.tpl</code> and repair page has a view named <code>installer.repair.tpl</code>. For more information of Installer files, see <a href="#installer-structure">ThinkUp's Installer Structure</a>. 
 
-<strong style="background-color:yellow">Gina: This class is so similar to SmartyThinkTank, let's delete it, and overload the existing SmartyThinkTank constructor to take a $override_cache_setting parameter that defaults to false.</strong><br>
+<strong style="background-color:yellow">Gina: This class is so similar to SmartyThinkUp, let's delete it, and overload the existing SmartyThinkUp constructor to take a $override_cache_setting parameter that defaults to false.</strong><br>
 <strong style="background-color:green;color: white">Dwi: Done.</strong>
 
-The underlying works of ThinkTank Installer is much inspired by the famous WordPress “famous 5-minute install”. In fact, the Installer class borrows some Wordpress logic functions, e.g., <code>Installer::examineQueries</code> which is a modified wp's <code>dbDelta()</code> function. But, the ThinkTank Installer is stick to OOP way rather than the procedural way and in the further version ThinkTank and its installer are going to support multiple databases by using PDO. To know how the installer works, consider the following cases:
+The underlying works of ThinkUp Installer is much inspired by the famous WordPress “famous 5-minute install”. In fact, the Installer class borrows some Wordpress logic functions, e.g., <code>Installer::examineQueries</code> which is a modified wp's <code>dbDelta()</code> function. But, the ThinkUp Installer is stick to OOP way rather than the procedural way and in the further version ThinkUp and its installer are going to support multiple databases by using PDO. To know how the installer works, consider the following cases:
 
-# Install ThinkTank from fresh source (either by using git clone or download from the archieves.
-# Repair ThinkTank from previous installed ThinkTank
-# Upgrade existing ThinkTank to newer version automatically
-# Upgrade existing ThinkTank to newer version manually
+# Install ThinkUp from fresh source (either by using git clone or download from the archieves.
+# Repair ThinkUp from previous installed ThinkUp 
+# Upgrade existing ThinkUp to newer version automatically
+# Upgrade existing ThinkUp to newer version manually
 
-h3(#case-install). Install ThinkTank from fresh source either by using git clone or download from the archieves
+h3(#case-install). Install ThinkUp from fresh source either by using git clone or download from the archieves
 
-Say you've downloaded ThinkTank source either by using git clone or download from the archives. And you've setup your development environment and ThinkTank is accessible via <code>http://localhost/</code>. This will execute the <code>index.php</code> located in <code>/thinktank/webapp/index.php</code>. The <code>/thinktank/webapp/index.php</code> will include <code>/thinktank/webapp/init.php</code>. The installation process begin on the execution of <code>/thinktank/webapp/init.php</code>. First, the init.php is defined three paths needed by the Installer class and then instantiate the Installer class. Then it will include <code>/thinktank/webapp/model/class.Loader.php</code> and calls <code>Loader::register()</code>. There's nothing happened until a class is being instantiated. When a class is instantiated, a <code>Loader::load($class)</code> will handle file file inclusion for class <code>$class</code>. There are special classes that have different file name convention, class that reside inside other class' file, interface and Config class. Loader class handles Config class differently. When a Config class is being instantiated, Loader will try to load an instance of Installer and include <code>/thinktank/webapp/config.inc.php</code>. If the <code>/thinktank/webapp/config.inc.php</code> file doesn't exist, it will call <code>Installer::diePage($message, 'Error')</code> and the following error page will be shown:
-
-<div style="text-align: center">
-<a href="http://www.flickr.com/photos/51376325@N04/4725050144/" title="ThinkTank Error Page (Missing config.inc.php file) by diazuwi, on Flickr"><img src="http://farm2.static.flickr.com/1373/4725050144_daf6d0548e.jpg" width="500" height="234" alt="ThinkTank Error Page (Missing config.inc.php file)" /></a><p>Figure 1.1 Error page.</p></div>
-
-The <code>diePage($message, $subtitle)</code> method is a method to render a page when error on ThinkTank Installer occurs. In Figure 1.1, the error shown is triggered by a missing <code>config.inc.php</code> that happens when <code>init.php</code> tried to instantiate Config's class. When "Start Installation!" button is clicked, we enter installation step #1 (requirements check).
+Say you've downloaded ThinkUp source either by using git clone or download from the archives. And you've setup your development environment and ThinkUp is accessible via <code>http://localhost/</code>. This will execute the <code>index.php</code> located in <code>/thinkup/webapp/index.php</code>. The <code>/thinkup/webapp/index.php</code> will include <code>/thinkup/webapp/init.php</code>. The installation process begin on the execution of <code>/thinkup/webapp/init.php</code>. First, the init.php is defined three paths needed by the Installer class and then instantiate the Installer class. Then it will include <code>/thinkup/webapp/model/class.Loader.php</code> and calls <code>Loader::register()</code>. There's nothing happened until a class is being instantiated. When a class is instantiated, a <code>Loader::load($class)</code> will handle file file inclusion for class <code>$class</code>. There are special classes that have different file name convention, class that reside inside other class' file, interface and Config class. Loader class handles Config class differently. When a Config class is being instantiated, Loader will try to load an instance of Installer and include <code>/thinkup/webapp/config.inc.php</code>. If the <code>/thinkup/webapp/config.inc.php</code> file doesn't exist, it will call <code>Installer::diePage($message, 'Error')</code> and the following error page will be shown:
 
 <div style="text-align: center">
-<a href="http://www.flickr.com/photos/51376325@N04/4725050574/" title="ThinkTank Install Page Step #1 (Requirements Check) by diazuwi, on Flickr"><img src="http://farm2.static.flickr.com/1311/4725050574_5a37d01cb1.jpg" width="500" height="286" alt="ThinkTank Install Page Step #1 (Requirements Check)" /></a><p>Figure 1.2 Installation step #1 (requirements check).</p></div>
+<a href="http://www.flickr.com/photos/51376325@N04/4725050144/" title="ThinkUp Error Page (Missing config.inc.php file) by diazuwi, on Flickr"><img src="http://farm2.static.flickr.com/1373/4725050144_daf6d0548e.jpg" width="500" height="234" alt="ThinkUp Error Page (Missing config.inc.php file)" /></a><p>Figure 1.1 Error page.</p></div>
 
-Install pages (step 1 to 3) is located at <code>/thinktank/webapp/install/index.php</code>.The view rendered on install pages (step 1 to 3) are set by <code>Installer::installPage($step)</code> where <code>$step</code> being passed is an int type of a step context (1 to 3). From figure 1.2, we can see that every requirements are met and Installer is able to go to the next step. But whenever your environment is not meet Installer requirements, you wouldn't able to go to next installation steps. Figure 1.3.a shows an error happens when Installer is not able using cURL and Figure 1.3.b shows an error happens when logs and template related path are not writeable by the webserver.
+The <code>diePage($message, $subtitle)</code> method is a method to render a page when error on ThinkUp Installer occurs. In Figure 1.1, the error shown is triggered by a missing <code>config.inc.php</code> that happens when <code>init.php</code> tried to instantiate Config's class. When "Start Installation!" button is clicked, we enter installation step #1 (requirements check).
 
 <div style="text-align: center">
-<a href="http://www.flickr.com/photos/51376325@N04/4745000028/" title="ThinkTank :: Requirements Check Error cURL by diazuwi, on Flickr"><img src="http://farm5.static.flickr.com/4136/4745000028_2576860519.jpg" width="500" height="291" alt="ThinkTank :: Requirements Check Error cURL" /></a><p> Figure 1.3.a Installation step #1 Error (cURL is not installed).</p>
+<a href="http://www.flickr.com/photos/51376325@N04/4725050574/" title="ThinkUp Install Page Step #1 (Requirements Check) by diazuwi, on Flickr"><img src="http://farm2.static.flickr.com/1311/4725050574_5a37d01cb1.jpg" width="500" height="286" alt="ThinkUp Install Page Step #1 (Requirements Check)" /></a><p>Figure 1.2 Installation step #1 (requirements check).</p></div>
+
+Install pages (step 1 to 3) is located at <code>/thinkup/webapp/install/index.php</code>.The view rendered on install pages (step 1 to 3) are set by <code>Installer::installPage($step)</code> where <code>$step</code> being passed is an int type of a step context (1 to 3). From figure 1.2, we can see that every requirements are met and Installer is able to go to the next step. But whenever your environment is not meet Installer requirements, you wouldn't able to go to next installation steps. Figure 1.3.a shows an error happens when Installer is not able using cURL and Figure 1.3.b shows an error happens when logs and template related path are not writeable by the webserver.
+
+<div style="text-align: center">
+<a href="http://www.flickr.com/photos/51376325@N04/4745000028/" title="ThinkUp :: Requirements Check Error cURL by diazuwi, on Flickr"><img src="http://farm5.static.flickr.com/4136/4745000028_2576860519.jpg" width="500" height="291" alt="ThinkUp :: Requirements Check Error cURL" /></a><p> Figure 1.3.a Installation step #1 Error (cURL is not installed).</p>
 </div>
 
 <div style="text-align: center">
-<a href="http://www.flickr.com/photos/51376325@N04/4744999754/" title="ThinkTank :: Requirements Check Error Permission by diazuwi, on Flickr"><img src="http://farm5.static.flickr.com/4139/4744999754_4c5bcbb5e8.jpg" width="500" height="331" alt="ThinkTank :: Requirements Check Error Permission" /></a><p> Figure 1.3.b Installation step #1 Error (logs and template related path are not writeable by the webserver).</p>
+<a href="http://www.flickr.com/photos/51376325@N04/4744999754/" title="ThinkUp :: Requirements Check Error Permission by diazuwi, on Flickr"><img src="http://farm5.static.flickr.com/4139/4744999754_4c5bcbb5e8.jpg" width="500" height="331" alt="ThinkUp :: Requirements Check Error Permission" /></a><p> Figure 1.3.b Installation step #1 Error (logs and template related path are not writeable by the webserver).</p>
 </div>
 
 When requirements are met, we're ready to enter the next installation step (setup database and site configuration). Figure 1.4 shows installation step #2. In this step, we are asked to enter database informations (database name, user, password, host, socket, port and table_prefix) and site informations (site name, administration name and email and country). These informations will be set into configuration file (<code>config.inc.php</code>) and administration account in owners table.
 
 <div style="text-align: center">
-<a href="http://www.flickr.com/photos/51376325@N04/4744961578/" title="ThinkTank Install Page Step #2 (Setup Database and Site Configuration) by diazuwi, on Flickr"><img src="http://farm5.static.flickr.com/4076/4744961578_723e6aa0a1.jpg" width="420" height="500" alt="ThinkTank Install Page Step #2 (Setup Database and Site Configuration)" /></a><p> Figure 1.4 Installation step #2 (setup database and site configuration).</p>
+<a href="http://www.flickr.com/photos/51376325@N04/4744961578/" title="ThinkUp Install Page Step #2 (Setup Database and Site Configuration) by diazuwi, on Flickr"><img src="http://farm5.static.flickr.com/4076/4744961578_723e6aa0a1.jpg" width="420" height="500" alt="ThinkUp Install Page Step #2 (Setup Database and Site Configuration)" /></a><p> Figure 1.4 Installation step #2 (setup database and site configuration).</p>
 </div>
 
-After we filled the form and clicked the <strong>Next Stop &raquo;</strong> there may be some conditions happen. If you have just cloned or downloaded ThinkTank and your webserver is able to write config.inc.php into ThinkTank's webapp directory, you will get something similiar with figure 1.5.a below. You will be shown your administration account.
+After we filled the form and clicked the <strong>Next Stop &raquo;</strong> there may be some conditions happen. If you have just cloned or downloaded ThinkUp and your webserver is able to write config.inc.php into ThinkUp's webapp directory, you will get something similiar with figure 1.5.a below. You will be shown your administration account.
 
 <div style="text-align: center">
-<a href="http://www.flickr.com/photos/51376325@N04/4725218974/" title="ThinkTank Install Page Step #3 (Finish) by diazuwi, on Flickr"><img src="http://farm2.static.flickr.com/1435/4725218974_132ab39f10.jpg" width="500" height="234" alt="ThinkTank Install Page Step #3 (Finish)" /></a><p>Figure 1.5.a Installation step #3 (finish).</p>
+<a href="http://www.flickr.com/photos/51376325@N04/4725218974/" title="ThinkUp Install Page Step #3 (Finish) by diazuwi, on Flickr"><img src="http://farm2.static.flickr.com/1435/4725218974_132ab39f10.jpg" width="500" height="234" alt="ThinkUp Install Page Step #3 (Finish)" /></a><p>Figure 1.5.a Installation step #3 (finish).</p>
 </div>
 
-If your webserver is not able to write config.inc.php into ThinkTank's webapp directory, you will get something similiar with figure 1.5.b below. Now you are required to create config.inc.php manually and then copy paste the configuration information shown in the textarea.
+If your webserver is not able to write config.inc.php into ThinkUp's webapp directory, you will get something similiar with figure 1.5.b below. Now you are required to create config.inc.php manually and then copy paste the configuration information shown in the textarea.
 
 <div style="text-align: center">
-<a href="http://www.flickr.com/photos/51376325@N04/4725233492/" title="ThinkTank Install Error Page (File Configuration Error) by diazuwi, on Flickr"><img src="http://farm2.static.flickr.com/1064/4725233492_a2065626bf.jpg" width="500" height="234" alt="ThinkTank Install Error Page (File Configuration Error)" /></a><p>Figure 1.5.b Install error page (file configuration error)</p>
+<a href="http://www.flickr.com/photos/51376325@N04/4725233492/" title="ThinkUp Install Error Page (File Configuration Error) by diazuwi, on Flickr"><img src="http://farm2.static.flickr.com/1064/4725233492_a2065626bf.jpg" width="500" height="234" alt="ThinkUp Install Error Page (File Configuration Error)" /></a><p>Figure 1.5.b Install error page (file configuration error)</p>
 </div>
 
-If you're trying to Install ThinkTank in an environment that already have ThinkTank with the same version installed you will get something similiar with figure 1.5.c below.
+If you're trying to Install ThinkUp in an environment that already have ThinkUp with the same version installed you will get something similiar with figure 1.5.c below.
 
 <div style="text-align: center">
-<a href="http://www.flickr.com/photos/51376325@N04/4725218720/" title="ThinkTank Install Error Page (ThinkTank already installed) by diazuwi, on Flickr"><img src="http://farm2.static.flickr.com/1096/4725218720_fe0670700f.jpg" width="500" height="234" alt="ThinkTank Install Error Page (ThinkTank already installed)" /></a><p>Figure 1.5.c Install error page (ThinkTank already installed)</p>
+<a href="http://www.flickr.com/photos/51376325@N04/4725218720/" title="ThinkUp Install Error Page (ThinkUp already installed) by diazuwi, on Flickr"><img src="http://farm2.static.flickr.com/1096/4725218720_fe0670700f.jpg" width="500" height="234" alt="ThinkUp Install Error Page (ThinkUp already installed)" /></a><p>Figure 1.5.c Install error page (ThinkUp already installed)</p>
 </div>
 
-h3(#case-repair). Repair ThinkTank from previous installed ThinkTank
+h3(#case-repair). Repair ThinkUp from previous installed ThinkUp 
 
 Installer class also provides repair functionalities. Right now, there are three types of repairs:
 # Repair database
 # Create admin user
 # Repair database and create admin user
 
-If you have your ThinkTank accessible via http://localhost/thinktank, repair page can be visited by hitting http://localhost/thinktank/install/repair.php. Or, if you're trying to install ThinkTank from already installed ThinkTank enviroment (see figure 1.5.c) you'll find the repair's link.
-The repair page is looked like figure 2.1.b. But before visiting repair page you must define <code>$THINKTANK_CFG['repair'] = true;</code> in config.inc.php (figure 2.1.a).
+If you have your ThinkUp accessible via http://localhost/thinkup, repair page can be visited by hitting http://localhost/thinkup/install/repair.php. Or, if you're trying to install ThinkUp from already installed ThinkUp enviroment (see figure 1.5.c) you'll find the repair's link.
+The repair page is looked like figure 2.1.b. But before visiting repair page you must define <code>$THINKUP_CFG['repair'] = true;</code> in config.inc.php (figure 2.1.a).
 
 <div style="text-align: center">
-<a href="http://www.flickr.com/photos/51376325@N04/4745047437/" title="ThinkTank :: Repair Configuration Error by diazuwi, on Flickr"><img src="http://farm5.static.flickr.com/4081/4745047437_1072c26cc0.jpg" width="500" height="308" alt="ThinkTank :: Repair Configuration Error" /></a><p>Figure 2.1.a Repairing Configuration Error</p>
+<a href="http://www.flickr.com/photos/51376325@N04/4745047437/" title="ThinkUp :: Repair Configuration Error by diazuwi, on Flickr"><img src="http://farm5.static.flickr.com/4081/4745047437_1072c26cc0.jpg" width="500" height="308" alt="ThinkUp :: Repair Configuration Error" /></a><p>Figure 2.1.a Repairing Configuration Error</p>
 </div>
 
 <div style="text-align: center">
-<a href="http://www.flickr.com/photos/51376325@N04/4745685614/" title="ThinkTank :: Repairing by diazuwi, on Flickr"><img src="http://farm5.static.flickr.com/4140/4745685614_f1bd537246.jpg" width="500" height="308" alt="ThinkTank :: Repairing" /></a><p>Figure 2.1.b Repairing</p>
+<a href="http://www.flickr.com/photos/51376325@N04/4745685614/" title="ThinkUp :: Repairing by diazuwi, on Flickr"><img src="http://farm5.static.flickr.com/4140/4745685614_f1bd537246.jpg" width="500" height="308" alt="ThinkUp :: Repairing" /></a><p>Figure 2.1.b Repairing</p>
 </div>
 
-When you clicked the Repair database link (http://localhost/thinktank/install/repair.php?db=1), you'll get a page like below (figure 2.2). The <code>Installer::repairPage($params)</code> method will check if <code>$_GET['db']</code> is set or not, if it sets then execute the <code>Installer::repairTables()</code> method to check missing tables and INDEX KEY by calling <code>Installer::populateTables()</code>. After tables are complete, <code>Installer::repairTables()</code> will check every table by executing <code>REPAIR TABLE</code> query.
+When you clicked the Repair database link (http://localhost/thinkup/install/repair.php?db=1), you'll get a page like below (figure 2.2). The <code>Installer::repairPage($params)</code> method will check if <code>$_GET['db']</code> is set or not, if it sets then execute the <code>Installer::repairTables()</code> method to check missing tables and INDEX KEY by calling <code>Installer::populateTables()</code>. After tables are complete, <code>Installer::repairTables()</code> will check every table by executing <code>REPAIR TABLE</code> query.
 Depending on your table condition you'll get a page after reparing looked like figure 2.3.a (tables are complete before repairing) or 2.3.b (there some missing tables and index).
 
 <div style="text-align: center">
-<a href="http://www.flickr.com/photos/51376325@N04/4745047615/" title="ThinkTank :: Repairing Attention by diazuwi, on Flickr"><img src="http://farm5.static.flickr.com/4077/4745047615_3d64cfe201.jpg" width="500" height="354" alt="ThinkTank :: Repairing Attention" /></a><p>Figure 2.2 Repairing Database (Attention)</p>
+<a href="http://www.flickr.com/photos/51376325@N04/4745047615/" title="ThinkUp :: Repairing Attention by diazuwi, on Flickr"><img src="http://farm5.static.flickr.com/4077/4745047615_3d64cfe201.jpg" width="500" height="354" alt="ThinkUp :: Repairing Attention" /></a><p>Figure 2.2 Repairing Database (Attention)</p>
 </div>
 
 <div style="text-align: center">
-<a href="http://www.flickr.com/photos/51376325@N04/4745047851/" title="ThinkTank :: Repairing Finish by diazuwi, on Flickr"><img src="http://farm5.static.flickr.com/4136/4745047851_83de0364b9.jpg" width="500" height="231" alt="ThinkTank :: Repairing Finish" /></a>
+<a href="http://www.flickr.com/photos/51376325@N04/4745047851/" title="ThinkUp :: Repairing Finish by diazuwi, on Flickr"><img src="http://farm5.static.flickr.com/4136/4745047851_83de0364b9.jpg" width="500" height="231" alt="ThinkUp :: Repairing Finish" /></a>
 <p>Figure 2.3.a Repairing Database on Non-missing Table (Finish)</p>
 </div>
 
 <div style="text-align: center">
-<a href="http://www.flickr.com/photos/51376325@N04/4745686104/" title="ThinkTank :: Repairing Finish 2 by diazuwi, on Flickr"><img src="http://farm5.static.flickr.com/4076/4745686104_f6f68973e2.jpg" width="500" height="273" alt="ThinkTank :: Repairing Finish 2" /></a><p>Figure 2.3.b Repairing Database on Missing Table and Index Key (Finish)</p>
+<a href="http://www.flickr.com/photos/51376325@N04/4745686104/" title="ThinkUp :: Repairing Finish 2 by diazuwi, on Flickr"><img src="http://farm5.static.flickr.com/4076/4745686104_f6f68973e2.jpg" width="500" height="273" alt="ThinkUp :: Repairing Finish 2" /></a><p>Figure 2.3.b Repairing Database on Missing Table and Index Key (Finish)</p>
 </div>
 
-Repair page also can be used to create an admin user (see figure 2.4). The difference between register page at thinktank/webapp/session/register.php and repair page on create admin user is in the register ThinkTank doesn't set the is_admin field to 1. 
+Repair page also can be used to create an admin user (see figure 2.4). The difference between register page at thinkup/webapp/session/register.php and repair page on create admin user is in the register ThinkUp doesn't set the is_admin field to 1. 
 
 <div style="text-align: center">
-<a href="http://www.flickr.com/photos/51376325@N04/4745085905/" title="ThinkTank :: Repairing Ask User by diazuwi, on Flickr"><img src="http://farm5.static.flickr.com/4142/4745085905_617e6f312b.jpg" width="500" height="256" alt="ThinkTank :: Repairing Ask User" /></a><p>Figure 2.4 Repairing to Create Admin User</p>
+<a href="http://www.flickr.com/photos/51376325@N04/4745085905/" title="ThinkUp :: Repairing Ask User by diazuwi, on Flickr"><img src="http://farm5.static.flickr.com/4142/4745085905_617e6f312b.jpg" width="500" height="256" alt="ThinkUp :: Repairing Ask User" /></a><p>Figure 2.4 Repairing to Create Admin User</p>
 </div>
 
 After creating admin user, you'll be shown a page looked like figure 2.5.
 
 <div style="text-align: center">
-<a href="http://www.flickr.com/photos/51376325@N04/4745723484/" title="ThinkTank :: Repairing Finish 3 by diazuwi, on Flickr"><img src="http://farm5.static.flickr.com/4139/4745723484_8cbe0730c8.jpg" width="500" height="353" alt="ThinkTank :: Repairing Finish 3" /></a><p>Figure 2.5 Repairing to Create Admin User (Finish)</p>
+<a href="http://www.flickr.com/photos/51376325@N04/4745723484/" title="ThinkUp :: Repairing Finish 3 by diazuwi, on Flickr"><img src="http://farm5.static.flickr.com/4139/4745723484_8cbe0730c8.jpg" width="500" height="353" alt="ThinkUp :: Repairing Finish 3" /></a><p>Figure 2.5 Repairing to Create Admin User (Finish)</p>
 </div>
 
 The last functionialties is a combination to repair database and create an admin user (figure 2.6).
 
 <div style="text-align: center">
-<a href="http://www.flickr.com/photos/51376325@N04/4745794554/" title="ThinkTank :: Repairing Db an Admin by diazuwi, on Flickr"><img src="http://farm5.static.flickr.com/4078/4745794554_2325d21102.jpg" width="500" height="273" alt="ThinkTank :: Repairing Db an Admin" /></a><p>Figure 2.6 Repairing Database and Create Admin User</p>
+<a href="http://www.flickr.com/photos/51376325@N04/4745794554/" title="ThinkUp :: Repairing Db an Admin by diazuwi, on Flickr"><img src="http://farm5.static.flickr.com/4078/4745794554_2325d21102.jpg" width="500" height="273" alt="ThinkUp :: Repairing Db an Admin" /></a><p>Figure 2.6 Repairing Database and Create Admin User</p>
 </div>
 
 After repairing database and creating an admin user you'll be shown a page looked like figure 2.7.
 
 <div style="text-align: center">
-<a href="http://www.flickr.com/photos/51376325@N04/4745794814/" title="ThinkTank :: Repairing Finish 4 by diazuwi, on Flickr"><img src="http://farm5.static.flickr.com/4114/4745794814_dbdc1e93ed.jpg" width="500" height="248" alt="ThinkTank :: Repairing Finish 4" /></a><p>Figure 2.7 Repairing Database and Create Admin User (Finish)</p>
+<a href="http://www.flickr.com/photos/51376325@N04/4745794814/" title="ThinkUp :: Repairing Finish 4 by diazuwi, on Flickr"><img src="http://farm5.static.flickr.com/4114/4745794814_dbdc1e93ed.jpg" width="500" height="248" alt="ThinkUp :: Repairing Finish 4" /></a><p>Figure 2.7 Repairing Database and Create Admin User (Finish)</p>
 </div>
 
-h3(#case-upgrade-automatically). Upgrade existing ThinkTank to newer version automatically
+h3(#case-upgrade-automatically). Upgrade existing ThinkUp to newer version automatically
 
 In-progress
 
-h3(#case-upgrade-manually). Upgrade existing ThinkTank to newer version manually
+h3(#case-upgrade-manually). Upgrade existing ThinkUp to newer version manually
 
 In-progress
 
-h2(#installer-structure). ThinkTank's Installer Structure
+h2(#installer-structure). ThinkUp's Installer Structure
 
-Files related to ThinkTank's Installer.
+Files related to ThinkUp's Installer.
 
-h2(#installer-on-update). ThinkTank's What-must-be-updated on Each Release of ThinkTank
+h2(#installer-on-update). ThinkUp's What-must-be-updated on Each Release of ThinkUp 
 
-Document what files related on ThinkTank's Installer that must be modified on each release of ThinkTank
+Document what files related on ThinkUp's Installer that must be modified on each release of ThinkUp 
 
 <script type="text/javascript" src="http://script.aculo.us/github/highlight.js"></script>
 <script type="text/javascript">
