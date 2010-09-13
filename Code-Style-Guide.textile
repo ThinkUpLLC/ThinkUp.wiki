@@ -281,15 +281,31 @@ var longArray = [
 ];
 </pre>
 
+h3. jQuery Snippet Formatting
+
+TODO (some of the above style rules for straight Javascript might not make sense for jQuery snippets.)
+
 h1. HTML and Smarty (TODO)
 
 h3. Indentation
 
 Use an indent of 2 spaces, with no tabs.
 
-h3. Doctype
+h3. Doctype and Permitted Elements
 
 Use the HTML5 doctype and HTML-style syntax rather than XHTML-style syntax.
+
+The following elements are valid in both HTML 4 and HTML 5, and hence can be used safely in ThinkTank's templates:
+
+@<!-- -->@, @<!DOCTYPE>@, @<a>@, @<abbr>@, @<address>@, @<area>@, @<b>@, @<base>@, @<bdo>@, @<blockquote>@, @<body>@, @<br>@, @<button>@, @<caption>@, @<cite>@, @<code>@, @<col>@, @<colgroup>@, @<dd>@, @<del>@, @<div>@, @<dfn>@, @<dl>@, @<dt>@, @<em>@, @<fieldset>@, @<form>@, @<h1>@, @<h2>@, @<h3>@, @<h4>@, @<h5>@, @<h6>@, @<head>@, @<hr>@, @<html>@, @<i>@, @<iframe>@
+
+The following elements have been deprecated in HTML 5; please do not use them in ThinkTank's templates:
+
+TODO
+
+The following elements are new in HTML 5 and browser support for them is spotty or nonexistent; for now, please do not use them in ThinkTank's templates.
+
+TODO
 
 h1. PHP 
 
