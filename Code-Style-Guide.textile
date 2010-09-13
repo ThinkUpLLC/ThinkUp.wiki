@@ -44,18 +44,25 @@ selector3,
 selector4 {
 }</pre>
 
+When selecting HTML elements, write the selector in lowercase.
+
+<pre>div { /* Okay */
+DIV { /* Not okay */</pre>
+
 h3. Properties
 
 Properties should be listed starting on the line after the opening curly brace. Each property should:
 * be on its own line;
 * be indented one level;
-* have a single space after the semicolon that separates the property name from the property value; and
+* have a single space after the colon that separates the property name from the property value; and
 * end in a semicolon.
 
 <pre>selector {
   name: value;
   name: value;
 }</pre>
+
+
 
 Multiple properties should be listed in alphabetical order.
 
