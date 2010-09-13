@@ -1,0 +1,71 @@
+h1. Introduction
+
+h2. What is ThinkTank?
+
+ThinkTank is a self-hosted Web application designed to capture, organize and archive the ephemera of content that a user creates on a variety of web services and platforms, as well as the ways in which others interact with that content whether by replying to it or redistributing  it. 
+
+ThinkTank collects and collates a deep level of public data about the content, its dissemination across various Web platforms and the users who interact with it.
+
+With ThinkTank, you can ask your friends anything and easily synthesize the responses you get from a variety of channels. 
+
+ThinkTank makes it possible to measure such things as the content's velocity and virality. How far has it traveled? How many touched it? How fast is it propagating? ThinkTank can rank responses by relationship, rate of engagement or reputation of the people who made them. 
+
+By archiving the user's content, ThinkTank creates independent permalinks to those conversations and preserves a rich history of the content a user has created and the people who responded to it. For those approaching the 3,200 tweet mark, ThinkTank will back up your tweets and let you export them into a simple text file. 
+
+h2. History
+
+Launched in June 2009 as Twitalytic, the application is being extended in 2010 to include additional services such as Facebook, blogs, and other emergent status-based communication apps. See "Twitalytic Alpha Preview -- Archiving, Curating and Threading Tweets":http://smarterware.org/2877/twitalytic-alpha-preview-archiving-curating-and-threading-tweets
+
+h3. Path forward 
+
+Going forward, ThinkTank will make use of new features like Twitter lists and geolocation. Imagine asking your friends what the line is like at the Apple Store on Fifth Avenue in Manhattan on Christmas Eve, and only seeing replies by folks who are in New York City at the moment.
+
+Newsrooms employing new channels to publish content into the social media stream will be able to easily track the path of that content and measure its dissemination. Marketers could measure the effectiveness of campaigns and draw conclusions about key influencers.
+
+h1. Some key concepts
+
+h2. People
+
+ThinkTank collects publicly accessible profile information about the user as well as the people connected with the user. For instance, that includes the user's Twitter followers and those he follows on Twitter. ThinkTank collects only information that is accessible to the user and that which the user grants explicit permission.
+
+For each of your friends or followers, you can see:
+
+* mutual friends
+* conversations you've had
+* how many followers they have
+* those who have the highest ratio of followers to friends
+* what Twitter client that person uses most
+
+h2. Accounts
+
+Once installed, the ThinkTank user can register various accounts with the application. Users can have one or more accounts, including one or more accounts of a specific type, such as two Twitter accounts.
+
+h2. Relationships
+
+When collecting data, ThinkTank attempts to define as many relationships as possible between the user and those who are interacting with the content they've generated. Some relationships may be one-way and others may be two-way. For instance, a ThinkTank user may follower a person on Twitter but that person does not follow them. Relationships on services such as Facebook are by definition two-way. 
+
+<i>Not sure how far we want to take the degrees of separation. If first-degree is the user/owner, and second-degree is anyone they have direct contact with (either one-way or two-way), third-degree becomes the friends of friends. A relationship could also be created merely by someone retweeting a user's content. They don't have a Twitter following/follower connection, but they have interacted with the owner/user's content.
+
+We would probably want a way of representing historical relationships, as in this person followed me on Twitter at one time and now they don't.</i>
+
+h2. Content
+
+Content is most commonly thought of as status updates such as tweets or Facebook updates, but it also can be Wordpress blog posts, Flickr photos or links to such things as articles, web sites, photos, video, podcasts, etc. 
+
+h2. Activity
+
+Activity defines the ways in which a user interacts with a given piece of content. They could create it, link to it, comment on it (reply) or forward it (retweet). 
+
+h2. Rank
+
+ThinkTank applies a calculation to a person's measure of influence. The rank is a measure of what happens to content they create, how many people consume it, how many link to it or comment on it or forward it.  
+
+h1. How to use ThinkTank
+
+To be written
+
+h1. Additional references
+
+* "ThinkTank source code":http://github.com/ginatrapani/thinktank
+* "ThinkTank Web site":http://thinktankapp.com
+* "ThinkTank Google group":http://groups.google.com/group/thinktankapp
