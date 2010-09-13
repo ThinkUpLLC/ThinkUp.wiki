@@ -97,7 +97,7 @@ If your webserver is not able to write config.inc.php into ThinkTank's webapp di
 <a href="http://www.flickr.com/photos/51376325@N04/4725233492/" title="ThinkTank Install Error Page (File Configuration Error) by diazuwi, on Flickr"><img src="http://farm2.static.flickr.com/1064/4725233492_a2065626bf.jpg" width="500" height="234" alt="ThinkTank Install Error Page (File Configuration Error)" /></a><p>Figure 1.5.b Install error page (file configuration error)</p>
 </div>
 
-If you're trying to Install ThinkTank on a environment that already have ThinkTank with the same version installed you will get something similiar with figure 1.5.c below.
+If you're trying to Install ThinkTank in an environment that already have ThinkTank with the same version installed you will get something similiar with figure 1.5.c below.
 
 <div style="text-align: center">
 <a href="http://www.flickr.com/photos/51376325@N04/4725218720/" title="ThinkTank Install Error Page (ThinkTank already installed) by diazuwi, on Flickr"><img src="http://farm2.static.flickr.com/1096/4725218720_fe0670700f.jpg" width="500" height="234" alt="ThinkTank Install Error Page (ThinkTank already installed)" /></a><p>Figure 1.5.c Install error page (ThinkTank already installed)</p>
