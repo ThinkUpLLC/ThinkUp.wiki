@@ -42,20 +42,20 @@ h2(#long-setup). The long version:
 
 h3. 1. Install GIT for Windows
 
-In a nutshell, just follow the instructions for downloading and installing GIT for Windows at http://help.github.com/win-git-installation/ . Don't worry about any of the installation options - simply choosing all of the defaults during installation will give you a GIT environment that will work just fine with ThinkTank.
+In a nutshell, just follow the instructions for downloading and installing GIT for Windows at "http://help.github.com/win-git-installation/":http://help.github.com/win-git-installation/ . Don't worry about any of the installation options - simply choosing all of the defaults during installation will give you a GIT environment that will work just fine with ThinkTank.
 
 
 
 h3. 2. Generate SSH Keys
 
-Once again, just follow instructions http://help.github.com/msysgit-key-setup/ . Be sure that it is setup correctly before continuing (i.e.: you can ssh git@github.com and receive a "successful authentication" message).
+Once again, just follow instructions at "http://help.github.com/msysgit-key-setup/":http://help.github.com/msysgit-key-setup/ . Be sure that it is setup correctly before continuing (i.e.: you can ssh git@github.com and receive a "successful authentication" message).
 
 
 h3. 3. Install XAMPP
 
 XAMPP is an nicely packaged and easy to install Apache distribution containing, among other programs, MySQL and PHP, which are necessary for ThinkTank. For the purposes of this guide, we're going to assume that you're using XAMPP as your serving platform.
 
-You can download XAMPP from http://www.apachefriends.org/en/xampp-windows.html . Get the basic (not XAMPP Lite) package.
+You can download XAMPP from "http://www.apachefriends.org/en/xampp-windows.html":http://www.apachefriends.org/en/xampp-windows.html . Get the basic (not XAMPP Lite) package.
 
 Go ahead and start the XAMPP installation. Simply choosing the defaults will give you all the tools you need to run ThinkTank. Note: by default, the XAMPP will say that it will install at c:\ . However, this will actually create the folder c:\xampp and install all files into it. For the rest of this guide, we'll assume this is where the XAMPP files are.
 
@@ -71,7 +71,7 @@ And replace it with this:
 
 Go back to the XAMPP Control Panel, and stop Apache. Then, start it again.
 
-One last thing - We highly recommend you read XAMPP's security notes http://www.apachefriends.org/en/xampp-windows.html#1221, especially if you're going to be live on the internet.
+One last thing - We highly recommend you read XAMPP's "security notes":http://www.apachefriends.org/en/xampp-windows.html#1221, especially if you're going to be live on the internet.
 
 
 h3. 4. Get the latest ThinkTank files from github
@@ -201,7 +201,7 @@ First, you'll need to create a "batch" file that Windows' scheduler will refer t
 bc. cd c:\git\thinktank\webapp\crawler\
 c:\xampp\php\php.exe crawl.php yourttusername@example.com yourttpassword
 
-Now, go to Windows' Scheduled Tasks control panel and create a new task using the batch file you created above. By default, you can’t schedule tasks to run more than once daily, but you can get around that: http://support.microsoft.com/kb/226795
+Now, go to Windows' Scheduled Tasks control panel and create a new task using the batch file you created above. By default, you can’t schedule tasks to run more than once daily, but you can get around that: "http://support.microsoft.com/kb/226795":http://support.microsoft.com/kb/226795
 
 h3. 12. Enjoy!
 
@@ -238,4 +238,4 @@ To: "From: notifications@$host\r\n" .
 
 c:\path\to\php\php.exe "c:\path\to\twitalytic\crawler\crawl.php"
 
-By default, you can't schedule tasks to run more than once daily, but you can get around that: http://support.microsoft.com/kb/226795 
+By default, you can't schedule tasks to run more than once daily, but you can get around that: "http://support.microsoft.com/kb/226795":http://support.microsoft.com/kb/226795 
