@@ -47,15 +47,15 @@ Attribute values must be enclosed in double quotation marks.
 
 h3. Permitted Elements
 
-The following elements are valid in both HTML 4 and HTML 5, and hence can be used safely in ThinkTank's templates:
+The following elements are valid in both HTML 4 and HTML 5, and hence can be used safely in ThinkUp's templates:
 
 @<!-- -->@, @<!DOCTYPE>@, @<a>@, @<abbr>@, @<address>@, @<area>@, @<b>@, @<base>@, @<bdo>@, @<blockquote>@, @<body>@, @<br>@, @<button>@, @<caption>@, @<cite>@, @<code>@, @<col>@, @<colgroup>@, @<dd>@, @<del>@, @<div>@, @<dfn>@, @<dl>@, @<dt>@, @<em>@, @<fieldset>@, @<form>@, @<h1>@, @<h2>@, @<h3>@, @<h4>@, @<h5>@, @<h6>@, @<head>@, @<hr>@, @<html>@, @<i>@, @<iframe>@, @<img>@, @<input>@, @<ins>@, @<kbd>@, @<label>@, @<legend>@, @<li>@, @<link>@, @<map>@, @<menu>@, @<meta>@, @<noscript>@, @<object>@, @<ol>@, @<optgroup>@, @<option>@, @<p>@, @<param>@, @<pre>@, @<q>@, @<samp>@, @<script>@, @<select>@, @<small>@, @<span>@, @<strong>@, @<style>@, @<sub>@, @<sup>@, @<table>@, @<tbody>@, @<td>@, @<textarea>@, @<tfoot>@, @<th>@,  @<thead>@, @<title>@, @<tr>@, @<ul>@, @<var>@
 
-The following elements have been deprecated in HTML 5. Please do not use them in ThinkTank's templates:
+The following elements have been deprecated in HTML 5. Please do not use them in ThinkUp's templates:
 
 @<acronym>@, @<applet>@, @<basefont>@, @<big>@, @<center>@, @<dir>@, @<font>@, @<frame>@, @<frameset>@, @<isindex>@, @<noframes>@, @<s>@, @<strike>@, @<tt>@, @<u>@, @<xmp>@
 
-The following elements are new in HTML 5 and browser support for them is spotty or nonexistent. _For now_, please do not use them in ThinkTank's templates:
+The following elements are new in HTML 5 and browser support for them is spotty or nonexistent. _For now_, please do not use them in ThinkUp's templates:
 
 @<article>@, @<aside>@, @<audio>@, @<canvas>@, @<command>@, @<datagrid>@, @<datalist>@, @<datatemplate>@, @<details>@, @<dialog>@, @<embed>@, @<eventsource>@, @<figure>@, @<footer>@, @<header>@, @<mark>@, @<meter>@, @<nav>@, @<nest>@, @<output>@, @<progress>@, @<ruby>@, @<rp>@, @<rt>@, @<rule>@, @<section>@, @<source>@, @<time>@, @<video>@
 
