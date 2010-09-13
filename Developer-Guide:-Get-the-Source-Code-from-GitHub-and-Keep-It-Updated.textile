@@ -133,7 +133,7 @@ $ git push origin 100-retweet-bugfix
 </code>
 </pre>
 
-h2. Squash All Your Commits Related to One Issue into a Single Commit
+h2. Squash All Commits Related to a Single Issue into a Single Commit
 
 p. Once you have rebased your work on top of the latest state of the upstream master, you may have several commits related to the issue you were working on. Once everything is done, squash them into a single commit with a descriptive message, like "Issue #100: Retweet bugfix."
 
