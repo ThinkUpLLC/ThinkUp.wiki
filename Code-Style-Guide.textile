@@ -53,9 +53,9 @@ Functions should be called with no spaces between the function name, the opening
 
 Functions should be defined using the same spacing as function calls, except that there should be a single space between the function name and the opening parenthesis. This avoids confusion when dealing with anonymous functions (<code>function (e) {}</code>).
 
-<pre>function funStuff(field) {
+<pre>function funStuff (parameter1, parameter2) {
   alert("This JS file does fun message popups.");
-  return field;
+  return parameter1;
 }</pre>
 
 h3. Names
