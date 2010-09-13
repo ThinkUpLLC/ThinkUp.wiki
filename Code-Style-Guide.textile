@@ -47,16 +47,24 @@ Control statements should have one space between the control keyword and opening
   action();
 }</pre>
 
+Functions should be called with no spaces between the function name, the opening parenthesis, and the first parameter; spaces between commas and each parameter, and no space between the last parameter, the closing parenthesis, and the semicolon.
+
+<pre>foobar = foo(bar, baz, quux);</pre>
+
+Functions should be defined using the same spacing as function calls, except that there should be a single space between the function name and the opening parenthesis. This avoids confusion when dealing with anonymous functions (<code>function (e) {}</code>).
+
+<pre>function funStuff(field) {
+  alert("This JS file does fun message popups.");
+  return field;
+}</pre>
+
 h3. Names
 
 Functions and variables should be named using lowercase, and words should be separated with an underscore. 
 
-h3. Control Statements
-
-
+h3. Braces
 
 Always use curly braces, even in situations where they are technically optional. Having them increases readability and decreases the likelihood of logic errors being introduced when new lines are added.
-
 
 
 h1. HTML and Smarty
