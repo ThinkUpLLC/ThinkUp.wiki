@@ -1,0 +1,19 @@
+When creating new files, here's how to name them.
+
+h1. Classes
+
+ThinkTank-wide class files should be located in the <code>/thinktank/webapp/common/</code> folder, with the filename <code>class.ClassName.php</code>. The class and the DAO class should both appear in this file.
+
+For example, the Post and Post DAO objects are in the <code>/thinktank/webapp/common/class.Post.php</code> file.
+
+Plugin classes should be located in the <code>/thinktank/webapp/plugins/pluginname/lib/</code> directory, using the same naming convention.
+
+h1. Templates
+
+ThinkTank-wide templates are located in <code>/thinktank/webapp/templates/</code> with the <code>.tpl</code> file extension. The template name should match the file name which calls it. Use dots to represent folders.
+
+For example, the <code>public.php</code> file calls the <code>public.tpl</code> template.
+
+The <code>account/index.php</code> file calls the <code>account.index.tpl</code> template.
+
+Included template filenames should start with an underscore. For example, the header template is named <code>_header.tpl</code>.
