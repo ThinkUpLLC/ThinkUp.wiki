@@ -108,6 +108,7 @@ h2. Geo-Location Awareness and Visualizations
 h3. Current Student Proposals
 
 * "Prateek Gupta's Proposal":http://wiki.github.com/ginatrapani/thinktank/prateek-guptas-proposal-for-geo-location-awareness-and-visualizations
+* "Cristian Regep Proposal":http://wiki.github.com/ginatrapani/thinktank/cristian-regep-geo-location-awareness-and-visualizations-proposal
 
 
 h2. Data Source Input Plugins
@@ -170,7 +171,7 @@ This is just a few ideas: ThinkTank's ongoing list of open TODO's and bugs is lo
 
 h3. Current Student Proposals
 
-* "[GSoC] Ninad Pundalik's Messaging Plugins/Framework Proposal":http://wiki.github.com/ginatrapani/thinktank/gsoc-ninad-pundaliks-messaging-pluginsframework-proposal
+* Students, add a link to your proposal page here
 
 
 h2. GUI installer (Wamp/ Xampp) and Updates
