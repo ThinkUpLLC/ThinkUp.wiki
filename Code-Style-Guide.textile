@@ -59,25 +59,31 @@ Properties should be listed starting on the line after the opening curly brace. 
 
 Multiple properties should be listed in alphabetical order.
 
-<pre>/* Incorrect */
+<pre>/* Not okay */
 body {
   font-weight: normal;
   width: 500px;
   background: #000;
 }
 
-/* Correct */
+/* Okay */
 body {
   background: #000;
   font-weight: normal;
   width: 500px;
 }</pre>
 
+For properties with multiple values, separate each value with a single space following the comma(s).
 
+<pre>  font-family: "Helvetica", sans-serif;</pre>
 
+When denoting color using hexadecimal notation, use all capital letters. Both three-digit and six-digit hexadecimal notation are acceptable; if it's possible to specify the desired color using three-digit hexadecimal notation, do so as you'll save the end-user a few bytes of download time.
 
-
-
+<pre>
+  color: #FFF; /* Okay */
+  color: #FFFFFF; /* Okay */
+  color: #fff; /* Not okay */
+</pre>
 
 
 
