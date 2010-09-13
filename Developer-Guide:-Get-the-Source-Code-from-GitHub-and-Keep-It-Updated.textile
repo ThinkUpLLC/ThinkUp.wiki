@@ -10,7 +10,7 @@ p. If you're familiar with git and GitHub, here's the short version of what you 
 
 * *A single development branch should represent changes related to a single issue.* If you decide to work on another issue, create another branch.
 
-* *Squash your commits.* After you rebase your work on top of the upstream master, you can squash multiple commits into one. Say, for instance, you've got three commits in related to Issue #100. Squash all three into one with the message "Issue #100 Description of the issue here." Gina won't accept pull requests for multiple commits related to a single issue; it's up to you to squash and clean your commit tree.
+* *Squash your commits.* After you rebase your work on top of the upstream master, you can squash multiple commits into one. Say, for instance, you've got three commits in related to Issue #100. Squash all three into one with the message "Issue #100 Description of the issue here." Gina won't accept pull requests for multiple commits related to a single issue; it's up to you to squash and clean your commit tree. (Remember, if you squash commits you've already pushed to GitHub, you won't be able to push that same branch again. Create a new local branch, squash, and push the new squashed branch.)
 
 * *Keep .gitignore clean.* Don't add test files to .gitignore that are specific to your ThinkTank setup. Only working config files, dot files, compiled view files, cache files, and logs should be listed in .gitignore.
 
@@ -150,7 +150,9 @@ $ git rebase -i HEAD~4
 
 p. In the text editor that comes up, replace the words "pick" with "squash" next to the commits you want to squash into the commit before it. Save and close the editor, and git will combine the "squash"'ed commits with the one before it. Git will then give you the opportunity to change your commit message to something like, "Issue #100: Fixed retweet bug."
 
-p. You can always edit your last commit message by using:
+p. %{color:red} Important: If you've already pushed commits to GitHub, and then squash them locally, you will not be able to push that same branch to GitHub again.% Create a new branch--like 100-retweet-bug-squashed or 100-retweet-bug-rc1 (for release candidate 1)--and squash your commits there. Once everything is squashed and ready, push the new squashed branch to GitHub and send your pull request to Gina.
+
+p. Helpful hint: You can always edit your last commit message by using:
 
 <pre>
 <code>
