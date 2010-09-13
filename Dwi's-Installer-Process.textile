@@ -42,7 +42,9 @@ define('THINKTANK_WEBAPP_PATH', dirname(dirname(__FILE__)) . DS);
 define('THINKTANK_BASE_URL', substr($_SERVER['PHP_SELF'], 0, strpos( $_SERVER['PHP_SELF'], basename(dirname(__FILE__)))));
 require_once '../model/class.Installer.php';
 $installer = Installer::getInstance();
-...</code></pre>Before using the Installer class, you must define three paths : THINKTANK_ROOT_PATH, THINKTANK_WEBAPP_PATH and THINKTANK_BASE_URL.
+...</code></pre>Before using the Installer class, you must define three paths : <code>THINKTANK_ROOT_PATH</code>, <code>THINKTANK_WEBAPP_PATH</code> and <code>THINKTANK_BASE_URL</code>. Then instantiate the Installer class by calling <code>Installer::getInstance()</code>.
+
+Beside Installer class, there's SmartyInstaller that extends Smarty. It's pretty the same as SmartyThinkTank, except the caching is disabled on SmartyInstaller. The ThinkTank Installer uses SmartyInstaller to render the view. The view files for installer, repairer and upgrader pages will be named with installer.*.tpl, e.g., installation process on step 1 has a view named <code>installer.step.1.tpl</code> and repair page has a view named <code>installer.repair.tpl</code>.
 
 h2(#installer-structure). ThinkTank's Installer Structure
 
