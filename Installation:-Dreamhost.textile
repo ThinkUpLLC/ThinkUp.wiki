@@ -115,9 +115,9 @@ Open your web browser and navigate to e.g. @http://yourdomain.com/thinktank/sess
 
 h3. 10. Crawl your tweets
 
-ThinkTank won't do anything until the crawler has run. To run it manually, go back to your SSH window (Step 4) and from the ThinkTank directory (e.g. @cd ~/thinktank@) run the crawler like this:
+ThinkTank won't do anything until the crawler has run. To run it manually, go back to your SSH window (Step 4) and from the ThinkTank directory (e.g. @cd ~/thinktank/webapp/crawler/@) run the crawler like this:
 
-bc. /usr/local/php5/bin/php crawler/crawl.php yourttusername@example.com yourttpassword
+bc. /usr/local/php5/bin/php crawl.php yourttusername@example.com yourttpassword
 
 (We have to give the full path to PHP 5 because otherwise DreamHost defaults to PHP 4 and falls over.)
 
@@ -130,7 +130,7 @@ Because Twitter limits the number of data requests an app makes each hour, it pr
 Go to the DreamHost Panel and on the "Cron Jobs":dhcron page click *Add New Cron Job*. For *User* choose the same shell user you chose in Step 3. Give it a meaningful *Title* like "ThinkTank Crawler." For *Email output to* put in your email address---you'll want to remove this later, but for now it's useful to make sure everything is running smoothly. Make sure *Status* is "Enabled." For *Command to run* enter the following:
 
 bc. cd /home/yourusername/thinktank &&
-/usr/local/php5/bin/php /home/yourusername/thinktank/crawler/crawl.php yourttusername@example.com yourttpassword
+/usr/local/php5/bin/php /home/yourusername/path-to-thinktank/webapp/crawler/crawl.php yourttusername@example.com yourttpassword
 
 Check the *Use locking* box and for *When to run* choose *Hourly*. Then click on *Edit* to save your changes.
 
