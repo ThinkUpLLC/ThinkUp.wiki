@@ -129,6 +129,60 @@ Since you're hosting ThinkTank yourself, you have to register it as an app with 
 On the next page Twitter will give you some information. Copy down the *Consumer key* and the *Consumer secret* for later.
 
 
+h3. 8. Edit ThinkTank configuration file
+
+_An important thing to remember here is that the values you enter here must be enclosed in quotation marks (single or double, but they must match), and each line must end with a semicolon (@;@). Find the following lines._
+
+In the ThinkTank directory, rename _webapp/config.sample.inc.php_ to  _webapp/config.inc.php_ and open it in your favorite text editor.
+
+bc. $THINKTANK_CFG['oauth_consumer_key'] = 'yourconsumerkey';
+$THINKTANK_CFG['oauth_consumer_secret'] = 'yourconsumersecret';
+
+Replace *yourconsumerkey* with the *Consumer key* you copied down in the last step. Replace *yourconsumersecret* with the *Consumer secret* you got.
+
+Scroll down to this line:
+
+bc. $THINKTANK_CFG['log_location'] = '/your-path-to/thinktank/crawler/logs/';
+
+And replace */your-path-to/thinktank/logs/* with e.g. @c:/git/thinktank/logs/crawler.log@.
+
+On this line:
+
+bc. $THINKTANK_CFG['site_root_path'] = '/';
+
+Replace */* with e.g. @/thinktank/@ (i.e. the part of the URL after "yourdomain.com").
+
+On this line:
+
+bc. $THINKTANK_CFG['source_root_path'] = '/your-path-to/thinktank';
+
+Replace */your-path-to/thinktank* with e.g. @'c:/git/thinktank/'@
+
+On this line:
+
+$THINKTANK_CFG['sql_log_location'] = '/your-path-to/thinktank/logs/sql.log'; //Set to null to not log queries
+
+Replace */your-path-to/thinktank/logs/sql.log* with e.g. @'c:/git/thinktank/logs/sql.log'@
+
+
+
+Now, remember the database we set up? Have those values ready. Scroll down to these lines:
+
+bc. $THINKTANK_CFG['db_host'] = "localhost";
+$THINKTANK_CFG['db_user'] = "user";
+$THINKTANK_CFG['db_password'] = "s3cret";
+$THINKTANK_CFG['db_name'] ="thinktank";
+
+If you've been following our default locations, you can keep @db_host@ as *localhost*. Replace @user@ with the database username you created, e.g. @thinktank@, and replace *s3cret* with the corresponding password. Replace the database name, *thinktank*, with the database you chose, e.g. @ta_thinktank_db@.
+
+We've edited all the parameters we need to for now. Remember to save the file :).
+
+
+h3. 9. Create a ThinkTank account
+
+Open your web browser and navigate to e.g. @http://yourdomain.com/thinktank/session/register.php@ Click login; click register. Fill it out and submit it, whereupon you'll be sent an email with an activation link. Click on the link to set up your Twitter account and jump through the hoops to authorize ThinkTank to access your Twitter account.
+
+
 
 
 h2. Additional Notes
