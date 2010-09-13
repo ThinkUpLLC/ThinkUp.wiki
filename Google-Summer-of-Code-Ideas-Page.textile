@@ -119,7 +119,7 @@ h2. Data Source Input Plugins
 h3. Current Student Proposals
 
 
-* Students, add a link to your proposal page here
+*[[Data Source Input Plugin/Google Summer of Code 2010 application for Expert Labs[nmudgal]]]
 
 
 
