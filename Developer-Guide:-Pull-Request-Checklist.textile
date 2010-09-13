@@ -11,7 +11,7 @@ To increase the chances of your contribution getting accepted into the master de
 
 h1. General Guidelines for Commits
 
-Help keep ThinkTank's commit history clean and descriptive. In general:
+Help keep ThinkTank's commit history clean and descriptive. A few general tips:
 
 * *Each commit should represent one type of change.* If you're working on re-formatting ThinkTank code, for example, don't commit the files you work on one at a time. Edit them all, then add them all to one commit, with the commit message "Code formatting."
 * *Make your commit message as descriptive as possible.* Include as much information as you can. Be verbose, and explain anything that the file diffs won't.
