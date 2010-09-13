@@ -1,6 +1,4 @@
-Name change punch list
-
-All tasks Gina's except where it says Anil. :)
+**All tasks Gina's except where it says Anil. :)**
 
 * Anil: Register trademark
 
