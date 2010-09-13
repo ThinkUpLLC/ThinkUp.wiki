@@ -7,16 +7,13 @@ h2(#installer-roadmap). ThinkUp's Installer Milestones
 h3. Milestone #1
 * Able to install ThinkUp easily from fresh source &raquo; <strong style="color: green">DONE</strong>
 * Able to repair ThinkUp easily from existing ThinkUp &raquo; <strong style="color: green">DONE</strong>
+* Port existing MySQL-only to DAO <strong style="color: green">DONE</strong>
 * Unit tests on install and repair &raquo; <strong style="color: green">DONE</strong>
 
 h3. Milestone #2
 * Able to upgrade ThinkUp easily &raquo; <strong style="color: red">NOT YET</strong>
 * Update notification and automatically upgrade the ThinkUp to newer version without the need to touch the source &raquo; <strong style="color: red">NOT YET</strong>
 * Unit tests for upgrade, update notification and auto upgrade <strong style="color: red">NOT YET</strong>
-
-h3. Milestone #3
-* Port existing MySQL-only to DAO <strong style="color: red">NOT YET</strong>
-* update the unit test <strong style="color: red">NOT YET</strong>
 
 h2(#installer-overview). ThinkUp's Installer Overview
 
