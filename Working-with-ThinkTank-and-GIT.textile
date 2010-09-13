@@ -1,4 +1,4 @@
-ThinkTank users have three options for installing ThinkTank:
+ThinkTank users have three options for installing the application:
 
 # Download the last tagged version of ThinkTank's files and install the app with no auto-update capabilities. (Users only)
 # Use git to install a clone of the main source and run updates to keep your installation current with the development trunk. (Users only)
@@ -6,13 +6,13 @@ ThinkTank users have three options for installing ThinkTank:
 
 p. Each option gets progressively more involved. You may find it worthwhile to execute each one in order, advancing to the next as you get comfortable with each step. 
 
-h2. Option 1: Install Last Tagged Version
+h2. Option 1: Install the Last Tagged Version of ThinkTank (No Auto-Updates)
 
 Download the .tgz or .zip files and follow the installation instructions to create a working version of ThinkTank on your own server. Using this method you will only be able to install ThinkTank, not contribute code to it. The last tagged version is not the most up-to-date copy of the code.
 
 "ThinkTank Downloads":http://github.com/ginatrapani/thinktank/downloads
 
-h2. Option 2: Install the Current Source via Git Clone
+h2. Option 2: Install the Current Source (with Auto-Update Capabilities via Git Clone)
 
 ssh into your development server with git installed and run the following commands to download the files and make it easy to merge updates as the project progresses:
 
@@ -135,7 +135,7 @@ h1. Contributors: Help Create Clean Commit Trees
 
 p. One of the great things about git (and similar tools) is that branching and merging is easy, cheap, and mostly just works. That gives us a lot of freedom to work asynchronously with only light coordination. But with great freedom comes great responsibility! And the thing we need to be responsible for is how messy the tree becomes over time. Messy trees are messy, but they also make it more difficult to do regression testing, manage tags/releases, and so on.
 
-h2. Use git-rebase for Clean Merges
+h2(#gitrebase). Use git-rebase for Clean Merges
 
 p. One technique that really helps create clean commits is using <code>git-rebase</code>. Let's say you're working on a new plugin in your own branch and you start with something like this:
 
