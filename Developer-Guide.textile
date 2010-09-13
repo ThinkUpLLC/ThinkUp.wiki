@@ -1,12 +1,12 @@
-Here you'll find a collection of resources to help you contribute to ThinkUp.
+p. Here you'll find a collection of resources to help you contribute to ThinkUp.
 
-h2. Welcome! You Are A Programmer!
+h1. Welcome! You Are A Programmer!
 
-The ThinkUp project eagerly welcomes new contributors from all communities, even if you don't think of yourself as a programmer. (Yet!)
+p. The ThinkUp project eagerly welcomes new contributors from all communities, even if you don't think of yourself as a programmer. (Yet!)
 
-By helping ThinkUp, you can help government run better. While anybody can use ThinkUp, the very first customer for the platform is the White House, which will use responses collected on the platform to make better policy decisions.
+p. By helping ThinkUp, you can help government run better. While anybody can use ThinkUp, the very first customer for the platform is the White House, which will use responses collected on the platform to make better policy decisions.
 
-Get started improving the program by following a few simple steps:
+p. Get started improving the program by following a few simple steps:
 
 # Create a (free) GitHub account or sign in with your existing account
 # Create your own copy of ThinkUp by clicking "Source" and then the "Fork" button
@@ -14,7 +14,7 @@ Get started improving the program by following a few simple steps:
 # Make some changes! Describe what you've done in the "Commit Message" box, and then click on the "Commit" button
 # Go up to the top of the page and click the "Pull Request" button -- this tells our project leader Gina that you've helped make ThinkUp better!
 
-Congratulations! You're part of the ThinkUp community, and your contribution will be immortalized in the history of improvements and changes to the application.
+p. Congratulations! You're part of the ThinkUp community, and your contribution will be immortalized in the history of improvements and changes to the application.
 
 h2. Get Acquainted
 
@@ -22,6 +22,22 @@ h2. Get Acquainted
 * [[Developer Guide: ThinkUp's Model-View-Controller Implementation]] -- See how ThinkUp implements the MVC design pattern.
 
 h2. Get Set Up
+
+* [[Installation: Dreamhost]] - How to install ThinkUp on Dreamhost. This applies to many common web hosting setups, even if you're not specifically on Dreamhost.
+* [[Installation: Windows]] - Notes on installing ThinkUp on Windows
+* [[Installation: Mac OS X]] - How to install ThinkUp on a Mac
+* [[Installation: Local Computer]] - Notes on how to run ThinkUp on a local computer behind a firewall that's accessible on the public web.
+* [[Working with ThinkUp and Git]] -- There are lots of good tips here for getting started.
+
+h2. Updating ThinkUp
+
+ThinkUp is under rapid development right now, so files change fast. If you used 
+<code>git clone git://github.com/ginatrapani/ThinkUp.git</code> 
+to get ThinkUp files initially, use 
+<code>git pull origin master</code> 
+to get updates. 
+
+p. If there's been a database migration since the last time you built your database (check the db_migrations folder), run the SQL script in your database to update it.
 
 * [[Developer Guide: Get the Source Code from GitHub and Keep It Updated]] -- Here's how to install the ThinkUp app for use and development.
 * [[Developer Guide: Setting Up Eclipse PDT]] -- Not sure what IDE to use? Here's how to set up Eclipse to work with ThinkUp. It's free and cross-platform.
@@ -41,9 +57,9 @@ h2. Submit Your Work
 
 * [[Developer Guide: Pull Request Checklist]] -- All done? Run through this checklist before you issue a pull request.
 
-h2(#todo). What's left TODO?
+h1(#todo). What's left TODO?
 
-There is much to do. Here's a list of ThinkUp projects and tasks:
+p. There is much to do. Here's a list of ThinkUp projects and tasks:
 
 * "ThinkUp To-do List":http://github.com/ginatrapani/thinkup/issues -- We've got a long to-do list, and they're kept in GitHub's Issue tracker. Found a bug? Post it to the mailing list, then, once verified/discussed, added to the "project Issues tracker":http://github.com/ginatrapani/thinkup/issues.
 * ThinkUp Documentation -- Right here in this wiki, we need your keeping pages up-to-date, gardened, and formatted well. Be bold but not reckless.
