@@ -1,4 +1,4 @@
-Now that you've mastered [[working with ThinkTank and git]] you've made changes to the code you want Gina to merge back into the master development tree. Awesome! We're thrilled to have you as a contributor.
+Now that you've mastered [[working with ThinkTank and git]], you've made changes to the code you want Gina to merge back into the master development tree. Awesome! We're thrilled to have you as a contributor.
 
 Before you issue a pull request, do the following:
 
