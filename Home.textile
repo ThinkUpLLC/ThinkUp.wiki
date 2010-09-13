@@ -2,9 +2,8 @@ Welcome to the "ThinkTank":http://thinktankapp.com wiki! If you're testing or de
 
 h2. Installation Guides
 
-[[How To Install ThinkTank on DreamHost]]
-
-"Notes on Installing ThinkTank on Windows":http://groups.google.com/group/thinktankapp/browse_thread/thread/50fbdb9b2700200b/06a330d5f7047f10
+* [[How To Install ThinkTank on DreamHost]] -- This applies to many common web hosting setups, even if you're not specifically on DreamHost
+* "Notes on Installing ThinkTank on Windows":http://groups.google.com/group/thinktankapp/browse_thread/thread/50fbdb9b2700200b/06a330d5f7047f10
 
 
 h2. Updating ThinkTank
