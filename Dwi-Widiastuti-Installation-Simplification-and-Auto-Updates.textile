@@ -1,0 +1,46 @@
+<h2>Description</h2>
+<p>
+Goal to this project is to simplify the ThinkTank installation process and implement an auto-update feature so that current ThinkTank installations get notification when a new version is available.
+</p>
+
+<h2>Implementation Plan</h2>
+<h3>Simplify the ThinkTank installation process</h3>
+<p>I'll start by creating ThinkTankInstaller class which is singleton so that there's only one instance of ThinkTankInstaller. We could attach an unique identifier to ThinkTankInstaller's attribute to identify current user (browser) who is executing ThinkTankInstaller.
+</p>
+
+<p>
+There will be a 4 steps installation which is  
+</p>
+
+<h3>Implement an Auto-Update Feature (Notification)</h3>
+
+<h3>Implement an Auto-Update Feature (Upgrading)</h3>
+
+<h2>Timeline and Deliverables</h2>
+<b>April 27 - May 23</b>
+If I accepted I would start by digging ThinkTank codebase. Reviewing other CMS' Installer script that will be used as a source inspiration. If I found
+
+<b>May 24 - June 20</b>
+Coding for "Simplify the ThinkTank installation process"
+
+<b>June 21 - July 15</b>
+Coding for
+
+<b>July 16 - July 25</b>
+Finishing task #3, Port Existing JavaScript Code into JQuery Code.
+
+<b>July 26 - August 12</b>
+Starting to write tests and documentation.
+
+<b>August 13 - August 16</b>
+Fixing some bugs if exist. Refactoring some codes and reviewing documentation.
+
+
+
+<h2>About Me</h2>
+<p>My name is Dwi Widiastuti, I am 2nd-year undergraduate student at Gunadarma University[x]. I've been coding with PHP since 2006. Since I worked at my college[x], I've helped my friends developed internal web applications for my college. I'll admit that I am not a proficient PHP programmer, but I've learned a lot so that I knew about design patterns best practice (), well-structured (X)HTML layout, CSS, JavaScript and JQuery. My reason to choose ThinkTank is because its recent codebase is not too large neither complex. The developments has just started so that I could track some issues easily. Well, it's a benefit for a new contributor like to join the ThinkTank development team.
+</p>
+
+<h2>References</h2>
+[1]
+[2]
