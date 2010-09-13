@@ -57,7 +57,7 @@ Before committing changes to template files, please make sure that the HTML stil
 4. Optional: Check the box next to *Show Source*.
 5. Click the *Validate* button.
 
-One common gotcha: do not forget to escape ampersands that appear in URL query strings. In particular, a URL such as this:
+One common gotcha: you must escape ampersands that appear in URL query strings written in HTML. In particular, a URL such as this:
 
 <pre>http://example.com/search?name=detail&uid=165</pre>
 
