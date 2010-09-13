@@ -2,7 +2,13 @@ _*NOTE:* Every instance of "yourusername" and "yourdomain.com" you'll have to re
 
 _I picked "tweets" and not "twitalytic" for the path to reduce confusion between directory names on the server and the path in the URL. I'm sure there are errors to be found and clarifications to be made--please help me clean this up!_
 
-h2. The short version:
+h3. Contents
+
+# "The short version":#short-setup
+# "The long version":#long-setup
+# "Cron enhancement":#cron-tip
+
+h2(#short-setup). The short version:
 
 # In the DreamHost Panel set your "domain":dhdomains to use PHP5.
 # Make a "database":dhdatabases
@@ -29,7 +35,7 @@ And the <strong>db_host</strong>, <strong>db_user</strong>, <strong>db_password<
 @cd /home/yourusername/twitalytic && /usr/local/php5/bin/php /home/yourusername/twitalytic/crawler/crawl.php@
 # Enjoy!
 
-h2. The long version:
+h2(#long-setup). The long version:
 
 h3. 1. Set your domain to use PHP 5
 
@@ -164,7 +170,7 @@ h3. 12. Enjoy!
 [phprealpath]http://php.net/realpath
 
 
-h2. Cron enhancement
+h2(#cron-tip). Cron enhancement
 
 If your cron job is successful there will be no output, so you won't get an email. If you want it to email you the log of the most recent crawl, you can instead paste the following in the *Command to run* box (replacing *yourusername*, of course):
 
