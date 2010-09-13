@@ -1,4 +1,4 @@
-ThinkTank uses PHPdocumentor (http://phpdoc.org) to keep track of the documentation for our code. Though it creates fairly clean documentation without any special intervention, it's possible to create even better docs using some of the special features of PHPDoc.
+ThinkTank uses "PHPdocumentor":http://phpdoc.org to keep track of the documentation for our code. Though it creates fairly clean documentation without any special intervention, it's possible to create even better docs using some of the special features of PHPDoc.
 
 h2. Basic commenting
 
@@ -41,20 +41,20 @@ Sometimes you'll want to add meta information to your comments. You can do this 
 
 Here are a few useful tags:
 
-@package packagename
+h3. @package packagename
 
 The package that your code belongs to. In almost every case in our project, this will be ThinkTank
-@param datatype $paramname description
+h3. @param datatype $paramname description
 
 As you've probably guessed, this tag allows you to document the parameters of your function. Say you have a string parameter named myParam in your function. Here's what you'd enter in your documentation:
 
 @param string myParam This is the description of my parameter
 
-@return datatype description
+h3. @return datatype description
 
 No surprise, the @return tag is used to document the return value of functions or methods.
 
-@author authorname
+h3. @author authorname
 
 The @author tag is used to document the author of any element that can be documented. Also, phpDocumentor will take any text between angle brackets
 (< and >)and try to parse it as an email address. If successful, it will be displayed with a mailto link in the page. For example:
@@ -62,8 +62,8 @@ The @author tag is used to document the author of any element that can be docume
 @author Generic Person (gperson@fakedomain.com)
 
 
-Example
+h2. Example
 
-Here's a page that Gina's already added PHPDocumentor comments to: http://github.com/ginatrapani/thinktank/blob/master/webapp/model/class.Config.php
+Here's a page that Gina's already added PHPDocumentor comments to: "http://github.com/ginatrapani/thinktank/blob/master/webapp/model/class.Config.php":http://github.com/ginatrapani/thinktank/blob/master/webapp/model/class.Config.php
 
-This is what the documentation page that PHPDoc created looks like: http://ginatrapani.github.com/thinktank/docs/ThinkTank/Config.html
+This is what the documentation page that PHPDoc created looks like: "http://ginatrapani.github.com/thinktank/docs/ThinkTank/Config.html":http://ginatrapani.github.com/thinktank/docs/ThinkTank/Config.html
