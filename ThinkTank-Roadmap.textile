@@ -4,21 +4,6 @@ This page details the current ThinkTank projects-in-progress. A project will app
 
 Join the "project mailing list":http://groups.google.com/group/thinktankapp to propose additions to this list.
 
-h1. Assorted New Features Already in the Issues List
-
-* Capture friends' Twitter favorites/Facebook likes, add tab/sub-tab displaying those ("Issue #20":http://github.com/ginatrapani/thinktank/issues#issue/20)
-* Lists ("Issue #17":http://github.com/ginatrapani/thinktank/issues#issue/17)
-** Capture all the lists owner's Twitter users are on, display this somehow (tag cloud?) The Facebook equivalent is groups
-** Sort replies by list membership (show me only replies by people on "my best friends" list or in a Facebook group)
-* Geo-location ("Issue #21":http://github.com/ginatrapani/thinktank/issues#issue/21)
-** Capture geo tags on tweets when available, fuzz them to change them from a city block to a whole city
-* Hashtag/user tracking that's not the account owner ("Issue #23":http://github.com/ginatrapani/thinktank/issues#issue/23)
-** Start/stop capture of hashtagged tweets
-** Spy feature: Track users without authorizing (get replies via Search API)
-** Keyword search/saved searches, evaluate Sphinx, Solr, MongoDB as possibilities ("Issue #16":http://github.com/ginatrapani/thinktank/issues#issue/16)
-* Add paging back to see more than just one page of posts ("Issue #25":http://github.com/ginatrapani/thinktank/issues#issue/25)
-* Add the ability to remove an authorized account once it's added ("Issue #27":http://github.com/ginatrapani/thinktank/issues#issue/27)
-
 h1. Project: Simplify Installation and Upgrades
 
 See notes on this in the [[Google Summer of Code Ideas Page]].
@@ -68,7 +53,7 @@ Two sections:
 ** Configuration help
 ** Write user guide to app versions as "tagged here":http://github.com/ginatrapani/thinktank/downloads
 
-* For developers
+* For developers - [[Developer guide]] in progress
 ** PHPDocumentor class documentation (See Issue #98)
 ** GitHub help and hints
 
@@ -86,3 +71,18 @@ h1. Project: Code Upgrades
 h1. Project: Optimize SQL Queries
 
 * Using the sql.log to track slow queries, optimize queries to make selects as fast as possible.
+
+h1. Assorted New Features Already in the Issues List
+
+* Capture friends' Twitter favorites/Facebook likes, add tab/sub-tab displaying those ("Issue #20":http://github.com/ginatrapani/thinktank/issues#issue/20)
+* Lists ("Issue #17":http://github.com/ginatrapani/thinktank/issues#issue/17)
+** Capture all the lists owner's Twitter users are on, display this somehow (tag cloud?) The Facebook equivalent is groups
+** Sort replies by list membership (show me only replies by people on "my best friends" list or in a Facebook group)
+* Geo-location ("Issue #21":http://github.com/ginatrapani/thinktank/issues#issue/21)
+** Capture geo tags on tweets when available, fuzz them to change them from a city block to a whole city
+* Hashtag/user tracking that's not the account owner ("Issue #23":http://github.com/ginatrapani/thinktank/issues#issue/23)
+** Start/stop capture of hashtagged tweets
+** Spy feature: Track users without authorizing (get replies via Search API)
+** Keyword search/saved searches, evaluate Sphinx, Solr, MongoDB as possibilities ("Issue #16":http://github.com/ginatrapani/thinktank/issues#issue/16)
+* Add paging back to see more than just one page of posts ("Issue #25":http://github.com/ginatrapani/thinktank/issues#issue/25)
+* Add the ability to remove an authorized account once it's added ("Issue #27":http://github.com/ginatrapani/thinktank/issues#issue/27)
