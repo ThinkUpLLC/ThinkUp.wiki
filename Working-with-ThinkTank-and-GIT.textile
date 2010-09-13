@@ -1,6 +1,4 @@
-h1. Options
-
-Thinktank users have 3 options.
+ThinkTank users have 3 options for installing ThinkTank and contributing code to it:
 
 # Download the files and install Thinktank as a standalone instance. 
 # Use git to install a clone of the main source and run updates to keep your installation current with the development trunk.
@@ -8,13 +6,13 @@ Thinktank users have 3 options.
 
 p. Each option gets progressively more involved. You may find it worthwhile to execute each one in order, advancing to the next as you get comfortable with each step. 
 
-h2. Option 1
+h2. Option 1: Install Last Tagged Version
 
-Download the .tgz or .zip files and follow the installation instructions to create a working version of ThinkTank on your own server.
+Download the .tgz or .zip files and follow the installation instructions to create a working version of ThinkTank on your own server. Using this method you will only be able to install ThinkTank, not contribute code to it. The last tagged version is not the most up-to-date copy of the code.
 
-"Downloads":http://github.com/ginatrapani/thinktank/downloads
+"ThinkTank Downloads":http://github.com/ginatrapani/thinktank/downloads
 
-h2. Option 2
+h2. Option 2: Install the Current Source via Git Clone
 
 ssh into your development server with git installed and run the following commands to download the files and make it easy to merge updates as the project progresses:
 
@@ -25,14 +23,14 @@ $ git pull origin
 </code>
 </pre>
 
-h2. Option 3
+h2. Option 3: Fork the Repository to Contribute Code
 
 p. Create an account on github and establish connectivity between your github account and your hosting server.
 
-# Create a free account on github. 
+# Create a free account on GitHub. 
 # Fork the project from "ginatrapani/thinktank":http://github.com/ginatrapani/thinktank 
-# Make sure you've got an SSH public key created on your server and recorded in your github account. You can see your SSH Public Keys on the Account Overview section of your github account. Here's a "good guide":http://github.com/guides/providing-your-ssh-key 
-# To test the github authentication run:
+# Make sure you've got an SSH public key created on your server and recorded in your GitHub account. You can see your SSH Public Keys on the Account Overview section of your github account. Here's a "good guide":http://github.com/guides/providing-your-ssh-key.
+# To test the GitHub authentication run:
 
 <pre>
 <code>
@@ -40,10 +38,10 @@ $ ssh git@github.com
 </code>
 </pre> 
 
-p. Clone your github fork to your development server and install ThinkTank.
+p. Clone your GitHub fork to your development server and install ThinkTank.
 
 # Create a directory on your development server outside your web root (probably one level up) called thinktank and cd into that directory. 
-# Run a clone command against your github fork. It will look something like this except that it will use your github account in the place of dash30:  
+# Run a clone command against your github fork. It will look something like this except that it will use your GitHub account name in the place of dash30:  
 
 <pre>
 <code>
@@ -51,9 +49,9 @@ $ git clone git@github.com:dash30/thinktank.git
 </code>
 </pre>
 
-p. That will download all your forked github files to a git repository on your development server. If you have problems, check the permissions on the newly created thinktank directory on your server.
+p. That will download all your forked GitHub files to a git repository on your development server. If you have problems, check the permissions on the newly created thinktank directory on your server.
 
-p. Install a running instance of Thinktank on your development server using any of a number of installation guides.
+p. Install a running instance of ThinkTank on your development server using any of a number of installation guides.
 
 p. Edit and test the files on your development server. When you've got something the way you want and established that it works, commit the changes to your development server's git repo. 
 
@@ -67,9 +65,9 @@ $ git push origin master
 
 p. You'll need to use git add for each file that you created or modified. There are ways to add multiple files, but I highly recommend a more deliberative approach unless you know what you're doing.
 
-p. You should be able to log into your github account and see that your changes have been committed. Then click the Pull button to request that your commits get merged into the Thinktank development trunk.  
+p. You should be able to log into your GitHub account and see that your changes have been committed. Then click the Pull button to request that your commits get merged into the ThinkTank development trunk.  
 
-p. In order to get the latest updates from the development trunk do a one-time set up to establish the main github repo as a remote by entering: 
+p. In order to get the latest updates from the development trunk do a one-time setup to establish the main GitHub repo as a remote by entering: 
 
 <pre>
 <code>
@@ -105,7 +103,7 @@ $ git commit
 </code>
 </pre>
 
-p. To push the updates to your github repo run:
+p. To push the updates to your GitHub repo run:
 
 <pre>
 <code>
@@ -115,9 +113,9 @@ $ git push origin master
 
 h2. Some gotchas
 
-p. %{color:red}Be careful not to commit any of your configuration files or log files to your github repo.% These files can contain information you wouldn't want publicly viewable and they will make it impossible to merge your contributions into the main development trunk of Thinktank. 
+p. %{color:red}Be careful not to commit any of your configuration files or log files to your github repo.% These files can contain information you wouldn't want publicly viewable and they will make it impossible to merge your contributions into the main development trunk of ThinkTank. 
 
-p. Most of these special files are listed in the .gitignore file and won't be included in any commit, but you should carefully review the files you have modified and added before staging them and committing them to your repo. The git status command will display detailed information about any new files, modifications and staged.
+p. Most of these special files are listed in the <code>.gitignore</code> file and won't be included in any commit, but you should carefully review the files you have modified and added before staging them and committing them to your repo. The git status command will display detailed information about any new files, modifications and staged.
 
 <pre>
 <code>
