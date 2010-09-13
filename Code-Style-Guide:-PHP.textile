@@ -14,6 +14,12 @@ p. When in doubt, use PHP5 (not PHP4) coding conventions.
 
 bq. The <code>?></code> at the end of code files is purposely omitted. This includes for module and include files. ... Removing it eliminates the possibility for unwanted whitespace at the end of files which can cause "header already sent" errors, XHTML/XML validation issues, and other problems.
 
+h1. Maximum Line Length: 120 characters
+
+p. The maximum length of any line of code is 120 characters, unless it contains a string that should not have a break in it. (This differs from Drupal's 80-character maximum length.)
+
+p. Tip: Add a ruler to the 120 mark in Eclipse to see where you should break to the next line. See [[Developer Guide: Setting Up Eclipse PDT]] for how.
+
 h1. Include Docblocks on All New Code
 
 p. Thinktank uses PHPDocumentor to ease code maintenance and "auto-generate class documentation":http://thinktankapp.com/docs/. Include PHPDoc-style "docblocks" in all of your PHP code. When writing your documentation, please use "PHPDocumentor's syntax":http://wiki.github.com/ginatrapani/thinktank/thinktank-and-phpdocumentor-phpdoc.
@@ -29,7 +35,4 @@ p. ThinkTank implements the "Model-View-Controller":http://wiki.github.com/ginat
 h1. Drupal conventions to take notice of
 
 Some of these are inherited from PEAR:
-* Private (not protected) members and methods must start with underscore (_)
-* when constructing multi line IFs, the boolean operator should be at the beginning of the line, not the end.
-
-p. The use of private class methods and properties should be avoided -- use protected instead, so that another class could extend your class and change the method if necessary. Protected (and public) methods and properties should not use an underscore prefix, as was common in PHP 4-era code.
+* When constructing multi line IFs, the boolean operator should be at the beginning of the line, not the end.
