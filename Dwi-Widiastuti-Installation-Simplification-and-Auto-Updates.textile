@@ -16,6 +16,7 @@ There will be four installation steps and each step has it own method on ThinkTa
   <div>Requirements check</div>
   <div>I'd like to create a method on ThinkTankInstaller class to check PHP version, cURL, GD lib and MySQL version. This is a mockup that I created to give a brief description when user hits step #1 : </div>
    <div style="text-align: center">IMG<br />Pictue 1. Installation Step #1</div>
+   <div>Other requirement to be verified is write permission on several directories (e.g., <code>thinktank/webapp/templates_c/</code> , <code>thinktank/webapp/templates_c/cache</code> and <code>thinktank/logs/</code> )</div>
 </li>
 <li>
   <div>Database Setup</div>
