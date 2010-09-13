@@ -1,7 +1,9 @@
+Tips and tools for working with git. Add yours here.
+
 h2. Set up git tab completion
 
-Download "git-completion.bash":http://tinyurl.com/25xque7 and put it in your ~/bin/ and do a:
+p. Download "git-completion.bash":http://tinyurl.com/25xque7 and put it in your ~/bin/ and do a:
 
 <code>echo "source ~/bin/git-completion.bash" >> ~/.bash_profile</code>
 
-Then you can type <code>git b</code> to auto-complete "branch" or type <code>git branch s</code> and press tab to see a list of branches that start with S.
+p. Then you can type <code>git b</code> to auto-complete "branch" or type <code>git branch s</code> and press tab to see a list of branches that start with S.
