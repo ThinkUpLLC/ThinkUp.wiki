@@ -1,8 +1,22 @@
-Welcome to the ThinkTank Code style guide.
+Welcome to the ThinkTank Code style guide. When submitting pull requests, please make sure that your changes conform to the styles below.
+
+This document is a work in progress. When in doubt, follow the same style as existing ThinkTank code.
+
+h1. All Code
+
+Use an indent of 2 spaces, with no tabs.
+
+Lines should have no trailing whitespace at the end.
 
 h1. PHP
 
-TODO
+All binary operators (operators that come between two values), such as +, -, =, !=, ==, >, etc. should have a space before and after the operator, for readability. For example, an assignment should be formatted as $foo = $bar; rather than $foo=$bar;.
+
+Unary operators (operators that operate on only one value), such as ++, should not have a space between the operator and the variable or number they are operating on.
+
+You are strongly encouraged to always use curly braces even in situations where they are technically optional. Having them increases readability and decreases the likelihood of logic errors being introduced when new lines are added.
+
+Always use <?php ?> to delimit PHP code, not the shorthand, <? ?>, as this is the most portable way to include PHP code on differing operating systems and set-ups.
 
 h1. CSS
 
@@ -10,8 +24,10 @@ TODO
 
 h1. JavaScript
 
-TODO
+All binary operators (operators that come between two values), such as +, -, =, !=, ==, >, etc. should have a space before and after the operator, for readability. For example, an assignment should be formatted as $foo = $bar; rather than $foo=$bar;.
+
+Unary operators (operators that operate on only one value), such as ++, should not have a space between the operator and the variable or number they are operating on.
 
 h1. HTML and Smarty
 
-TODO
+Use the HTML5 doctype and HTML-style syntax rather than XHTML-style syntax.
