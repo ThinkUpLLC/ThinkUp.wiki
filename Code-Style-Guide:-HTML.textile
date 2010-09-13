@@ -1,3 +1,4 @@
+This is the Code Style guide for HTML. See the main [[Code Style Guide]] page for other languages.
 
 h3. Indentation
 
