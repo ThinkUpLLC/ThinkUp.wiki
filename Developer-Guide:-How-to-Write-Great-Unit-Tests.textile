@@ -8,6 +8,6 @@ h1. ThinkTank Testing Best Practices
 
 p. This list is a work in progress.
 
-* **DAO Tests:** When testing an insert or update to data, don't rely on the DAO's get method to verify the update. Instead, use raw SQL to retrieve the inserted/updated row and assert it works. "Related mailing list thread":http://groups.google.com/group/thinktankapp/browse_thread/thread/cc9ca0fb19378245
+* **DAO Tests:** When testing an insert or update to data, don't rely on the DAO's get method to verify the update. Instead, use raw SQL to retrieve the inserted/updated row and assert it works. "Related mailing list thread.":http://groups.google.com/group/thinktankapp/browse_thread/thread/cc9ca0fb19378245
 
 * **Crawler plugin tests:** When testing data returned by a web service API, do not query the live API in your tests. Instead, mock a class that returns all possible values that you expect from the API, and write tests against those values. For example, the "mock TwitterOAuth class":http://github.com/ginatrapani/thinktank/blob/staging-2010-06-16/webapp/plugins/twitter/tests/classes/mock.TwitterOAuth.php reads test Twitter data from files stored in the testdata directory, instead of hitting Twitter.com live.
