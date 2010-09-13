@@ -16,11 +16,27 @@ p. If you're familiar with git and GitHub, here's the short version of what you 
 
 h2. Workflow Diagram
 
-p. A visual representation of what a ThinkTank contributor's GitHub/git workflow should look like:
+p. A visual representation of what a ThinkTank contributor's GitHub/git workflow should look like. (Click to enlarge.)
 
 !http://farm5.static.flickr.com/4012/4702060815_a1a7357768.jpg!:http://www.flickr.com/photos/ginatrapani/4702060815/sizes/o/
 
-If you're new to git and GitHub, here's the longer version of these instructions.
+h3. Step-by-step (the short version)
+
+# Fork on GitHub (click Fork button)
+# Clone to computer ($ git clone git@github.com:you/thinktank.git )
+# Set up remote upstream ($ git remote add upstream git://github.com/ginatrapani/thinktank.git)
+# Branch for new issue ($ git branch 100-new-feature;git checkout 100-new-feature)
+# Develop on issue branch. _[Time passes, the originating ThinkTank repository accumulates new commits]_
+# Fetch upstream ($ git fetch upstream)
+# Rebase master ($ git checkout master; git rebase upstream)
+# Rebase issue branch ($ git checkout 100-new-feature; git rebase master)
+# Repeat steps 5-9 till dev is complete
+# Branch from dev branch to release candidate branch ($ git checkout 100-new-feature;git branch 100-new-feature-rc;git checkout 100-new-feature-rc)
+# Squash multiple commits into clean, descriptive tree ($ git rebase -i HEAD~5)
+# Push RC branch to GitHub ($ git push origin 100-new-feature-rc)
+# Issue pull request (Click Pull Request button) 
+
+p. If you're new to git and GitHub, here's the longer version of these instructions.
 
 h1. Fork the Repository to Contribute Code
 
