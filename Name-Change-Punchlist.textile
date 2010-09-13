@@ -4,7 +4,8 @@ h1. Gina
 * Rename Google Group
 ** Post new name announcement to list
 * Set up new Twitter handle
-** Tweet new location on @thinktankpp
+** Tweet new location on @thinktankapp
+** Tweet new name/new handle on @ginatrapani
 * Register new domain name
 * Redirect thinktankapp.com to new domain
 * Set up thinktankapp.com/docs/ on new domain
