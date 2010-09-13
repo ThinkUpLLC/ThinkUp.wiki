@@ -72,7 +72,7 @@ When selecting HTML elements, write the selector in lowercase.
 <pre>div { /* Okay */
 DIV { /* Not okay */</pre>
 
-h3. Property-value Pairs
+h3. Property-Value Pairs
 
 Property-value pairs should be listed starting on the line after the opening curly brace. Each pair should:
 * be on its own line;
@@ -120,14 +120,12 @@ h3. Dimensions
 When denoting the dimensions -- that is, the width or height -- of an element or its margins, borders, or padding, specify the units in either <code>em</code>, <code>px</code>, or <code>%</code>. If the value of the width or height is 0, you do not need to specify units.
 
 <pre>
-  width: 100px; /* Okay */
-  width: 70%;   /* Okay */
-  width: 12em;  /* Okay */
-  width: 1;     /* Not okay */
-  width: 0;     /* Okay */
+  width: 12px; /* Okay */
+  width: 12%;  /* Okay */
+  width: 12em; /* Okay */
+  width: 12;   /* Not okay */
+  width: 0;    /* Okay */
 </pre>
-
-
 
 h1. JavaScript
 
