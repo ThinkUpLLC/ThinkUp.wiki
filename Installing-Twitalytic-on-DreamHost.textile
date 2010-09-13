@@ -1,0 +1,176 @@
+_*NOTE:* Every instance of "yourusername" and "yourdomain.com" you'll have to replace with the values appropriate to you. "yourusername" always refers to your DreamHost username, *not* your Twitter username. I'm making certain assumptions about what your DreamHost environment looks like and your mileage may vary. If you want to access Twitalytic at a URL other than yourdomain.com/tweets, or on a subdomain, you'll have to adjust accordingly._
+
+_I picked "tweets" and not "twitalytic" for the path to reduce confusion between directory names on the server and the path in the URL. I'm sure there are errors to be found and clarifications to be made--please help me clean this up!_
+
+h2. The short version:
+
+# Set your "domain":dhdomains to PHP5.
+# Make a "database":dhdatabases
+# Get "shell access":dhusers and SSH in
+# @git clone git://github.com/ginatrapani/twitalytic.git@
+# @cd twitalytic@
+@wget http://www.smarty.net/do_download.php?download_file=Smarty-2.6.26.tar.gz@
+@gunzip -c Smarty-2.6.26.tar.gz | tar -xf -@
+# @ln -s ~/yourdomain.com/tweets twitalytic/webapp@
+# "Register the app with Twitter":twitternewapp:
+*Application Website:* @http://yourdomain.com/tweets@
+*Application Type:* Browser
+*Callback URL:* @http://yourdomain.com/tweets/account/oauth.php@
+Copy the *Consumer key* and *Consumer secret*
+# Edit <em>common/config.inc.php</em>, entering the *oauth_consumer_key* and *oauth_consumer_secret* as above, plus:
+*log_location:* @/home/yourusername/twitalytic/logs/@
+*site_root_path:* @/tweets/@
+*smarty_path:* @/home/yoursusername/twitalytic//Smarty-2.6.26/@
+And the <strong>db_host</strong>, <strong>db_user</strong>, <strong>db_password</strong>, and <strong>db_name</strong> from Step 2.
+# Browse to @http://yourdomain.com/tweets/session/register.php@ and create an account.
+# Wait for the activation email and replace */u/* in the activation URL with */session/*. Activate your account and log in, then jump through the hoops to authorize Twitalytic to access your Twitter account.
+# Back in SSH, crawl your tweets: @/usr/local/php5/bin/php ~/twitalytic/crawler/crawl.php@
+# Setup a "Cron Job":dhcron to run this command every hour:
+@cd /home/yourusername/twitalytic && /usr/local/php5/bin/php /home/yourusername/twitalytic/crawler/crawl.php@
+# Enjoy!
+
+h2. The long version:
+
+h3. 1. Set your domain to use PHP 5
+
+Go to "Manage Domains":dhdomains on the "DreamHost Panel":dhpanel. Click on *Edit* next to the domain you want to use (we'll call it *yourdomain.com* from now on) and scroll down to *PHP mode* under *Web Options*. If it doesn't say *PHP 5 CGI* or *PHP 5 FastCGI*, change it so it does (either will work; DreamHost recommends FastCGI). If you're afraid this will break some of your existing scripts, you could create a new subdomain for Twitalytic instead and set that to PHP 5. Scroll down and click on *Change settings*.
+
+h3. 2. Setup your database
+
+On the DreamHost Panel's "MySQL Databases":dhdatabases page scroll down to *Create a new MySQL database*. For *Database Name* choose something unique like @john_twitalytic@. In the *Use Hostname* drop-down either choose an existing hostname, if you have one, or choose *Create a new hostname now...* If you create a new hostname, just choose e.g. "yourdomainname.com" from the drop-down on the right and in the text box to its left enter "mysql," which will create a hostname called "mysql.yourhostname.com". Next to *First User* you can either choose an existing user or create a new one. If you create a new one you'll have to pick something unique, and of course come up with a new--strong!--password and enter it in both password boxes. Make note of all of these values (you'll need them later) and click on *Add new database now!*
+
+h3. 3. Make sure you have shell access
+
+On the DreamHost Panel's "Manage Users":dhusers page, find the username that you usually use to upload files to your site and click *Edit* next to it. Next to *User Account Type* check the *Shell account* radio button. Scroll to the bottom and click *Save changes*.
+
+h3. 4. SSH to your shell account
+
+On Linux, Unix or OS X you can just type *ssh yourusername@yourdomain.com* in a terminal window. In Windows you'll need to download an SSH client like "PuTTY":putty (free). Once you're connected you should be in your home directory (if you type @pwd@ ("print working directory") it should tell you something like */home/yourusername*).
+
+h3. 5. Clone the GitHub repository
+
+Inside your home directory you will have a subdirectory for each of your domains and subdomains (type @ls@ if you want to see them listed). Your first impulse may be to switch to one of those subdirectories (domains) to install Twitalytic there, but I recommend putting it its own subdirectory so that not all of its files will be accessible from the web (later I'll show you how to make the "webapp" directory publicly accessible). So, to download the Twitalytic source, type @git clone git://github.com/ginatrapani/twitalytic.git@. Git will work its magic and put its files in a subdirectory called *twitalytic*, e.g. */home/yourusername/twitalytic*.
+
+(If you want the subdirectory to be called something different, you can instead type @git clone git://github.com/ginatrapani/twitalytic.git somedirectory@.)
+
+h3. 6. Install Smarty
+
+DreamHost doesn't provide "Smarty":smarty, the template system Twitalytic needs, so you have to download it and install it. First, switch to the new Twitalytic directory: @cd twitalytic@ Now, download Smarty using wget: @wget http://www.smarty.net/do_download.php?download_file=Smarty-2.6.26.tar.gz@.
+
+Now unzip Smarty by typing @gunzip -c Smarty-2.6.26.tar.gz | tar -xf -@. This will unpack Smarty into a subdirectory, e.g. */home/username/twitalytic/Smarty-2.6.26*@.
+
+h3. 7. Set up a symbolic link to _webapps_
+
+Now it's time to make the *webapps* directory publicly accessible on the web. Let's say you want to access Twitalytic at *http://yourdomain.com/tweets*, so you'll make a symbolic link or shortcut to */home/yourusername/twitalytic/webapps* from */home/username/yourdomain.com/tweets*. To do this, first switch to your home directory by typing @cd ~@ ("~" is synonymous with your home directory). Now make the link by typing @ln -s yourdomain.com/tweets twitalytic/webapp@.
+
+You can check to make sure the directory has been created by typing @cd ~/yourdomain.com/tweets@. If you don't get a "No such file or directory" error, it worked.
+
+h3. 8. Register your app with Twitter
+
+Since you're hosting Twitalytic yourself, you have to register it as an app with Twitter. Head over to Twitter's "Applications page":twitterapps and click on "Register a new application":twitternewapp. For *Application Name* put something unique like "John's Twitalytic." Enter anything in *Description* (it just can't be blank). For *Application Website* put the URL you set up in the previous step, e.g. @http://yourdomain.com/tweets@. For *Application Type* choose *Browser*. Finally, for *Callback URL* put e.g. @http://yourdomain.com/tweets/account/oauth.php@. Finally, click on *Save*.
+
+On the next page Twitter will give you some information. Copy down the *Consumer key* and the *Consumer secret* for later.
+
+h3. 9. Edit Twitalytic configuration files
+
+h4. 9a. Edit _common/config.inc.php_
+
+Type @nano -w common/config.php@. This will give you a nice Notepad/TextEdit-like editor showing the configuration file. An important thing to remember here is that the values you enter here must be enclosed in quotation marks (single or double, but they must match), and each line must end with a semicolon (@;@). Find the following lines.
+
+bc. $TWITALYTIC_CFG['oauth_consumer_key'] = 'yourconsumerkey';
+$TWITALYTIC_CFG['oauth_consumer_secret'] = 'yourconsumersecret';
+
+Replace *yourconsumerkey* with the *Consumer key* you copied down in the last step. Replace *yourconsumersecret* with the *Consumer secret* you got.
+
+Now scroll down to this line:
+
+bc. $TWITALYTIC_CFG['log_location'] = '/your-path-to/twitalytic/crawler/logs/';
+
+And replace */your-path-to/twitalytic/crawler/logs/* with e.g. @/home/yourusername/twitalytic/logs/@.
+
+On this line:
+
+bc. $TWITALYTIC_CFG['site_root_path'] = '/';
+
+Replace */* with e.g. @/tweets/@ (i.e. the part of the URL after "yourdomain.com").
+
+Next we have to tell it where we installed Smarty in Step 6. Find this line:
+
+bc. $TWITALYTIC_CFG['smarty_path'] = '/usr/local/php5/lib/php/smarty/libs/';
+
+And replace */usr/local/php5/lib/php/smarty/libs/* with e.g. @/home/yoursusername/twitalytic//Smarty-2.6.26/@.
+
+Now, remember the database we set up? Have those values ready. Scroll down to these lines:
+
+bc. $TWITALYTIC_CFG['db_host'] = "localhost";
+$TWITALYTIC_CFG['db_user'] = "user";
+$TWITALYTIC_CFG['db_password'] = "s3cret";
+$TWITALYTIC_CFG['db_name'] ="twitalytic";
+
+Replace *localhost* with the hostname you chose, e.g. @mysql.yourdomain.com@. Replace @username@ with the username you chose, e.g. @john_twitalytic@, and replace *s3cret* with the corresponding password. Replace the database name, *twitalytic*, with the database you chose, e.g. @john_twitalytic@.
+
+Finally, save the file by pressing *Ctrl+X*, then pressing *Y* when it asks you if you want to "Save modified buffer", and pressing enter when it asks for the "File Name to Write" (so it will save over the already-existing file).
+
+h4. 9b. Edit _crawler/config.crawler.inc.php_
+
+Type @nano -w crawler/config.crawler.inc.php@. On this line:
+
+bc. $INCLUDE_PATH = "/Users/gina/Sites/twitalytic/common";
+
+Replace */Users/gina/Sites/twitalytic/common* with e.g. @/home/yourusername/twitalytic/common@
+
+Save the file by pressing *Ctrl+X* then *Y* then *enter*.
+
+h4. 9c. Edit _webapp/config.webapp.inc.php_
+
+Type @nano -w webapp/config.webapp.inc.php@ and then do exactly what you did in *9b*.
+
+h3. 10. Create an Twitalytic account
+
+Open your web browser and navigate to e.g. @http://yourdomain.com/tweets/session/register.php@ Fill it out and submit it, whereupon you'll be sent an email with an activation link.
+
+However, in the alpha version of Twitalytic the activation link is broken! It will look like this:
+
+bc. http://yourdomain.com//tweets/u/activate.php?usr=you@example.com&code=1234
+
+You will have to change */u/* to */session/* so it looks like this:
+
+bc. http://yourdomain.com/tweets/session/activate.php?usr=you@example.com&code=1234
+
+Browse to that URL and your account will be activated. Click on the link to setup your Twitter account and jump through the hoops to authorize Twitalytic to access your Twitter account.
+
+h3. 11. Crawl your tweets
+
+Twitalytic won't do anything until the crawler has run. To run it manually, go back to your SSH window (Step 4) and from the Twitalytic directory (e.g. @cd ~/twitalytic@) run the crawler like this:
+
+bc. /usr/local/php5/bin/php crawler/crawl.php
+
+(We have to give the full path to PHP 5 because otherwise DreamHost defaults to PHP 4 and falls over.)
+
+Nothing will happen for a few minutes, and then you'll be returned to the command prompt. When you go back to Twitalytic in your web browser you should see some of your recent tweets. That means it's working!
+
+h3. 12. Set up a cron job to crawl your tweets periodically
+
+Because Twitter limits the number of data requests an app makes each hour, it probably won't be able to crawl all of your tweets and replies in one go. This means you'll have to crawl periodically to get all of your tweets, and to get new tweets. Instead of having to enter the crawl command every hour, you can tell DreamHost to do it automatically for you.
+
+Go to the DreamHost Panel and on the "Cron Jobs":dhcron page click *Add New Cron Job*. For *User* choose the same shell user you chose in Step 3. Give it a meaningful *Title* like "Twitalytic Crawler." For *Email output to* put in your email address---you'll want to remove this later, but for now it's useful to make sure everything is running smoothly. Make sure *Status* is "Enabled." For *Command to run* enter the following:
+
+bc. /usr/local/php5/bin/php /home/yourusername/yourdomain.com/twitalytic/crawler/crawl.php
+
+bc. cd /home/yourusername/twitalytic && /usr/local/php5/bin/php /home/yourusername/twitalytic/crawler/crawl.php 
+
+Check the *Use locking* box and for *When to run* choose *Hourly*. Then click on *Edit* to save your changes.
+
+bq. <p>*NOTE: This does not work right now.* The following error happens when DreamHost attempts to run the cron job:</p><pre>Warning: fopen(/home/yourusername/logs/crawler.log): failed to open stream: Permission denied in /home/yourusername/yourdomain.com/twitalytic/common/class.Logger.php on line 41
+can't open file /home/yourusername/logs/crawler.log</pre>This appears to be related to how realpath() is handled when 
+
+[dhpanel]https://panel.dreamhost.com/
+[dhdomains]https://panel.dreamhost.com/index.cgi?tree=domain.manage
+[dhdatabases]https://panel.dreamhost.com/index.cgi?tree=goodies.mysql
+[dhusers]https://panel.dreamhost.com/index.cgi?tree=users.users
+[putty]http://www.chiark.greenend.org.uk/~sgtatham/putty/
+[smarty]http://www.smarty.net/
+[twitterapps]http://twitter.com/oauth_clients/
+[twitternewapp]http://twitter.com/apps/new
+[dhcron]https://panel.dreamhost.com/index.cgi?tree=goodies.cron
+[phprealpath]http://php.net/realpath
