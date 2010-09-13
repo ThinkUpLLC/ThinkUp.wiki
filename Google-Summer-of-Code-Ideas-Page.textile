@@ -12,17 +12,19 @@ Students interested in applying to work on ThinkTank this summer should do the f
 
 4. Finally, fill out "our application questions here":https://spreadsheets.google.com/viewform?formkey=dG8tVzZMem5iZWl5d1VwbXVqQU5MSHc6MA. 
 
-h2. We will review all GSoC applications starting April 15th, not before then.
+h2. We will review all GSoC applications starting April 15th.
 
-Between now and then, you'll increase your chances by making a good impression. You'll make a good impression by contributing to the conversation on the mailing list in a smart and meaningful way, working on the code and issuing pull requests via GitHub, helping write documentation on the wiki, and demonstrating superior communication skills.
+Between now and April 15th, you'll increase your application's chances of acceptance by making a good impression on the community and on your potential mentors. You'll make a good impression by contributing to the conversation on the mailing list in a smart and meaningful way, working on the code and issuing pull requests via GitHub, writing/editing documentation on the wiki, and demonstrating superior communication skills.
 
 *IMPORTANT:* Keep our project mailing list on topic. Don't post to the mailing list just to introduce yourself or ask us to review your GSoC application. Every mailing list post should be about a specific ThinkTank-related question or comment. We do ban users from the mailing list for off-topic posts.
 
 Thanks for your interest!
 
-Suggested ThinkTank-related Google Summer of Code projects:
+h1. Suggested ThinkTank-related Google Summer of Code projects:
 
-h1. Reply "Smart Playlists" and News Feed
+This is the start of a suggested list of projects to work on this summer.
+
+h2. Reply "Smart Playlists" and News Feed
 
 **Must have JavaScript/jQuery/AJAX experience**
 
@@ -39,7 +41,7 @@ h1. Reply "Smart Playlists" and News Feed
 
 * "Relevant Mailing List Thread":http://groups.google.com/group/thinktankapp/browse_thread/thread/f463eb319db05285
 
-h1. Data Visualization Plugins
+h2. Data Visualization Plugins
 
 **Web API experience**
 
@@ -48,7 +50,7 @@ h1. Data Visualization Plugins
 * "Relevant mailing list thread":http://groups.google.com/group/thinktankapp/browse_thread/thread/80306a224f2ea5bd
 
 
-h1. Installation Simplification and Auto-Updates
+h2. Installation Simplification and Auto-Updates
 
 **Must know PHP/MySQL**
 
@@ -58,7 +60,7 @@ h1. Installation Simplification and Auto-Updates
 
 * "Relevant mailing list thread":http://groups.google.com/group/thinktankapp/browse_thread/thread/fb63767116e6b0de
 
-h1. Geo-Location Awareness and Visualizations
+h2. Geo-Location Awareness and Visualizations
 
 **Must know PHP/MySQL**
 
@@ -66,13 +68,13 @@ h1. Geo-Location Awareness and Visualizations
 
 * "Relevant mailing list thread":http://groups.google.com/group/thinktankapp/browse_thread/thread/b202d039b1c76097
 
-h1. Data Source Input Plugins
+h2. Data Source Input Plugins
 
 **Web API experience**
 
 * Create ThinkTank plugins that pull data from social networks like Buzz, LinkedIn, Flickr, Google Moderator, and YouTube
 
-h1. Code Cleanup and Upgrades
+h2. Code Cleanup and Upgrades
 
 **PHP, OOP, MVC, regression testing experience**
 
@@ -84,19 +86,19 @@ h1. Code Cleanup and Upgrades
 
 * "Relevant mailing list thread":http://groups.google.com/group/thinktankapp/browse_thread/thread/316a674e91c00298
 
-h1. OAuth Support/Proxy
+h2. OAuth Support/Proxy
 
 **OAuth API experience**
 
 * ThinkTank could become an endpoint for authentication for the Twitter API, to proxy calls to the Twitter service and route content to any connected networks.
 
-h1. RSSCloud and PubSubHubBub support
+h2. RSSCloud and PubSubHubBub support
 
 **Realtime feed experience**
 
 * By supporting these realtime feed formats, content from ThinkTank instances could be distributed immediately without relying on one of the connected social networks.
 
-h1. Messaging plugins/framework
+h2. Messaging plugins/framework
 **Web API experience**
 
 * Create a system for direct messaging people who respond to a ThinkTank question, using the DM API on Twitter, messaging API on Facebook, or other network-appropriate systems.
