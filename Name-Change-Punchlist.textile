@@ -9,6 +9,7 @@ h1. Gina
 * Register new domain name
 * Redirect thinktankapp.com to new domain
 * Set up thinktankapp.com/docs/ on new domain
+* Move Smarterware and thinktank01.aaas.org installations to appropriate URL (keep subdomain, just change folder)
 
 h1. Anil
 * Update ThinkTank page on ExpertLabs.org
