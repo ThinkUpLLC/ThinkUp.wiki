@@ -102,7 +102,7 @@ $ git remote
 
 p. You'll see upstream listed there.
 
-h2. Rebase Your Development Branch on the Latest Upstream
+h2(#gitrebase). Rebase Your Development Branch on the Latest Upstream
 
 p. To keep your development branch up to date, rebase your changes on top of the current state of the upstream master. If you've set up an upstream branch as detailed above, and a development branch called 100-retweet-bugfix, you'd update upstream and rebase your branch like so:
 
@@ -179,7 +179,7 @@ h1. Contributors: Help Create Clean Commit Trees
 
 p. One of the great things about git (and similar tools) is that branching and merging is easy, cheap, and mostly just works. That gives us a lot of freedom to work asynchronously with only light coordination. But with great freedom comes great responsibility! And the thing we need to be responsible for is how messy the tree becomes over time. Messy trees are messy, but they also make it more difficult to do regression testing, manage tags/releases, and so on.
 
-h2(#gitrebase). Use git-rebase for Clean Merges
+h2(#gitrebase1). Use git-rebase for Clean Merges
 
 p. One technique that really helps create clean commits is using <code>git-rebase</code>. Let's say you're working on a new plugin in your own branch and you start with something like this:
 
