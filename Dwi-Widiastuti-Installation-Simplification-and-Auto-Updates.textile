@@ -9,13 +9,23 @@ Goal to this project is to simplify the ThinkTank installation process and imple
 </p>
 
 <p>
-There will be a 4 steps installation :  
+There will be four installation steps and each step has it own method on ThinkTankInstaller class :  
 </p>
 <ol>
-<li>Requirements check</li>
-<li>Database Setup</li>
-<li>Configure Site</li>
-<li>Finish</li>
+<li>
+  <div>Requirements check</div>
+  <div>I'd like to create a method to check PHP version, cURL, GD lib and MySQL version. This is a mockup that I created to give a brief description : </div>
+</li>
+<li>
+  <div>Database Setup</div>
+  <div>I'd like to create a method to check PHP version, cURL, GD lib and MySQL version.</div>
+</li>
+<li>
+  <div>Configure Site</div>
+</li>
+<li>
+  <div>Finish</div>
+</li>
 </ol>
 
 <h3>Implement an Auto-Update Feature (Notification)</h3>
