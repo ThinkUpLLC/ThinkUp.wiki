@@ -111,11 +111,11 @@ This one's a bit tricky. If you followed this guide closely, your Apache install
 For example, lets say you want your ThinkUp installation to be accessible at http://www.yourserver.com/thinkup/ . With your favorite text editor, edit Apache's configuration file (c:\xampp\apache\conf\httpd.conf) and add these lines at the end:
 
 
-bc. <Directory "c:/git/thinkup/webapp">
+bc. <Directory "c:/git/ThinkUp/webapp">
 Order allow,deny
 Allow from all
 </Directory>
-Alias /thinkup "c:/git/thinkup/webapp"
+Alias /thinkup "c:/git/ThinkUp/webapp"
 
 
 Now, restart Apache. Your ThinkUp installation webfiles are now accessible to your webserver.
