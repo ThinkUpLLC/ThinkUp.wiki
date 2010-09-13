@@ -1,4 +1,4 @@
-This page is a list of suggested projects for Google Summer of Code 2010 applicants. Students, "apply here"https://spreadsheets.google.com/viewform?formkey=dG8tVzZMem5iZWl5d1VwbXVqQU5MSHc6MA.
+This page is a list of suggested projects for Google Summer of Code 2010 applicants. Students, "apply here":https://spreadsheets.google.com/viewform?formkey=dG8tVzZMem5iZWl5d1VwbXVqQU5MSHc6MA.
 
 **Must know PHP/MySQL**
 
