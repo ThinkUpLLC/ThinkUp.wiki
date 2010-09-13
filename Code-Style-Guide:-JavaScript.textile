@@ -1,0 +1,157 @@
+h1. JavaScript
+
+h3. Indentation
+
+Use an indent of 2 spaces, with no tabs.
+
+h3. Names
+
+Functions and variables should be named using lowerCamelCase. 
+
+h3. Braces
+
+Always use curly braces, even in situations where they are technically optional. Having them increases readability and decreases the likelihood of logic errors being introduced as the codebase continues to evolve.
+
+Opening curly braces should never be on their own new line.
+
+Closing curly braces should always be on their own new line.
+
+h3. Semicolons
+
+To avoid semicolon insertion (Q: What's that? A: "See Wikipedia":http://en.wikipedia.org/wiki/JavaScript_syntax#Whitespace_and_semicolons), end all statements with a semicolon, except for <code>for</code>, <code>function</code>, <code>if</code>, <code>switch</code>, <code>try</code>, and <code>while</code>.
+
+For the same reason, a function's return value expression must start on the same line as the <code>return</code> keyword.
+
+Semicolons must also follow functions declared in this manner:
+
+<pre>result = function (parameter) {
+  // Statements.
+};</pre>
+
+and <code>do-while</code> control statements:
+
+<pre>do {
+  // Statements.
+} while (condition);</pre>
+
+h3. Comments
+
+Non-documentation comments -- that is, explanatory "what does this block of code do?"-type comments -- are strongly encouraged. Concerned about performance? Don't worry, comments can be removed by Javascript compression utilities for use on production servers.
+
+Comments should use capitalized sentences with punctuation. Comments should be on a separate line immediately before the code line or block they reference.
+
+<pre>// Unselect all checkboxes.
+result = unselectCheckboxes(myArray);
+</pre>
+
+If each line of a list needs a separate comment, the comments may be given on the same line and may be formatted to a uniform indent for readability.
+
+<pre>var parameter1 = 'foo';            // Parameter 1 comment goes here.
+var parameter2 = 'barbaz';         // Parameter 2 comment goes here.
+var parameter3 = 'someothervalue'; // Parameter 3 comment goes here.
+</pre>
+
+C style comments (<code>/* Comment goes here. */</code>) and C++ style comments (<code>// Comment goes here.</code>) are both fine.
+
+h3. Operators
+
+All binary operators (operators that come between two values), such as <code>+</code>, <code>-</code>, <code>=</code>, <code>!=</code>, <code>==</code>, <code>></code>, <code>&&</code>, <code>||</code>, etc. should have a space before and after the operator, for readability.
+
+<pre>var string = 'Foo' + bar;
+var string += 'Foo';
+if ((someQty < otherQty) && (someBoolean == true)) {
+  doStuff();
+}</pre>
+
+Unary operators (operators that operate on only one value), such as <code>++</code>, <code>!</code>, etc. should not have a space between the operator and the variable or number they are operating on.
+
+<pre>someInt++;
+if (!condition) {
+  action();
+}</pre>
+
+Javascript has one ternary operator (operators that operate on three values) called the conditional operator. The ternary operator should have a space on either side of the <code>?</code> and the <code>:</code>.
+
+<pre>condition ? result1 : result2;</pre>
+
+h3. Control Statements
+
+Control statements should be made with:
+* one space between the control keyword and opening parenthesis (to distinguish control statements from function calls);
+* no spaces between the opening parenthesis and the first condition; 
+* spacing around any logical operators as previously described; 
+* no spaces between the last condition and the closing parenthesis; and
+* one space between the closing parenthesis and the opening curly brace.
+
+An example <code>if</code> statement:
+
+<pre>if (condition1 || condition2) {
+  action1();
+}
+elseif (condition3 && condition4) {
+  action2();
+}
+else {
+  defaultAction();
+}</pre>
+
+An example <code>switch</code> statement:
+
+<pre>switch (condition) {
+  case 1:
+    action1();
+    break;
+
+  case 2:
+    action2();
+    break;
+
+  default:
+    defaultAction();
+}</pre>
+
+An example <code>try</code> statement:
+
+<pre>try {
+  // Statements.
+}
+catch (variable) {
+  // Error handling.
+}
+finally {
+  // Statements.
+}</pre>
+
+h3. Functions
+
+Functions should be called with:
+* no spaces between the function name, the opening parenthesis, and the first parameter;
+* spaces between commas and each parameter; and
+* no space between the last parameter, the closing parenthesis, and the semicolon.
+
+<pre>myVar = myFunction(parameter1, parameter2, parameter3);</pre>
+
+Functions should be defined using the same spacing as function calls, except that there should be a single space between the function name and the opening parenthesis. This avoids confusion when dealing with anonymous functions (<code>function (e) {}</code>).
+
+<pre>function myFunction (parameter1, parameter2) {
+  alert("This JS file does fun message popups.");
+  return false;
+}</pre>
+
+h3. Arrays
+
+Arrays should be formatted with a space separating each element and assignment operator, if applicable. If the line spans longer than 80 characters, each element should be broken into its own line, and indented one level.
+
+<pre>var shortArray = ['hello', 'world'];
+var longArray = [
+  'hello',
+  'world',
+  'foo',
+  'bar',
+  'baz'
+];
+</pre>
+
+h3. jQuery Snippet Formatting
+
+TODO (some of the above style rules for straight Javascript might not make sense for jQuery snippets.)
