@@ -28,7 +28,11 @@ You won't make a good impression by posting messages to the mailing list asking 
 
 In short, show us you're a superstar with something to offer.
 
-*IMPORTANT:* Keep the ThinkTank project mailing list on topic. Don't post to the mailing list just to introduce yourself or ask us to review your GSoC application or what you need to do to apply for GSoC. Every mailing list post should be about a specific ThinkTank-related question or comment. We do ban users from the mailing list for off-topic posts. If you have a GSoC-related question, ask it on the GSoC mailing list.
+h3. Important Note on Mailing List Etiquette
+
+Knowing how to communicate well on an open source project mailing list is a required skill for this job. Your mailing list posts will be part of your GSoC application.
+
+Keep the ThinkTank project mailing list on topic. Don't post to the mailing list just to introduce yourself or ask us to review your GSoC application or what you need to do to apply for GSoC. Every mailing list post should be about a specific ThinkTank-related question or comment. We do ban users from the mailing list for off-topic posts. If you have a GSoC-related question, ask it on the GSoC mailing list.
 
 Thanks for your interest!
 
