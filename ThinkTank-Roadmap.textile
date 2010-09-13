@@ -4,12 +4,6 @@ This page details the current ThinkTank projects-in-progress. A project will app
 
 Join the "project mailing list":http://groups.google.com/group/thinktankapp to propose additions to this list.
 
-h1. Project: Facebook plugin
-
-* Add support for Facebook pages
-** Modify the instances or owner_instances table to support fetching data from an FB page
-** Genericize this enough to make it handle a Twitter saved search for a hashtag, keyword, or user
-
 h1. Assorted New Features Already in the Issues List
 
 * Capture friends' Twitter favorites/Facebook likes, add tab/sub-tab displaying those ("Issue #20":http://github.com/ginatrapani/thinktank/issues#issue/20)
@@ -29,14 +23,14 @@ h1. Project: Simplify Installation and Upgrades
 
 See notes on this in the [[Google Summer of Code Ideas Page]].
 
+Something to consider as we write the upgrading mechanisms and API: "Semantic versioning":http://semver.org/
+
 h1. Project: Refine the plug-in architecture
 
 **IMMEDIATE TODO'S:**
 
 * Build plugin options interface so that configuration comes out of config.inc.php
-* Plugin-ify the Twitter account/oauth.php and Facebook FBsavesession.php pieces
 * Convert ReCAPTCH and Bit.ly support to plugins
-* Build URL expansion plugin (now that LongURL is gone)
 
 **BACKGROUND:**
 
@@ -48,10 +42,10 @@ Here's an update on the current state of the pluggable architecture:
 
 **Files**
 
-* All plugin files are now located in a single place, common/plugins/.
-* Each individual plugin has its own subfolder there, so the Twitter plugin is in common/plugins/twitter/.
-* Templates for rendering plugin-specific things on the frontend are in a templates subdirectory, ie, common/plugins/twitter/templates/.
-* Classes the plugin requires should be in a lib subdirectory, ie, common/plugins/twitter/lib/.
+* All plugin files are now located in a single place, webapp/plugins/.
+* Each individual plugin has its own subfolder there, so the Twitter plugin is in webapp/plugins/twitter/.
+* Templates for rendering plugin-specific things on the frontend are in a templates subdirectory, ie, webapp/plugins/twitter/view/.
+* Classes the plugin requires should be in a lib subdirectory, ie, common/plugins/twitter/model/.
 * Right now the only webapp plugin that's working is the configuration screen.
 
 **Database**
@@ -61,7 +55,7 @@ Here's an update on the current state of the pluggable architecture:
 
 **Future plans:**
 
-My vision is that ThinkTank plugins will work like WordPress: you drop a folder into the common/plugins/ directory, and it gets listed in the webapp as "Inactive." Click a link to activate the plugin (insert its row into the db, set is_active to 1, run any relevant installation routines) and the crawler and webapp will execute the methods it registers from there on in. 
+My vision is that ThinkTank plugins will work like WordPress: you drop a folder into the webapp/plugins/ directory, and it gets listed in the webapp as "Inactive." Click a link to activate the plugin (insert its row into the db, set is_active to 1, run any relevant installation routines) and the crawler and webapp will execute the methods it registers from there on in. 
 
 See also: [[ThinkTank Plugin Hooks Wish List]]
 
@@ -75,8 +69,13 @@ Two sections:
 ** Write user guide to app versions as "tagged here":http://github.com/ginatrapani/thinktank/downloads
 
 * For developers
+** PHPDocumentor class documentation (See Issue #98)
 ** GitHub help and hints
 
+h1. Project: API
+
+* Output both JSON and RSS
+* Implement Twitter API?
 
 h1. Project: Code Upgrades
 
