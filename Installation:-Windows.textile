@@ -1,4 +1,4 @@
-_*NOTE:* We're making certain assumptions about what your environment looks like and your mileage may vary. If you want to access ThinkTank at a URL other than yourdomain.com/thinktank, or on a subdomain, you'll have to adjust accordingly._
+_*NOTE:* We're making certain assumptions about what your environment looks like and your mileage may vary. If you want to access ThinkUp at a URL other than yourdomain.com/thinkup, or on a subdomain, you'll have to adjust accordingly._
 
 _I'm sure there are errors to be found and clarifications to be made--please help clean this page up!_
 
@@ -13,7 +13,7 @@ h3. Contents
 h2(#assumptions). General Assumptions:
 
 # You have a Windows computer that is accessible from the internet. For best security, your computer should be up to date with all available patches and updates.
-# You have access to an SMTP (mail) server, either locally on your server or accessible via your network. Otherwise, ThinkTank can't send any email and much of its functionality will be disabled.
+# You have access to an SMTP (mail) server, either locally on your server or accessible via your network. Otherwise, ThinkUp can't send any email and much of its functionality will be disabled.
 
 
 h2(#short-setup). The short version:
@@ -21,20 +21,20 @@ h2(#short-setup). The short version:
 # Install Git for Windows ("http://help.github.com/win-git-installation/":http://help.github.com/win-git-installation/)
 # Generate SSH Keys ("http://help.github.com/msysgit-key-setup/":http://help.github.com/msysgit-key-setup/)
 # Install XAMPP ("http://www.apachefriends.org/en/xampp.html":http://www.apachefriends.org/en/xampp.html)
-# Get the latest ThinkTank files from GitHub @git clone git://github.com/ginatrapani/thinktank.git@
+# Get the latest ThinkUp files from GitHub @git clone git://github.com/ginatrapani/thinkup.git@
 # Make a MySQL database
 # Edit httpd.conf to point to webapp directory
 # "Register the app with Twitter":twitternewapp:
-*Application Website:* @http://yourdomain.com/thinktank@
+*Application Website:* @http://yourdomain.com/thinkup@
 *Application Type:* Browser
-*Callback URL:* @http://yourdomain.com/thinktank/plugins/twitter/auth.php@
+*Callback URL:* @http://yourdomain.com/thinkup/plugins/twitter/auth.php@
 Copy the *Consumer key* and *Consumer secret*
 # Rename <em>webapp/config.sample.inc.php</em> to <em>webapp/config.inc.php</em>, and enter the *oauth_consumer_key* and *oauth_consumer_secret* as above, plus:
-*log_location:* @/home/yourusername/thinktank/logs/@
-*site_root_path:* @/thinktank/@
+*log_location:* @/home/yourusername/thinkup/logs/@
+*site_root_path:* @/thinkup/@
 And the <strong>db_host</strong>, <strong>db_user</strong>, <strong>db_password</strong>, and <strong>db_name</strong> from Step 2.
-# Browse to @http://yourdomain.com/thinktank/session/register.php@ and create an account.
-# Wait for the activation email, click on the link it contains to activate your account and log in, then jump through the hoops to authorize ThinkTank to access your Twitter account.
+# Browse to @http://yourdomain.com/thinkup/session/register.php@ and create an account.
+# Wait for the activation email, click on the link it contains to activate your account and log in, then jump through the hoops to authorize ThinkUp to access your Twitter account.
 # Create a batch file to run crawler automatically
 
 
@@ -42,7 +42,7 @@ h2(#long-setup). The long version:
 
 h3. 1. Install GIT for Windows
 
-In a nutshell, just follow the instructions for downloading and installing GIT for Windows at "http://help.github.com/win-git-installation/":http://help.github.com/win-git-installation/ . Don't worry about any of the installation options - simply choosing all of the defaults during installation will give you a GIT environment that will work just fine with ThinkTank.
+In a nutshell, just follow the instructions for downloading and installing GIT for Windows at "http://help.github.com/win-git-installation/":http://help.github.com/win-git-installation/ . Don't worry about any of the installation options - simply choosing all of the defaults during installation will give you a GIT environment that will work just fine with ThinkUp.
 
 
 
@@ -53,15 +53,15 @@ Once again, just follow instructions at "http://help.github.com/msysgit-key-setu
 
 h3. 3. Install XAMPP
 
-XAMPP is an nicely packaged and easy to install Apache distribution containing, among other programs, MySQL and PHP, which are necessary for ThinkTank. For the purposes of this guide, we're going to assume that you're using XAMPP as your serving platform.
+XAMPP is an nicely packaged and easy to install Apache distribution containing, among other programs, MySQL and PHP, which are necessary for ThinkUp. For the purposes of this guide, we're going to assume that you're using XAMPP as your serving platform.
 
 You can download XAMPP from "http://www.apachefriends.org/en/xampp-windows.html":http://www.apachefriends.org/en/xampp-windows.html . Get the basic (not XAMPP Lite) package.
 
-Go ahead and start the XAMPP installation. Simply choosing the defaults will give you all the tools you need to run ThinkTank. Note: by default, the XAMPP will say that it will install at c:\ . However, this will actually create the folder c:\xampp and install all files into it. For the rest of this guide, we'll assume this is where the XAMPP files are.
+Go ahead and start the XAMPP installation. Simply choosing the defaults will give you all the tools you need to run ThinkUp. Note: by default, the XAMPP will say that it will install at c:\ . However, this will actually create the folder c:\xampp and install all files into it. For the rest of this guide, we'll assume this is where the XAMPP files are.
 
-After the installation is finished, press 1 (start control panel). This opens up the XAMPP Control Panel. (Note: you should also have shortcuts on your desktop to launch the XAMPP Control Panel as well). We're going to start the Apache and MySQL servers, which are all you need to run ThinkTank. First, start the Apache server. You'll probably get a Windows firewall warning stating that the program's trying to communicate to the network. You'll have the option to allow access to local and public networks. If you want your server to be accessible from the internet (probably yes), make sure the "public" option is selected. Next, start the MySQL server. Once again, you'll probably get another firewall warning. However, the MySQL server does NOT have to be accessible on the network for ThinkTank to work. Therefore, we'd recommend setting the firewall to block all network access.
+After the installation is finished, press 1 (start control panel). This opens up the XAMPP Control Panel. (Note: you should also have shortcuts on your desktop to launch the XAMPP Control Panel as well). We're going to start the Apache and MySQL servers, which are all you need to run ThinkUp. First, start the Apache server. You'll probably get a Windows firewall warning stating that the program's trying to communicate to the network. You'll have the option to allow access to local and public networks. If you want your server to be accessible from the internet (probably yes), make sure the "public" option is selected. Next, start the MySQL server. Once again, you'll probably get another firewall warning. However, the MySQL server does NOT have to be accessible on the network for ThinkUp to work. Therefore, we'd recommend setting the firewall to block all network access.
 
-ThinkTank needs PHP's Curl extension to work. However, by default this extension is disabled. Enabling it is easy, though. Just open the php.ini file in your favorite text editor (located at c:\xampp\php\php.ini, if you're following the defaults. Just find this line:
+ThinkUp needs PHP's Curl extension to work. However, by default this extension is disabled. Enabling it is easy, though. Just open the php.ini file in your favorite text editor (located at c:\xampp\php\php.ini, if you're following the defaults. Just find this line:
 
 @;extension=php_curl.dll@
 
@@ -74,131 +74,131 @@ Go back to the XAMPP Control Panel, and stop Apache. Then, start it again.
 One last thing - We highly recommend you read XAMPP's "security notes":http://www.apachefriends.org/en/xampp-windows.html#1221, especially if you're going to be live on the internet.
 
 
-h3. 4. Get the latest ThinkTank files from github
+h3. 4. Get the latest ThinkUp files from github
 
-First, create a folder on your hard drive to store the files from git for ThinkTank (say, c:\git). Then, start Git Bash. At the command line, change into your directory ...
+First, create a folder on your hard drive to store the files from git for ThinkUp (say, c:\git). Then, start Git Bash. At the command line, change into your directory ...
 
 @cd c:\git@
 
-... and type this command to get the ThinkTank files:
+... and type this command to get the ThinkUp files:
 
-@git clone git://github.com/ginatrapani/thinktank.git@
+@git clone git://github.com/ginatrapani/thinkup.git@
 
-You now have all of the latest ThinkTank files in the folder c:\git\thinktank .
+You now have all of the latest ThinkUp files in the folder c:\git\thinkup .
 
 
-h3. 5. Make a database for ThinkTank
+h3. 5. Make a database for ThinkUp
 
-The default installation of XAMPP includes phpMyAdmin, a web-based MySQL client. We'll use this to create and setup the database for ThinkTank.
+The default installation of XAMPP includes phpMyAdmin, a web-based MySQL client. We'll use this to create and setup the database for ThinkUp.
 
 * In a web browser, go to phpMyAdmin: http://127.0.0.1/phpmyadmin/ 
-* From the main page, create a new database (we'll call it tt_thinktank_db for the rest of this guide).
-* In the left panel, select the ThinkTank database; then in the right pane, click the Import tab.
-* In the box "File to Import", browse for the ThinkTank database creation script (c:\git\thinktank\sql\build-db_mysql.sql). Then, press Go. This creates all of the tables and such ThinkTank needs.
+* From the main page, create a new database (we'll call it tt_thinkup_db for the rest of this guide).
+* In the left panel, select the ThinkUp database; then in the right pane, click the Import tab.
+* In the box "File to Import", browse for the ThinkUp database creation script (c:\git\thinkup\sql\build-db_mysql.sql). Then, press Go. This creates all of the tables and such ThinkUp needs.
 
-Now we need to create a special database user to access the ThinkTank database
+Now we need to create a special database user to access the ThinkUp database
 
 * Go back to phpMyAdmin's home screen. 
-* Click the Privileges tab to create a new user for accessing the database (say, _thinktank_). Give this new user a good password.
-* Give it SELECT, INSERT, UPDATE and DELETE privileges on the tt_thinktank_db database.
+* Click the Privileges tab to create a new user for accessing the database (say, _thinkup_). Give this new user a good password.
+* Give it SELECT, INSERT, UPDATE and DELETE privileges on the tt_thinkup_db database.
 
 
 
 h3. 6. Alter httpd.conf to point to webapp directory
 
-This one's a bit tricky. If you followed this guide closely, your Apache installation is separate from your ThinkTank installation. This is great for security reasons, but as it stands right now your webserver can't access the ThinkTank webfiles. Now, you could just manually copy and paste the files from the webapp directory to apache's web directory (c:\xampp\htdocs\), but you'd have to do this every time ThinkTank is updated. A better solution would be to edit Apache's configuration file to point automatically to the webapp directory.
+This one's a bit tricky. If you followed this guide closely, your Apache installation is separate from your ThinkUp installation. This is great for security reasons, but as it stands right now your webserver can't access the ThinkUp webfiles. Now, you could just manually copy and paste the files from the webapp directory to apache's web directory (c:\xampp\htdocs\), but you'd have to do this every time ThinkUp is updated. A better solution would be to edit Apache's configuration file to point automatically to the webapp directory.
 
-For example, lets say you want your ThinkTank installation to be accessible at http://www.yourserver.com/thinktank/ . With your favorite text editor, edit Apache's configuration file (c:\xampp\apache\conf\httpd.conf) and add these lines at the end:
+For example, lets say you want your ThinkUp installation to be accessible at http://www.yourserver.com/thinkup/ . With your favorite text editor, edit Apache's configuration file (c:\xampp\apache\conf\httpd.conf) and add these lines at the end:
 
 
-bc. <Directory "c:/git/thinktank/webapp">
+bc. <Directory "c:/git/thinkup/webapp">
 Order allow,deny
 Allow from all
 </Directory>
-Alias /thinktank "c:/git/thinktank/webapp"
+Alias /thinkup "c:/git/thinkup/webapp"
 
 
-Now, restart Apache. Your ThinkTank installation webfiles are now accessible to your webserver.
+Now, restart Apache. Your ThinkUp installation webfiles are now accessible to your webserver.
 
 
 
 h3. 7. Register your app with Twitter
 
-Since you're hosting ThinkTank yourself, you have to register it as an app with Twitter. Head over to Twitter's "Applications page" http://twitter.com/apps/new and click on "Register a new application":twitternewapp. For *Application Name* put something unique like "John's ThinkTank." Enter anything in *Description* (it just can't be blank). For *Application Website* put the URL you set up in the previous step, e.g. @http://yourdomain.com/thinktank@. For *Application Type* choose *Browser*. For *Callback URL* put e.g. @http://yourdomain.com/thinktank/plugins/twitter/auth.php@. For Default Access type, choose @Read-only@. Leave the checkbox next to @Use Twitter for login@ unchecked. Finally, click on *Save*.
+Since you're hosting ThinkUp yourself, you have to register it as an app with Twitter. Head over to Twitter's "Applications page" http://twitter.com/apps/new and click on "Register a new application":twitternewapp. For *Application Name* put something unique like "John's ThinkUp." Enter anything in *Description* (it just can't be blank). For *Application Website* put the URL you set up in the previous step, e.g. @http://yourdomain.com/thinkup@. For *Application Type* choose *Browser*. For *Callback URL* put e.g. @http://yourdomain.com/thinkup/plugins/twitter/auth.php@. For Default Access type, choose @Read-only@. Leave the checkbox next to @Use Twitter for login@ unchecked. Finally, click on *Save*.
 
 On the next page Twitter will give you some information. Copy down the *Consumer key* and the *Consumer secret* for later.
 
 
-h3. 8. Edit ThinkTank configuration file
+h3. 8. Edit ThinkUp configuration file
 
 _An important thing to remember here is that the values you enter here must be enclosed in quotation marks (single or double, but they must match), and each line must end with a semicolon (@;@). Find the following lines._
 
-In the ThinkTank directory, rename _webapp/config.sample.inc.php_ to  _webapp/config.inc.php_ and open it in your favorite text editor.
+In the ThinkUp directory, rename _webapp/config.sample.inc.php_ to  _webapp/config.inc.php_ and open it in your favorite text editor.
 
-bc. $THINKTANK_CFG['oauth_consumer_key'] = 'yourconsumerkey';
-$THINKTANK_CFG['oauth_consumer_secret'] = 'yourconsumersecret';
+bc. $THINKUP_CFG['oauth_consumer_key'] = 'yourconsumerkey';
+$THINKUP_CFG['oauth_consumer_secret'] = 'yourconsumersecret';
 
 Replace *yourconsumerkey* with the *Consumer key* you copied down in the last step. Replace *yourconsumersecret* with the *Consumer secret* you got.
 
 Scroll down to this line:
 
-bc. $THINKTANK_CFG['log_location'] = '/your-path-to/thinktank/crawler/logs/';
+bc. $THINKUP_CFG['log_location'] = '/your-path-to/thinkup/crawler/logs/';
 
-And replace */your-path-to/thinktank/logs/* with e.g. @c:/git/thinktank/logs/crawler.log@.
-
-On this line:
-
-bc. $THINKTANK_CFG['site_root_path'] = '/';
-
-Replace */* with e.g. @/thinktank/@ (i.e. the part of the URL after "yourdomain.com").
+And replace */your-path-to/thinkup/logs/* with e.g. @c:/git/thinkup/logs/crawler.log@.
 
 On this line:
 
-bc. $THINKTANK_CFG['source_root_path'] = '/your-path-to/thinktank';
+bc. $THINKUP_CFG['site_root_path'] = '/';
 
-Replace */your-path-to/thinktank* with e.g. @'c:/git/thinktank/'@
+Replace */* with e.g. @/thinkup/@ (i.e. the part of the URL after "yourdomain.com").
 
 On this line:
 
-$THINKTANK_CFG['sql_log_location'] = '/your-path-to/thinktank/logs/sql.log'; //Set to null to not log queries
+bc. $THINKUP_CFG['source_root_path'] = '/your-path-to/thinkup';
 
-Replace */your-path-to/thinktank/logs/sql.log* with e.g. @'c:/git/thinktank/logs/sql.log'@
+Replace */your-path-to/thinkup* with e.g. @'c:/git/thinkup/'@
+
+On this line:
+
+$THINKUP_CFG['sql_log_location'] = '/your-path-to/thinkup/logs/sql.log'; //Set to null to not log queries
+
+Replace */your-path-to/thinkup/logs/sql.log* with e.g. @'c:/git/thinkup/logs/sql.log'@
 
 
 
 Now, remember the database we set up? Have those values ready. Scroll down to these lines:
 
-bc. $THINKTANK_CFG['db_host'] = "localhost";
-$THINKTANK_CFG['db_user'] = "user";
-$THINKTANK_CFG['db_password'] = "s3cret";
-$THINKTANK_CFG['db_name'] ="thinktank";
+bc. $THINKUP_CFG['db_host'] = "localhost";
+$THINKUP_CFG['db_user'] = "user";
+$THINKUP_CFG['db_password'] = "s3cret";
+$THINKUP_CFG['db_name'] ="thinkup";
 
-If you've been following our default locations, you can keep @db_host@ as *localhost*. Replace @user@ with the database username you created, e.g. @thinktank@, and replace *s3cret* with the corresponding password. Replace the database name, *thinktank*, with the database you chose, e.g. @ta_thinktank_db@.
+If you've been following our default locations, you can keep @db_host@ as *localhost*. Replace @user@ with the database username you created, e.g. @thinkup@, and replace *s3cret* with the corresponding password. Replace the database name, *thinkup*, with the database you chose, e.g. @ta_thinkup_db@.
 
 We've edited all the parameters we need to for now. Remember to save the file :).
 
 
-h3. 9. Create a ThinkTank account
+h3. 9. Create a ThinkUp account
 
-Open your web browser and navigate to e.g. @http://yourdomain.com/thinktank/session/register.php@ Click login; click register. Fill it out and submit it, whereupon you'll be sent an email with an activation link. Click on the link to set up your Twitter account and jump through the hoops to authorize ThinkTank to access your Twitter account.
+Open your web browser and navigate to e.g. @http://yourdomain.com/thinkup/session/register.php@ Click login; click register. Fill it out and submit it, whereupon you'll be sent an email with an activation link. Click on the link to set up your Twitter account and jump through the hoops to authorize ThinkUp to access your Twitter account.
 
 
 h3. 10. Crawl your tweets
 
-ThinkTank won't do anything until the crawler has run. To run it manually, go back to your Git Bash window (Step 4) and from the ThinkTank crawler directory (e.g. @cd c:\git\thinktank\webapp\crawler\@) run the crawler like this:
+ThinkUp won't do anything until the crawler has run. To run it manually, go back to your Git Bash window (Step 4) and from the ThinkUp crawler directory (e.g. @cd c:\git\thinkup\webapp\crawler\@) run the crawler like this:
 
 bc. c:\xampp\php\php.exe crawl.php yourttusername@example.com yourttpassword
 
-Nothing will happen for a few seconds, and then you'll be returned to the command prompt. When you go back to ThinkTank in your web browser you should see some of your recent tweets. That means it's working!
+Nothing will happen for a few seconds, and then you'll be returned to the command prompt. When you go back to ThinkUp in your web browser you should see some of your recent tweets. That means it's working!
 
 
 h3. 11. Set up a cron job to crawl your data periodically
 
 Because Twitter limits the number of data requests an app makes each hour, it probably won't be able to crawl all of your tweets and replies in one go. This means you'll have to crawl periodically to get all of your tweets, and to get new tweets. Instead of having to enter the crawl command every hour, you can tell Windows to do it automatically for you.
 
-First, you'll need to create a "batch" file that Windows' scheduler will refer to. Create a new text file (say, c:\git\thinktank.bat) and add these lines:
+First, you'll need to create a "batch" file that Windows' scheduler will refer to. Create a new text file (say, c:\git\thinkup.bat) and add these lines:
 
-bc. cd c:\git\thinktank\webapp\crawler\
+bc. cd c:\git\thinkup\webapp\crawler\
 c:\xampp\php\php.exe crawl.php yourttusername@example.com yourttpassword
 
 Now, go to Windows' Scheduled Tasks control panel and create a new task using the batch file you created above. By default, you can’t schedule tasks to run more than once daily, but you can get around that: "http://support.microsoft.com/kb/226795":http://support.microsoft.com/kb/226795
@@ -223,7 +223,7 @@ h2. Additional Notes
 (Note: this assumes you already have PHP and MySQL installed and running correctly on your server. Yes, that's a pretty big assumption,
 but you can google lots of tutorials to help get you started. Also, I'm using IIS and the SMTP server built into Windows - you may need to install these if they're not already running on your system)
 
-* After you've downloaded the web files and set up permissions for the ThinkTank files, you need to grant MODIFY permissions on your
+* After you've downloaded the web files and set up permissions for the ThinkUp files, you need to grant MODIFY permissions on your
 template_c directory (webapp/template_c) to your internet guest account (SERVER_NAME\IUSR_SERVER). Read and write privileges are not enough. Otherwise, you'll get lots of strange and frustrating errors from Smarty :)
 
 * The SMTP server built into Windows 2003 doesn't like "complex" email addresses. I had to modify line 59 in register.php from:
