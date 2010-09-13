@@ -1,4 +1,4 @@
-ThinkTank uses "PHPdocumentor":http://phpdoc.org to keep track of the documentation for our code. Though it creates fairly clean documentation without any special intervention, it's possible to create even better docs using some of the special features of PHPDoc.
+ThinkUp uses "PHPdocumentor":http://phpdoc.org to keep track of the documentation for our code. Though it creates fairly clean documentation without any special intervention, it's possible to create even better docs using some of the special features of PHPDoc.
 
 h2. Basic commenting
 
@@ -43,7 +43,7 @@ Here are a few useful tags:
 
 h3. @package packagename
 
-The package that your code belongs to. In almost every case in our project, this will be ThinkTank
+The package that your code belongs to. In almost every case in our project, this will be ThinkUp
 
 h3. @param datatype $paramname description
 
@@ -66,7 +66,7 @@ The style guide requires you to append a email address wit the @author tag, if y
 h2. Example
 
 Here's a file that Gina's already added PHPDocumentor comments to: 
-"http://github.com/ginatrapani/thinktank/blob/master/webapp/controller/class.PublicTimelineController.php":http://github.com/ginatrapani/thinktank/blob/master/webapp/controller/class.PublicTimelineController.php
+"http://github.com/ginatrapani/thinkup/blob/master/webapp/controller/class.PublicTimelineController.php":http://github.com/ginatrapani/thinkup/blob/master/webapp/controller/class.PublicTimelineController.php
 
 This is what the documentation page that PHPDoc created looks like: 
-"http://thinktankapp.com/docs/ThinkTank/PublicTimelineController.html":http://thinktankapp.com/docs/ThinkTank/PublicTimelineController.html
+"http://thinkupapp.com/docs/ThinkUp/PublicTimelineController.html":http://thinkupapp.com/docs/ThinkUp/PublicTimelineController.html
