@@ -2,8 +2,15 @@ This is the Code Style guide for PHP. See the main [[Code Style Guide]] page for
 
 To start, assume we're using "the Drupal PHP coding style":http://drupal.org/coding-standards unless otherwise noted here.
 
-Always use <?php ?> to delimit PHP code, not the shorthand, <? ?>, as this is the most used and supported across PHP setups and the one PHP will continue supporting in the future.
+Always use <?php to delimit PHP code, not the shorthand, <?, as this is the most used and supported across PHP setups and the one PHP will continue supporting in the future.
 
 Thinktank uses PHPDocumentor to ease maintenance.. When writing documentation, please use "PHPDocumentor's syntax":http://wiki.github.com/ginatrapani/thinktank/thinktank-and-phpdocumentor-phpdoc.
 
 ThinkTank implements the "Model-View-Controller":http://wiki.github.com/ginatrapani/thinktank/developer-guide#mvc design pattern. All new PHP code should follow suit. Read more about ThinkTank's "MVC implementation":http://wiki.github.com/ginatrapani/thinktank/developer-guide#mvc.
+
+h1. PHP: When in doubt, use PHP5 style code conventions
+
+* Class constructors should be <code>public function __construct()</code>. Use "destructors":http://www.php.net/manual/en/language.oop5.decon.php when appropriate.
+* Explicitly declare "visibility":http://www.php.net/manual/en/language.oop5.visibility.php (public, private, protected) for member variables and methods.
+* As per "Zend framework style guide":http://framework.zend.com/manual/en/coding-standard.php-file-formatting.html, do NOT use PHP closing tags:
+    "For files that contain only PHP code, the closing tag ("?>") is never permitted. It is not required by PHP, and omitting it´ prevents the accidental injection of trailing white space into the response."
