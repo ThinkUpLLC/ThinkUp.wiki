@@ -17,9 +17,18 @@ Students interested in applying to work on ThinkTank this summer should do the f
 
 h2. We will review all GSoC applications starting April 15th.
 
-Between now and April 15th, you'll increase your application's chances of acceptance by making a good impression on the community and on your potential mentors. You'll make a good impression by contributing to the conversation on the mailing list in a smart and meaningful way, working on the code and issuing pull requests via GitHub, writing/editing documentation on the wiki, and demonstrating superior communication skills. You won't make a good impression by posting messages to the mailing list asking when your application will be reviewed, or just regurgitating information that's already here or that's been discussed. Be a superstar.
+Between now and April 15th, you'll increase your application's chances of acceptance by making a good impression on the community and on your potential mentors. You'll make a good impression by:
 
-*IMPORTANT:* Keep our project mailing list on topic. Don't post to the mailing list just to introduce yourself or ask us to review your GSoC application. Every mailing list post should be about a specific ThinkTank-related question or comment. We do ban users from the mailing list for off-topic posts.
+* contributing to the conversation on the mailing list in a smart and meaningful way
+* working on the code and issuing pull requests via GitHub
+* writing/editing project documentation on the wiki
+* demonstrating superior communication skills 
+
+You won't make a good impression by posting messages to the mailing list asking when your application will be reviewed, or just regurgitating information that's already appeared on the wiki or the mailing list. 
+
+In short, show us you're a superstar.
+
+*IMPORTANT:* Keep the ThinkTank project mailing list on topic. Don't post to the mailing list just to introduce yourself or ask us to review your GSoC application. Every mailing list post should be about a specific ThinkTank-related question or comment. We do ban users from the mailing list for off-topic posts.
 
 Thanks for your interest!
 
