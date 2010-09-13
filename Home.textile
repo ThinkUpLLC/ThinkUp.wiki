@@ -1,3 +1,5 @@
 Welcome to the twitalytic wiki!
 
 [[Installing Twitalytic on DreamHost]]
+
+[[Installing Twitalytic on a Windows Server]]
