@@ -4,7 +4,7 @@ Last revised: 4/6/2010
 Authors: dash30, ginatrapani
 
 Revision history:
-* 09/05: Changed all references to "ThinkTank" to "ThinkUp" (excluding urls)
+* 09/05: Changed all references to "ThinkTank" to "ThinkUp" (excluding urls) - aptmunich
 * 4/6: Corrected Installation Guide links.
 * 3/27 - 3/28/2010: Fleshed out section on How to Use ThinkUp, included addition of screenshots, added references to Expert Labs and Google Summer of Code.
 * 2/1 - 2/6/2010: Sketched out introductory information, including history and some broad concepts. 
