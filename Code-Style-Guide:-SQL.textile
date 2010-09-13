@@ -6,4 +6,4 @@ To improve readability of the SQL code these guidelines are used:
 Correct:
 <code>SELECT `n`.`name` AS `myname` FROM `names` AS `n` </code>
 Incorrect:
-<code select n.name myname from names n </code>
+<code>select n.name myname from names n </code>
