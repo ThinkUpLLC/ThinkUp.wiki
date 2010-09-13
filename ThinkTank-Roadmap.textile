@@ -81,7 +81,7 @@ h1. Project: Optimize SQL Queries
 
 h1. Project: Localization
 
-Make ThinkTank multi-language, possibly by using gettext() and Smarty.
+Make ThinkTank multi-language, possibly by using gettext() and Smarty. Relevant "mailing list thread":http://groups.google.com/group/thinktankapp/browse_thread/thread/2e5934d1ec195dbe
 
 h1. Assorted New Features Already in the Issues List
 
