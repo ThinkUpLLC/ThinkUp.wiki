@@ -105,12 +105,11 @@ h2. Code Cleanup and Upgrades
 **PHP, OOP, MVC, regression testing experience**
 
 * Expand regression test suite
-
 * MVC framework: Standardize web page controllers
-
 * Add PHPDoc-style code comments
+* Port all SQL statements to "mysqli prepared statements":http://php.net/manual/en/mysqli.prepare.php
 
-* "Relevant mailing list thread":http://groups.google.com/group/thinktankapp/browse_thread/thread/316a674e91c00298
+"Relevant mailing list thread":http://groups.google.com/group/thinktankapp/browse_thread/thread/316a674e91c00298
 
 h2. OAuth Support/Proxy
 
