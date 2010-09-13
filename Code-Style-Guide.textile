@@ -44,7 +44,7 @@ h3. Comments
 
 Non-documentation comments -- that is, explanatory "what does this block of code do?"-type comments -- are strongly encouraged. They can be removed by JS compression utilities on production servers so they don't negatively impact the file download size.
 
-Comments should use capitalized sentences with punctuation. All caps are used in comments only when referencing constants, e.g., TRUE. Comments should be on a separate line immediately before the code line or block they reference.
+Comments should use capitalized sentences with punctuation. Comments should be on a separate line immediately before the code line or block they reference.
 
 <pre>// Unselect all checkboxes.
 result = unselectCheckboxes(myArray);
