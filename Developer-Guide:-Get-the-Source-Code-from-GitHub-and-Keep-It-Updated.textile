@@ -123,7 +123,7 @@ p. To squash four commits into one, do the following:
 <code>
 $ git rebase -i HEAD~4
 </code>
-<pre>
+</pre>
 
 p. In the text editor that comes up, replace the words "pick" with "squash" next to the commits you want to squash into the commit before it. Save and close the editor, and git will combine the "squash"'ed commits with the one before it. Git will then give you the opportunity to change your commit message to something like, "Issue #100: Fixed retweet bug."
 
