@@ -134,7 +134,7 @@ bc. cd /home/yourusername/thinktank &&
 
 Check the *Use locking* box and for *When to run* choose *Hourly*. Then click on *Edit* to save your changes.
 
-h3. 11. Enjoy!
+h3. 12. Enjoy!
 
 [dhpanel]https://panel.dreamhost.com/
 [dhdomains]https://panel.dreamhost.com/index.cgi?tree=domain.manage
