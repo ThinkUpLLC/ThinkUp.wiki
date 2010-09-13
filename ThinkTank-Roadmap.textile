@@ -19,6 +19,7 @@ h1. User-facing upgrades
 * Make application installation MUCH easier
 * Add paging back to see more than just one page of tweets
 * Add images and expanded URLs to all tweet views
+* Add the ability to remove a Twitter account once it's added
 
 h1. Code upgrades
 
