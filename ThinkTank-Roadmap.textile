@@ -4,15 +4,18 @@ h1. New Features
 * Lists
 ** Capture all the lists owner's Twitter users are on, display this somehow (tag cloud?)
 ** Sort replies by list membership (show me only replies by people on "my best friends" list)
-* Hashtag tracking
-* Geo-location support
+* Geo-location
+** Capture geo tags on tweets when available
+* Tweet search
+* Hashtag
+** Start/stop capture of hashtagged tweets
 * Spy feature: Track users without authorizing (get replies via Search API)
-* Add paging back to see more than just one page of tweets
-* Add images and expanded URLs to all tweet views
 
 h1. User-facing upgrades
 
 * Make application installation MUCH easier
+* Add paging back to see more than just one page of tweets
+* Add images and expanded URLs to all tweet views
 
 h1. Code upgrades
 
