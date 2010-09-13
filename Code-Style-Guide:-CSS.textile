@@ -1,4 +1,4 @@
-This is the Code Style guide for CSS. See the main [[Code Style Guide]] page for other languages.
+_This is the Code Style guide for CSS. See the main [[Code Style Guide]] page for other languages._
 
 h3. Indentation
 
@@ -21,6 +21,13 @@ HTML elements should be in lowercase.
 h3. Use External Stylesheets
 
 Do not write inline styles or embedded styles unless unavoidable. Inlining or embedding styles is most likely avoidable -- ask the ThinkTank mailing list if you're not sure.
+
+For performance reasons (see "Steve Souder's blog":http://www.stevesouders.com/blog/2009/04/09/dont-use-import/), always link to external stylesheets using the @<link>@ syntax rather than the @import@ syntax.
+
+<pre>
+<link rel="stylesheet" href="a.css"> <!-- Okay -->
+<style type="text/css">@import url("a.css");</style> <!-- Not Okay -->
+</pre>
 
 h3. Write Valid CSS
 
