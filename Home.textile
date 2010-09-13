@@ -4,9 +4,10 @@ h2. Installation Guides
 
 To install ThinkTank, you'll need a public web server, shell access, and your life will be much easier if you have git installed.
 
-* [[Installation: Dreamhost]] -- How to install ThinkTank on Dreamhost. This applies to many common web hosting setups, even if you're not specifically on Dreamhost.
-* [[Installation: Windows]] -- Notes on installing ThinkTank on Windows
+* [[Installation: Dreamhost]] - How to install ThinkTank on Dreamhost. This applies to many common web hosting setups, even if you're not specifically on Dreamhost.
+* [[Installation: Windows]] - Notes on installing ThinkTank on Windows
 * [[Installation: Mac OS X]] - How to install ThinkTank on a Mac
+* [[Installation: Local Computer]] - Notes on how to run ThinkTank on a local computer behind a firewall that's accessible on the public web.
 * [[Working with ThinkTank and Git]] -- There are lots of good tips here for getting started.
 
 
