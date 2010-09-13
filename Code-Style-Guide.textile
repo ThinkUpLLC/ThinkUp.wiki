@@ -281,7 +281,7 @@ var longArray = [
 ];
 </pre>
 
-h1. HTML and Smarty
+h1. HTML and Smarty (TODO)
 
 h3. Indentation
 
@@ -291,7 +291,6 @@ h3. Doctype
 
 Use the HTML5 doctype and HTML-style syntax rather than XHTML-style syntax.
 
-
-h1. PHP
+h1. PHP (TODO)
 
 Always use <?php ?> to delimit PHP code, not the shorthand, <? ?>, as this is the most portable way to include PHP code on differing operating systems and set-ups.
