@@ -1,0 +1,15 @@
+p. If you need to alter the structure of the ThinkTank database, here's how.
+
+h1. Create a migration script.
+
+p. In the <code>sql/mysql_migrations/</code> folder, create a new .sql file. The name should include the date, issue number, and a short description of what you're doing. For example, on May 3, 2010, if I'm altering the database to work on Issue #200 to add a field called "my_field" to the posts table, I'd create a file called: <code>2010-05-3_add-myfield-to-posts_issue21.sql</code>.
+
+p. In that file, add the SQL alter statements. For example, <code>ALTER TABLE tt_posts ADD myfield</code>.
+
+h1. Re-generate the Database Creation Script
+
+p. Once you have confirmed that your migration script works, regenerate the <code>sql/build-db_mysql.sql</code> file using the migration script.  *Never edit the build-db_mysql.sql</code> file by hand.*
+
+p. To do so, run the <code>extras/scripts/migratedb</code> script at the command line. First you'll need to create and edit your configuration file. Check out the "README":http://github.com/ginatrapani/thinktank/tree/master/extras/scripts/ for instructions on doing that.
+
+p. To make sure the database creation script works, run ThinkTank's tests.
