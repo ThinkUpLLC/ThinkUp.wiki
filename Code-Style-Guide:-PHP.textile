@@ -4,4 +4,6 @@ To start, assume we're using "the Drupal PHP coding style":http://drupal.org/cod
 
 Always use <?php ?> to delimit PHP code, not the shorthand, <? ?>, as this is the most used and supported across PHP setups and the one PHP will continue supporting in the future.
 
+Thinktank uses PHPDocumentor to ease maintenance.. When writing documentation, please use "PHPDocumentor's syntax":http://wiki.github.com/ginatrapani/thinktank/thinktank-and-phpdocumentor-phpdoc
+
 ThinkTank implements the "Model-View-Controller":http://wiki.github.com/ginatrapani/thinktank/developer-guide#mvc design pattern. All new PHP code should follow suit. Read more about ThinkTank's "MVC implementation":http://wiki.github.com/ginatrapani/thinktank/developer-guide#mvc.
