@@ -18,7 +18,7 @@ ThinkTank does not use a specific MVC framework, but it does employ the "Model-V
 
 h2. ThinkTank's Classes
 
-TODO: Auto-generate class documentation using PHPDocumentor, and add a link here
+TODO: Auto-generate class documentation using PHPDocumentor, and add a link here to the resulting HTML files.
 
 h2. ThinkTank's Folder Structure
 
