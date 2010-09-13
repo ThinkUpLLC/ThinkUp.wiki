@@ -1,1 +1,3 @@
+This is the Code Style guide for the "Smarty":http://smarty.net Template Language. See the main [[Code Style Guide]] page for other languages.
+
 TODO
