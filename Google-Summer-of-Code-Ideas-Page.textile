@@ -24,7 +24,7 @@ You'll make a good impression by:
 * contributing to the conversation on the mailing list in a smart and meaningful way, by:
  ** researching an answer _before_ you ask a question
  ** answering others' questions, and offering constructive comments and criticism on others' ideas
- ** inline replying and quoting the parts of the message you're responding to
+ ** inline replying and correctly quoting the parts of the message you're responding to
  ** separating discussion topics into one topic per thread, and contributing to already-established threads on a given topic
 * working on the code and issuing pull requests via GitHub
 * writing/editing project documentation on the wiki
