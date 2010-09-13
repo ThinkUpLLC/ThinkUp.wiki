@@ -15,6 +15,13 @@ As seen above multiple *SELECT* formats does exist:
 * "SELECT Single row" is for methods that expect only/exactly one result.
 * "SELECT Multiple rows" is for methods expecting any number of results.
 
+Method naming:
+get* (e.g. getUsersByID) SELECT queries - It is encouraged that you try to use the noun in Singular or Plural according to single or multi-row return.
+set* (e.g. setActive) UPDATE Queries
+delete* (e.g. deleteUser) DELETE queries
+if* (e.g. ifUserActive) IF checks, checks for something, and reports boolean back (true/false)
+save - takes an object as an argument, and stores the data in it back to data backend
+
 h1. Return objects/classes
 
 When you create a class to contain return data, make sure to make the construct so it can handle no-data-input.
