@@ -1,0 +1,164 @@
+If you're a developer who wants to work on the ThinkTank source code and submit your changes for consideration to be merged into the master branch, here's how to obtain the source and keep it up to date with Gina's master.
+
+h2. Fork the Repository to Contribute Code
+
+p. Create an account on GitHub and establish connectivity between your GitHub account and your hosting server.
+
+# Create a free account on GitHub. 
+# Fork the project from "ginatrapani/thinktank":http://github.com/ginatrapani/thinktank 
+# Make sure you've got an SSH public key created on your server and recorded in your GitHub account. You can see your SSH Public Keys on the Account Overview section of your github account. Here's a "good guide":http://github.com/guides/providing-your-ssh-key.
+# To test the GitHub authentication run:
+
+<pre>
+<code>
+$ ssh git@github.com
+</code>
+</pre> 
+
+p. Clone your GitHub fork to your development server and install ThinkTank.
+
+# Create a directory on your development server outside your web root (probably one level up) called thinktank and cd into that directory. 
+# Run a clone command against your github fork. It will look something like this except that it will use your GitHub account name in the place of dash30:  
+
+<pre>
+<code>
+$ git clone git@github.com:dash30/thinktank.git 
+</code>
+</pre>
+
+p. That will download all your forked GitHub files to a git repository on your development server. If you have problems, check the permissions on the newly created thinktank directory on your server.
+
+p. Install a running instance of ThinkTank on your development server using any of a number of installation guides.
+
+p. Edit and test the files on your development server. When you've got something the way you want and established that it works, commit the changes to your development server's git repo. 
+
+<pre>
+<code>
+$ git add <filename>
+$ git commit -m 'some kind of message' 
+$ git push origin master
+</code>
+</pre>
+
+p. You'll need to use git add for each file that you created or modified. There are ways to add multiple files, but I highly recommend a more deliberative approach unless you know what you're doing.
+
+p. You should be able to log into your GitHub account and see that your changes have been committed. Then click the Pull button to request that your commits get merged into the ThinkTank development trunk.  
+
+p. *IMPORTANT*: Before you issue a pull request, make sure it gets accepted by running through the [[Developer Guide: Pull Request Checklist]] first.
+
+p. In order to get the latest updates from the development trunk do a one-time setup to establish the main GitHub repo as a remote by entering: 
+
+<pre>
+<code>
+$ git remote add upstream git://github.com/ginatrapani/thinktank.git
+</code>
+</pre>
+
+# Verify you've now got "origin" and "upstream" remotes by entering: 
+
+<pre>
+<code>
+$ git remote
+</code>
+</pre>
+
+p. Merge the latest updates using:
+
+<pre> 
+<code>
+$ git fetch upstream 
+$ git merge upstream/master 
+</code>
+</pre>
+
+p. You may need to resolve conflicts that occur when a file on the development trunk and one of your files have both been changed. Edit each file to resolve the differences, then commit the fixes to your development server repo and test. Each file will need to be "added" before running a "commit." 
+
+p. Conflicts are clearly marked in the code files. Make sure to take time in determining what version of the conflict you want to keep and what you want to discard. As a general rule, discard the top portion ("origin") and keep the bottom portion ("upstream").
+
+<pre>
+<code>
+$ git add <filename>
+$ git commit 
+</code>
+</pre>
+
+p. To push the updates to your GitHub repo run:
+
+<pre>
+<code>
+$ git push origin master
+</code>
+</pre>
+
+h2. Some gotchas
+
+p. %{color:red}Be careful not to commit any of your configuration files or log files to your github repo.% These files can contain information you wouldn't want publicly viewable and they will make it impossible to merge your contributions into the main development trunk of ThinkTank. 
+
+p. Most of these special files are listed in the <code>.gitignore</code> file and won't be included in any commit, but you should carefully review the files you have modified and added before staging them and committing them to your repo. The git status command will display detailed information about any new files, modifications and staged.
+
+<pre>
+<code>
+$ git status 
+</code>
+</pre>
+
+p. %{color:red}One thing you do not want to do is to issue a git commit with the -a option. This automatically stages and commits every modified file that's not expressly defined in .gitignore, including your crawler logs.%
+
+<pre>
+<code>
+$ git commit -a 
+</code>
+</pre>
+
+h1. Contributors: Help Create Clean Commit Trees
+
+p. One of the great things about git (and similar tools) is that branching and merging is easy, cheap, and mostly just works. That gives us a lot of freedom to work asynchronously with only light coordination. But with great freedom comes great responsibility! And the thing we need to be responsible for is how messy the tree becomes over time. Messy trees are messy, but they also make it more difficult to do regression testing, manage tags/releases, and so on.
+
+h2(#gitrebase). Use git-rebase for Clean Merges
+
+p. One technique that really helps create clean commits is using <code>git-rebase</code>. Let's say you're working on a new plugin in your own branch and you start with something like this:
+
+<pre>
+<code>
+          1---2---3 #my_new_plugin
+         /
+    A---B #master
+</code>
+</pre>
+
+p. You keep coding for a few days and then pull the latest upstream stuff and you end up like this:
+
+<pre>
+<code>
+          1---2---3 #my_new_plugin
+         /
+    A---B--C--D--E--F #master
+</code>
+</pre>
+
+p. So all these new things (C,D,..F) have happened since you started. Normally you would just keep going (let's say you're not finished with the plugin yet) and then deal with a merge later on, which becomes a commit, which get moved upstream and ends up grafted on the tree forever.
+
+p. A cleaner way to do this is to use rebase to essentially rewrite your commits as if you had started at point F instead of point B. So just do:
+
+<pre>
+<code>
+git rebase master my_new_plugin
+</code>
+</pre>
+
+p. git will rewrite your commits like this:
+
+<pre>
+<code>
+                      1---2---3 #my_new_plugin
+                     /
+    A---B--C--D--E--F #master
+</code>
+</pre>
+
+p. It's as if you had just started your branch. One immediate advantage you get is that you can test your branch now to see if C, D, E, or F had any impact on your code (you don't need to wait until you're finished with your plugin and merge to find this out). And, since you can keep doing this over and over again as you develop your plugin, at the end your merge will just be a fast-forward (in other words no merge at all).
+
+p. So when you're ready to send the new plugin upstream, you do one last rebase, test, and then merge (which is really no merge at all) and send out your pull request. Then in most cases, Gina has a simple fast forward on her end (or at worst a very small rebase or merge) and over time that adds up to a simpler tree.
+
+p. More info on the git man page here: 
+"Git rebase: man page":http://www.kernel.org/pub/software/scm/git/docs/git-rebase.html
