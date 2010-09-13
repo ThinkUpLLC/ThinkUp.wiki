@@ -3,3 +3,5 @@ This is the Code Style guide for PHP. See the main [[Code Style Guide]] page for
 To start, assume we're using "the Drupal PHP coding style":http://drupal.org/coding-standards unless otherwise noted here.
 
 Always use <?php ?> to delimit PHP code, not the shorthand, <? ?>, as this is the most used and supported across PHP setups and the one PHP will continue supporting in the future.
+
+ThinkTank implements the "Model-View-Controller":http://wiki.github.com/ginatrapani/thinktank/developer-guide#mvc design pattern. All new PHP code should follow suit. Read more about ThinkTank's "MVC implementation":http://wiki.github.com/ginatrapani/thinktank/developer-guide#mvc.
