@@ -25,3 +25,11 @@ p. Drupal style guide states use of uppercase value keywords (TRUE, FALSE, NULL)
 h1. MVC Architecture
 
 p. ThinkTank implements the "Model-View-Controller":http://wiki.github.com/ginatrapani/thinktank/developer-guide#mvc design pattern. All new PHP code should follow suit. Read more about ThinkTank's "MVC implementation":http://wiki.github.com/ginatrapani/thinktank/developer-guide#mvc.
+
+h1. Drupal conventions to take notice of
+
+Some of these are inherited from PEAR:
+* Private (not protected) members and methods must start with underscore (_)
+* when constructing multi line IFs, the boolean operator should be at the beginning of the line, not the end.
+
+p. The use of private class methods and properties should be avoided -- use protected instead, so that another class could extend your class and change the method if necessary. Protected (and public) methods and properties should not use an underscore prefix, as was common in PHP 4-era code.
