@@ -1,74 +1,22 @@
-Welcome to the "ThinkUp":http://thinkupapp.com wiki! If you're testing or developing on ThinkUp and have information to share, please add to and update pages here. 
+p. ThinkUp is an installable PHP/MySQL application that captures your conversations on Twitter and Facebook and helps you harvest new ideas from them. Welcome to the "ThinkUp":http://thinkupapp.com wiki! If you're testing or developing on ThinkUp and have information to share, please add to and update pages here. 
+
+h1. For Users
+
+p. Interested in trying ThinkUp? Download the latest release, unzip into a web-accessible folder on your web server, and run the web-based installer to get started.
+
+h1. For Developers
+
+p. Want to contribute to ThinkUp? Head straight to the [[Developer Guide]].
+
 
 h1. ThinkUp Vitals
 
-Where to find everything you need to know about ThinkUp:
+p. Where to find everything you need to know about ThinkUp:
 
 * "ThinkUp application homepage":http://thinkupapp.com
 * "ThinkUp mailing list":http://groups.google.com/group/thinkupapp
 * "ThinkUp code repository":http://github.com/ginatrapani/thinkup
 * "ThinkUp bug tracker and to-do list":http://github.com/ginatrapani/thinkup/issues
 * "ThinkUp code documentation":http://thinkupapp.com/docs/
-
-h1. ThinkUp HOWTO's
-
-Our library of documentation for users and developers alike is growing. Here's where to start.
-
-h2(#install). How to Install and Update ThinkUp
-
-To install ThinkUp, you'll need a public web server, shell access, and, ideally but not necessarily, git.
-
-h3. Installation Guides by Operating System
-
-These guides are a work in progress. Help us refine and complete them!
-
-* [[Installation: Dreamhost]] - How to install ThinkUp on Dreamhost. This applies to many common web hosting setups, even if you're not specifically on Dreamhost.
-* [[Installation: Windows]] - Notes on installing ThinkUp on Windows
-* [[Installation: Mac OS X]] - How to install ThinkUp on a Mac
-* [[Installation: Local Computer]] - Notes on how to run ThinkUp on a local computer behind a firewall that's accessible on the public web.
-* [[Working with ThinkUp and Git]] -- There are lots of good tips here for getting started.
-
-h3. Updating ThinkUp
-
-ThinkUp is under rapid development right now, so files change fast. If you used 
-<code>git clone git://github.com/ginatrapani/ThinkUp.git</code> 
-to get ThinkUp files initially, use 
-<code>git pull origin master</code> 
-to get updates. 
-
-If there's been a database migration since the last time you built your database (check the db_migrations folder), run the SQL script in your database to update it.
-
-h2(#use). How to Use ThinkUp
-
-ThinkUp's [[User Guide]] has step-by-step instructions with screenshots.
-
-h2(#contribute). How to Contribute to ThinkUp
-
-If you're already a developer, go directly to ThinkUp's [[Developer Guide]]. If not, then:
-
-h3. Welcome! You Are A Programmer!
-
-The ThinkUp project eagerly welcomes new contributors from all communities, even if you don't think of yourself as a programmer. (Yet!)
-
-By helping ThinkUp, you can help government run better. While anybody can use ThinkUp, the very first customer for the platform is the White House, which will use responses collected on the platform to make better policy decisions.
-
-Get started improving the program by following a few simple steps:
-
-# Create a (free) GitHub account or sign in with your existing account
-# Create your own copy of ThinkUp by clicking "Source" and then the "Fork" button
-# Then, in your copy of the code, browse to the file you want to modify, and click "Edit"
-# Make some changes! Describe what you've done in the "Commit Message" box, and then click on the "Commit" button
-# Go up to the top of the page and click the "Pull Request" button -- this tells our project leader Gina that you've helped make ThinkUp better!
-
-Congratulations! You're part of the ThinkUp community, and your contribution will be immortalized in the history of improvements and changes to the application.
-
-h2(#todo). What's left TODO?
-
-There is much to do. Here's a list of ThinkUp projects and tasks:
-
-* "ThinkUp To-do List":http://github.com/ginatrapani/thinkup/issues -- We've got a long to-do list, and they're kept in GitHub's Issue tracker. Found a bug? Post it to the mailing list, then, once verified/discussed, added to the "project Issues tracker":http://github.com/ginatrapani/thinkup/issues.
-* ThinkUp Documentation -- Right here in this wiki, we need your keeping pages up-to-date, gardened, and formatted well. Be bold but not reckless.
-* [[ThinkUp Roadmap]] -- This page describes planned new features, and needed upgrades.
-* [[Google Summer of Code Ideas Page]] -- We're a Google Summer of Code project! That means we'll be getting help from some of the best and brightest new coders on the scene to help with projects on the [[Google Summer of Code Ideas Page]].
 
 p. Thanks for your interest. It is nice to be nice.
