@@ -24,9 +24,13 @@ There will be four installation steps and each step has it own method on ThinkTa
 </li>
 <li>
   <div>Configure Site</div>
+  <div>In step #3 the user fills database credentials to be later used by a method on ThinkTankInstaller class to test database connection. Below is a mockup form in step #3: </div>
+  <div style="text-align: center">IMG<br />Pictue 3. Installation Step #3</div>
 </li>
 <li>
   <div>Finish</div>
+  <div>In step #4 the user fills database credentials to be later used by a method on ThinkTankInstaller class to test database connection. Below is a mockup form in step #4: </div>
+  <div style="text-align: center">IMG<br />Pictue 4. Installation Step #4</div>
 </li>
 </ol>
 
