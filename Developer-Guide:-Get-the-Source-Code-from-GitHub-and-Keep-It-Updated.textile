@@ -30,7 +30,7 @@ p. That will download all your forked GitHub files to a git repository on your d
 
 p. Install a running instance of ThinkTank on your development server using any of a number of installation guides.
 
-h2. Create Your Development Branch Named Issue#-Description
+h2. Create A Development Branch Named Issue#-Description
 
 p. Before you start working on a new feature or bugfix, create a new branch dedicated to that one change named by issue number and description. If you're working on Issue #100, a retweet bugfix, create a new branch with the issue number and description, like this:
 
@@ -82,11 +82,14 @@ $ git remote
 </code>
 </pre>
 
-p. Rebase your changes on top of the current state of the upstream master:
+h2. Rebase Your Development Branch on the Latest Version of Gina's Master Branch
+
+p. To rebase your changes on top of the current state of the upstream master:
 
 <pre> 
 <code>
 $ git fetch upstream 
+$ git checkout 100-retweet-bugfix
 $ git rebase upstream
 </code>
 </pre>
