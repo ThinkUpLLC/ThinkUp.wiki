@@ -15,8 +15,14 @@ Before instantiate ThinkTankInstaller, there's a conditional checking at common/
 <li>
   <div>Requirements check</div>
   <div>I'd like to create a method on ThinkTankInstaller class to check PHP version, cURL, GD lib and MySQL version. This is a mockup that I created to give a brief description when user hits step #1 : </div>
-   <div style="text-align: center">IMG<br />Pictue 1. Installation Step #1</div>
-   <div>Other requirement to be verified is write permission on several directories (e.g., <code>thinktank/webapp/templates_c/</code> , <code>thinktank/webapp/templates_c/cache</code> and <code>thinktank/logs/</code>). When all required requirements are convenient clicking step #2' link would gives step #2 forms (database setup, see below), otherwise stuck in step #1 until all requirements are met</div>
+   <div style="text-align: center; margin-top: 10px">
+    <a href="http://diazuwi.web.id/tt_install/step1.png"><img src="http://diazuwi.web.id/tt_install/step1.png" width="600" height="328" /></a>
+   <br />Picture 1.a. Installation Step #1 (when everything is ok)</div>
+   <div>Other requirement to be verified is write permission on several directories (e.g., <code>thinktank/webapp/templates_c/</code> , <code>thinktank/webapp/templates_c/cache</code> and <code>thinktank/logs/</code>). When all required requirements are convenient clicking step #2' link would gives step #2 forms (database setup, see below), otherwise stuck in step #1 until all requirements are met. Below is a mockup when some directories is not writeable:
+   <div style="text-align: center; margin-top: 10px">
+    <a href="http://diazuwi.web.id/tt_install/step1_2.png"><img src="http://diazuwi.web.id/tt_install/step1_2.png"  /></a>
+   <br />Picture 1.b. Installation Step #1 (when requirement is not met)</div>
+   </div>
 </li>
 <li>
   <div>Database Setup</div>
