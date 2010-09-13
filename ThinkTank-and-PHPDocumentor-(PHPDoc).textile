@@ -48,7 +48,7 @@ h3. @param datatype $paramname description
 
 As you've probably guessed, this tag allows you to document the parameters of your function. Say you have a string parameter named myParam in your function. Here's what you'd enter in your documentation:
 
-@param string myParam This is the description of my parameter
+<pre><code>@param string myParam This is the description of my parameter</code></pre>
 
 h3. @return datatype description
 
@@ -56,10 +56,9 @@ No surprise, the @return tag is used to document the return value of functions o
 
 h3. @author authorname
 
-The @author tag is used to document the author of any element that can be documented. Also, phpDocumentor will take any text between angle brackets
-(< and >)and try to parse it as an email address. If successful, it will be displayed with a mailto link in the page. For example:
+The @author tag is used to document the author of any element that can be documented. Also, phpDocumentor will take any text between angle brackets (< and >) and try to parse it as an email address. If successful, it will be displayed with a mailto link in the page. For example:
 
-@author Generic Person (gperson@fakedomain.com)
+<pre><code>@author Generic Person (gperson@fakedomain.com)</code></pre>
 
 
 h2. Example
