@@ -120,7 +120,7 @@ When denoting color using hexadecimal notation, use all capital letters. Both th
 
 h3. Dimensions
 
-When denoting the dimensions -- that is, the width or height -- of an element or its margins, borders, or padding, specify the units in either <code>em</code>, <code>px</code>, or <code>%</code>. If the value of the width or height is 0, you do not need to specify units.
+When denoting the dimensions -- that is, the width or height -- of an element or its margins, borders, or padding, specify the units in either <code>em</code>, <code>px</code>, or <code>%</code>. If the value of the width or height is 0, do not specify units.
 
 <pre>
   width: 12px; /* Okay */
@@ -128,4 +128,5 @@ When denoting the dimensions -- that is, the width or height -- of an element or
   width: 12em; /* Okay */
   width: 12;   /* Not okay */
   width: 0;    /* Okay */
+  width: 0px; /* Not okay */
 </pre>
