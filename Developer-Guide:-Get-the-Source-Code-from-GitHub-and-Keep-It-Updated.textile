@@ -18,6 +18,8 @@ If you're new to git and GitHub, here's the longer version of these instructions
 
 h1. Fork the Repository to Contribute Code
 
+p. Here's how to fork the ThinkTank repository to begin working on it.
+
 p. Create an account on GitHub and establish connectivity between your GitHub account and your hosting server.
 
 # Create a free account on GitHub. 
