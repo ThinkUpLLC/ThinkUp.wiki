@@ -8,7 +8,7 @@ Welcome, developers! Here you'll find a collection of material on best practices
 
 h1. ThinkTank's Model-View-Controller Implementation
 
-ThinkTank does not use a specific MVC framework, but it does employ the "Model-View-Controller design pattern":http://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93controller.
+ThinkTank does not use an MVC framework, but it does employ the "Model-View-Controller design pattern":http://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93controller.
 
 * *Model* - ThinkTank's model objects live in <code>/thinktank/webapp/common/</code> Model object filenames start with the word <code>class.</code>. For example, the Post object and Post DAO (Data Access Object) filename is called <code>class.Post.php</code>
 
