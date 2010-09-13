@@ -23,6 +23,6 @@ $ git pull origin
 </code>
 </pre>
 
-h2. Option 2: Fork the Repository to Contribute Code
+h2. Option 3: Fork the Repository to Contribute Code
 
 See the [[Developer Guide: Get the Source Code from GitHub and Keep It Updated]] for instructions on how to do this.
