@@ -22,7 +22,7 @@ Do not write inline styles unless unavoidable. Inlining styles is most likely av
 
 h3. Write Valid CSS
 
-ThinkTank's CSS should be valid to the CSS 2.1 specification. CSS 3.0 rules are acceptable as long as they degrade gracefully.
+ThinkTank's CSS should be valid to the "CSS 2.1 specification":http://www.w3.org/TR/CSS2/. CSS 3.0 rules are acceptable as long as they degrade gracefully.
 
 Run any CSS you write through "the W3C validator":http://jigsaw.w3.org/css-validator/ and ensure it passes before submitting a pull request. 
 
@@ -43,6 +43,45 @@ selector2,
 selector3,
 selector4 {
 }</pre>
+
+h3. Properties
+
+Properties should be listed starting on the line after the opening curly brace. Each property should:
+* be on its own line;
+* be indented one level;
+* have a single space after the semicolon that separates the property name from the property value; and
+* end in a semicolon.
+
+<pre>selector {
+  name: value;
+  name: value;
+}</pre>
+
+Multiple properties should be listed in alphabetical order.
+
+<pre>/* Incorrect */
+body {
+  font-weight: normal;
+  width: 500px;
+  background: #000;
+}
+
+/* Correct */
+body {
+  background: #000;
+  font-weight: normal;
+  width: 500px;
+}</pre>
+
+
+
+
+
+
+
+
+
+
 
 
 
