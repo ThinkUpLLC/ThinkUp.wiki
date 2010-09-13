@@ -6,7 +6,6 @@ Join the "project mailing list":http://groups.google.com/group/thinktankapp to p
 
 h1. Project: Facebook plugin
 
-* Create front-end hooks for users to enable/disable plugin (see also: "Refine Plugin Architecture" project)
 * Add support for Facebook pages
 ** Modify the instances or owner_instances table to support fetching data from an FB page
 ** Genericize this enough to make it handle a Twitter saved search for a hashtag, keyword, or user
@@ -35,7 +34,7 @@ h1. Project: Refine the plug-in architecture
 **IMMEDIATE TODO'S:**
 
 * Build plugin options interface so that configuration comes out of config.inc.php
-* Plugin-ify the account/oauth.php / FBsavesession.php pieces
+* Plugin-ify the Twitter account/oauth.php and Facebook FBsavesession.php pieces
 * Convert ReCAPTCH and Bit.ly support to plugins
 * Build URL expansion plugin (now that LongURL is gone)
 
