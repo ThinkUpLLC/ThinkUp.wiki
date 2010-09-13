@@ -220,7 +220,7 @@ p. git will rewrite your commits like this:
 
 <pre>
 <code>
-                      1---2---3 #212my-new-plugin
+                      1---2---3 #212-my-new-plugin
                      /
     A---B--C--D--E--F #master
 </code>
