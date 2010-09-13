@@ -24,7 +24,7 @@ h2(#short-setup). The short version:
 *Application Type:* Browser
 *Callback URL:* @http://yourdomain.com/tweets/account/oauth.php@
 Copy the *Consumer key* and *Consumer secret*
-# Edit <em>common/config.inc.php</em>, entering the *oauth_consumer_key* and *oauth_consumer_secret* as above, plus:
+# Rename <em>common/config.sample.inc.php</em> to <em>common/config.inc.php</em>, and enter the *oauth_consumer_key* and *oauth_consumer_secret* as above, plus:
 *log_location:* @/home/yourusername/twitalytic/logs/@
 *site_root_path:* @/tweets/@
 *smarty_path:* @/home/yoursusername/twitalytic//Smarty-2.6.26/@
@@ -56,7 +56,7 @@ Inside your home directory you will have a subdirectory for each of your domains
 
 (If you want the subdirectory to be called something different, you can instead type @git clone git://github.com/ginatrapani/twitalytic.git somedirectory@.)
 
-h3. 5. Setup your database
+h3. 5. Set up your database
 
 On the DreamHost Panel's "MySQL Databases":dhdatabases page scroll down to *Create a new MySQL database*. For *Database Name* choose something unique like @john_twitalytic_db@. In the *Use Hostname* drop-down either choose an existing hostname, if you have one, or choose *Create a new hostname now...* If you create a new hostname, just choose e.g. "yourdomainname.com" from the drop-down on the right and in the text box to its left enter "mysql," which will create a hostname called "mysql.yourhostname.com". Next to *First User* you can either choose an existing user or create a new one. If you create a new one you'll have to pick something unique, and of course come up with a new--strong!--password and enter it in both password boxes. Make note of all of these values (you'll need them later) and click on *Add new database now!*
 
@@ -86,7 +86,7 @@ On the next page Twitter will give you some information. Copy down the *Consumer
 
 h3. 9. Edit Twitalytic configuration files
 
-h4. 9a. Edit _common/config.inc.php_
+h4. 9a. Rename _common/config.sample.inc.php_ to  _common/config.inc.php_ and edit it.
 
 Type @nano -w common/config.php@. This will give you a nice Notepad/TextEdit-like editor showing the configuration file. An important thing to remember here is that the values you enter here must be enclosed in quotation marks (single or double, but they must match), and each line must end with a semicolon (@;@). Find the following lines.
 
@@ -124,7 +124,7 @@ Replace *localhost* with the hostname you chose, e.g. @mysql.yourdomain.com@. Re
 
 Finally, save the file by pressing *Ctrl+X*, then pressing *Y* when it asks you if you want to "Save modified buffer", and pressing enter when it asks for the "File Name to Write" (so it will save over the already-existing file).
 
-h4. 9b. Edit _crawler/config.crawler.inc.php_
+h4. 9b. Rename _crawler/config.sample.inc.php to _crawler/config.crawler.inc.php_ and edit it
 
 Type @nano -w crawler/config.crawler.inc.php@. On this line:
 
@@ -134,7 +134,7 @@ Replace */Users/gina/Sites/twitalytic/common* with e.g. @/home/yourusername/twit
 
 Save the file by pressing *Ctrl+X* then *Y* then *enter*.
 
-h4. 9c. Edit _webapp/config.webapp.inc.php_
+h4. 9c. Rename _webapp/config.webapp.sample.inc.php_ to _webapp/config.webapp.inc.php_ and edit it
 
 Type @nano -w webapp/config.webapp.inc.php@ and then do exactly what you did in *9b*.
 
