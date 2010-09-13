@@ -4,7 +4,7 @@ h1. Response Smart Filters and News Feed
 
 **Must have JavaScript/jQuery/AJAX experience**
 
-* Create an iTunes smart playlist-inspired response filtering tool that lets users create "playlists" of responses based on certain criteria
+* Create an iTunes smart playlist-inspired response filtering tool that lets users create "playlists" of responses based on configurable criteria
 
 * Enable the ability for one user to copy another's filter ruleset and modify it
 
