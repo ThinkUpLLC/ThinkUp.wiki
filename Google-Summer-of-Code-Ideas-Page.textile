@@ -107,6 +107,7 @@ h2. Geo-Location Awareness and Visualizations
 
 h3. Current Student Proposals
 
+* "Ekansh's Geo-location Visualization Proposal":http://wiki.github.com/ginatrapani/thinktank/ekanshs-geo-location-visualization-proposal
 * "Prateek Gupta's Proposal":http://wiki.github.com/ginatrapani/thinktank/prateek-guptas-proposal-for-geo-location-awareness-and-visualizations
 * "Cristian Regep Proposal":http://wiki.github.com/ginatrapani/thinktank/cristian-regep-geo-location-awareness-and-visualizations-proposal
 
