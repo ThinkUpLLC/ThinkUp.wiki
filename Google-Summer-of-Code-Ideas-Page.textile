@@ -16,12 +16,19 @@ h1. Response Smart Filters and News Feed
 
 * Display a news feed of ThinkTank users' smart filters as they create them, and generate lists of the most popular/useful/favorited filters
 
+* Ways in which replies should be filtered/viewed:
+** Keyword searches (AND, OR, and phrase support)
+** Time period
+** In groups, i.e., you should be able to collapse similar replies into one entry. If someone asks "What kind of smartphone should I get?" one should be able to collapse all the replies that contain the word "iPhone" into a single entry, "iPhone, according to X number of respondants"
+
+* "Relevant Mailing List Thread":http://groups.google.com/group/thinktankapp/browse_thread/thread/f463eb319db05285
 
 h1. Data Visualization Plugins
 
 **Web API experience**
 
 * Build plugins that create useful data visualization of conversations archived in ThinkTank's database. If the White House (or @aplusk) asks a question on Twitter, what are some good ways to visualize the responses?
+
 * "Relevant mailing list thread":http://groups.google.com/group/thinktankapp/browse_thread/thread/80306a224f2ea5bd
 
 
