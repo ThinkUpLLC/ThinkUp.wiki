@@ -41,9 +41,9 @@ If you have a ThinkTank/GSoC related question that is not answered anywhere else
 
 Thanks for your interest!
 
-h1. Suggested ThinkTank-related Google Summer of Code projects:
+h1. Suggested Google Summer of Code/ThinkTank Projects
 
-This is the start of a suggested list of projects to work on this summer.
+Here are some suggested projects GSoC students might work on this summer. Students, if you're working on a proposal, add it in a new wiki page, and link to it under the appropriate heading.
 
 h2. Reply "Smart Playlists" and News Feed
 
