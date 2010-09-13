@@ -1,0 +1,61 @@
+h2. Directories
+
+The ThinkTank installation includes the following files and directories:
+
+* build-db.sql - The sql for creating your MySQL ThinkTank tables.
+
+h3. common
+
+* config.inc.php - contains the main application configuration settings
+* init.php - loads the configuration file as well as the necessary classes
+* OAuth.php & twitterOAuth.php 
+* class.Config.php
+* class.Crawler.php
+* class.Database.php
+* class.FlickrAPIAccessor.php
+* class.follow.php
+* class.Instance.php
+* class.Link.php
+* class.Logger.php
+* class.LongUrlAPIAccessor.php
+* class.MySQLDAO.php
+* class.Owner.php
+* class.OwnerInstance.php
+* class.SmartyThinkTank.php
+* class.Tweet.php
+* class.TwitterAPIAccessorOAuth.php
+* class.User.php
+* class.Utils.php
+
+h3. crawler
+
+Contains the files related to the crawler, including the log file.
+* config.crawler.inc.php
+* crawl.php
+
+h3. db_migrations
+
+Various SQL updates for amending the database schema.
+
+h3. extras
+
+Contains a Wordpress ThinkTank plug-in for displaying Twitter data via ThinkTank in a post or page via a shortcode.
+
+h3. tests
+
+h3. webapp
+
+Contains the files required for the user-facing Web site. This directory should be symbolically linked to a directory inside the document root of your Web server.
+
+* config.webapp.inc.php
+* favicon.ico
+* index.php
+* inline.view.php
+* public.php
+* account
+* cssjs
+* session
+* status
+* templates
+* templates_c
+* user
