@@ -34,6 +34,17 @@ Each file should contain exactly one class or interface.
 
 Prefix filenames with <code>class.</code> for classes, and <code>interface.</code> for interfaces. For example, the CrawlerPlugin interface file is named <code>interface.CrawlerPlugin.php</code>. The User class file is named <code>class.User.php</code>.
 
+h2. Variable and method naming convention
+
+**Variables:** Use lowercase with underscores to name variables, i.e., <code>$view_template</code>, unless its a constant. For constants, use underscores with all uppercase, i.e., <code>const KEY_SEPARATOR="|";</code>
+
+**Methods:** Use CamelCase to name methods, i.e., <code>public function isUserInDB($user_id);</code>
+
+h1. When in doubt, use PHP5 style code conventions
+
+* Class constructors should be <code>public function __construct()</code>
+* Explicitly declare visibility (public, private, protected) for member variables and methods
+
 h1. Language Specifics
 
 * [[Code Style Guide: CSS]]
