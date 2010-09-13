@@ -1,3 +1,5 @@
+This is the Code Style guide for SQL. See the main [[Code Style Guide]] page for other languages.
+
 h3. SQL statements should have SQL keywords in ALL CAPS.
 
 Correct:
