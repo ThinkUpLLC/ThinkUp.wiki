@@ -9,6 +9,7 @@ h3. common
 * config.inc.php - contains the main application configuration settings
 * init.php - loads the configuration file as well as the necessary classes
 * OAuth.php & twitterOAuth.php 
+* class.Captcha.php - The abstraction layer for implementing different captchas  
 * class.Config.php
 * class.Crawler.php
 * class.Database.php
