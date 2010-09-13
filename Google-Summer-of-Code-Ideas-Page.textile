@@ -118,7 +118,7 @@ h2. Data Source Input Plugins
 
 h3. Current Student Proposals
 
-* "Data Source Input Plugin Pack-nmudgal":http://wiki.github.com/ginatrapani/thinktank/data-source-input-plugingoogle-summer-of-code-2010-application-for-expert-labsnmudgal
+* "Data Source Input Plugin Pack-nmudgal": http://bit.ly/d5Br8Z
 
 
 h2. Code Cleanup and Upgrades
