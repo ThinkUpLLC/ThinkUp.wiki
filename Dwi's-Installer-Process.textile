@@ -7,7 +7,7 @@ h2(#installer-roadmap). ThinkTank's Installer Milestones
 h3. Milestone #1
 * Able to install ThinkTank easily from fresh source &raquo; <strong style="color: green">DONE</strong>
 * Able to repair ThinkTank easily from existing ThinkTank &raquo; <strong style="color: green">DONE</strong>
-* Unit tests on install and repair &raquo; <strong style="color: #BD9537">In-progress</strong>
+* Unit tests on install and repair &raquo; <strong style="color: green">DONE</strong>
 
 h3. Milestone #2
 * Able to upgrade ThinkTank easily &raquo; <strong style="color: red">NOT YET</strong>
@@ -72,7 +72,7 @@ The diePage($message, $subtitle) method is a method to render a page when error 
 Install pages (step 1 to 3) is located at <code>/thinktank/webapp/install/index.php</code>.The view rendered on install pages (step 1 to 3) are set by <code>Installer::installPage($step)</code> where <code>$step</code> being passed is an int type of a step context (1 to 3).
 
 <div style="text-align: center">
-<a href="http://www.flickr.com/photos/51376325@N04/4724567095/" title="ThinkTank Install Page Step #2 (Setup Database and Site Configuration) by diazuwi, on Flickr"><img src="http://farm2.static.flickr.com/1389/4724567095_b7c5c5d37a.jpg" width="455" height="500" alt="ThinkTank Install Page Step #2 (Setup Database and Site Configuration)" /></a><p> Figure 1.x Installation step #2 (setup database and site configuration).</p>
+<a href="http://www.flickr.com/photos/51376325@N04/4744961578/" title="ThinkTank Install Page Step #2 (Setup Database and Site Configuration) by diazuwi, on Flickr"><img src="http://farm5.static.flickr.com/4076/4744961578_723e6aa0a1.jpg" width="420" height="500" alt="ThinkTank Install Page Step #2 (Setup Database and Site Configuration)" /></a><p> Figure 1.x Installation step #2 (setup database and site configuration).</p>
 </div>
 
 <div style="text-align: center">
