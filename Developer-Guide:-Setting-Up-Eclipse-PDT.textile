@@ -1,4 +1,4 @@
-"Eclipse PDT (PHP Development Toolkit)":http://www.eclipse.org/pdt/downloads/ is a full-featured IDE that offers class browsing, code formatting, and method completion.
+"Eclipse PDT (PHP Development Toolkit)":http://www.eclipse.org/pdt/downloads/ is a free, cross-platform, full-featured PHP IDE that offers class browsing, code formatting, and method completion.
 
 h2. Set up Eclipse PDT to work with ThinkTank
 
