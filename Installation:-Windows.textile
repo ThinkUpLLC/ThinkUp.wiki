@@ -38,6 +38,20 @@ And the <strong>db_host</strong>, <strong>db_user</strong>, <strong>db_password<
 # Create a batch file to run crawler automatically
 
 
+h2(#long-setup). The long version:
+
+h3. 1. Install GIT for Windows
+
+In a nutshell, just follow the instructions for downloading and installing GIT for Windows at http://help.github.com/win-git-installation/ . Don't worry about any of the installation options - simply choosing all of the defaults during installation will give you a GIT environment that will work just fine with ThinkTank.
+
+
+
+h3. 2. Generate SSH Keys
+
+Once again, just follow instructions http://help.github.com/msysgit-key-setup/ . Be sure that it is setup correctly before continuing (i.e.: you can ssh git@github.com and receive a "successful authentication" message).
+
+
+
 
 h2. Additional Notes
 
