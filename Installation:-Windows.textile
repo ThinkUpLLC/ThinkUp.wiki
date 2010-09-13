@@ -1,3 +1,6 @@
+
+h2. Additional Notes
+
 "Notes from Mark on the mailing list":http://groups.google.com/group/twitalytic/browse_thread/thread/50fbdb9b2700200b:
 
  I though I'd try installing it on my Windows 2003 server box, and it looks like I've got the webapp portion working. If you've been having problems installing it on a windows box, here's some of my observations from my install:
