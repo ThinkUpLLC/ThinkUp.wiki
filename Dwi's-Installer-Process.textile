@@ -105,7 +105,23 @@ If you're trying to Install ThinkTank in an environment that already have ThinkT
 
 h3(#case-repair). Repair ThinkTank from previous installed ThinkTank
 
-In-progress
+<div style="text-align: center">
+<a href="http://www.flickr.com/photos/51376325@N04/4745685614/" title="ThinkTank :: Repairing by diazuwi, on Flickr"><img src="http://farm5.static.flickr.com/4140/4745685614_f1bd537246.jpg" width="500" height="308" alt="ThinkTank :: Repairing" /></a><p>Figure 2.1 Repairing</p>
+</div>
+
+<div style="text-align: center">
+<a href="http://www.flickr.com/photos/51376325@N04/4745047615/" title="ThinkTank :: Repairing Attention by diazuwi, on Flickr"><img src="http://farm5.static.flickr.com/4077/4745047615_3d64cfe201.jpg" width="500" height="354" alt="ThinkTank :: Repairing Attention" /></a><p>Figure 2.2 Repairing Database (Attention)</p>
+</div>
+
+<div style="text-align: center">
+<a href="http://www.flickr.com/photos/51376325@N04/4745047851/" title="ThinkTank :: Repairing Finish by diazuwi, on Flickr"><img src="http://farm5.static.flickr.com/4136/4745047851_83de0364b9.jpg" width="500" height="231" alt="ThinkTank :: Repairing Finish" /></a>
+<p>Figure 2.3.a Repairing Database on Non-missing Table (Finish)</p>
+</div>
+
+<div style="text-align: center">
+<a href="http://www.flickr.com/photos/51376325@N04/4745686104/" title="ThinkTank :: Repairing Finish 2 by diazuwi, on Flickr"><img src="http://farm5.static.flickr.com/4076/4745686104_f6f68973e2.jpg" width="500" height="273" alt="ThinkTank :: Repairing Finish 2" /></a><p>Figure 2.3.b Repairing Database on Missing Table and Index Key (Finish)</p>
+</div>
+
 
 h3(#case-upgrade-automatically). Upgrade existing ThinkTank to newer version automatically
 
