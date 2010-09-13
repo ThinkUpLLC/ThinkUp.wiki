@@ -4,8 +4,6 @@ This document is a work in progress. When in doubt, follow the same style as exi
 
 h1. All Code
 
-Use an indent of 2 spaces, with no tabs.
-
 Lines should have no trailing whitespace at the end.
 
 h1. PHP
@@ -20,14 +18,23 @@ Always use <?php ?> to delimit PHP code, not the shorthand, <? ?>, as this is th
 
 h1. CSS
 
-TODO
+h3. Indentation
+
+Use an indent of 2 spaces, with no tabs.
 
 h1. JavaScript
+
+h3. Indentation
+
+Use an indent of 2 spaces, with no tabs.
 
 All binary operators (operators that come between two values), such as +, -, =, !=, ==, >, etc. should have a space before and after the operator, for readability. For example, an assignment should be formatted as $foo = $bar; rather than $foo=$bar;.
 
 Unary operators (operators that operate on only one value), such as ++, should not have a space between the operator and the variable or number they are operating on.
 
 h1. HTML and Smarty
+
+Use an indent of 2 spaces, with no tabs.
+
 
 Use the HTML5 doctype and HTML-style syntax rather than XHTML-style syntax.
