@@ -37,11 +37,16 @@ h3. Operators
 All binary operators (operators that come between two values), such as +, -, =, !=, ==, >, &&, ||, etc. should have a space before and after the operator, for readability.
 
 <pre>var string = 'Foo' + bar;
-var string += 'Foo';</pre>
+var string += 'Foo';
+if ((someQty < otherQty) && (someBoolean == true)) {
+  doStuff();
+}</pre>
 
 Unary operators (operators that operate on only one value), such as ++, !, etc. should not have a space between the operator and the variable or number they are operating on.
 
-<pre>if (!condition) {
+<pre>
+someInt++;
+if (!condition) {
   action();
 }</pre>
 
