@@ -6,21 +6,21 @@ h1. All Code
 
 Lines should have no trailing whitespace at their end.
 
+=======================
+
 h1. PHP
 
-All binary operators (operators that come between two values), such as +, -, =, !=, ==, >, etc. should have a space before and after the operator, for readability. For example, an assignment should be formatted as $foo = $bar; rather than $foo=$bar;.
-
-Unary operators (operators that operate on only one value), such as ++, should not have a space between the operator and the variable or number they are operating on.
-
-You are strongly encouraged to always use curly braces even in situations where they are technically optional. Having them increases readability and decreases the likelihood of logic errors being introduced when new lines are added.
-
 Always use <?php ?> to delimit PHP code, not the shorthand, <? ?>, as this is the most portable way to include PHP code on differing operating systems and set-ups.
+
+=======================
 
 h1. CSS
 
 h3. Indentation
 
 Use an indent of 2 spaces, with no tabs.
+
+=======================
 
 h1. JavaScript
 
@@ -66,6 +66,7 @@ h3. Braces
 
 Always use curly braces, even in situations where they are technically optional. Having them increases readability and decreases the likelihood of logic errors being introduced when new lines are added.
 
+=======================
 
 h1. HTML and Smarty
 
@@ -73,5 +74,6 @@ h3. Indentation
 
 Use an indent of 2 spaces, with no tabs.
 
+h3. Doctype
 
 Use the HTML5 doctype and HTML-style syntax rather than XHTML-style syntax.
