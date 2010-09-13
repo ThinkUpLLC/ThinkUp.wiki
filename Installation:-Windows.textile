@@ -111,11 +111,11 @@ This one's a bit tricky. If you followed this guide closely, your Apache install
 For example, lets say you want your ThinkTank installation to be accessible at http://www.yourserver.com/thinktank/ . With your favorite text editor, edit Apache's configuration file (c:\xampp\apache\conf\httpd.conf) and add these lines at the end:
 
 
-@<Directory "c:/git/thinktank/webapp">@
-@Order allow,deny@
-@Allow from all@
-@</Directory>@
-@Alias /thinktank "c:/git/thinktank/webapp"@
+bc. <Directory "c:/git/thinktank/webapp">
+Order allow,deny
+Allow from all
+</Directory>
+Alias /thinktank "c:/git/thinktank/webapp"
 
 
 Now, restart Apache. Your ThinkTank installation webfiles are now accessible to your webserver.
