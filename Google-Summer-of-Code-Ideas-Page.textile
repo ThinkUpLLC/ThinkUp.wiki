@@ -95,6 +95,7 @@ h3. Current Student Proposals
 
 * [[Grigoruta Adrian Auto-Installer and Updater]]
 * [[Sean Cronin's Quick Install Proposal]]
+* [[Dwi Widiastuti Installation Simplification and Auto-Updates]]
 
 
 h2. Geo-Location Awareness and Visualizations
