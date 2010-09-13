@@ -26,10 +26,22 @@ ThinkTank's CSS should be valid to the "CSS 2.1 specification":http://www.w3.org
 
 Run any CSS you write through "the W3C validator":http://jigsaw.w3.org/css-validator/ and ensure it passes before submitting a pull request. 
 
+h3. Comments
+
+Comments are strongly encouraged. Concerned about performance? Don't worry, comments can be removed by CSS minification utilities for use on production servers.
+
+Comments that refer to selector blocks should be on a separate line immediately before the block to which they refer. Short inline comments may be added after a property-value pair, preceded with a space.
+
+<pre>/* Comment about this selector block. */
+selector {
+  property: value; /* Comment about this property-value pair. */
+}</pre>
+
+Only C style comments (<code>/* Comment goes here. */</code>) are valid for CSS code. Do not use C++ style comments (<code>// Comment goes here.</code>).
+
 h3. Selectors
 
-Selectors should be on a single line, with a space after the last selector, followed by an opening brace. A selector block should end with a closing curly brace that is unindented and on a separate line. A blank line should be placed between each selector block. 
-Selectors should never be indented.
+Selectors should be on a single line, with a space after the last selector, followed by an opening brace. A selector block should end with a closing curly brace that is unindented and on a separate line. A blank line should be placed between each selector block. Selectors should never be indented.
 
 <pre>selector {
 }
@@ -45,7 +57,7 @@ selector3,
 selector4 {
 }</pre>
 
-Class names should be in lowercase, with words separated by underscores. This conforms with most of the current open-source grid systems.
+Class names should be in lowercase, with words separated by underscores.
 
 <pre>.my_class_name {</pre>
 
