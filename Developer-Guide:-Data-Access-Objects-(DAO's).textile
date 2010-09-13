@@ -2,10 +2,7 @@ All of ThinkTank's database interactions are encapsulated in DAO's (Data Access 
 
 h1. DAO Method Interfaces
 
-Let's draft what common DAO methods should return.
-Multiple *SELECT* formats exist:
-* "SELECT Single row" is for methods that expect only/exactly one result.
-* "SELECT Multiple rows" is for methods expecting any number of results.
+Let's draft what all DAO methods *should* return.
 
 Method return format draft as of now is as follows:
 * *INSERT*: last inserted ID (where there is an AUTO_INCREMENT primary key)
@@ -13,3 +10,13 @@ Method return format draft as of now is as follows:
 * *SELECT* Multiple rows:  array with objects, or arrays if no appropriate class exist, empty array on no rows returned.
 * *SELECT* Single row: object, array if no appropriate class exist, null on no rows returned.
 * *IF*: True if the data exist, otherwise false.
+
+As seen above multiple *SELECT* formats does exist:
+* "SELECT Single row" is for methods that expect only/exactly one result.
+* "SELECT Multiple rows" is for methods expecting any number of results.
+
+h1. Return objects/classes
+
+When you create a class to contain return data, make sure to make the construct so it can handle no-data-input.
+Some return methods slipstreams the data directly into the properties, but the construct is still called with no arguments.
+For classes that expect arbitrary (no-standard) data, try  "overloading":http://no2.php.net/manual/en/language.oop5.overloading.php
