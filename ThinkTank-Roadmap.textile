@@ -4,7 +4,7 @@ This page details the current ThinkTank projects-in-progress. A project will app
 
 Join the "project mailing list":http://groups.google.com/group/thinktankapp to propose additions to this list.
 
-h1. New Data Source Plug-ins
+h1. Ongoing Project: Creating New Data Source Plug-ins
 
 * LinkedIn -- "API documentation":http://developer.linkedin.com/docs/DOC-1043 , "Status post with comments":http://www.linkedin.com/statusDiscussion?view=&scope=1500&topic=307&a=nIga&trk=eml_sta_com
 * StatusNet
@@ -78,6 +78,10 @@ h1. Project: Code Upgrades
 h1. Project: Optimize SQL Queries
 
 * Using the sql.log to track slow queries, optimize queries to make selects as fast as possible.
+
+h1. Project: Localization
+
+Make ThinkTank multi-language, possibly by using gettext() and Smarty.
 
 h1. Assorted New Features Already in the Issues List
 
