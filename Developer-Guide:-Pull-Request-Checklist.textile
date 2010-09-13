@@ -2,7 +2,7 @@ Now that you've mastered [[working with ThinkTank and git]], you've made changes
 
 h1. Pull Request Checklist
 
-To increase the chances of your contribution getting accepted into the master development tree, do the following:
+To increase the chances of your contribution getting accepted into the master development tree, before you issue a pull request, do the following:
 
 # *Double-check that your changes adhere to the ThinkTank coding standards.* Check out our [[Code Style Guide]] for specifics on what your code should look like.
 # *Make sure all existing regression test pass.* Gina won't merge any code into the master development trunk that makes existing regression tests in @/thinktank/tests/@ fail. Before you issue a pull request, make sure all tests pass. Check out the "tests README":http://github.com/ginatrapani/thinktank/blob/master/tests/README.textile for more on how to set up, run, and write tests.
