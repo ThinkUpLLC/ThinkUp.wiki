@@ -1,21 +1,15 @@
-**All tasks Gina's except where it says Anil. :)**
-
-* Anil: Register trademark
-
-* Anil: Edit ThinkTank page on ExpertLabs.org
-
+=Gina=
 * Rename project on GitHub
-** Anil: Edit contents of README.md
 ** [later] Rename source files with ThinkTank in the name
-
 * Rename Google Group
 ** Post new name announcement to list
-
 * Set up new Twitter handle
 ** Tweet new location on @thinktankpp
-
 * Register new domain name
-
 * Redirect thinktankapp.com to new domain
-
 * Set up thinktankapp.com/docs/ on new domain
+
+=Anil=
+* Register trademark
+* Update ThinkTank page on ExpertLabs.org
+* Update README.md using GitHub interface
