@@ -32,6 +32,26 @@ Always use curly braces, even in situations where they are technically optional.
 
 Do not put an opening curly brace on a new line.
 
+h3. Comments
+
+Non-documentation comments are strongly encouraged. Comments can be removed by JS compression utilities on production servers, so they don't negatively impact the file download size.
+
+Non-documentation comments should use capitalized sentences with punctuation. All caps are used in comments only when referencing constants, e.g., TRUE. Comments should be on a separate line immediately before the code line or block they reference.
+
+<pre>// Unselect all checkboxes.
+result = unselectCheckboxes(myArray);
+</pre>
+
+If each line of a list needs a separate comment, the comments may be given on the same line and may be formatted to a uniform indent for readability.
+
+<pre>var parameter1 = 'foo'; // Parameter 1 comment goes here
+var parameter2 = 'bar'; // Parameter 2 comment goes here
+var parameter3 = 'baz'; // Parameter 3 comment goes here
+</pre>
+
+C style comments (/* */) and standard C++ comments (//) are both fine.
+
+
 h3. Operators
 
 All binary operators (operators that come between two values), such as +, -, =, !=, ==, >, &&, ||, etc. should have a space before and after the operator, for readability.
