@@ -30,7 +30,7 @@ p. That will download all your forked GitHub files to a git repository on your d
 
 p. Install a running instance of ThinkTank on your development server using any of a number of installation guides.
 
-h2. Create A Development Branch Named Issue#-Description
+h2. Create a Development Branch Specifically for the Issue You're Working On
 
 p. Before you start working on a new feature or bugfix, create a new branch dedicated to that one change named by issue number and description. If you're working on Issue #100, a retweet bugfix, create a new branch with the issue number and description, like this:
 
@@ -60,7 +60,7 @@ $ git push origin 100-retweet-bugfix
 </code>
 </pre>
 
-p. You should be able to log into your GitHub account and see that your changes have been committed. Then click the Pull button to request that your commits get merged into the ThinkTank development trunk.  
+p. You should be able to log into your GitHub account, switch to the branch, and see that your changes have been committed. Then click the Pull button to request that your commits get merged into the ThinkTank development trunk.  
 
 p. *IMPORTANT*: Before you issue a pull request, make sure it gets accepted by running through the [[Developer Guide: Pull Request Checklist]] first.
 
@@ -110,6 +110,28 @@ p. To push the updates to your GitHub repo, replace 100-retweet-bugfix with your
 <pre>
 <code>
 $ git push origin 100-retweet-bugfix
+</code>
+</pre>
+
+h2. Squash All Your Commits Related to One Issue into a Single Commit
+
+p. Once you have rebased your work on top of the latest state of the upstream master, you may have several commits related to the issue you were working on. Once everything is done, squash them into a single commit with a descriptive message, like "Issue #100: Retweet bugfix."
+
+p. To squash four commits into one, do the following:
+
+<pre>
+<code>
+$ git rebase -i HEAD~4
+</code>
+<pre>
+
+p. In the text editor that comes up, replace the words "pick" with "squash" next to the commits you want to squash into the commit before it. Save and close the editor, and git will combine the "squash"'ed commits with the one before it. Git will then give you the opportunity to change your commit message to something like, "Issue #100: Fixed retweet bug."
+
+p. You can always edit your last commit message by using:
+
+<pre>
+<code>
+$ git commit --amend
 </code>
 </pre>
 
