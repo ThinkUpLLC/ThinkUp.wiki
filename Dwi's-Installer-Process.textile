@@ -79,20 +79,28 @@ Install pages (step 1 to 3) is located at <code>/thinktank/webapp/install/index.
 <a href="http://www.flickr.com/photos/51376325@N04/4744999754/" title="ThinkTank :: Requirements Check Error Permission by diazuwi, on Flickr"><img src="http://farm5.static.flickr.com/4139/4744999754_4c5bcbb5e8.jpg" width="500" height="331" alt="ThinkTank :: Requirements Check Error Permission" /></a><p> Figure 1.3.b Installation step #1 Error (logs and template related path are not writeable by the webserver).</p>
 </div>
 
-<div style="text-align: center">
-<a href="http://www.flickr.com/photos/51376325@N04/4744961578/" title="ThinkTank Install Page Step #2 (Setup Database and Site Configuration) by diazuwi, on Flickr"><img src="http://farm5.static.flickr.com/4076/4744961578_723e6aa0a1.jpg" width="420" height="500" alt="ThinkTank Install Page Step #2 (Setup Database and Site Configuration)" /></a><p> Figure 1.x Installation step #2 (setup database and site configuration).</p>
-</div>
+When requirements are met, we're ready to enter the next installation step (setup database and site configuration). Figure 1.4 shows installation step #2. In this step, we are asked to enter database informations (database name, user, password, host, socket, port and table_prefix) and site informations (site name, administration name and email and country). These informations will be set into configuration file (<code>config.inc.php</code>) and administration account in owners table.
 
 <div style="text-align: center">
-<a href="http://www.flickr.com/photos/51376325@N04/4725233492/" title="ThinkTank Install Error Page (File Configuration Error) by diazuwi, on Flickr"><img src="http://farm2.static.flickr.com/1064/4725233492_a2065626bf.jpg" width="500" height="234" alt="ThinkTank Install Error Page (File Configuration Error)" /></a><p>Figure 1.x Install error page (file configuration error)</p>
+<a href="http://www.flickr.com/photos/51376325@N04/4744961578/" title="ThinkTank Install Page Step #2 (Setup Database and Site Configuration) by diazuwi, on Flickr"><img src="http://farm5.static.flickr.com/4076/4744961578_723e6aa0a1.jpg" width="420" height="500" alt="ThinkTank Install Page Step #2 (Setup Database and Site Configuration)" /></a><p> Figure 1.4 Installation step #2 (setup database and site configuration).</p>
 </div>
 
-<div style="text-align: center">
-<a href="http://www.flickr.com/photos/51376325@N04/4725218720/" title="ThinkTank Install Error Page (ThinkTank already installed) by diazuwi, on Flickr"><img src="http://farm2.static.flickr.com/1096/4725218720_fe0670700f.jpg" width="500" height="234" alt="ThinkTank Install Error Page (ThinkTank already installed)" /></a><p>Figure 1.x Install error page (ThinkTank already installed)</p>
-</div>
+After we filled the form and clicked the <strong>Next Stop &raquo;</strong> there may be some conditions happen. If you have just cloned or downloaded ThinkTank and your webserver is able to write config.inc.php into ThinkTank's webapp directory, you will get something similiar with figure 1.5.a below. You will be shown your administration account.
 
 <div style="text-align: center">
-<a href="http://www.flickr.com/photos/51376325@N04/4725218974/" title="ThinkTank Install Page Step #3 (Finish) by diazuwi, on Flickr"><img src="http://farm2.static.flickr.com/1435/4725218974_132ab39f10.jpg" width="500" height="234" alt="ThinkTank Install Page Step #3 (Finish)" /></a><p>Figure 1.x Installation step #3 (finish).</p>
+<a href="http://www.flickr.com/photos/51376325@N04/4725218974/" title="ThinkTank Install Page Step #3 (Finish) by diazuwi, on Flickr"><img src="http://farm2.static.flickr.com/1435/4725218974_132ab39f10.jpg" width="500" height="234" alt="ThinkTank Install Page Step #3 (Finish)" /></a><p>Figure 1.5.a Installation step #3 (finish).</p>
+</div>
+
+If your webserver is not able to write config.inc.php into ThinkTank's webapp directory, you will get something similiar with figure 1.5.b below. Now you are required to create config.inc.php manually and then copy paste the configuration information shown in the textarea.
+
+<div style="text-align: center">
+<a href="http://www.flickr.com/photos/51376325@N04/4725233492/" title="ThinkTank Install Error Page (File Configuration Error) by diazuwi, on Flickr"><img src="http://farm2.static.flickr.com/1064/4725233492_a2065626bf.jpg" width="500" height="234" alt="ThinkTank Install Error Page (File Configuration Error)" /></a><p>Figure 1.5.b Install error page (file configuration error)</p>
+</div>
+
+If you're trying to Install ThinkTank on a environment that already have ThinkTank with the same version installed you will get something similiar with figure 1.5.c below.
+
+<div style="text-align: center">
+<a href="http://www.flickr.com/photos/51376325@N04/4725218720/" title="ThinkTank Install Error Page (ThinkTank already installed) by diazuwi, on Flickr"><img src="http://farm2.static.flickr.com/1096/4725218720_fe0670700f.jpg" width="500" height="234" alt="ThinkTank Install Error Page (ThinkTank already installed)" /></a><p>Figure 1.5.c Install error page (ThinkTank already installed)</p>
 </div>
 
 h3(#case-repair). Repair ThinkTank from previous installed ThinkTank
