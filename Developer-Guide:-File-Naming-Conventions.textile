@@ -1,40 +1,40 @@
 When creating new files, here's where to put them and what to name them.
 
-h2. ThinkTank's Folder Structure
+h2. ThinkUp's Folder Structure
 
 Wondering what a folder is and contains? Here's a rundown.
 
-* */thinktank/extlib/* - Contains external libraries that ThinkTank depends on, like Smarty
-* */thinktank/extras/* - Contains "extra" ThinkTank helper scripts, like cron scripts, the WordPress plugin, and more
-* */thinktank/logs/* - ThinkTank's crawler and slow SQL logs
-* */thinktank/sql/* - Database build and migration scripts
-* */thinktank/tests/* - ThinkTank's regression tests
-* */thinktank/webapp/* - ThinkTank's main application folder, which should be exposed on the web via copy or symlink
+* */thinkup/extlib/* - Contains external libraries that ThinkUp depends on, like Smarty
+* */thinkup/extras/* - Contains "extra" ThinkUp helper scripts, like cron scripts, the WordPress plugin, and more
+* */thinkup/logs/* - ThinkUp's crawler and slow SQL logs
+* */thinkup/sql/* - Database build and migration scripts
+* */thinkup/tests/* - ThinkUp's regression tests
+* */thinkup/webapp/* - ThinkUp's main application folder, which should be exposed on the web via copy or symlink
 
 The webapp folder contains several key folders:
 
-* */webapp/controller/* - Contains ThinkTank's controllers
-* */webapp/model/* - Contains ThinkTank's model objects
-* */webapp/plugins/* - Contains ThinkTank's plugin files
-* */webapp/crawler/* - Contains ThinkTank's data crawler
-* */webapp/view/* - Contains ThinkTank's view files, its Smarty templates
+* */webapp/controller/* - Contains ThinkUp's controllers
+* */webapp/model/* - Contains ThinkUp's model objects
+* */webapp/plugins/* - Contains ThinkUp's plugin files
+* */webapp/crawler/* - Contains ThinkUp's data crawler
+* */webapp/view/* - Contains ThinkUp's view files, its Smarty templates
 
 In the webapp folder, there are two key files:
 
-* *config.inc.php* - ThinkTank's single, main, configuration file
+* *config.inc.php* - ThinkUp's single, main, configuration file
 * *init.php* - Every controller page includes this file, which includes all the model objects and initializes global variables
 
 h1. Classes
 
-ThinkTank-wide class files should be located in the <code>/thinktank/webapp/model/</code> folder, with the filename <code>class.ClassName.php</code>. The class and the DAO class should both appear in this file.
+ThinkUp-wide class files should be located in the <code>/thinkup/webapp/model/</code> folder, with the filename <code>class.ClassName.php</code>. The class and the DAO class should both appear in this file.
 
-For example, the Post and Post DAO objects are in the <code>/thinktank/webapp/common/class.Post.php</code> file.
+For example, the Post and Post DAO objects are in the <code>/thinkup/webapp/common/class.Post.php</code> file.
 
-Plugin classes should be located in the <code>/thinktank/webapp/plugins/pluginname/lib/</code> directory, using the same naming convention.
+Plugin classes should be located in the <code>/thinkup/webapp/plugins/pluginname/lib/</code> directory, using the same naming convention.
 
 h1. Templates
 
-ThinkTank-wide templates are located in <code>/thinktank/webapp/templates/</code> with the <code>.tpl</code> file extension. The template name should match the file name which calls it. Use dots to represent folders.
+ThinkUp-wide templates are located in <code>/thinkup/webapp/templates/</code> with the <code>.tpl</code> file extension. The template name should match the file name which calls it. Use dots to represent folders.
 
 For example, the <code>public.php</code> file calls the <code>public.tpl</code> template.
 
