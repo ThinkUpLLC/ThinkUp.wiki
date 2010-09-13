@@ -1,6 +1,4 @@
-p. Here you'll find a collection of resources to help you contribute to ThinkUp.
-
-h1. Welcome! You Are A Programmer!
+h1. ThinkUp Developer Guide: Welcome! You Are a Programmer!
 
 p. The ThinkUp project eagerly welcomes new contributors from all communities, even if you don't think of yourself as a programmer. (Yet!)
 
