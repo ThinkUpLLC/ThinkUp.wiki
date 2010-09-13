@@ -6,6 +6,8 @@ To install ThinkTank, you'll need a public web server, shell access, and, ideall
 
 h3. Installation Guides for Various Operating Systems
 
+These guides are a work in progress. Help us refine and complete them!
+
 * [[Installation: Dreamhost]] - How to install ThinkTank on Dreamhost. This applies to many common web hosting setups, even if you're not specifically on Dreamhost.
 * [[Installation: Windows]] - Notes on installing ThinkTank on Windows
 * [[Installation: Mac OS X]] - How to install ThinkTank on a Mac
