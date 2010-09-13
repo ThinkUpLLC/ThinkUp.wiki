@@ -1,11 +1,11 @@
 "Eclipse PDT (PHP Development Toolkit)":http://www.eclipse.org/pdt/downloads/ is a full-featured IDE that offers class browsing, code formatting, and method completion.
 
-Here are some tips for setting up Eclipse PDT to work with ThinkTank:
+h2. Set up Eclipse PDT to work with ThinkTank
 
 * *Set indentation to spaces:* In your project's preferences panel, under PHP>Code Style>Formatter, set the "Tab Style" to spaces, and indentation size to 4.
-* *Add word wrap:* Insane but true: Eclipse does not support word wrap natively. "Use this experimental add-on to enable it.":http://ahtik.com/blog/2006/06/18/first-alpha-of-eclipse-word-wrap-released/  (via "Stack Overflow"http://stackoverflow.com/questions/97663/how-can-i-get-word-wrap-to-work-in-eclipse-pdt-for-php-files)
+* *Add word wrap:* Insane but true: Eclipse does not support word wrap natively. "Use this experimental add-on to enable it.":http://ahtik.com/blog/2006/06/18/first-alpha-of-eclipse-word-wrap-released/  (via "Stack Overflow"http://stackoverflow.com/questions/97663/how-can-i-get-word-wrap-to-work-in-eclipse-pdt-for-php-files). Once the plugin's installed and you've restarted, right-click on a file and select "Virtual word wrap" to enable it.
 
-Tips and Tricks and Shortcuts
+h2. Useful Keyboard Shortcuts
 
 * *Ctrl+Shift+F* to format your code
 * *Ctrl+/* to comment a block of code (hit it again to uncomment)
