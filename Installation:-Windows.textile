@@ -27,7 +27,7 @@ h2(#short-setup). The short version:
 # "Register the app with Twitter":twitternewapp:
 *Application Website:* @http://yourdomain.com/thinktank@
 *Application Type:* Browser
-*Callback URL:* @http://yourdomain.com/thinktank/account/oauth.php@
+*Callback URL:* @http://yourdomain.com/thinktank/plugins/twitter/auth.php@
 Copy the *Consumer key* and *Consumer secret*
 # Rename <em>webapp/config.sample.inc.php</em> to <em>webapp/config.inc.php</em>, and enter the *oauth_consumer_key* and *oauth_consumer_secret* as above, plus:
 *log_location:* @/home/yourusername/thinktank/logs/@
@@ -124,7 +124,7 @@ Now, restart Apache. Your ThinkTank installation webfiles are now accessible to 
 
 h3. 7. Register your app with Twitter
 
-Since you're hosting ThinkTank yourself, you have to register it as an app with Twitter. Head over to Twitter's "Applications page" http://twitter.com/apps/new and click on "Register a new application":twitternewapp. For *Application Name* put something unique like "John's ThinkTank." Enter anything in *Description* (it just can't be blank). For *Application Website* put the URL you set up in the previous step, e.g. @http://yourdomain.com/thinktank@. For *Application Type* choose *Browser*. For *Callback URL* put e.g. @http://yourdomain.com/thinktank/account/oauth.php@. For Default Access type, choose @Read-only@. Leave the checkbox next to @Use Twitter for login@ unchecked. Finally, click on *Save*.
+Since you're hosting ThinkTank yourself, you have to register it as an app with Twitter. Head over to Twitter's "Applications page" http://twitter.com/apps/new and click on "Register a new application":twitternewapp. For *Application Name* put something unique like "John's ThinkTank." Enter anything in *Description* (it just can't be blank). For *Application Website* put the URL you set up in the previous step, e.g. @http://yourdomain.com/thinktank@. For *Application Type* choose *Browser*. For *Callback URL* put e.g. @http://yourdomain.com/thinktank/plugins/twitter/auth.php@. For Default Access type, choose @Read-only@. Leave the checkbox next to @Use Twitter for login@ unchecked. Finally, click on *Save*.
 
 On the next page Twitter will give you some information. Copy down the *Consumer key* and the *Consumer secret* for later.
 
