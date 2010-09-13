@@ -1,0 +1,17 @@
+Welcome to the ThinkTank Code style guide.
+
+h1. PHP
+
+TODO
+
+h1. CSS
+
+TODO
+
+h1. JavaScript
+
+TODO
+
+h1. HTML and Smarty
+
+TODO
