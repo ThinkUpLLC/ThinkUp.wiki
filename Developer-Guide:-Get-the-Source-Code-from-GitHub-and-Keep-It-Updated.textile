@@ -180,17 +180,15 @@ $ git commit -a
 </code>
 </pre>
 
-h1. Contributors: Help Create Clean Commit Trees
+h1(#gitrebase1). What's git-rebase?
 
-p. One of the great things about git (and similar tools) is that branching and merging is easy, cheap, and mostly just works. That gives us a lot of freedom to work asynchronously with only light coordination. But with great freedom comes great responsibility! And the thing we need to be responsible for is how messy the tree becomes over time. Messy trees are messy, but they also make it more difficult to do regression testing, manage tags/releases, and so on.
+p. Using <code>git-rebase</code> helps create clean commits. Here's how it works.
 
-h2(#gitrebase1). Use git-rebase for Clean Merges
-
-p. One technique that really helps create clean commits is using <code>git-rebase</code>. Let's say you're working on a new plugin in your own branch and you start with something like this:
+p. Let's say you're working on Issue #212 a new plugin in your own branch and you start with something like this:
 
 <pre>
 <code>
-          1---2---3 #my_new_plugin
+          1---2---3 #212-my-new-plugin
          /
     A---B #master
 </code>
@@ -200,7 +198,7 @@ p. You keep coding for a few days and then pull the latest upstream stuff and yo
 
 <pre>
 <code>
-          1---2---3 #my_new_plugin
+          1---2---3 #212-my-new-plugin
          /
     A---B--C--D--E--F #master
 </code>
@@ -212,7 +210,7 @@ p. A cleaner way to do this is to use rebase to essentially rewrite your commits
 
 <pre>
 <code>
-git rebase master my_new_plugin
+git rebase master 212-my-new-plugin
 </code>
 </pre>
 
@@ -220,7 +218,7 @@ p. git will rewrite your commits like this:
 
 <pre>
 <code>
-                      1---2---3 #my_new_plugin
+                      1---2---3 #212my-new-plugin
                      /
     A---B--C--D--E--F #master
 </code>
