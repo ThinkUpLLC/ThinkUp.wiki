@@ -66,7 +66,7 @@ Make sure you fill in the correct values for the database you just created, and 
 
 h3. 6. Set up a symbolic link to _webapp_
 
-Now it's time to make the *webapp* directory publicly accessible on the web. Let's say you want to access ThinkUp at *http://yourdomain.com/thinkup*, so you'll make a symbolic link or shortcut to */home/yourusername/ThinkUp/webapp* from */home/username/yourdomain.com/thinkup*. To do this, first switch to your home directory by typing @cd ~@ ("~" is synonymous with your home directory). Now make the link by typing @ln -s ThinkUp/webapp yourdomain.com/thinktank@.
+Now it's time to make the *webapp* directory publicly accessible on the web. Let's say you want to access ThinkUp at *http://yourdomain.com/thinkup*, so you'll make a symbolic link or shortcut to */home/yourusername/ThinkUp/webapp* from */home/username/yourdomain.com/thinkup*. To do this, first switch to your home directory by typing @cd ~@ ("~" is synonymous with your home directory). Now make the link by typing @ln -s ThinkUp/webapp yourdomain.com/thinkup@.
 
 You can check to make sure the directory has been created by typing @cd ~/yourdomain.com/thinkup@. If you don't get a "No such file or directory" error, it worked.
 
@@ -82,30 +82,30 @@ h3. 8. Edit ThinkUp configuration file
 
 Type @nano -w webapp/config.inc.php@. This will give you a nice Notepad/TextEdit-like editor showing the configuration file. An important thing to remember here is that the values you enter here must be enclosed in quotation marks (single or double, but they must match), and each line must end with a semicolon (@;@). Find the following lines.
 
-bc. $THINKTANK_CFG['oauth_consumer_key']        = 'your_consumer_key';
-$THINKTANK_CFG['oauth_consumer_secret']     = 'your_consumer_secret';
+bc. $THINKUP_CFG['oauth_consumer_key']        = 'your_consumer_key';
+$THINKUP_CFG['oauth_consumer_secret']     = 'your_consumer_secret';
 
 Replace *your_consumer_key* with the *Consumer key* you copied down in the last step. Replace *your_consumer_secret* with the *Consumer secret* you got.
 
 Now scroll to this line:
 
-bc. $THINKTANK_CFG['site_root_path'] = '/';
+bc. $THINKUP_CFG['site_root_path'] = '/';
 
 Replace */* with e.g. @/thinkup/@ (i.e. the part of the URL after "yourdomain.com").
 
 And on this line:
 
-bc. $THINKTANK_CFG['source_root_path']          = '/your-server-path-to/ThinkUp/';
+bc. $THINKUP_CFG['source_root_path']          = '/your-server-path-to/ThinkUp/';
 
 Replace */your-server-path-to/ThinkUp/* with e.g. @/home/your_dreamhost_username/path-to-thinkup/@
 
 Now, remember the database we set up? Have those values ready. Scroll down to these lines:
 
-bc. $THINKTANK_CFG['db_host']                   = 'localhost';
-$THINKTANK_CFG['db_type']                   = 'mysql';
-$THINKTANK_CFG['db_user']                   = 'your_database_username';
-$THINKTANK_CFG['db_password']               = 'your_database_password';
-$THINKTANK_CFG['db_name']                   = 'your_thinkup_database_name';
+bc. $THINKUP_CFG['db_host']                   = 'localhost';
+$THINKUP_CFG['db_type']                   = 'mysql';
+$THINKUP_CFG['db_user']                   = 'your_database_username';
+$THINKUP_CFG['db_password']               = 'your_database_password';
+$THINKUP_CFG['db_name']                   = 'your_thinkup_database_name';
 
 Replace *localhost* with the hostname you chose, e.g. @mysql.yourdomain.com@. Replace @your_database_username@ with the username you chose, e.g. @tt_thinkup@, and replace *your_database_password* with the corresponding password. Replace the database name, *your_thinkup_database_name*, with the database you chose, e.g. @tt_thinkup_db@.
 
