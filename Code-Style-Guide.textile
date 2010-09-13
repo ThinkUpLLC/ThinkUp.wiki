@@ -4,7 +4,7 @@ This document is a work in progress. When in doubt, follow the same style as exi
 
 h1. All Code
 
-Lines should have no trailing whitespace at the end.
+Lines should have no trailing whitespace at their end.
 
 h1. PHP
 
@@ -33,6 +33,8 @@ All binary operators (operators that come between two values), such as +, -, =, 
 Unary operators (operators that operate on only one value), such as ++, should not have a space between the operator and the variable or number they are operating on.
 
 h1. HTML and Smarty
+
+h3. Indentation
 
 Use an indent of 2 spaces, with no tabs.
 
