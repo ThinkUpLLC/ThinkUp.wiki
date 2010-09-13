@@ -87,6 +87,22 @@ First, create a folder on your hard drive to store the files from git for ThinkT
 You now have all of the latest ThinkTank files in the folder c:\git\thinktank .
 
 
+h3. 5. Make a database for ThinkTank
+
+The default installation of XAMPP includes phpMyAdmin, a web-based MySQL client. We'll use this to create and setup the database for ThinkTank.
+
+* In a web browser, go to phpMyAdmin: http://127.0.0.1/phpmyadmin/ 
+* From the main page, create a new database (we'll call it tt_thinktank_db for the rest of this guide).
+* In the left panel, select the ThinkTank database; then in the right pane, click the Import tab.
+* In the box "File to Import", browse for the ThinkTank database creation script (c:\git\thinktank\sql\build-db_mysql.sql). Then, press Go. This creates all of the tables and such ThinkTank needs.
+
+Now we need to create a special database user to access the ThinkTank database
+
+* Go back to phpMyAdmin's home screen. 
+* Click the Privileges tab to create a new user for accessing the database (say, _thinktank_). Give this new user a good password.
+* Give it SELECT, INSERT, UPDATE and DELETE privileges on the tt_thinktank_db database.
+
+
 
 
 h2. Additional Notes
