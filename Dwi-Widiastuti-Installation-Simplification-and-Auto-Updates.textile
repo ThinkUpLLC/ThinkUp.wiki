@@ -61,4 +61,5 @@ Dwi Widiastuti <admin AT diazuwi.web.id>
 
 <h2>References</h2>
 fn1. "Gunadarma Universtiy":http://gunadarma.ac.id
+
 fn2. "My Staff Site":http://dwidiastuti.staff.gunadarma.ac.id/
