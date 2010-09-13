@@ -16,28 +16,28 @@ Before instantiate ThinkTankInstaller, there's a conditional checking at common/
   <div>Requirements check</div>
   <div>I'd like to create a method on ThinkTankInstaller class to check PHP version, cURL, GD lib and MySQL version. This is a mockup that I created to give a brief description when user hits step #1 : </div>
    <div style="text-align: center; margin-top: 10px">
-    <a href="http://diazuwi.web.id/tt_install/step1.png"><img src="http://diazuwi.web.id/tt_install/step1.png" width="600" height="328" /></a>
+    <a href="http://diazuwi.web.id/tt_install/step1.png?v=1"><img src="http://diazuwi.web.id/tt_install/step1.png?v=1" width="600" height="328" /></a>
    <br />Picture 1.a. Installation Step #1 (when everything is ok)</div>
    <div>Other requirement to be verified is write permission on several directories (e.g., <code>thinktank/webapp/templates_c/</code> , <code>thinktank/webapp/templates_c/cache</code> and <code>thinktank/logs/</code>). When all required requirements are convenient clicking step #2' link would gives step #2 forms (database setup, see below), otherwise stuck in step #1 until all requirements are met. Below is a mockup when some directories is not writeable:
    <div style="text-align: center; margin-top: 10px">
-    <a href="http://diazuwi.web.id/tt_install/step1_2.png"><img src="http://diazuwi.web.id/tt_install/step1_2.png"  /></a>
+    <a href="http://diazuwi.web.id/tt_install/step1_2.png?v=1"><img src="http://diazuwi.web.id/tt_install/step1_2.png?v=1"  /></a>
    <br />Picture 1.b. Installation Step #1 (when requirement is not met)</div>
    </div>
 </li>
 <li>
   <div>Database Setup</div>
   <div>In step #2 the user fills database credentials to be later used by a method on ThinkTankInstaller class to test database connection and populating build-db_mysql.sql. Below is a mockup form in step #2: </div>
-  <div style="text-align: center"><a href="http://diazuwi.web.id/tt_install/step2.png"><img src="http://diazuwi.web.id/tt_install/step2.png" width="600" height="402"  /></a><br />Pictue 2. Installation Step #2 (database credentials)</div>
+  <div style="text-align: center"><a href="http://diazuwi.web.id/tt_install/step2.png?v=1"><img src="http://diazuwi.web.id/tt_install/step2.png?v=1" width="600" height="402"  /></a><br />Pictue 2. Installation Step #2 (database credentials)</div>
 </li>
 <li>
   <div>Configure Site</div>
   <div>In step #3 the user fills email for user admin and site name (app_title). After user fills these information, ThinkTankInstaller begin populating build-db_mysql.sql and - optionally - show progress bar. The password for user admin will be generated and sent to email provided before (the password also displayed on step #4, finish).</div>
-  <div style="text-align: center"><a href="http://diazuwi.web.id/tt_install/step3.png"><img src="http://diazuwi.web.id/tt_install/step3.png" width="600" height="275"  /></a><br />Pictue 3. Installation Step #3 (Configure Site)</div>
+  <div style="text-align: center"><a href="http://diazuwi.web.id/tt_install/step3.png?v=1"><img src="http://diazuwi.web.id/tt_install/step3.png?v=1" width="600" height="275"  /></a><br />Pictue 3. Installation Step #3 (Configure Site)</div>
 </li>
 <li>
   <div>Finish</div>
   <div>In step #4 the user is shown with admin password and a message notifying that the admin password also sent to the email. Below is a mockup form in step #4: </div>
-  <div style="text-align: center"><a href="http://diazuwi.web.id/tt_install/step4.png"><img src="http://diazuwi.web.id/tt_install/step4.png" width="600" height="270"  /></a><br />Picture 4. Installation Step #4 (Finish)</div>
+  <div style="text-align: center"><a href="http://diazuwi.web.id/tt_install/step4.png?v=1"><img src="http://diazuwi.web.id/tt_install/step4.png?v=1" width="600" height="270"  /></a><br />Picture 4. Installation Step #4 (Finish)</div>
 </li>
 </ol>
 
