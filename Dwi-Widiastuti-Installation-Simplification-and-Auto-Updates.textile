@@ -9,16 +9,18 @@ Goal to this project is to simplify the ThinkTank installation process and imple
 </p>
 
 <p>
-There will be four installation steps and each step has it own method on ThinkTankInstaller class :  
+There will be four installation steps and each step has it own method on ThinkTankInstaller class (from each step I also provide its mockup) :  
 </p>
 <ol>
 <li>
   <div>Requirements check</div>
-  <div>I'd like to create a method to check PHP version, cURL, GD lib and MySQL version. This is a mockup that I created to give a brief description : </div>
+  <div>I'd like to create a method on ThinkTankInstaller class to check PHP version, cURL, GD lib and MySQL version. This is a mockup that I created to give a brief description when user hits step #1 : </div>
+   <div style="text-align: center">IMG<br />Pictue 1. Installation Step #1</div>
 </li>
 <li>
   <div>Database Setup</div>
-  <div>I'd like to create a method to check PHP version, cURL, GD lib and MySQL version.</div>
+  <div>In step #2 the user fills database credentials to be later used by a method on ThinkTankInstaller class to test database connection. Below is a mockup form in step #2: </div>
+  <div style="text-align: center">IMG<br />Pictue 2. Installation Step #2</div>
 </li>
 <li>
   <div>Configure Site</div>
