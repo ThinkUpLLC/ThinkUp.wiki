@@ -1,0 +1,7 @@
+p. ThinkTank does not use an MVC framework, but it does employ the "Model-View-Controller design pattern":http://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93controller.
+
+* *Model* - ThinkTank's model objects live in <code>/thinktank/webapp/model/</code>. Model object filenames start with the word <code>class.</code>. For example, the Post object is located in the <code>class.Post.php</code> file.
+
+* *View* - ThinkTank's views are Smarty templates, files with the <code>.tpl</code> extension, located in the <code>/thinktank/webapp/view/</code> directory. As a general rule, HTML markup should never appear in a PHP file; only in a template file.
+
+* *Controller* - ThinkTank's controllers live in <code>/thinktank/webapp/controller/</code>. Each controller should extend either ThinkTankController or ThinkTankAuthController. Extend ThinkTankAuthController only if the user should be logged in to perform the action. The PHP pages which the user requests in the browser only instantiate the appropriate controller, and echo the results of its <code>go()</code> method. 
