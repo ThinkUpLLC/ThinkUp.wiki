@@ -1,8 +1,8 @@
 If you're a developer who wants to work on the ThinkTank source code and submit your changes for consideration to be merged into the master branch, here's how to obtain the source and keep it up to date with Gina's master.
 
-h1. Quick-Start Guide for Those Familiar with Git and GitHub
+h1. Quick-Fire Do's and Don't's
 
-A quick-fire list of Do's and Don'ts:
+p. If you're familiar with git and GitHub, here are a few things to know.
 
 * Don't develop on the master branch. Always create a development branch specific to the issue you're working on. Name it by issue # and description. For example, if you're working on Issue #100, a retweet bugfix, your development branch should be called 100-retweet-bugfix.
 
@@ -14,7 +14,7 @@ A quick-fire list of Do's and Don'ts:
 
 * Don't add test files to .gitignore that are specific to your ThinkTank setup. Only working config files, dot files, and logs should be listed in .gitignore.
 
-Here's the longer version of these instructions.
+If you're new to git and GitHub, here's the longer version of these instructions.
 
 h1. Fork the Repository to Contribute Code
 
