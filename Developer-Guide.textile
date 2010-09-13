@@ -13,9 +13,9 @@ h1(#mvc). ThinkTank's Model-View-Controller Implementation
 
 ThinkTank does not use an MVC framework, but it does employ the "Model-View-Controller design pattern":http://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93controller.
 
-* *Model* - ThinkTank's model objects live in <code>/thinktank/webapp/common/</code> Model object filenames start with the word <code>class.</code>. For example, the Post object and Post DAO (Data Access Object) filename is called <code>class.Post.php</code>
+* *Model* - ThinkTank's model objects live in <code>/thinktank/webapp/model/</code> Model object filenames start with the word <code>class.</code>. For example, the Post object and Post DAO (Data Access Object) filename is called <code>class.Post.php</code>
 
-* *View* - ThinkTank's views are Smarty templates, files with the <code>.tpl</code> extension, located in the <code>/thinktank/webapp/templates/</code> directory. HTML markup should never appear in a PHP file; only in a template file.
+* *View* - ThinkTank's views are Smarty templates, files with the <code>.tpl</code> extension, located in the <code>/thinktank/webapp/view/</code> directory. As a general rule, HTML markup should never appear in a PHP file; only in a template file.
 
 * *Controller* - ThinkTank's controllers are the PHP files which retrieve data by instantiating DAO's and Model objects, assign them to the templating engine, and render those views. They are located in the various folders in <code>/thinktank/webapp/</code>. For example, <code>/thinktank/webapp/public.php</code> is the controller for the public timeline.
 
@@ -36,12 +36,12 @@ Wondering what a folder is and contains? Here's a rundown.
 
 The webapp folder contains several key folders:
 
-* */webapp/common/* - Contains ThinkTank's model objects
+* */webapp/model/* - Contains ThinkTank's model objects
 * */webapp/plugins/* - Contains ThinkTank's plugin files
 * */webapp/crawler/* - Contains ThinkTank's data crawler
-* */webapp/templates/* - Contains ThinkTank's view files, its Smarty templates
+* */webapp/view/* - Contains ThinkTank's view files, its Smarty templates
 
 In the webapp folder, there are two key files:
 
-* */webapp/config.inc.php* - ThinkTank's single, main, configuration file
-* */webapp/common/init.php* - Every controller page includes this file, which includes all the model objects and initializes global variables
+* *config.inc.php* - ThinkTank's single, main, configuration file
+* *init.php* - Every controller page includes this file, which includes all the model objects and initializes global variables
