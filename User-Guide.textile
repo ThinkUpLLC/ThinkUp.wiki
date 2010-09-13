@@ -12,9 +12,9 @@ By archiving the user's content, ThinkTank creates independent permalinks to tho
 
 h2. History
 
-Launched in June 2009 as Twitalytic, the application was extended in 2010 to include additional services such as Facebook and other emergent status-based communication apps. See "Twitalytic Alpha Preview -- Archiving, Curating and Threading Tweets":http://smarterware.org/2877/twitalytic-alpha-preview-archiving-curating-and-threading-tweets
+Launched in June 2009 as Twitalytic, the application was extended in 2010 to include additional services such as Facebook and other emergent status-based communication applications. See "Twitalytic Alpha Preview -- Archiving, Curating and Threading Tweets":http://smarterware.org/2877/twitalytic-alpha-preview-archiving-curating-and-threading-tweets
 
-In February 2010,  Expert Labs announced that its first major technology initiative would involve using ThinkTank as a platform to help the White House refine the list of Grand Challenges facing us in the 21st century in the realms of health, clean energy, national security, and education. Grand Challenges is part of President Obama's Strategy for American Innovation. Gina Trapani was named Project Director at Expert Labs to lead the effort. 
+In February 2010,  Expert Labs announced that its first major technology initiative would involve using ThinkTank as a platform to help the White House refine the list of Grand Challenges facing us in the 21st century. Grand Challenges is part of President Obama's Strategy for American Innovation in the realms of health, clean energy, national security and education. Gina Trapani was named Project Director at Expert Labs to lead the effort. 
 
 <blockquote>
 Expert Labs will be working to create a technology platform to help refine this list of challenges, identify additional challenges, and to discover which leaders and communities will help address these challenges.
@@ -35,6 +35,12 @@ In March 2010, Expert Labs was accepted as a mentoring organization in Google Su
 "Expert Labs blog announcement":http://expertlabs.org/2010/03/thinktank-is-a-google-summer-of-code-2010-project.html 
 "Wiki page of student project proposals":http://wiki.github.com/ginatrapani/thinktank/google-summer-of-code-ideas-page 
 
+h1. Requirements
+
+Thinktank is self-hosted. You'll need a LAMP environment running PHP5.x with curl and the gd library enabled. Because external applications such as Twitter will need to authenticate against ThinkTank, it's highly recommended that you install on a server with a fully-qualified domain name reachable on the Internet.
+
+Some users have had success installing the domain on an external server and generating the authorization tokens, then cloning the database to an internal developmental server. 
+
 h1. Installation
 
 The following installation guides are available:
@@ -47,33 +53,43 @@ h1. How to use ThinkTank
 
 h2. Registration
 
-After installation, you'll need to register as a user. You'll receive an activation link at the e-mail address you provided. Click on the link in your e-mail to complete the registration process. Be sure to check your spam folder in the event your e-mail client has routed the activation there.
+After installation, you'll need to register as a user. You'll receive an activation link at the e-mail address you provided. Click on the link in your e-mail to complete the registration process. Be sure to check your spam folder.
 
 <a href="http://www.flickr.com/photos/62355492@N00/4467416376/" title="Screen shot 2010-03-27 at 11.39.23 AM by wfoxsitework, on Flickr"><img src="http://farm3.static.flickr.com/2791/4467416376_e359ecfc96.jpg" width="500" height="310" alt="Screen shot 2010-03-27 at 11.39.23 AM" /></a>
 
 You can register multiple users of a single ThinkTank installation. Each user can hook into one or more of their social media accounts.   
 
-h2. Login
+h2. Authorizing social media accounts
 
-Login with the e-mail address and password you selected.
-
-<a href="http://www.flickr.com/photos/62355492@N00/4466704421/" title="Screen shot 2010-03-27 at 12.04.51 PM by wfoxsitework, on Flickr"><img src="http://farm3.static.flickr.com/2772/4466704421_e31c111f6f.jpg" width="500" height="136" alt="Screen shot 2010-03-27 at 12.04.51 PM" /></a>
-
-h2. Setting up Twitter accounts
-
-When first logging in, you should be directed to link ThinkTank to one of your Twitter accounts. 
+Login with the e-mail address and password you selected. When first logging in, you should be directed to link ThinkTank to one of your Twitter accounts. ThinkTank has built-in support for Twitter and Facebook and the ability to accomodate custom plug-ins for additional services.
 
 <a href="http://www.flickr.com/photos/62355492@N00/4467523818/" title="Screen shot 2010-03-27 at 12.25.47 PM by wfoxsitework, on Flickr"><img src="http://farm5.static.flickr.com/4057/4467523818_94eddb2dfd.jpg" width="500" height="42" alt="Screen shot 2010-03-27 at 12.25.47 PM" /></a>
 
-<a href="http://www.flickr.com/photos/62355492@N00/4466757655/" title="Screen shot 2010-03-27 at 12.29.33 PM by wfoxsitework, on Flickr"><img src="http://farm5.static.flickr.com/4061/4466757655_4dce345992.jpg" width="500" height="187" alt="Screen shot 2010-03-27 at 12.29.33 PM" /></a>
-
 Click the button to "Authorize ThinkTank on Twitter." You'll be taken to a Twitter page asking you to give ThinkTank access to one of your Twitter accounts. If you have multiple Twitter accounts, make sure you log into Twitter using the correct account before granting access.
 
-After clicking "Allow" Twitter will redirect you back to your ThinkTank installation where you will see a confirmation message.
+<a href="http://www.flickr.com/photos/62355492@N00/4466757655/" title="Screen shot 2010-03-27 at 12.29.33 PM by wfoxsitework, on Flickr"><img src="http://farm5.static.flickr.com/4061/4466757655_4dce345992.jpg" width="500" height="187" alt="Screen shot 2010-03-27 at 12.29.33 PM" /></a>
 
-h2. 
+After clicking "Allow" Twitter will redirect you back to your ThinkTank installation where you will see a confirmation message that the new "instance" has been created and that you have been added as an owner of that instance.
 
-h3. Path forward 
+h2. Configuration
+
+From the Thinktank Configuration screen, you can access details for each installed plug-in. Clicking on Twitter, for example, gives you the ability to pause and restart the crawler for each Twitter account, as well as select whether that account appears on the Public Timeline. You also can add multiple Twitter accounts.
+
+A second tab on the Configuration screen provides a way to change your password. _Note: Changing your ThinkTank password will not cause any authentication issues with social media services you already have added._
+
+<a href="http://www.flickr.com/photos/62355492@N00/4469107447/" title="Screen shot 2010-03-28 at 8.32.56 AM by wfoxsitework, on Flickr"><img src="http://farm5.static.flickr.com/4065/4469107447_c99648c57e.jpg" width="500" height="195" alt="Screen shot 2010-03-28 at 8.32.56 AM" /></a>
+
+h2. The Public Timeline
+
+The Public Timeline gives non-registered users of your ThinkTank installation a simplified view of your data. Keep in mind that you can remove social media accounts from your Public Timeline by way of the Configuration screen.
+
+The Public Timeline displays data for all social media accounts marked as public regardless of owner. In other words, if you have two or more registered users of your ThinkTank application, the Public Timeline will display social media accounts for both users.
+
+<a href="http://www.flickr.com/photos/62355492@N00/4469092973/" title="Screen shot 2010-03-28 at 8.42.34 AM by wfoxsitework, on Flickr"><img src="http://farm5.static.flickr.com/4042/4469092973_f3afd2670f.jpg" width="500" height="341" alt="Screen shot 2010-03-28 at 8.42.34 AM" /></a>
+
+The Public Timeline can be sorted by date, most replied to, most forwarded, photos and links.
+
+h2. Path forward 
 
 Going forward, ThinkTank will make use of new features like Twitter lists and geolocation. Imagine asking your friends what the line is like at the Apple Store on Fifth Avenue in Manhattan on Christmas Eve, and only seeing replies by folks who are in New York City at the moment.
 
