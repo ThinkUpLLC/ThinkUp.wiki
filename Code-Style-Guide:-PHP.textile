@@ -13,8 +13,8 @@ h1. Use PHP5 style code conventions
 
 h1. Include Docblocks on All New Code
 
-p. Thinktank uses PHPDocumentor to ease maintenance.. When writing documentation, please use "PHPDocumentor's syntax":http://wiki.github.com/ginatrapani/thinktank/thinktank-and-phpdocumentor-phpdoc.
+p. Thinktank uses PHPDocumentor to ease code maintenance and "auto-generate class documentation":http://thinktankapp.com/docs/. Include "docblocks" in all of your code. When writing your documentation, please use "PHPDocumentor's syntax":http://wiki.github.com/ginatrapani/thinktank/thinktank-and-phpdocumentor-phpdoc.
 
-h1. Assume MVC Design
+h1. MVC Architecture
 
 p. ThinkTank implements the "Model-View-Controller":http://wiki.github.com/ginatrapani/thinktank/developer-guide#mvc design pattern. All new PHP code should follow suit. Read more about ThinkTank's "MVC implementation":http://wiki.github.com/ginatrapani/thinktank/developer-guide#mvc.
