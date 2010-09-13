@@ -12,6 +12,18 @@ All indentation should not use tabs; use 4 spaces instead.
 
 Comments, class, and variable names should use US English spelling.
 
+h2. File naming conventions
+
+h3. Views
+
+View filenames should match the names of the controllers they correspond with. For example, the <code>public.tpl</code> view goes with the <code>public.php</code> controller.
+
+Separate folder names by a dot. For example, the <code>/account/index.php</code> controller's view filename is <code>account.index.tpl</code>.
+
+Included template filenames start with an underscore, like <code>_header.tpl</code>
+
+h3. Model
+
 Each file should contain exactly one class or interface.
 
 Prefix filenames with <code>class.</code> for classes, and <code>interface.</code> for interfaces. For example, the CrawlerPlugin interface file is named <code>interface.CrawlerPlugin.php</code>. The User class file is named <code>class.User.php</code>.
