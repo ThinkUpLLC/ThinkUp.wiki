@@ -1,24 +1,24 @@
 <h2>Description</h2>
 <p>
-Goal to this project is to simplify the ThinkTank installation process and implement an auto-update feature so that current ThinkTank installations get notification when a new version is available.
+Goal to this project is to simplify the ThinkUp installation process and implement an auto-update feature so that current ThinkUp installations get notification when a new version is available.
 </p>
 
 <h2>Implementation Plan</h2>
-<h3>Simplify the ThinkTank installation process</h3>
-<p>I'll start by creating ThinkTankInstaller class which is singleton so that there's only one instance of ThinkTankInstaller. We could attach an unique identifier to ThinkTankInstaller's attribute to identify current user (UserAgent and IP written to session maybe?) who is executing ThinkTankInstaller.
+<h3>Simplify the ThinkUp installation process</h3>
+<p>I'll start by creating ThinkUpInstaller class which is singleton so that there's only one instance of ThinkUpInstaller. We could attach an unique identifier to ThinkUpInstaller's attribute to identify current user (UserAgent and IP written to session maybe?) who is executing ThinkUpInstaller.
 </p>
 
 <p>
-Before instantiate ThinkTankInstaller, there's a conditional checking at common/init.php to check whether config.inc.php exists plus other conditions that indicate ThinkTank is already installed. When ThinkTank is downloaded or cloned (from repository) for the first time,  config.inc.php file shouldn't exists. config.inc.php will be created automatically (by ThinkTankInstaller)  or manually (when container directory is not writeable) based on config.sample.inc.php file. There will be four installation steps and each step has it own method on ThinkTankInstaller class (from each step I also provide its mockup) :  
+Before instantiate ThinkUpInstaller, there's a conditional checking at common/init.php to check whether config.inc.php exists plus other conditions that indicate ThinkUp is already installed. When ThinkUp is downloaded or cloned (from repository) for the first time,  config.inc.php file shouldn't exists. config.inc.php will be created automatically (by ThinkUpInstaller)  or manually (when container directory is not writeable) based on config.sample.inc.php file. There will be four installation steps and each step has it own method on ThinkUpInstaller class (from each step I also provide its mockup) :  
 </p>
 <ol>
 <li>
   <div>Requirements check</div>
-  <div>I'd like to create a method on ThinkTankInstaller class to check PHP version, cURL, GD lib and MySQL version. This is a mockup that I created to give a brief description when user hits step #1 : </div>
+  <div>I'd like to create a method on ThinkUpInstaller class to check PHP version, cURL, GD lib and MySQL version. This is a mockup that I created to give a brief description when user hits step #1 : </div>
    <div style="text-align: center; margin-top: 10px">
     <a href="http://diazuwi.web.id/tt_install/step1.png?v=1"><img src="http://diazuwi.web.id/tt_install/step1.png?v=1" width="600" height="328" /></a>
    <br />Picture 1.a. Installation Step #1 (when everything is ok)</div>
-   <div>Other requirement to be verified is write permission on several directories (e.g., <code>thinktank/webapp/templates_c/</code> , <code>thinktank/webapp/templates_c/cache</code> and <code>thinktank/logs/</code>). When all required requirements are convenient clicking step #2' link would gives step #2 forms (database setup, see below), otherwise stuck in step #1 until all requirements are met. Below is a mockup when some directories is not writeable:
+   <div>Other requirement to be verified is write permission on several directories (e.g., <code>thinkup/webapp/templates_c/</code> , <code>thinkup/webapp/templates_c/cache</code> and <code>thinkup/logs/</code>). When all required requirements are convenient clicking step #2' link would gives step #2 forms (database setup, see below), otherwise stuck in step #1 until all requirements are met. Below is a mockup when some directories is not writeable:
    <div style="text-align: center; margin-top: 10px">
     <a href="http://diazuwi.web.id/tt_install/step1_2.png?v=1"><img src="http://diazuwi.web.id/tt_install/step1_2.png?v=1"  /></a>
    <br />Picture 1.b. Installation Step #1 (when requirement is not met)</div>
@@ -26,12 +26,12 @@ Before instantiate ThinkTankInstaller, there's a conditional checking at common/
 </li>
 <li>
   <div>Database Setup</div>
-  <div>In step #2 the user fills database credentials to be later used by a method on ThinkTankInstaller class to test database connection and populating build-db_mysql.sql. Below is a mockup form in step #2: </div>
+  <div>In step #2 the user fills database credentials to be later used by a method on ThinkUpInstaller class to test database connection and populating build-db_mysql.sql. Below is a mockup form in step #2: </div>
   <div style="text-align: center"><a href="http://diazuwi.web.id/tt_install/step2.png?v=1"><img src="http://diazuwi.web.id/tt_install/step2.png?v=1" width="600" height="402"  /></a><br />Pictue 2. Installation Step #2 (database credentials)</div>
 </li>
 <li>
   <div>Configure Site</div>
-  <div>In step #3 the user fills email for user admin and site name (app_title). After user fills these information, ThinkTankInstaller begin populating build-db_mysql.sql and - optionally - show progress bar. The password for user admin will be generated and sent to email provided before (the password also displayed on step #4, finish).</div>
+  <div>In step #3 the user fills email for user admin and site name (app_title). After user fills these information, ThinkUpInstaller begin populating build-db_mysql.sql and - optionally - show progress bar. The password for user admin will be generated and sent to email provided before (the password also displayed on step #4, finish).</div>
   <div style="text-align: center"><a href="http://diazuwi.web.id/tt_install/step3.png?v=1"><img src="http://diazuwi.web.id/tt_install/step3.png?v=1" width="600" height="275"  /></a><br />Pictue 3. Installation Step #3 (Configure Site)</div>
 </li>
 <li>
@@ -42,7 +42,7 @@ Before instantiate ThinkTankInstaller, there's a conditional checking at common/
 </ol>
 
 <h3>Implement an Auto-Update Feature (Notification)</h3>
-To implement this feature ThinkTank must provide an API server that would respon latest version information against installed ThinkTank request. In case of Wordpress, there's an API site to check latest version against current installed wordpress' version, i.e., http://api.wordpress.org/core/version-check/1.3/?version=2.9.1, where 2.9.1 is the current version and since latest version of Wordpress (when I writing on this wiki) is 2.9.2, the API site returns something like:
+To implement this feature ThinkUp must provide an API server that would respon latest version information against installed ThinkUp request. In case of Wordpress, there's an API site to check latest version against current installed wordpress' version, i.e., http://api.wordpress.org/core/version-check/1.3/?version=2.9.1, where 2.9.1 is the current version and since latest version of Wordpress (when I writing on this wiki) is 2.9.2, the API site returns something like:
 
 <pre><code>upgrade
 http://wordpress.org/download/
@@ -51,18 +51,18 @@ http://wordpress.org/wordpress-2.9.2.zip
 en_US
 </code></pre>
 
-And when we have 2.9.2 (current latest version) installed, it returns the first line as <code>latest</code> instead of <code>upgrade</code>. We could use the same approach, where update information retrieval is done via built-in PHP function, [3]<code>parse_url</code>.  The API update server could use plain-text as a response. I prefer using plain-text to reduce parsing time, since we're dealing with less-line using XML, YAML or JSON is inefficient. Fetching latest version information should be done when user logged in as admin (is_admin = 1). When there's an upgrade, the page would show a message such as "New ThinkTank x.y is available. Click here to upgrade!". The process of upgrade is described below
+And when we have 2.9.2 (current latest version) installed, it returns the first line as <code>latest</code> instead of <code>upgrade</code>. We could use the same approach, where update information retrieval is done via built-in PHP function, [3]<code>parse_url</code>.  The API update server could use plain-text as a response. I prefer using plain-text to reduce parsing time, since we're dealing with less-line using XML, YAML or JSON is inefficient. Fetching latest version information should be done when user logged in as admin (is_admin = 1). When there's an upgrade, the page would show a message such as "New ThinkUp x.y is available. Click here to upgrade!". The process of upgrade is described below
 
 <h3>Implement an Auto-Update Feature (Upgrading)</h3>
-Upgrading happens when user has initiative to upgrade ThinkTank automatically or manually by clicking the "Click here to upgrade" link. To get latest core files populated inside thinktank directory we could use FTP or FTPS (ssh). If user doesn't have FTP access, then give information steps to download latest ThinkTank manually.
+Upgrading happens when user has initiative to upgrade ThinkUp automatically or manually by clicking the "Click here to upgrade" link. To get latest core files populated inside thinkup directory we could use FTP or FTPS (ssh). If user doesn't have FTP access, then give information steps to download latest ThinkUp manually.
 
 <h2>Timeline and Deliverables</h2>
 <b>April 27 - May 23</b>
-If I got accepted I would start by digging ThinkTank codebase. Reviewing other CMS' Installer script that will be used as a source inspiration. If I found codes - with same license as ThinkTank - that could be reusable for ThinkTankInstaller, I'll use it. Since the timeline is very tight I'll avoid reinvent the wheel.
+If I got accepted I would start by digging ThinkUp codebase. Reviewing other CMS' Installer script that will be used as a source inspiration. If I found codes - with same license as ThinkUp - that could be reusable for ThinkUpInstaller, I'll use it. Since the timeline is very tight I'll avoid reinvent the wheel.
 
 <b>May 24 - June 20</b>
-Coding for "Simplify the ThinkTank installation process". 
-Starting to write ThinkTankInstaller class in first week.
+Coding for "Simplify the ThinkUp installation process". 
+Starting to write ThinkUpInstaller class in first week.
 In second week I'll refine the GUI.
 In third week I'll refactor my code I've written.
 Last week is used as testing and start documenting the installation process. 
@@ -82,7 +82,7 @@ Fixing some bugs if exist. Refactoring some codes and reviewing documentation.
 
 
 <h2>About Me</h2>
-<p>My name is Dwi Widiastuti, I am 2nd-year graduate student at Gunadarma University[1]. I've been coding with PHP since 2006. Since I worked at my college[2], I've helped my friends developed internal web applications for my college. I'll admit that I am not a proficient PHP programmer, but I've learned a lot so that I knew about design patterns best practice (), well-structured (X)HTML layout, CSS, JavaScript and JQuery. My reason to choose ThinkTank is because its recent codebase is not too large neither complex. The developments has just started so that I could track some issues easily. Well, it's a benefit for a new contributor like me to join the ThinkTank development team.
+<p>My name is Dwi Widiastuti, I am 2nd-year graduate student at Gunadarma University[1]. I've been coding with PHP since 2006. Since I worked at my college[2], I've helped my friends developed internal web applications for my college. I'll admit that I am not a proficient PHP programmer, but I've learned a lot so that I knew about design patterns best practice (), well-structured (X)HTML layout, CSS, JavaScript and JQuery. My reason to choose ThinkUp is because its recent codebase is not too large neither complex. The developments has just started so that I could track some issues easily. Well, it's a benefit for a new contributor like me to join the ThinkUp development team.
 
 Dwi Widiastuti &lt;admin AT diazuwi.web.id&gt;
 </p>
