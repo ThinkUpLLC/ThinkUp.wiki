@@ -27,7 +27,7 @@ Before instantiate ThinkTankInstaller, there's a conditional checking at common/
 <li>
   <div>Database Setup</div>
   <div>In step #2 the user fills database credentials to be later used by a method on ThinkTankInstaller class to test database connection and populating build-db_mysql.sql. Below is a mockup form in step #2: </div>
-  <div style="text-align: center">IMG<br />Pictue 2. Installation Step #2</div>
+  <div style="text-align: center"><a href="http://diazuwi.web.id/tt_install/step2.png"><img src="http://diazuwi.web.id/tt_install/step2.png" width="600" height="402"  /></a><br />Pictue 2. Installation Step #2 (database credentials)</div>
 </li>
 <li>
   <div>Configure Site</div>
