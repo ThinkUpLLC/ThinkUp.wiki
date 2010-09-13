@@ -20,7 +20,9 @@ h3. Braces
 
 Always use curly braces, even in situations where they are technically optional. Having them increases readability and decreases the likelihood of logic errors being introduced as the codebase continues to evolve.
 
-Do not put an opening curly brace on a new line.
+Opening curly braces should never be on their own new line.
+
+Closing curly braces should always be on their own new line.
 
 h3. Semicolons
 
