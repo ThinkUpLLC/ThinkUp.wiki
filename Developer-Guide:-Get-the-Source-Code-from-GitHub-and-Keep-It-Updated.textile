@@ -18,7 +18,7 @@ h2. Workflow Diagram
 
 p. A visual representation of what a ThinkTank contributor's GitHub/git workflow should look like. (Click to enlarge.)
 
-!http://farm5.static.flickr.com/4012/4702060815_a1a7357768.jpg!:http://www.flickr.com/photos/ginatrapani/4702060815/sizes/o/
+!http://farm5.static.flickr.com/4012/4702060815_a1a7357768.jpg!:http://www.flickr.com/photos/ginatrapani/4702060815/sizes/l/
 
 h3. Step-by-step (the short version)
 
