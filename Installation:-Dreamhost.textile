@@ -16,7 +16,7 @@ h2(#short-setup). The short version:
 # Make a "database":dhdatabases, then:
 @cd thinktank@
 @mysql -u tt_thinktank -p -h mysql.yourhostname.com tt_thinktank_db < sql/build-db_mysql.sql@
-# @ln -s ./webapp ~/yourdomain.com/thinktank@
+# @ln -s ~/thinktank/webapp ~/yourdomain.com/thinktank@
 # "Register the app with Twitter":twitternewapp:
 *Application Website:* @http://yourdomain.com/thinktank@
 *Application Type:* Browser
@@ -28,7 +28,7 @@ Copy the *Consumer key* and *Consumer secret*
 And the <strong>db_host</strong>, <strong>db_user</strong>, <strong>db_password</strong>, and <strong>db_name</strong> from Step 2.
 # Browse to @http://yourdomain.com/thinktank/session/register.php@ and create an account.
 # Wait for the activation email, click on the link it contains to activate your account and log in, then jump through the hoops to authorize ThinkTank to access your Twitter account.
-# Back in SSH, crawl your tweets: @/usr/local/php5/bin/php ~/thinktank/crawler/crawl.php you@example.com yourttpassword@
+# Back in SSH, crawl your tweets: @/usr/local/php5/bin/php ~/thinktank/crawler/webapp/crawl.php yourttemail yourttpassword@
 # Set up a "Cron Job":dhcron to run this command every hour:
 @cd /home/yourusername/thinktank && /usr/local/php5/bin/php /home/yourusername/thinktank/extras/cron/cron@
 # Enjoy!
