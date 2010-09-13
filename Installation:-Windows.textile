@@ -104,6 +104,32 @@ Now we need to create a special database user to access the ThinkTank database
 
 
 
+h3. 6. Alter httpd.conf to point to webapp directory
+
+This one's a bit tricky. If you followed this guide closely, your Apache installation is separate from your ThinkTank installation. This is great for security reasons, but as it stands right now your webserver can't access the ThinkTank webfiles. Now, you could just manually copy and paste the files from the webapp directory to apache's web directory (c:\xampp\htdocs\), but you'd have to do this every time ThinkTank is updated. A better solution would be to edit Apache's configuration file to point automatically to the webapp directory.
+
+For example, lets say you want your ThinkTank installation to be accessible at http://www.yourserver.com/thinktank/ . With your favorite text editor, edit Apache's configuration file (c:\xampp\apache\conf\httpd.conf) and add these lines at the end:
+
+
+@<Directory "c:/git/thinktank/webapp">@
+@Order allow,deny@
+@Allow from all@
+@</Directory>@
+@Alias /thinktank "c:/git/thinktank/webapp"@
+
+
+Now, restart Apache. Your ThinkTank installation webfiles are now accessible to your webserver.
+
+
+
+h3. 7. Register your app with Twitter
+
+Since you're hosting ThinkTank yourself, you have to register it as an app with Twitter. Head over to Twitter's "Applications page" http://twitter.com/apps/new and click on "Register a new application":twitternewapp. For *Application Name* put something unique like "John's ThinkTank." Enter anything in *Description* (it just can't be blank). For *Application Website* put the URL you set up in the previous step, e.g. @http://yourdomain.com/thinktank@. For *Application Type* choose *Browser*. For *Callback URL* put e.g. @http://yourdomain.com/thinktank/account/oauth.php@. For Default Access type, choose @Read-only@. Leave the checkbox next to @Use Twitter for login@ unchecked. Finally, click on *Save*.
+
+On the next page Twitter will give you some information. Copy down the *Consumer key* and the *Consumer secret* for later.
+
+
+
 
 h2. Additional Notes
 
