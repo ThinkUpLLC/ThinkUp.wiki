@@ -62,7 +62,7 @@ On the DreamHost Panel's "MySQL Databases":dhdatabases page scroll down to *Crea
 
 Back in SSH, change to the ThinkTank directory with @cd thinktank@. Then import the database structure from *build-db.sql* into the database with the following command:
 
-bc. mysql -u ta_thinktank -p -h mysql.yourhostname.com ta_thinktank_db < build-db.sql
+bc. mysql -u ta_thinktank -p -h mysql.yourhostname.com ta_thinktank_db < sql/build-db_mysql.sql
 
 Make sure you fill in the correct values for the database you just created, and enter the password when prompted.
 
