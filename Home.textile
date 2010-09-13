@@ -5,7 +5,6 @@ h2. Installation Guides
 * [[Installation: Dreamhost]] -- How to install ThinkTank on Dreamhost. This applies to many common web hosting setups, even if you're not specifically on Dreamhost.
 * [[Installation: Windows]] -- Notes on installing ThinkTank on Windows
 * [[Installation: Mac OS X]] - How to install ThinkTank on a Mac
-* [[Installation: Ubuntu]]
 * [[Working with ThinkTank and Git]] -- There are lots of good tips here for getting started.
 
 
