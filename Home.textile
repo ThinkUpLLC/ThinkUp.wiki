@@ -42,9 +42,9 @@ Congratulations! You're part of the ThinkTank community, and your contribution w
 
 h2. What's left TODO?
 
-There is much to do. Here's a list of ThinkTank projects and tasks that need your help:
+There is much to do. Here's a list of ThinkTank projects and tasks:
 
+* "ThinkTank To-do List":http://github.com/ginatrapani/thinktank/issues -- We've got a long to-do list, and they're kept in GitHub's Issue tracker. Found a bug? Post it to the mailing list, then, once verified/discussed, added to the "project Issues tracker":http://github.com/ginatrapani/thinktank/issues.
 * ThinkTank Documentation -- Right here in this wiki, we need your keeping pages up-to-date, gardened, and formatted well. Be bold but not reckless.
 * [[ThinkTank Roadmap]] -- This page describes planned new features, and needed upgrades.
 * [[Google Summer of Code Ideas Page]] -- We're a Google Summer of Code project! That means we'll be getting help from some of the best and brightest new coders on the scene to help with projects on the [[Google Summer of Code Ideas Page]].
-* "ThinkTank Issues and To-do List":http://github.com/ginatrapani/thinktank/issues -- We've got a long to-do list, and they're kept in GitHub's Issue tracker. Found a bug? Post it to the mailing list, then, once verified/discussed, added to the "project Issues tracker":http://github.com/ginatrapani/thinktank/issues.
