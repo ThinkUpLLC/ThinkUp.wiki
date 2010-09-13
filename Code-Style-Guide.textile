@@ -30,7 +30,7 @@ h3. Braces
 
 Always use curly braces, even in situations where they are technically optional. Having them increases readability and decreases the likelihood of logic errors being introduced as the codebase continues to evolve.
 
-Do not put a statement or function definition's opening brace on a new line.
+Do not put an opening curly brace on a new line.
 
 h3. Operators
 
