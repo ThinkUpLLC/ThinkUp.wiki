@@ -10,17 +10,10 @@ Lines should have no trailing whitespace at their end.
 
 Comments and names should use US English spelling.
 
-h1. By Language
+h1. Language Specifics
 
 * [[Code Style Guide: CSS]]
 * [[Code Style Guide: JavaScript]]
 * [[Code Style Guide: HTML]]
-
-
-h1. Smarty (TODO)
-
-h1. PHP 
-
-To start, assume we're using "the Drupal PHP coding style":http://drupal.org/coding-standards unless otherwise noted here.
-
-Always use <?php ?> to delimit PHP code, not the shorthand, <? ?>, as this is the most used and supported across PHP setups and the one PHP will continue supporting in the future.
+* [[Code Style Guide: PHP]]
+* [[Code Style Guide: Smarty Template Language]]
