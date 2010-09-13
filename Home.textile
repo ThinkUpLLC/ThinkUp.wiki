@@ -1,11 +1,17 @@
 Welcome to the "ThinkTank":http://thinktankapp.com wiki! If you're testing or developing on ThinkTank and have information to share, please add to and update pages here. 
 
-*ThinkTank Links:*
+h1. ThinkTank Vitals
+
+Where to find everything you need to know about ThinkTank:
 
 * "ThinkTank Homepage":http://thinktankapp.com
 * "ThinkTank mailing list":http://groups.google.com/group/thinktankapp
 * "ThinkTank code repository":http://github.com/ginatrapani/thinktank
 * "ThinkTank bug tracker":http://github.com/ginatrapani/thinktank/issues
+
+h1. ThinkTank HOWTO's
+
+Check out our growing library of documentation for users and developers alike.
 
 h2(#install). How to Install and Update ThinkTank
 
