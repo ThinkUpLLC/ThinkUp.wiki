@@ -1,4 +1,4 @@
-ThinkTank works best on a public web server, but it's best not to develop on or expose alpha code to the public web.
+ThinkTank works most smoothly on a public web server, but it's best not to develop on or expose alpha code to the public web.
 
 h1. The Problem: Public Authorization URLs
 
