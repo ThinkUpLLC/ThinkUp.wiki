@@ -19,10 +19,10 @@ h3. Milestone #3
 h2(#installer-overview). ThinkTank's Installer Overview
 
 The main class of ThinkTank's Installer is *class Installer* on <code>/thinktank/webapp/model/class.Installer.php</code> file. Actually there are three classes inside that file:
-# InstallerError. This class extends Exception to handle errors related to Installation process.
-# Loader. A lazy loading approach to auto load classes on demand and remove a bunch of <code>require_once</code> calls. Probably this class will be placed on its own file and will be removed from <code>/thinktank/webapp/model/class.Installer.php</code> file. See <a href="http://github.com/ginatrapani/thinktank/issues/issue/115#issue/115">
+# *InstallerError*. This class extends Exception to handle errors related to Installation process. There's only one method defined on this class, it's <code>showError</code>. This method must be called after error has been thrown and catched. Here's a typical usage of <code>InstallerError::showError()</code>: <br>
+# *Loader*. A lazy loading approach to auto load classes on demand and remove a bunch of <code>require_once</code> calls. Probably this class will be placed on its own file and will be removed from <code>/thinktank/webapp/model/class.Installer.php</code> file. See <a href="http://github.com/ginatrapani/thinktank/issues/issue/115#issue/115">
 Create project-wide class autoloader issue</a>.
-# Installer. This is the main class for installation process. This class implemented singleton pattern, so there's only one instance of 
+# *Installer*. This is the main class for installation process. This class implemented singleton pattern, so there's only one instance of Installer. This class 
 
 h2(#installer-structure). ThinkTank's Installer Structure
 
