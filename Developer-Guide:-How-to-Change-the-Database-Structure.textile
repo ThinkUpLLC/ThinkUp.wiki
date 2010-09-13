@@ -10,7 +10,7 @@ p. In that file, add the SQL alter statements. For example, <code>ALTER TABLE tt
 
 h1. Step 2. Re-generate the Database Creation Script
 
-p. Once you have confirmed that your migration script works, regenerate the <code>sql/build-db_mysql.sql</code> file using the migration script.  *Never edit the build-db_mysql.sql</code> file by hand.*
+p. Once you have confirmed that your migration script works, regenerate the <code>sql/build-db_mysql.sql</code> file using the automated <code>migratedb</code> shell script.  *Never edit the build-db_mysql.sql</code> file by hand.*
 
 p. To do so, run the <code>extras/scripts/migratedb</code> script at the command line. First you'll need to create and edit your configuration file. Check out the "README":http://github.com/ginatrapani/thinktank/tree/master/extras/scripts/ for instructions on doing that.
 
