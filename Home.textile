@@ -1,1 +1,34 @@
 Welcome to the twitalytic wiki!
+
+h1. To-do
+
+h2. Security
+
+* Store password in something other than plain text, that's horrible/scary
+** Web frontend for crawler config (encrypt password)
+** Even better: OAuth
+
+h2. Tweet Tags
+
+* Must xfer FollowFriday and Retweets to tagging infrastructure.
+
+h3. Incoming tweet filters
+
+* Automatically mark/tag items based on criteria, like: 
+** Any tweet from favrdbot gets tagged favrd
+** Any tweet that starts with 'RT @username' gets tagged Retweet
+** Any tweet that contains the hash tag 'FollowFriday' gets tagged FollowFriday
+* Filters should be user-specifiable ala Gmail filters.
+* Ability to manually be able to tag tweets as retweet/followfriday/tweet tag of the week when they don't match criteria in auto-filters
+
+h2. Communication/Gestural Stats
+
+* People who most often reply to you / People you most often reply to
+* Direct Messages and Favorites stats
+
+h2. Other
+
+* Crushes--watch particular users of interest, gather their public tweets and replies (via Search API?)
+* Calculate average number of tweets per day, ala TweetStats (or just link to TweetStats?)
+* Geo-location--I want to know if someone who lives in San Diego with more than 10k followers replies to me, or just generally if someone is within 100 miles of me
+* Show me who I should be following/not following any more
