@@ -2,10 +2,19 @@ This is the documentation of Dwi's Installer Process. This page is in-progress a
 
 h2(#installer-roadmap). ThinkTank's Installer Milestones
 
-Milestone #1
+h3 Milestone #1
 * Able to install ThinkTank easily from fresh source &raquo; <strong style="color: green">DONE</strong>
-* Able to repair ThinkTank easily from existing ThinkTank &raquo; <strong style="color: green">DONE*</strong>
-* Unit test on install and repair &raquo; <strong style="color: #BD9537">In-progress</strong>
+* Able to repair ThinkTank easily from existing ThinkTank &raquo; <strong style="color: green">DONE</strong>
+* Unit tests on install and repair &raquo; <strong style="color: #BD9537">In-progress</strong>
+
+h3 Milestone #2
+* Able to upgrade ThinkTank easily &raquo; <strong style="color: red">NOT YET</strong>
+* Update notification and automatically upgrade the ThinkTank to newer version without the need to touch the source &raquo; <strong style="color: red">NOT YET</strong>
+* Unit tests for upgrade, update notification and auto upgrade <strong style="color: red">NOT YET</strong>
+
+h3 Milestone #3
+* Port existing MySQL-only to DAO <strong style="color: red">NOT YET</strong>
+* update the unit test <strong style="color: red">NOT YET</strong>
 
 h2(#installer-overview). ThinkTank's Installer Overview
 
