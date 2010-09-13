@@ -1,12 +1,12 @@
-"Expert Labs":http://expertlabs.org has been accepted as a mentor organization in "Google Summer of Code 2010":http://socghop.appspot.com/! GSoC students will tackle a ThinkTank task either listed on this page or submitted to us for approval.
+"Expert Labs":http://expertlabs.org has been accepted as a mentor organization in "Google Summer of Code 2010":http://socghop.appspot.com/! GSoC students will tackle a ThinkUp task either listed on this page or submitted to us for approval.
 
 h1. Interested in applying? Here's what to do.
 
-Eligible GSoC students interested in applying to work on ThinkTank this summer should do the following:
+Eligible GSoC students interested in applying to work on ThinkUp this summer should do the following:
 
-1. Download, install, and run the ThinkTank application on your server to get a feel for what stage the project is in and what it does.
+1. Download, install, and run the ThinkUp application on your server to get a feel for what stage the project is in and what it does.
 
-2. Join "the project mailing list":http://groups.google.com/group/thinktankapp and read up on current community discussions. Review the list of open "Issues":http://github.com/ginatrapani/thinktank/issues, as well as the list of suggested ThinkTank projects below. If you have a question about a specific issue, post it in the issue's comments.  If you find a bug, submit a fix via GitHub pull request. (Thanks in advance!)
+2. Join "the project mailing list":http://groups.google.com/group/thinkupapp and read up on current community discussions. Review the list of open "Issues":http://github.com/ginatrapani/thinkup/issues, as well as the list of suggested ThinkUp projects below. If you have a question about a specific issue, post it in the issue's comments.  If you find a bug, submit a fix via GitHub pull request. (Thanks in advance!)
 
 3. Choose the task you're most interested in working on this summer. If you have questions about requirements or your plans for implementation on a specific task, post them on the project mailing list. If you have a proposal that is not on the suggested ideas list below, post it on the project mailing list for community feedback.  *DO NOT post to the mailing list just to introduce yourself and ask what you need to do to apply to GSoC. If you do, your post won't make it through moderation.*
 
@@ -33,20 +33,20 @@ h3. Important Note on Mailing List Etiquette
 
 Knowing how to communicate well on an open source project mailing list is a required skill for this job. Your mailing list posts will be part of your GSoC application. Students with a track record of productive mailing list posts will have the best chances of getting accepted.
 
-First and foremost, keep the ThinkTank project mailing list on topic. Don't post to the mailing list just to introduce yourself or ask us to review your application or what you need to do to apply for GSoC or if your application has been submitted correctly. Every mailing list post should be about ThinkTank. We do and will ban users from the mailing list for off-topic posts. If you have a GSoC-related question, ask it on the GSoC mailing list. 
+First and foremost, keep the ThinkUp project mailing list on topic. Don't post to the mailing list just to introduce yourself or ask us to review your application or what you need to do to apply for GSoC or if your application has been submitted correctly. Every mailing list post should be about ThinkUp . We do and will ban users from the mailing list for off-topic posts. If you have a GSoC-related question, ask it on the GSoC mailing list. 
 
-Contribute productively to the ThinkTank mailing list by:
+Contribute productively to the ThinkUp mailing list by:
 
 * researching an answer _before_ you ask a question
 * answering others' questions, and offering constructive comments and criticism on others' ideas
 * inline replying and correctly quoting the parts of the message you're responding to
 * separating discussion topics into one topic per thread
 
-If you have a ThinkTank/GSoC related question that is not answered anywhere else, email gina at expertlabs.org directly. ONLY do this if your question is not answered elsewhere. Your ability to read documentation is also a required skill for this job.
+If you have a ThinkUp/GSoC related question that is not answered anywhere else, email gina at expertlabs.org directly. ONLY do this if your question is not answered elsewhere. Your ability to read documentation is also a required skill for this job.
 
 Thanks for your interest!
 
-h1. Suggested Google Summer of Code/ThinkTank Projects
+h1. Suggested Google Summer of Code/ThinkUp Projects
 
 Here are some suggested projects GSoC students might work on this summer. Students, if you're working on a proposal, add it in a new wiki page, and link to it under the appropriate heading.
 
@@ -56,39 +56,39 @@ h2. Reply "Smart Playlists" and News Feed
 
 * Create an iTunes smart playlist-inspired response filtering tool that lets users create "playlists" of responses based on configurable criteria
 * Enable the ability for one user to copy another's filter ruleset and modify it
-* Display a news feed of ThinkTank users' smart filters as they create them, and generate lists of the most popular/useful/favorited filters
+* Display a news feed of ThinkUp users' smart filters as they create them, and generate lists of the most popular/useful/favorited filters
 * Ways in which replies should be filtered/viewed:
 ** Keyword searches (AND, OR, and phrase support)
 ** Time period
 ** In groups, i.e., you should be able to collapse similar replies into one entry. If someone asks "What kind of smartphone should I get?" one should be able to collapse all the replies that contain the word "iPhone" into a single entry, "iPhone, according to X number of respondants"
 
-"Relevant Mailing List Thread":http://groups.google.com/group/thinktankapp/browse_thread/thread/f463eb319db05285
+"Relevant Mailing List Thread":http://groups.google.com/group/thinkupapp/browse_thread/thread/f463eb319db05285
 
 h3. Current Student Proposals
 
-* "Ankit Ahuja's Smart Playlists":http://wiki.github.com/ginatrapani/thinktank/ankit-ahujas-smart-playlists
+* "Ankit Ahuja's Smart Playlists":http://wiki.github.com/ginatrapani/thinkup/ankit-ahujas-smart-playlists
 
 
 h2. Data Visualization Plugins
 
 **Web API experience**
 
-* Build plugins that create useful data visualization of conversations archived in ThinkTank's database. If the White House (or @aplusk) asks a question on Twitter, what are some good ways to visualize the responses?
+* Build plugins that create useful data visualization of conversations archived in ThinkUp's database. If the White House (or @aplusk) asks a question on Twitter, what are some good ways to visualize the responses?
 
-"Relevant mailing list thread":http://groups.google.com/group/thinktankapp/browse_thread/thread/80306a224f2ea5bd
+"Relevant mailing list thread":http://groups.google.com/group/thinkupapp/browse_thread/thread/80306a224f2ea5bd
 
 h3. Current Student Proposals
 
-* "Prateek Gupta's Proposal":http://wiki.github.com/ginatrapani/thinktank/prateek-guptas-proposal-for-geo-location-awareness-and-visualizations
+* "Prateek Gupta's Proposal":http://wiki.github.com/ginatrapani/thinkup/prateek-guptas-proposal-for-geo-location-awareness-and-visualizations
 
 h2. Installation Simplification and Auto-Updates
 
 **Must know PHP/MySQL**
 
-* Simplify the ThinkTank installation process, ala WordPress' "famous 5-minute install"
-* Implement an auto-update feature so that current ThinkTank installations get a notification when a new version is available
+* Simplify the ThinkUp installation process, ala WordPress' "famous 5-minute install"
+* Implement an auto-update feature so that current ThinkUp installations get a notification when a new version is available
 
-"Relevant mailing list thread":http://groups.google.com/group/thinktankapp/browse_thread/thread/fb63767116e6b0de
+"Relevant mailing list thread":http://groups.google.com/group/thinkupapp/browse_thread/thread/fb63767116e6b0de
 
 h3. Current Student Proposals
 
@@ -103,25 +103,25 @@ h2. Geo-Location Awareness and Visualizations
 
 * Capture geolocation information from Twitter, Buzz, and Facebook and create Google Map visualizations of responses by location 
 
-"Relevant mailing list thread":http://groups.google.com/group/thinktankapp/browse_thread/thread/b202d039b1c76097
+"Relevant mailing list thread":http://groups.google.com/group/thinkupapp/browse_thread/thread/b202d039b1c76097
 
 h3. Current Student Proposals
 
-* "Ekansh's Geo-location Visualization Proposal":http://wiki.github.com/ginatrapani/thinktank/ekanshs-geo-location-visualization-proposal
-* "Prateek Gupta's Proposal":http://wiki.github.com/ginatrapani/thinktank/prateek-guptas-proposal-for-geo-location-awareness-and-visualizations
-* "Cristian Regep Proposal":http://wiki.github.com/ginatrapani/thinktank/cristian-regep-geo-location-awareness-and-visualizations-proposal
+* "Ekansh's Geo-location Visualization Proposal":http://wiki.github.com/ginatrapani/thinkup/ekanshs-geo-location-visualization-proposal
+* "Prateek Gupta's Proposal":http://wiki.github.com/ginatrapani/thinkup/prateek-guptas-proposal-for-geo-location-awareness-and-visualizations
+* "Cristian Regep Proposal":http://wiki.github.com/ginatrapani/thinkup/cristian-regep-geo-location-awareness-and-visualizations-proposal
 
 
 h2. Data Source Input Plugins
 
 **Web API experience**
 
-* Create ThinkTank plugins that pull data from social networks like Buzz, LinkedIn, Flickr, Google Moderator, and YouTube
+* Create ThinkUp plugins that pull data from social networks like Buzz, LinkedIn, Flickr, Google Moderator, and YouTube
 
 h3. Current Student Proposals
 
 
-* "Data Source Input Plugin[nmudgal]":http://wiki.github.com/ginatrapani/thinktank/data-source-input-plugingoogle-summer-of-code-2010-application-for-expert-labsnmudgal
+* "Data Source Input Plugin[nmudgal]":http://wiki.github.com/ginatrapani/thinkup/data-source-input-plugingoogle-summer-of-code-2010-application-for-expert-labsnmudgal
 
 
 
@@ -134,7 +134,7 @@ h2. Code Cleanup and Upgrades
 * Add PHPDoc-style code comments
 * Port all SQL statements to "mysqli prepared statements":http://php.net/manual/en/mysqli.prepare.php
 
-"Relevant mailing list thread":http://groups.google.com/group/thinktankapp/browse_thread/thread/316a674e91c00298
+"Relevant mailing list thread":http://groups.google.com/group/thinkupapp/browse_thread/thread/316a674e91c00298
 
 h3. Current Student Proposals
 
@@ -145,7 +145,7 @@ h2. OAuth Support/Proxy
 
 **OAuth API experience**
 
-* ThinkTank could become an endpoint for authentication for the Twitter API, to proxy calls to the Twitter service and route content to any connected networks.
+* ThinkUp could become an endpoint for authentication for the Twitter API, to proxy calls to the Twitter service and route content to any connected networks.
 
 h3. Current Student Proposals
 
@@ -156,29 +156,29 @@ h2. RSSCloud and PubSubHubBub support
 
 **Realtime feed experience**
 
-* By supporting these realtime feed formats, content from ThinkTank instances could be distributed immediately without relying on one of the connected social networks.
+* By supporting these realtime feed formats, content from ThinkUp instances could be distributed immediately without relying on one of the connected social networks.
 
 h3. Current Student Proposals
 
-* "[RSS feed support for thinktank by msankhala]":http://wiki.github.com/ginatrapani/thinktank/rssfeed-support-for-thinktank-gsoc-2010-by-msankhala
+* "[RSS feed support for thinktank by msankhala]":http://wiki.github.com/ginatrapani/thinkup/rssfeed-support-for-thinktank-gsoc-2010-by-msankhala
 
 
 h2. Messaging plugins/framework
 **Web API experience**
 
-* Create a system for direct messaging people who respond to a ThinkTank question, using the DM API on Twitter, messaging API on Facebook, or other network-appropriate systems.
+* Create a system for direct messaging people who respond to a ThinkUp question, using the DM API on Twitter, messaging API on Facebook, or other network-appropriate systems.
 
-This is just a few ideas: ThinkTank's ongoing list of open TODO's and bugs is located in GitHub's "Issues Tracker":http://github.com/ginatrapani/thinktank/issues.
+This is just a few ideas: ThinkUp's ongoing list of open TODO's and bugs is located in GitHub's "Issues Tracker":http://github.com/ginatrapani/thinkup/issues.
 
 h3. Current Student Proposals
 
-* "[Messaging Plugins and Framework by Bharadwaj]":http://wiki.github.com/ginatrapani/thinktank/gsoc-proposal-messaging-pluginsframework-web-api
+* "[Messaging Plugins and Framework by Bharadwaj]":http://wiki.github.com/ginatrapani/thinkup/gsoc-proposal-messaging-pluginsframework-web-api
 
 h2. GUI installer (Wamp/ Xampp) and Updates
 
 **Experience with Curl and ISS setup scripts**
 
-Solving installation issues by giving ThinkTank as a complete package. 
+Solving installation issues by giving ThinkUp as a complete package. 
 
 
 h3. Current Student Proposals
