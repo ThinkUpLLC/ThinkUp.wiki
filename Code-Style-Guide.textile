@@ -14,7 +14,7 @@ Some general style guidelines:
 
 * *Never say die:* Never ever use the die() method. If there's an error or exception, throw that Exception and let the app catch and handle the exception appropriately up the stack.
 
-* *Never use global variables:* The global keyword is a red flag. Don't use it. Pass in your parameters or use singletons to access variables.
+* *Don't break encapsulation by globalizing variables:* The global keyword is a red flag. Don't use it. Pass in your parameters or use singletons to access variables.
 
 * Lines should have no trailing whitespace at their end.
 
