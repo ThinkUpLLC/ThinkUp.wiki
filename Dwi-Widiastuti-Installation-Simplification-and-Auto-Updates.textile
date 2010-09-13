@@ -9,7 +9,7 @@ Goal to this project is to simplify the ThinkTank installation process and imple
 </p>
 
 <p>
-Before instantiate ThinkTankInstaller, there's a conditional condition at common/init.php to check whether config.inc.php exists plus other conditions that indicate ThinkTank is already installed. When ThinkTank is downloaded or cloned (from repository) for the first time,  config.inc.php file shouldn't exists. config.inc.php will be created automatically (by ThinkTankInstaller)  or manually (when container directory is not writeable) based on config.sample.inc.php file. There will be four installation steps and each step has it own method on ThinkTankInstaller class (from each step I also provide its mockup) :  
+Before instantiate ThinkTankInstaller, there's a conditional checking at common/init.php to check whether config.inc.php exists plus other conditions that indicate ThinkTank is already installed. When ThinkTank is downloaded or cloned (from repository) for the first time,  config.inc.php file shouldn't exists. config.inc.php will be created automatically (by ThinkTankInstaller)  or manually (when container directory is not writeable) based on config.sample.inc.php file. There will be four installation steps and each step has it own method on ThinkTankInstaller class (from each step I also provide its mockup) :  
 </p>
 <ol>
 <li>
