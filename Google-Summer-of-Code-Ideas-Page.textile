@@ -4,9 +4,9 @@ h1. Interested in applying? Here's what to do.
 
 Eligible GSoC students interested in applying to work on ThinkTank this summer should do the following:
 
-1. Download, install, and run the ThinkTank application on your server to get a feel for what stage the project is in and what it does. Join "the project mailing list":http://groups.google.com/group/thinktankapp and read up on the current community discussions.
+1. Download, install, and run the ThinkTank application on your server to get a feel for what stage the project is in and what it does.
 
-2. Review the list of open "Issues":http://github.com/ginatrapani/thinktank/issues, as well as the list of suggested ThinkTank projects below. If you have a question about a specific issue, post it in the issue's comments.  If you find a bug, submit a fix via GitHub pull request (thanks in advance!!)
+2. Join "the project mailing list":http://groups.google.com/group/thinktankapp and read up on the current community discussions. Review the list of open "Issues":http://github.com/ginatrapani/thinktank/issues, as well as the list of suggested ThinkTank projects below. If you have a question about a specific issue, post it in the issue's comments.  If you find a bug, submit a fix via GitHub pull request. (Thanks in advance!)
 
 3. Choose the task you're most interested in working on this summer. If you have questions about requirements or your plans for implementation on a specific task, post them "on the project mailing list":http://groups.google.com/group/thinktankapp. If you have a proposal that is not on the suggested ideas list below, post it "on the project mailing list":http://groups.google.com/group/thinktankapp for community review.  *DO NOT post to the mailing list just to introduce yourself and ask what you need to do to apply to GSoC. If you do, your post won't make it through moderation.*
 
