@@ -1,4 +1,4 @@
-This page is a list of suggested ThinkTank projects for "Google Summer of Code 2010":http://socghop.appspot.com/site/home/site applicants. Students, "apply here":https://spreadsheets.google.com/viewform?formkey=dG8tVzZMem5iZWl5d1VwbXVqQU5MSHc6MA.
+This page is a list of suggested ThinkTank projects for "Google Summer of Code 2010":http://socghop.appspot.com/site/home/site applicants. Students, "our guiding application questions are here":https://spreadsheets.google.com/viewform?formkey=dG8tVzZMem5iZWl5d1VwbXVqQU5MSHc6MA.
 
 h1. ThinkTank Response Smart Filters and News Feed
 
