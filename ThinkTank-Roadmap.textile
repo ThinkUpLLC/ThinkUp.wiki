@@ -4,6 +4,12 @@ This page details the current ThinkTank projects-in-progress. A project will app
 
 Join the "project mailing list":http://groups.google.com/group/thinktankapp to propose additions to this list.
 
+h1. New Data Source Plugins
+
+* LinkedIn -- "API documentation":http://developer.linkedin.com/docs/DOC-1043 , "Status post with comments":http://www.linkedin.com/statusDiscussion?view=&scope=1500&topic=307&a=nIga&trk=eml_sta_com
+* StatusNet
+* What else?
+
 h1. Project: Simplify Installation and Upgrades
 
 See notes on this in the [[Google Summer of Code Ideas Page]].
