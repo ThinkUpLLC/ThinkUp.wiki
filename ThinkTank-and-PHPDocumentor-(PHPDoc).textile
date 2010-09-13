@@ -44,6 +44,7 @@ Here are a few useful tags:
 h3. @package packagename
 
 The package that your code belongs to. In almost every case in our project, this will be ThinkTank
+
 h3. @param datatype $paramname description
 
 As you've probably guessed, this tag allows you to document the parameters of your function. Say you have a string parameter named myParam in your function. Here's what you'd enter in your documentation:
