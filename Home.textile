@@ -7,13 +7,6 @@ Welcome to the "ThinkTank":http://thinktankapp.com wiki! If you're testing or de
 * "ThinkTank code repository":http://github.com/ginatrapani/thinktank
 * "ThinkTank bug tracker":http://github.com/ginatrapani/thinktank/issues
 
-h2. Contents
-
-# "How to Install ThinkTank":#install
-# "How to Use ThinkTank":#use
-# "How to Contribute to ThinkTank":#contribute
-# "What's left TODO?":#todo
-
 h2(#install). How to Install and Update ThinkTank
 
 To install ThinkTank, you'll need a public web server, shell access, and, ideally but not necessarily, git.
