@@ -118,7 +118,7 @@ h2. Data Source Input Plugins
 
 h3. Current Student Proposals
 
-* Students, add a link to your proposal page here
+* "Data Source Input Plugin Pack-nmudgal":http://bit.ly/cVFCjI
 
 
 h2. Code Cleanup and Upgrades
