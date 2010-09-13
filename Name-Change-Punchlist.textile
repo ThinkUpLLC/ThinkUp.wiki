@@ -1,11 +1,11 @@
 h1. Gina
 * [later] Rename source files with ThinkTank in the name
-* Set up new Twitter handle
-** Tweet new location on @thinktankapp
+* Recreate Twitter handle lists (contributors, conferences, etc)
+** Follow everyone in project
 ** Tweet new name/new handle on @ginatrapani
-* Set up thinkupapp.com (waiting on MT)
 * Redirect thinktankapp.com to new domain
-* Set up thinktankapp.com/docs/ on new domain
+* Fix cron script to generate thinkupapp.com/docs/
+* Check GAnalytics and CSS/JS got transferred from thinktankapp.com to thinkupapp.com
 * Move Smarterware and thinktank01.aaas.org installations to appropriate URL (keep subdomain, just change folder)
 
 h2. Done
@@ -13,7 +13,9 @@ h2. Done
 * Rename Google Group
 ** Post new name announcement to list
 * Register new domain name
-
+* Set up new Twitter handle
+** Tweet new location on @thinktankapp
+* Set up thinkupapp.com
 
 h1. Anil
 * Update ThinkTank page on ExpertLabs.org
