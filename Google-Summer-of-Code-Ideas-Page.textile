@@ -66,7 +66,7 @@ h2. Reply "Smart Playlists" and News Feed
 
 h3. Current Student Proposals
 
-* Students, add a link to your proposal page here
+* "Ankit Ahuja's Smart Playlists":http://wiki.github.com/ginatrapani/thinktank/ankit-ahujas-smart-playlists
 
 
 h2. Data Visualization Plugins
