@@ -135,7 +135,7 @@ h1. How Contributors Can Help Create Clean Commit Trees
 
 p. One of the great things about git (and similar tools) is that branching and merging is easy, cheap, and mostly just works. That gives us a lot of freedom to work asynchronously with only light coordination. But with great freedom comes great responsibility! And the thing we need to be responsible for is how messy the tree becomes over time. Messy trees are messy, but they also make it more difficult to do regression testing, manage tags/releases, and so on.
 
-h3. Using git-rebase for Clean Commits and Merges
+h2. Use git-rebase for Clean Merges
 
 p. One technique that really helps create clean commits is using <code>git-rebase</code>. Let's say you're working on a new plugin in your own branch and you start with something like this:
 
