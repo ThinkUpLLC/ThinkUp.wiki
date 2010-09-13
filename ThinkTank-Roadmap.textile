@@ -1,0 +1,21 @@
+h1. New Features
+
+* Capture and display number of RT's per status update
+* Lists
+** Capture all the lists owner's Twitter users are on, display this somehow (tag cloud?)
+** Sort replies by list membership (show me only replies by people on "my best friends" list)
+* Hashtag tracking
+* Geo-location support
+* Spy feature: Track users without authorizing (get replies via Search API)
+* Add paging back to see more than just one page of tweets
+* Add images and expanded URLs to all tweet views
+
+h1. User-facing upgrades
+
+* Make application installation MUCH easier
+
+h1. Code upgrades
+
+* Complete regression tests
+* More sanity checks for when objects aren't initialized, cover all cases
+* Update friends/follower ID fetching to use "cursor versus paging parameter":http://apiwiki.twitter.com/Twitter-REST-API-Method%3A-followers%C2%A0ids
