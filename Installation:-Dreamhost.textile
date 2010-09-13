@@ -15,7 +15,7 @@ h2(#short-setup). The short version:
 # @git clone git://github.com/ginatrapani/thinktank.git@
 # Make a "database":dhdatabases, then:
 @cd thinktank@
-@mysql -u tt_thinktank -p -h mysql.yourhostname.com tt_thinktank_db < build-db.sql@
+@mysql -u tt_thinktank -p -h mysql.yourhostname.com tt_thinktank_db < sql/build-db_mysql.sql@
 # @ln -s ./webapp ~/yourdomain.com/thinktank@
 # "Register the app with Twitter":twitternewapp:
 *Application Website:* @http://yourdomain.com/thinktank@
