@@ -1,9 +1,19 @@
-h3. General
-To improve readability of the SQL code these guidelines are used:
-* All SQL should have SQL keywords in Caps.
-* Never ever use backticks, if you need to use them, there is a design problem somewhere, try fixing that instead.
-* when specifying a alias for a column or table name, use the AS keyword.
+h3. SQL statements should have SQL keywords in ALL CAPS.
+
 Correct:
-<code>SELECT n.name AS myname FROM names AS n </code>
+<code>SELECT * FROM table;</code>
+
 Incorrect:
-<code>select n.name myname from names n </code>
+<code>select * from table;</code>
+
+h3. Never use backticks.
+
+If you find that backticks are needed, that indicates that there is a design problem somewhere. Rather than use backticks, try to fix the design problem.
+
+h3. When specifying an alias for a column or table name, always use the AS keyword.
+
+Correct:
+<code>SELECT n.name AS myname FROM names AS n;</code>
+
+Incorrect:
+<code>SELECT n.name myname FROM names n;</code>
