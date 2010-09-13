@@ -17,7 +17,9 @@ Eligible GSoC students interested in applying to work on ThinkTank this summer s
 
 h2. We will review all GSoC applications starting April 15th.
 
-Between now and April 15th, you'll increase your application's chances of acceptance by making a good impression on the community and on your potential mentors. You'll make a good impression by:
+Between now and April 15th, you'll increase your application's chances of acceptance by making a good impression on the project community and on your potential mentors. 
+
+You'll make a good impression by:
 
 * contributing to the conversation on the mailing list in a smart and meaningful way
 * working on the code and issuing pull requests via GitHub
