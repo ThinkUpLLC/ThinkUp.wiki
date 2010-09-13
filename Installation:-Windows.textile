@@ -94,7 +94,7 @@ The default installation of XAMPP includes phpMyAdmin, a web-based MySQL client.
 * In a web browser, go to phpMyAdmin: http://127.0.0.1/phpmyadmin/ 
 * From the main page, create a new database (we'll call it tt_thinkup_db for the rest of this guide).
 * In the left panel, select the ThinkUp database; then in the right pane, click the Import tab.
-* In the box "File to Import", browse for the ThinkUp database creation script (c:\git\thinkup\sql\build-db_mysql.sql). Then, press Go. This creates all of the tables and such ThinkUp needs.
+* In the box "File to Import", browse for the ThinkUp database creation script (c:\git\ThinkUp\webapp\install\sql\build-db_mysql.sql). Then, press Go. This creates all of the tables and such ThinkUp needs.
 
 Now we need to create a special database user to access the ThinkUp database
 
