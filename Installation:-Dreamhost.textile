@@ -109,7 +109,7 @@ Replace *localhost* with the hostname you chose, e.g. @mysql.yourdomain.com@. Re
 
 Finally, save the file by pressing *Ctrl+X*, then pressing *Y* when it asks you if you want to "Save modified buffer", and pressing enter when it asks for the "File Name to Write" (so it will save over the already-existing file).
 
-h3. 9. Create an ThinkTank account
+h3. 9. Create a ThinkTank account
 
 Open your web browser and navigate to e.g. @http://yourdomain.com/thinktank/session/register.php@ Fill it out and submit it, whereupon you'll be sent an email with an activation link. Click on the link to set up your Twitter account and jump through the hoops to authorize ThinkTank to access your Twitter account.
 
