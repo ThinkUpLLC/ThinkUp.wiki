@@ -11,7 +11,7 @@ Where to find everything you need to know about ThinkTank:
 
 h1. ThinkTank HOWTO's
 
-Check out our growing library of documentation for users and developers alike.
+Our library of documentation for users and developers alike is growing. Here's where to start.
 
 h2(#install). How to Install and Update ThinkTank
 
