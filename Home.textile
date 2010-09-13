@@ -1,4 +1,6 @@
-Welcome to the twitalytic wiki!
+Welcome to the Twitalytic wiki! If you're testing or developing on Twitalytic, please add to and update pages here.
+
+h2. Installation Guides
 
 [[Installing Twitalytic on DreamHost]]
 
