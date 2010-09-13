@@ -52,6 +52,7 @@ h1. Installation Simplification and Auto-Updates
 
 * Implement an auto-update feature so that current ThinkTank installations get a notification when a new version is available
 
+* "Relevant mailing list thread":http://groups.google.com/group/thinktankapp/browse_thread/thread/fb63767116e6b0de
 
 h1. Geo-Location Awareness and Visualizations
 
