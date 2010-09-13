@@ -1,10 +1,14 @@
 Welcome to the ThinkTank Code style guide. When submitting pull requests, please make sure that your changes conform to the styles below.
 
+Styles loosely based upon Drupal's "coding standards":http://drupal.org/coding-standards, which are themselves loosely based on the "PEAR coding standards":http://pear.php.net/manual/en/standards.php.
+
 This document is a work in progress. When in doubt, follow the same style as existing ThinkTank code.
 
 h1. All Code
 
 Lines should have no trailing whitespace at their end.
+
+Comments and names should use US English spelling.
 
 h1. JavaScript
 
