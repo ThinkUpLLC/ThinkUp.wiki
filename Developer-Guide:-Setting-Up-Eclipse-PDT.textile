@@ -1,8 +1,8 @@
 "Eclipse PDT (PHP Development Toolkit)":http://www.eclipse.org/pdt/downloads/ is a free, cross-platform, full-featured PHP IDE that offers class browsing, code formatting, and method completion.
 
-h2. Set up Eclipse PDT to work with ThinkTank
+h2. Set up Eclipse PDT to work with ThinkUp
 
-* *Set indentation to spaces:* To easily generate code that complies with ThinkTank's indentation-by-spaces style (as per the [[Code Style Guide]]), in your project's preferences panel, under PHP>Code Style>Formatter, set the "Tab Style" to spaces, and indentation size to 4.
+* *Set indentation to spaces:* To easily generate code that complies with ThinkUp's indentation-by-spaces style (as per the [[Code Style Guide]]), in your project's preferences panel, under PHP>Code Style>Formatter, set the "Tab Style" to spaces, and indentation size to 4.
 * *Add word wrap:* Insane but true: Eclipse does not support word wrap natively. "Use this experimental add-on to enable it.":http://ahtik.com/blog/2006/06/18/first-alpha-of-eclipse-word-wrap-released/  (via "Stack Overflow":http://stackoverflow.com/questions/97663/how-can-i-get-word-wrap-to-work-in-eclipse-pdt-for-php-files). Once the plugin's installed and you've restarted, right-click on a file and select "Virtual word wrap" to enable it.
 * *Show whitespace:* See whether you're using tabs or spaces; go to Window>Customize Perspective and under Editor Presentation check off "Show Whitespace Characters." A button will appear on your toolbar that you can press to show spaces and tabs.
 * *Set your author name:* In Project Properties>Code Style>Code Templates, expand Comments and choose "Types."  Click the edit button to set what the @author tag auto-fills when you're commenting your code.
