@@ -12,7 +12,7 @@ All indentation should not use tabs; use 4 spaces instead.
 
 Comments, class, and variable names should use US English spelling.
 
-h2. File naming conventions
+h2. File-naming conventions
 
 When organizing and naming new files, keep the following guidelines in mind.
 
