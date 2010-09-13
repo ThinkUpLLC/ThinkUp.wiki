@@ -51,6 +51,29 @@ h3. 2. Generate SSH Keys
 Once again, just follow instructions http://help.github.com/msysgit-key-setup/ . Be sure that it is setup correctly before continuing (i.e.: you can ssh git@github.com and receive a "successful authentication" message).
 
 
+h3. 3. Install XAMPP
+
+XAMPP is an nicely packaged and easy to install Apache distribution containing, among other programs, MySQL and PHP, which are necessary for ThinkTank. For the purposes of this guide, we're going to assume that you're using XAMPP as your serving platform.
+
+You can download XAMPP from http://www.apachefriends.org/en/xampp-windows.html . Get the basic (not XAMPP Lite) package.
+
+Go ahead and start the XAMPP installation. Simply choosing the defaults will give you all the tools you need to run ThinkTank. Note: by default, the XAMPP will say that it will install at c:\ . However, this will actually create the folder c:\xampp and install all files into it. For the rest of this guide, we'll assume this is where the XAMPP files are.
+
+After the installation is finished, press 1 (start control panel). This opens up the XAMPP Control Panel. (Note: you should also have shortcuts on your desktop to launch the XAMPP Control Panel as well). We're going to start the Apache and MySQL servers, which are all you need to run ThinkTank. First, start the Apache server. You'll probably get a Windows firewall warning stating that the program's trying to communicate to the network. You'll have the option to allow access to local and public networks. If you want your server to be accessible from the internet (probably yes), make sure the "public" option is selected. Next, start the MySQL server. Once again, you'll probably get another firewall warning. However, the MySQL server does NOT have to be accessible on the network for ThinkTank to work. Therefore, we'd recommend setting the firewall to block all network access.
+
+ThinkTank needs PHP's Curl extension to work. However, by default this extension is disabled. Enabling it is easy, though. Just open the php.ini file in your favorite text editor (located at c:\xampp\php\php.ini, if you're following the defaults. Just find this line:
+
+;extension=php_curl.dll
+
+And replace it with this:
+
+extension=php_curl.dll
+
+Go back to the XAMPP Control Panel, and stop Apache. Then, start it again.
+
+One last thing - We highly recommend you read XAMPP's security notes http://www.apachefriends.org/en/xampp-windows.html#1221, especially if you're going to be live on the internet.
+
+
 
 
 h2. Additional Notes
