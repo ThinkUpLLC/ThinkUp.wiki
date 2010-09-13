@@ -12,22 +12,49 @@ h1. Assorted New Features Already in the Issues List
 ** Start/stop capture of hashtagged tweets
 ** Spy feature: Track users without authorizing (get replies via Search API)
 ** Keyword search/saved searches, evaluate Sphinx, Solr, MongoDB as possibilities ("Issue #16":http://github.com/ginatrapani/thinktank/issues#issue/16)
+* Add paging back to see more than just one page of posts ("Issue #25":http://github.com/ginatrapani/thinktank/issues#issue/25)
+* Add the ability to remove an authorized account once it's added ("Issue #27":http://github.com/ginatrapani/thinktank/issues#issue/27)
 
-h1. User-facing upgrades
+h1. Project: Simplify Installation and Upgrades
 
-* Make application installation MUCH easier
-* Add paging back to see more than just one page of posts (in progress)
-* Add images and expanded URLs to all post views
-* Add the ability to remove an authorized account once it's added
+See notes on this in the [[Google Summer of Code Ideas Page]].
 
-h1. Refine the plug-in architecture
+h1. Project: Refine the plug-in architecture
 
+IMMEDIATE TODO'S:
 * Automatically read plugin meta details from PHP comments ala WordPress plugins
-* Enable/disable plugins in the webapp
+* Add an enable/disable front-end for available plugins
 * Plugin-ify the account/oauth.php / FBsavesession.php pieces
+* Build plugin options interface so that configuration comes out of config.inc.php
+
+BACKGROUND:
+To make TT truly multi-service and enable users to build their own features into it, it's got to be pluggable. There should be allowances for both webapp plugins (data visualizations and custom listings, etc) as well as crawler plugins (new data sources like Facebook and Buzz).
+
+As we build TT plugins, we will continue to refine the plugin architecture.
+
+Here's an update on the current state of the pluggable architecture:
+
+**Files**
+
+* All plugin files are now located in a single place, common/plugins/.
+* Each individual plugin has its own subfolder there, so the Twitter plugin is in common/plugins/twitter/.
+* Templates for rendering plugin-specific things on the frontend are in a templates subdirectory, ie, common/plugins/twitter/templates/.
+* Classes the plugin requires should be in a lib subdirectory, ie, common/plugins/twitter/lib/.
+* Right now the only webapp plugin that's working is the configuration screen.
+
+**Database**
+
+* There are now tt_plugins and tt_plugin_options tables
+* By default, the Twitter plugin is inserted and set to active in the tt_plugins table.
+
+**Future plans:**
+
+My vision is that ThinkTank plugins will work like WordPress: you drop a folder into the common/plugins/ directory, and it gets listed in the webapp as "Inactive." Click a link to activate the plugin (insert its row into the db, set is_active to 1, run any relevant installation routines) and the crawler and webapp will execute the methods it registers from there on in. 
+
+See also: [[ThinkTank Plugins Hooks Wish List]]
 
 
-h1. Expand documentation
+h1. Project: Expand Documentation
 
 Two sections:
 * For users -- "User guide in progress":http://wiki.github.com/ginatrapani/thinktank/user-guide
@@ -39,7 +66,8 @@ Two sections:
 ** GitHub help and hints
 
 
-h1. Code upgrades
+h1. Project: Code Upgrades
 
+* Develop code style guide for both PHP and Smarty/HTML/CSS
 * Complete regression tests
 * More sanity checks for when objects aren't initialized, cover all cases
