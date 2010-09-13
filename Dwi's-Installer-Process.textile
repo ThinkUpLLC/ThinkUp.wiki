@@ -1,29 +1,33 @@
-This is the documentation of Dwi's Installer Process. This page is in-progress and will be updated frequently to reflect new changes on Dwi's work for ThinkTank's Installer. If you want to know what is being done and in-progress on ThinkTank's Installer see the ThinkTank's Installer Milestones. To know how the Installer works, read the ThinkTank's Installer Overview and ThinkTank's Installer Structure. On each ThinkTank's release there may be an updated table structure and new version of library requirements, in this case ThinkTank's Installer should be updated and there's a guide for this case.
+This is the documentation of ThinkTank's Installer Process. This page is in-progress and will be updated frequently to reflect new changes on Dwi's work for ThinkTank's Installer. If you want to know what is being done and in-progress on ThinkTank's Installer see the ThinkTank's <a href="#installer-roadmap">Installer Milestones</a>. To know how the Installer works, read the ThinkTank's <a href="#installer-overview">Installer Overview</a> and <a href="#installer-structure">ThinkTank's Installer Structure</a>. On each ThinkTank's release there may be an updated table structure and new version of library requirements, in this case ThinkTank's Installer should be updated and there's a <a href="#installer-on-update">guide for this case</a>.
 
 h2(#installer-roadmap). ThinkTank's Installer Milestones
 
-h3 Milestone #1
+h3. Milestone #1
 * Able to install ThinkTank easily from fresh source &raquo; <strong style="color: green">DONE</strong>
 * Able to repair ThinkTank easily from existing ThinkTank &raquo; <strong style="color: green">DONE</strong>
 * Unit tests on install and repair &raquo; <strong style="color: #BD9537">In-progress</strong>
 
-h3 Milestone #2
+h3. Milestone #2
 * Able to upgrade ThinkTank easily &raquo; <strong style="color: red">NOT YET</strong>
 * Update notification and automatically upgrade the ThinkTank to newer version without the need to touch the source &raquo; <strong style="color: red">NOT YET</strong>
 * Unit tests for upgrade, update notification and auto upgrade <strong style="color: red">NOT YET</strong>
 
-h3 Milestone #3
+h3. Milestone #3
 * Port existing MySQL-only to DAO <strong style="color: red">NOT YET</strong>
 * update the unit test <strong style="color: red">NOT YET</strong>
 
 h2(#installer-overview). ThinkTank's Installer Overview
 
-Overview of ThinkTank's installer process
+The main class of ThinkTank's Installer is *class Installer* on <code>/thinktank/webapp/model/class.Installer.php</code> file. Actually there are three classes inside that file:
+# InstallerError. This class extends Exception to handle errors related to Installation process.
+# Loader. A lazy loading approach to auto load classes on demand and remove a bunch of <code>require_once</code> calls. Probably this class will be placed on its own file and will be removed from <code>/thinktank/webapp/model/class.Installer.php</code> file. See <a href="http://github.com/ginatrapani/thinktank/issues/issue/115#issue/115">
+Create project-wide class autoloader issue</a>.
+# Installer. This is the main class for installation process. This class implemented singleton pattern, so there's only one instance of 
 
-h2(#installer-files). ThinkTank's Installer Structure
+h2(#installer-structure). ThinkTank's Installer Structure
 
 Files related to ThinkTank's Installer.
 
-h2(#installer-overview). ThinkTank's What-must-be-updated on Each Release of ThinkTank
+h2(#installer-on-update). ThinkTank's What-must-be-updated on Each Release of ThinkTank
 
 Document what files related on ThinkTank's Installer that must be modified on each release of ThinkTank
