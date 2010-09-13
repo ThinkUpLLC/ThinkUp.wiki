@@ -62,6 +62,14 @@ h2. Rank
 
 ThinkTank currently ranks users based on a variety of single-dimension measurements, such as the number of followers, or their followers to friends ratio. Going forward, ThinkTank could be extended to calculate a person's measure of influence. The rank could be a measure of what happens to content they create, how many people consume it, how many link to it or comment on it or forward it.  
 
+h1. Installation
+
+The following installation guides are available:
+
+* "ReadMe installation instructions":http://github.com/ginatrapani/thinktank/blob/master/README.textile
+* "How to install ThinkTank on a Ubuntu server":http://wiki.github.com/ginatrapani/thinktank/how-to-install-thinktank-on-a-ubuntu-server
+* "How to install ThinkTank on Dreamhost":http://wiki.github.com/ginatrapani/thinktank/how-to-install-thinktank-on-dreamhost
+
 h1. How to use ThinkTank
 
 To be written.
