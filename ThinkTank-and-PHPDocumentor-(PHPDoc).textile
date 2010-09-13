@@ -66,4 +66,4 @@ h2. Example
 
 Here's a page that Gina's already added PHPDocumentor comments to: "http://github.com/ginatrapani/thinktank/blob/master/webapp/controller/class.PublicTimelineController.php":http://github.com/ginatrapani/thinktank/blob/master/webapp/controller/class.PublicTimelineController.php
 
-This is what the documentation page that PHPDoc created looks like: "http://ginatrapani.github.com/thinktank/docs/ThinkTank/PublicTimelineController.html":http://ginatrapani.github.com/thinktank/docs/ThinkTank/PublicTimelineController.html
+This is what the documentation page that PHPDoc created looks like: "http://thinktankapp.com/docs/":http://thinktankapp.com/docs/
