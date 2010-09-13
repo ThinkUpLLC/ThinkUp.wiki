@@ -6,7 +6,7 @@ p. In the <code>sql/mysql_migrations/</code> folder, create a new .sql file. The
 
 p. For example, on May 3, 2010, if I'm altering the database for my work on Issue #200 and I want to add a field called "my_field" to the posts table, I'd create a file called: <code>2010-05-03_add-myfield-to-posts_issue200.sql</code>.
 
-p. In that file, add the SQL alter statements. For example, <code>ALTER TABLE tt_posts ADD myfield VARCHAR( 255 ) NOT NULL;</code>.
+p. In that file, add the SQL alter statements. For example, <code>ALTER TABLE tu_posts ADD myfield VARCHAR( 255 ) NOT NULL;</code>.
 
 h1. Step 2. Re-generate the Database Creation Script
 
