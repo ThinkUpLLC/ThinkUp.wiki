@@ -15,9 +15,9 @@ Eligible GSoC students interested in applying to work on ThinkTank this summer s
 5. Finally, fill out your application on "the GSoC web site":http://socghop.appspot.com/. As per "the program timeline":http://socghop.appspot.com/document/show/gsoc_program/google/gsoc2010/timeline, application review will begin mid-April.
 
 
-h2. We will review all GSoC applications starting April 15th.
+h2. GSoC applications are due April 9th.
 
-Between now and April 15th, you'll increase your application's chances of acceptance by making a good impression on the project community and on your potential mentors. 
+Between now and April 9th, you'll increase your application's chances of acceptance by making a good impression on the project community and on your potential mentors. We'll start to work with refining promising proposals on April 15th.
 
 You'll make a good impression by:
 
