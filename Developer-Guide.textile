@@ -6,7 +6,7 @@ h1. Developer Guides
 * [[Code Style Guide]] covers what your PHP, Smarty, CSS, JavaScript and HTML should look like.
 
 
-h1. ThinkTank's Folder and File Guide
+h1. ThinkTank Folder Structure
 
 A rundown of the directories, files and classes that make up ThinkTank.
 
