@@ -2,24 +2,22 @@ Join the "project mailing list":http://groups.google.com/group/thinktankapp to p
 
 h1. New Features
 
-* Capture and display number of RT's per status update
-* Capture friends' favorites, add tab/sub-tab displaying those
-* Lists
+* Capture friends' favorites/likes, add tab/sub-tab displaying those ("Issue #20":http://github.com/ginatrapani/thinktank/issues#issue/20)
+* Lists ("Issue #17":http://github.com/ginatrapani/thinktank/issues#issue/17)
 ** Capture all the lists owner's Twitter users are on, display this somehow (tag cloud?)
 ** Sort replies by list membership (show me only replies by people on "my best friends" list)
-* Geo-location
+* Geo-location ("Issue #21":http://github.com/ginatrapani/thinktank/issues#issue/21)
 ** Capture geo tags on tweets when available
-* Tweet search
-* Hashtag
+* Hashtag/user tracking that's not the account owner
 ** Start/stop capture of hashtagged tweets
-* Spy feature: Track users without authorizing (get replies via Search API)
-* Search/saved searches, evaluate Sphinx, Solr, MongoDB as possibilities
+** Spy feature: Track users without authorizing (get replies via Search API)
+* Search/saved searches, evaluate Sphinx, Solr, MongoDB as possibilities ("Issue #16":http://github.com/ginatrapani/thinktank/issues#issue/16)
 
 h1. User-facing upgrades
 
 * Make application installation MUCH easier
-* Add paging back to see more than just one page of tweets
-* Add images and expanded URLs to all tweet views
+* Add paging back to see more than just one page of posts (in progress)
+* Add images and expanded URLs to all post views
 * Add the ability to remove a Twitter account once it's added
 
 h1. Code upgrades
@@ -27,4 +25,3 @@ h1. Code upgrades
 * Upgrade /session/ account management to objects/TPL design
 * Complete regression tests
 * More sanity checks for when objects aren't initialized, cover all cases
-* Update friends/follower ID fetching to use "cursor versus paging parameter":http://apiwiki.twitter.com/Twitter-REST-API-Method%3A-followers%C2%A0ids
