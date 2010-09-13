@@ -20,3 +20,16 @@ h2. What's left TODO?
 * [[ThinkTank Roadmap]] -- includes planned new features, and needed upgrades
 * We're a Google Summer of Code project! That means we'll be getting help from some of the best and brightest new coders on the scene to help with items from the [[Google Summer of Code Ideas Page]]
 * Bug reports should get posted to the mailing list, then, once verified/discussed, added to the "project Issues tracker on GitHub":http://github.com/ginatrapani/thinktank/issues
+
+h2. Welcome! You Are A Programmer!
+
+* The ThinkTank project eagerly welcomes new contributors from all communities, even if you don't think of yourself as a programmer. (Yet!)
+* By helping ThinkTank, you can help government run better. While anybody can use ThinkTank, the very first customer for the platform is the White House, which will use responses collected on the platform to make better policy decisions.
+* Get started improving the program by following a few simple steps:
+# Create a (free) GitHub account or sign in with your existing account
+# Create your own copy of ThinkTank by clicking "Source" and then the "Fork" button
+# Then, in your copy of the code, browse to the file you want to modify, and click "Edit"
+# Make some changes! Describe what you've done in the "Commit Message" box, and then click on the "Commit" button
+# Go up to the top of the page and click the "Pull Request" button -- this tells our project leader Gina that you've helped make ThinkTank better!
+
+Congratulations! You're part of the ThinkTank community, and your contribution will be immortalized in the history of improvements and changes to the application.
