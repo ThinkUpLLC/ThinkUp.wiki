@@ -124,7 +124,7 @@ Replace *localhost* with the hostname you chose, e.g. @mysql.yourdomain.com@. Re
 
 Finally, save the file by pressing *Ctrl+X*, then pressing *Y* when it asks you if you want to "Save modified buffer", and pressing enter when it asks for the "File Name to Write" (so it will save over the already-existing file).
 
-h4. 9b. Rename _crawler/config.sample.inc.php to _crawler/config.crawler.inc.php_ and edit it
+h4. 9b. Rename _crawler/config.crawler.sample.inc.php to _crawler/config.crawler.inc.php_ and edit it
 
 Type @nano -w crawler/config.crawler.inc.php@. On this line:
 
