@@ -28,7 +28,7 @@ h3. Step-by-step (the short version)
 # Branch for new issue ($ git branch 100-new-feature;git checkout 100-new-feature)
 # Develop on issue branch. _[Time passes, the originating ThinkUp repository accumulates new commits]_
 # Fetch upstream ($ git fetch upstream)
-# Rebase master ($ git checkout master; git rebase upstream)
+# Rebase master ($ git checkout master; git rebase upstream/master)
 # Rebase issue branch ($ git checkout 100-new-feature; git rebase master)
 # Repeat steps 5-9 till dev is complete
 # Branch from dev branch to release candidate branch ($ git checkout 100-new-feature;git branch 100-new-feature-rc;git checkout 100-new-feature-rc)
@@ -134,7 +134,7 @@ p. If you've set up an upstream branch as detailed above, and a development bran
 <code>
 $ git fetch upstream
 $ git checkout master
-$ git rebase upstream
+$ git rebase upstream/master
 $ git checkout 100-retweet-bugfix
 [make sure all is committed as necessary in branch]
 $ git rebase master
