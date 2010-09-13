@@ -4,7 +4,7 @@ This page details the current ThinkTank projects-in-progress. A project will app
 
 Join the "project mailing list":http://groups.google.com/group/thinktankapp to propose additions to this list.
 
-h1. New Data Source Plugins
+h1. New Data Source Plug-ins
 
 * LinkedIn -- "API documentation":http://developer.linkedin.com/docs/DOC-1043 , "Status post with comments":http://www.linkedin.com/statusDiscussion?view=&scope=1500&topic=307&a=nIga&trk=eml_sta_com
 * StatusNet
@@ -20,8 +20,9 @@ h1. Project: Refine the plug-in architecture
 
 **IMMEDIATE TODO'S:**
 
-* Build plugin options interface so that configuration comes out of config.inc.php
-* Convert ReCAPTCH and Bit.ly support to plugins
+* Build plugin options interface so that configuration comes out of config.inc.php (Issue #66)
+* Give plugins the ability to register tabs on the front end (Issue #103)
+* Offer database creation methods so that plugins can make new tables, store and retrieve data from them
 
 **BACKGROUND:**
 
@@ -46,7 +47,7 @@ Here's an update on the current state of the pluggable architecture:
 
 **Future plans:**
 
-My vision is that ThinkTank plugins will work like WordPress: you drop a folder into the webapp/plugins/ directory, and it gets listed in the webapp as "Inactive." Click a link to activate the plugin (insert its row into the db, set is_active to 1, run any relevant installation routines) and the crawler and webapp will execute the methods it registers from there on in. 
+ThinkTank plugins will work like WordPress: you drop a folder into the webapp/plugins/ directory, and it gets listed in the webapp as "Inactive." Click a link to activate the plugin (insert its row into the db, set is_active to 1, run any relevant installation routines) and the crawler and webapp will execute the methods it registers from there on in. 
 
 See also: [[Plugins: Architecture Wishlist]]
 
@@ -88,7 +89,6 @@ h1. Assorted New Features Already in the Issues List
 ** Capture geo tags on tweets when available, fuzz them to change them from a city block to a whole city
 * Hashtag/user tracking that's not the account owner ("Issue #23":http://github.com/ginatrapani/thinktank/issues#issue/23)
 ** Start/stop capture of hashtagged tweets
-** Spy feature: Track users without authorizing (get replies via Search API)
 ** Keyword search/saved searches, evaluate Sphinx, Solr, MongoDB as possibilities ("Issue #16":http://github.com/ginatrapani/thinktank/issues#issue/16)
 * Add paging back to see more than just one page of posts ("Issue #25":http://github.com/ginatrapani/thinktank/issues#issue/25)
 * Add the ability to remove an authorized account once it's added ("Issue #27":http://github.com/ginatrapani/thinktank/issues#issue/27)
