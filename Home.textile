@@ -2,7 +2,7 @@ Welcome to the "ThinkTank":http://thinktankapp.com wiki! If you're testing or de
 
 h2. Contents
 
-# "ThinkTank Vitals"#vitals
+# "ThinkTank Vitals":#vitals
 # "How to Install ThinkTank":#install
 # "How to Use ThinkTank":#use
 # "How to Contribute to ThinkTank":#contribute
