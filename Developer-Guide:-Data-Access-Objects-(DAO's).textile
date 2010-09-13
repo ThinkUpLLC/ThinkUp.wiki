@@ -18,6 +18,7 @@ As seen above multiple *SELECT* formats does exist:
 h2. Method naming conventions
 
 h3. Names according to function
+
 getData* Data Parsing Methods used internally in DAO, do not use this namespace for data accessing.
 get* (e.g. getUsersByID) SELECT queries - It is encouraged that you try to use the noun in Singular or Plural according to single or multi-row return.
 set* (e.g. setActive) UPDATE Queries
@@ -27,10 +28,12 @@ is* (e.g. isActive) IF check returns boolean,  i.e., <code>if ($user_dao->isUser
 count* (e.g. countUsers) Returns integer with the item count.
 
 h3. Reserved functions
+
 insert - takes an object as argument, and inserts it to the table.
 save - takes an object as an argument, and stores the data in it back to data backend
 
 h3. Other things to remember
+
 As the storage Backend may or may not be a "database", it would be encouraged not to create methods with names that imply that the backend is using a database.
 However at this time this is not enforced.
 
