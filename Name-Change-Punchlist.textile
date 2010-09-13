@@ -1,6 +1,5 @@
 h1. Gina
 * [later] Rename source files with ThinkTank in the name
-* Tweet new name/new handle on @ginatrapani
 * Redirect thinktankapp.com to new domain
 * Fix cron script to generate thinkupapp.com/docs/
 * Check GAnalytics and CSS/JS got transferred from thinktankapp.com to thinkupapp.com
@@ -14,6 +13,7 @@ h2. Done
 * Set up new Twitter handle
 ** Tweet new location on @thinktankapp
 * Set up thinkupapp.com
+* Tweet new name/new handle on @ginatrapani
 
 h1. Anil
 ** Tweet new name/new handle on @anildash and on Facebook
