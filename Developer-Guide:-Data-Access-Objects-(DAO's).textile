@@ -17,6 +17,7 @@ As seen above multiple *SELECT* formats does exist:
 * "SELECT Multiple rows" is for methods expecting any number of results. Will not return "SELECT Single row" format upon 1 row returned.
 
 Method naming:
+getData* Data Parsing Methods used internally in DAO, do not use this namespace for data accessing.
 get* (e.g. getUsersByID) SELECT queries - It is encouraged that you try to use the noun in Singular or Plural according to single or multi-row return.
 set* (e.g. setActive) UPDATE Queries
 add* (e.g. insertUser) INSERT Queries - It is encouraged that you try to use the noun in Singular or Plural according to single or multi-row insert.
