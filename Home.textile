@@ -42,6 +42,8 @@ Congratulations! You're part of the ThinkTank community, and your contribution w
 
 h2. What's left TODO?
 
-* [[ThinkTank Roadmap]] -- includes planned new features, and needed upgrades
-* We're a Google Summer of Code project! That means we'll be getting help from some of the best and brightest new coders on the scene to help with items from the [[Google Summer of Code Ideas Page]]
-* Bug reports should get posted to the mailing list, then, once verified/discussed, added to the "project Issues tracker on GitHub":http://github.com/ginatrapani/thinktank/issues
+There is much to do. Here's a list of ThinkTank projects and tasks that need your help:
+
+* [[ThinkTank Roadmap]] -- This page describes planned new features, and needed upgrades.
+* [[Google Summer of Code Ideas Page]] -- We're a Google Summer of Code project! That means we'll be getting help from some of the best and brightest new coders on the scene to help with projects on the [[Google Summer of Code Ideas Page]].
+* "ThinkTank Issues and To-do List"http://github.com/ginatrapani/thinktank/issues -- We've got a long to-do list, and they're kept in GitHub's Issue tracker. Found a bug? Post it to the mailing list, then, once verified/discussed, added to the "project Issues tracker":http://github.com/ginatrapani/thinktank/issues.
