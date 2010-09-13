@@ -1,3 +1,7 @@
+Welcome to the ThinkTank roadmap! 
+
+This page details the current ThinkTank projects-in-progress. A project will appear here if it involves a series of steps. Individual next actions or to-do's as related to a project will go in the "ThinkTank Issues list":http://github.com/ginatrapani/thinktank/issues.
+
 Join the "project mailing list":http://groups.google.com/group/thinktankapp to propose additions to this list.
 
 h1. Project: Facebook plugin
