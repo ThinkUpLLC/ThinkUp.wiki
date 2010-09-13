@@ -62,7 +62,7 @@ On the DreamHost Panel's "MySQL Databases":dhdatabases page scroll down to *Crea
 
 Back in SSH, change to the ThinkTank directory with @cd thinktank@. Then import the database structure from *build-db.sql* into the database with the following command:
 
-bc. mysql -u ta_thinktank -p -h mysql.yourhostname.com ta_thinktank_db < sql/build-db_mysql.sql
+bc. mysql -u username -p -h mysql.yourhostname.com ta_thinktank_db < sql/build-db_mysql.sql
 
 Make sure you fill in the correct values for the database you just created, and enter the password when prompted.
 
@@ -80,7 +80,7 @@ You can check to make sure the directory has been created by typing @cd ~/yourdo
 
 h3. 8. Register your app with Twitter
 
-Since you're hosting ThinkTank yourself, you have to register it as an app with Twitter. Head over to Twitter's "Applications page":twitterapps and click on "Register a new application":twitternewapp. For *Application Name* put something unique like "John's ThinkTank." Enter anything in *Description* (it just can't be blank). For *Application Website* put the URL you set up in the previous step, e.g. @http://yourdomain.com/thinktank@. For *Application Type* choose *Browser*. Finally, for *Callback URL* put e.g. @http://yourdomain.com/thinktank/account/oauth.php@. Finally, click on *Save*.
+Since you're hosting ThinkTank yourself, you have to register it as an app with Twitter. Head over to Twitter's "Applications page":twitterapps and click on "Register a new application":twitternewapp. For *Application Name* put something unique like "John's ThinkTank." Enter anything in *Description* (it just can't be blank). For *Application Website* put the URL you set up in the previous step, e.g. @http://yourdomain.com/thinktank@. For *Application Type* choose *Browser*. For *Callback URL* put e.g. @http://yourdomain.com/thinktank/account/oauth.php@. For Default Access type, choose @Read-only@. Leave the checkbox next to @Use Twitter for login@ unchecked. Finally, click on *Save*.
 
 On the next page Twitter will give you some information. Copy down the *Consumer key* and the *Consumer secret* for later.
 
