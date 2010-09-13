@@ -192,6 +192,25 @@ bc. c:\xampp\php\php.exe crawl.php yourttusername@example.com yourttpassword
 Nothing will happen for a few seconds, and then you'll be returned to the command prompt. When you go back to ThinkTank in your web browser you should see some of your recent tweets. That means it's working!
 
 
+h3. 11. Set up a cron job to crawl your data periodically
+
+Because Twitter limits the number of data requests an app makes each hour, it probably won't be able to crawl all of your tweets and replies in one go. This means you'll have to crawl periodically to get all of your tweets, and to get new tweets. Instead of having to enter the crawl command every hour, you can tell Windows to do it automatically for you.
+
+First, you'll need to create a "batch" file that Windows' scheduler will refer to. Create a new text file (say, c:\git\thinktank.bat) and add these lines:
+
+bc. cd c:\git\thinktank\webapp\crawler\
+c:\xampp\php\php.exe crawl.php yourttusername@example.com yourttpassword
+
+Now, go to Windows' Scheduled Tasks control panel and create a new task using the batch file you created above. By default, you can’t schedule tasks to run more than once daily, but you can get around that: http://support.microsoft.com/kb/226795
+
+h3. 12. Enjoy!
+
+
+
+
+
+
+
 
 
 
