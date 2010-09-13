@@ -44,9 +44,9 @@ result = unselectCheckboxes(myArray);
 
 If each line of a list needs a separate comment, the comments may be given on the same line and may be formatted to a uniform indent for readability.
 
-<pre>var parameter1 = 'foo'; // Parameter 1 comment goes here.
-var parameter2 = 'bar'; // Parameter 2 comment goes here.
-var parameter3 = 'baz'; // Parameter 3 comment goes here.
+<pre>var parameter1 = 'foo';            // Parameter 1 comment goes here.
+var parameter2 = 'barbaz';         // Parameter 2 comment goes here.
+var parameter3 = 'someothervalue'; // Parameter 3 comment goes here.
 </pre>
 
 C style comments (<code>/* */</code>) and C++ style comments (<code>//</code>) are both fine.
