@@ -2,7 +2,7 @@ h1. Gina
 * Redirect thinktankapp.com to new domain
 * Fix cron script to generate thinkupapp.com/docs/
 * Check GAnalytics and CSS/JS got transferred from thinktankapp.com to thinkupapp.com
-* Move Smarterware and thinktank01.aaas.org installations to appropriate URL (keep subdomain, just change folder)
+* Move thinktank01.aaas.org installations to appropriate URL (keep subdomain, just change folder)
 
 h2. Done
 * Rename project on GitHub
@@ -14,6 +14,7 @@ h2. Done
 * Set up thinkupapp.com
 * Tweet new name/new handle on @ginatrapani
 * Refactor codebase
+* Move Smarterware to new path
 
 h1. Anil
 ** Tweet new name/new handle on @anildash and on Facebook
