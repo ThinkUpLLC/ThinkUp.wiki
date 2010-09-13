@@ -158,7 +158,7 @@ h2. RSSCloud and PubSubHubBub support
 
 h3. Current Student Proposals
 
-* Students, add a link to your proposal page here
+* "[RSS feed support for thinktank by msankhala]":http://wiki.github.com/ginatrapani/thinktank/rssfeed-support-for-thinktank-gsoc-2010-by-msankhala
 
 
 h2. Messaging plugins/framework
