@@ -118,7 +118,7 @@ h2. Data Source Input Plugins
 
 h3. Current Student Proposals
 
-* "Data Source Plugin[nmudgal]":http://bit.ly/d5Br8Z
+* "Data Source Plugin[nmudgal]":http://bit.ly/d5Br8Z   or "Data Source Plugin[nmudgal]":http://bit.ly/aggOzM 
 
 
 
