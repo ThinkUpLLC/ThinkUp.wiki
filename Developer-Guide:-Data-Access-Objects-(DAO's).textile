@@ -6,4 +6,6 @@ Let's draft what common DAO methods should return.
 
 * *INSERT*: last inserted ID (where there is an AUTO_INCREMENT primary key)
 * *UPDATE/DELETE*: number of affected rows
-* *SELECT*: rows as associative arrays, false if no rows returned
+* *SELECT* Multiple rows:  array with objects, or arrays if no appropriate class exist, empty array on no rows returned.
+* *SELECT* Single row: object, array if no appropriate class exist, null on no rows returned.
+* *IF*: True if the data exist, otherwise false.
