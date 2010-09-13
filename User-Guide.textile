@@ -1,9 +1,10 @@
 h3. Applies to ThinkTank ver. 0.002
 
-Last revised: 3/28/2010
-Authors: dash30,
+Last revised: 4/6/2010
+Authors: dash30, ginatrapani
 
 Revision history:
+* 4/6: Corrected Installation Guide links.
 * 3/27 - 3/28/2010: Fleshed out section on How to Use Thinktank, included addition of screenshots, added references to Expert Labs and Google Summer of Code.
 * 2/1 - 2/6/2010: Sketched out introductory information, including history and some broad concepts. 
 
