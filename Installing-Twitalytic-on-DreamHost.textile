@@ -2,8 +2,6 @@ _*NOTE:* Every instance of "yourusername" and "yourdomain.com" you'll have to re
 
 _I picked "tweets" and not "twitalytic" for the path to reduce confusion between directory names on the server and the path in the URL. I'm sure there are errors to be found and clarifications to be made--please help me clean this up!_
 
-_I'm not sure the cron job instructions are working correctly._
-
 h2. The short version:
 
 # Set your "domain":dhdomains to PHP5.
