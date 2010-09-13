@@ -84,7 +84,7 @@ First, create a folder on your hard drive to store the files from git for ThinkU
 
 @git clone git://github.com/ginatrapani/ThinkUp.git@
 
-You now have all of the latest ThinkUp files in the folder c:\git\thinkup .
+You now have all of the latest ThinkUp files in the folder c:\git\ThinkUp .
 
 
 h3. 5. Make a database for ThinkUp
