@@ -1,4 +1,4 @@
-All of ThinkTank's database interactions are encapsulated in DAO's (Data Access Objects), contained in the model (the common directory). 
+All of ThinkTank's database interactions are encapsulated in DAO's (Data Access Objects), contained in the model (the model directory). 
 
 h1. DAO Method Interfaces
 
