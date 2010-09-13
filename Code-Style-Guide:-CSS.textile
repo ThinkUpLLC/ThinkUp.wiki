@@ -20,7 +20,7 @@ HTML elements should be in lowercase.
 
 h3. Use External Stylesheets
 
-Do not write inline styles or embedded styles unless unavoidable. Inlining or embedding styles is most likely avoidable -- ask the ThinkTank mailing list if you're not sure.
+Do not write inline styles or embedded styles unless unavoidable. Inlining or embedding styles is most likely avoidable -- ask the ThinkUp mailing list if you're not sure.
 
 For performance reasons (see "Steve Souder's blog":http://www.stevesouders.com/blog/2009/04/09/dont-use-import/), always link to external stylesheets using the @<link>@ syntax rather than the @import@ syntax.
 
@@ -31,7 +31,7 @@ For performance reasons (see "Steve Souder's blog":http://www.stevesouders.com/b
 
 h3. Write Valid CSS
 
-ThinkTank's CSS should be valid to the "CSS 2.1 specification":http://www.w3.org/TR/CSS2/. CSS 3.0 rules are acceptable as long as they degrade gracefully.
+ThinkUp's CSS should be valid to the "CSS 2.1 specification":http://www.w3.org/TR/CSS2/. CSS 3.0 rules are acceptable as long as they degrade gracefully.
 
 Run any CSS you write through "the W3C validator":http://jigsaw.w3.org/css-validator/ and ensure it passes before submitting a pull request. 
 
