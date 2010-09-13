@@ -2,7 +2,7 @@ Welcome to the "ThinkTank":http://thinktankapp.com wiki! If you're testing or de
 
 h2. How to Install and Update ThinkTank
 
-To install ThinkTank, you'll need a public web server, shell access, and your life will be much easier if you have git installed.
+To install ThinkTank, you'll need a public web server, shell access, and, ideally but not necessarily, git.
 
 h3. Installation Guides for Various Operating Systems
 
