@@ -1,6 +1,10 @@
 This is the Code Style guide for the "Smarty":http://smarty.net Template Language. See the main [[Code Style Guide]] page for other languages.
 
-TODO
+h1. Maximum Line Length: 120 characters
+
+p. The maximum length of any line of code is 120 characters, unless it contains a string that should not have a break in it.
+
+h1. TODO
 
 * Refer to [[Code Style Guide: HTML]] for HTML style guide.
 * Unless debuging try to encapsulate as much of your code as possible into strip tags, to strip down whitespaces and bandwidth usage.
