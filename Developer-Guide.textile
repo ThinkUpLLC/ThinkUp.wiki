@@ -1,6 +1,6 @@
 Welcome, developers! Here you'll find a collection of material on best practices for contributing to ThinkTank.
 
-h1. Developer Guides
+h1. Misc Developer Documentation
 
 * [[Working with ThinkTank and GIT]] covers how to get the code, and issue a pull request
 * [[Code Style Guide]] covers what your PHP, Smarty, CSS, JavaScript and HTML should look like.
