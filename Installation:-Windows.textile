@@ -183,6 +183,16 @@ h3. 9. Create a ThinkTank account
 Open your web browser and navigate to e.g. @http://yourdomain.com/thinktank/session/register.php@ Click login; click register. Fill it out and submit it, whereupon you'll be sent an email with an activation link. Click on the link to set up your Twitter account and jump through the hoops to authorize ThinkTank to access your Twitter account.
 
 
+h3. 10. Crawl your tweets
+
+ThinkTank won't do anything until the crawler has run. To run it manually, go back to your Git Bash window (Step 4) and from the ThinkTank crawler directory (e.g. @cd c:\git\thinktank\webapp\crawler\@) run the crawler like this:
+
+bc. c:\xampp\php\php.exe crawl.php yourttusername@example.com yourttpassword
+
+Nothing will happen for a few seconds, and then you'll be returned to the command prompt. When you go back to ThinkTank in your web browser you should see some of your recent tweets. That means it's working!
+
+
+
 
 
 h2. Additional Notes
