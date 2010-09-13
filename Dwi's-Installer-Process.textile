@@ -26,7 +26,7 @@ The main class of ThinkTank's Installer is *class Installer* on <code>/thinktank
 <pre><code class="php">try {
   Installer::$db->exec($query);
 } catch (InstallerError $e) {
-  $e->getMessage();
+  $e->showError();
 }</code></pre>
 # *Loader*. A lazy loading approach to auto load classes on demand and remove a bunch of <code>require_once</code> calls. Probably this class will be placed on its own file and will be removed from <code>/thinktank/webapp/model/class.Installer.php</code> file. See <a href="http://github.com/ginatrapani/thinktank/issues/issue/115#issue/115">
 Create project-wide class autoloader issue</a>. Using the Loader is simply by adding one line:
