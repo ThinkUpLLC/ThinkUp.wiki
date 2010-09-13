@@ -53,7 +53,7 @@ C style comments (<code>/* */</code>) and C++ style comments (<code>//</code>) a
 
 h3. Operators
 
-All binary operators (operators that come between two values), such as +, -, =, !=, ==, >, &&, ||, etc. should have a space before and after the operator, for readability.
+All binary operators (operators that come between two values), such as <code>+</code>, <code>-</code>, <code>=</code>, <code>!=</code>, <code>==</code>, <code>></code>, <code>&&</code>, <code>||</code>, etc. should have a space before and after the operator, for readability.
 
 <pre>var string = 'Foo' + bar;
 var string += 'Foo';
@@ -61,13 +61,16 @@ if ((someQty < otherQty) && (someBoolean == true)) {
   doStuff();
 }</pre>
 
-Unary operators (operators that operate on only one value), such as ++, !, etc. should not have a space between the operator and the variable or number they are operating on.
+Unary operators (operators that operate on only one value), such as <code>++</code>, <code>!</code>, etc. should not have a space between the operator and the variable or number they are operating on.
 
-<pre>
-someInt++;
+<pre>someInt++;
 if (!condition) {
   action();
 }</pre>
+
+Javascript has one ternary operator (operators that operate on three values) called the conditional operator. The ternary operator should have a space on either side of the <code>?</code> and the <code>:</code>.
+
+<pre>condition ? result1 : result2;</pre>
 
 h3. Control Statements
 
