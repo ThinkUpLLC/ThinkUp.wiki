@@ -291,9 +291,31 @@ h3. Indentation
 
 Use an indent of 2 spaces, with no tabs.
 
-h3. Doctype and Permitted Elements
+h3. Doctype and Character Encoding
 
-Use the HTML5 doctype and HTML-style syntax rather than XHTML-style syntax.
+Use the HTML5 doctype and the UTF-8 character encoding for all templates. Specify each document's character encoding by using the @<meta charset="utf-8">@ element, which must be the very first element in @<head>@.The syntax is as follows:
+
+<pre><!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <title></title>
+  ...</pre>
+
+h3. Permitted Elements & Syntax
+
+Please use HTML-style syntax rather than XHTML-style syntax.
+
+<pre>
+<!-- Okay -->
+<br>
+
+<!-- Not Okay -->
+<br/>
+<br />
+</pre>
 
 The following elements are valid in both HTML 4 and HTML 5, and hence can be used safely in ThinkTank's templates:
 
