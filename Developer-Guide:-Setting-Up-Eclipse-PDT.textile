@@ -8,5 +8,5 @@ Here are some tips for setting up Eclipse PDT to work with ThinkTank:
 Tips and Tricks and Shortcuts
 
 * *Ctrl+Shift+F* to format your code
-* *Ctrl+/* to comment a block of code
+* *Ctrl+/* to comment a block of code (hit it again to uncomment)
 * "More Eclipse keyboard shortcuts":http://www.rossenstoyanchev.org/write/prog/eclipse/eclipse3.html
