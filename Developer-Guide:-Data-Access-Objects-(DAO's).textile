@@ -15,7 +15,8 @@ As seen above multiple *SELECT* formats does exist:
 * "SELECT Single row" is for methods that expect only/exactly one result.
 * "SELECT Multiple rows" is for methods expecting any number of results. Will not return "SELECT Single row" format upon 1 row returned.
 
-h2. Method naming:
+h2. Method naming conventions
+
 getData* Data Parsing Methods used internally in DAO, do not use this namespace for data accessing.
 get* (e.g. getUsersByID) SELECT queries - It is encouraged that you try to use the noun in Singular or Plural according to single or multi-row return.
 set* (e.g. setActive) UPDATE Queries
