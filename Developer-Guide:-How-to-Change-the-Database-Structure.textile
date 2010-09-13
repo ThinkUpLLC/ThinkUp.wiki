@@ -14,6 +14,6 @@ p. Once you have confirmed that your migration script works, regenerate the <cod
 
 p. To do so, run the <code>extras/scripts/migratedb</code> script at the command line. First you'll need to create and edit your configuration file. Check out the "README":http://github.com/ginatrapani/thinktank/tree/master/extras/scripts/ for instructions on doing that.
 
-p. Run ThinkTank's tests to make sure the database creation script works.
+p. Run ThinkTank's tests to make sure the database creation script works. When you commit your work, make sure you add both the new migration file, and the auto-generated <code>build-db_mysql.sql</code> file.
 
 p. There is no step 3.
