@@ -44,9 +44,10 @@ http://wordpress.org/wordpress-2.9.2.zip
 en_US
 </code></pre>
 
-And when we have 2.9.2 (current latest version) installed, it returns the first line as <code>latest</code> instead of <code>upgrade</code>. We could use the same approach, where update information retrieval is done via built-in PHP function, [3]<code>parse_url<code>.  The API update server could use plain-text as a response. I prefer using plain-text to reduce parsing time, since we're dealing with less-line using XML, YAML or JSON is inefficient. Fetching update should be done when user logged in as admin (is_admin = 1). 
+And when we have 2.9.2 (current latest version) installed, it returns the first line as <code>latest</code> instead of <code>upgrade</code>. We could use the same approach, where update information retrieval is done via built-in PHP function, [3]<code>parse_url</code>.  The API update server could use plain-text as a response. I prefer using plain-text to reduce parsing time, since we're dealing with less-line using XML, YAML or JSON is inefficient. Fetching latest version information should be done when user logged in as admin (is_admin = 1). When there's an upgrade, the page would show a message such as "New ThinkTank x.y is available. Click here to upgrade!". The process of upgrade is described below
 
 <h3>Implement an Auto-Update Feature (Upgrading)</h3>
+Upgrading happens when user has initiative to upgrade ThinkTank automatically right after 
 
 <h2>Timeline and Deliverables</h2>
 <b>April 27 - May 23</b>
