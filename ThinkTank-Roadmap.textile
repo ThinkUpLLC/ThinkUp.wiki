@@ -13,6 +13,7 @@ h1. New Features
 * Hashtag
 ** Start/stop capture of hashtagged tweets
 * Spy feature: Track users without authorizing (get replies via Search API)
+* Search/saved searches, evaluate Sphinx, Solr, MongoDB as possibilities
 
 h1. User-facing upgrades
 
