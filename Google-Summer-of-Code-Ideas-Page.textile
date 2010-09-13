@@ -172,8 +172,7 @@ This is just a few ideas: ThinkTank's ongoing list of open TODO's and bugs is lo
 
 h3. Current Student Proposals
 
-* Students, add a link to your proposal page here
-
+* "[Messaging Plugins and Framework by Bharadwaj]":http://wiki.github.com/ginatrapani/thinktank/gsoc-proposal-messaging-pluginsframework-web-api
 
 h2. GUI installer (Wamp/ Xampp) and Updates
 
