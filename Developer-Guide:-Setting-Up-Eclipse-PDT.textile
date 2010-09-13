@@ -1,0 +1,5 @@
+"Eclipse PDT (PHP Development Toolkit)":http://www.eclipse.org/pdt/downloads/ is a full-featured IDE that offers class browsing, code formatting, and method completion.
+
+Here are some tips for setting up Eclipse PDT to work with ThinkTank:
+
+* *Set indentation to spaces:* In your project's preferences panel, under PHP>Code Style>Formatter, set the "Tab Style" to spaces, and indentation size to 4.
