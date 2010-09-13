@@ -1,4 +1,4 @@
-If you're a developer who wants to work on the ThinkTank source code and submit your changes for consideration to be merged into the master branch, here's how to obtain the source and keep it up to date with Gina's master.
+If you're a developer who wants to work on the ThinkTank source code and submit your changes for consideration to be merged into the master branch, here's how to obtain the source, work on your development branch, and keep it up to date with Gina's master.
 
 h1. Quick-Fire Do's and Don't's
 
