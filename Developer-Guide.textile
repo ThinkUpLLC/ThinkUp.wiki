@@ -1,24 +1,24 @@
 Welcome, developers! Here you'll find a collection of resources to help you contribute to ThinkTank.
 
-h2. Getting Set Up
+h2. Get Set Up
 
 * [[Developer Guide: Get the Source Code from GitHub and Keep It Updated]] -- Here's how to install the ThinkTank app for use and development.
 * [[Developer Guide: Setting Up Eclipse PDT]] -- Not sure what IDE to use? Here's how to set up Eclipse to work with ThinkTank. It's free and cross-platform.
-* "ThinkTank Source Code Documentation":http://thinktankapp.com/docs/ -- PHPDocumentor-based, auto-generated source code docs.
+* "Familiarize Yourself with ThinkTank's Objects and Interfaces":http://thinktankapp.com/docs/ -- Browse our PHPDocumentor-based, auto-generated source code docs.
 
-h2. Writing Code
+h2. Write Code
 
-* [[Developer Guide: File Naming Conventions]]
-* [[Developer Guide: How to Change the Database Structure]]
-* [[Developer Guide: Data Access Objects (DAO's)]] - A few words on Data Access Object design
+* [[Developer Guide: File Naming Conventions]] -- Name your files.
+* [[Developer Guide: How to Change the Database Structure]] -- Modify the data structure.
+* [[Developer Guide: Data Access Objects (DAO's)]] - Design your data access objects.
 * [[Developer Guide: How to Write Great Unit Tests]] -- Test-driven ThinkTank development best practices.
-* [[Code Style Guide]] -- Here's what your PHP, Smarty, CSS, JavaScript, and HTML code should look like.
-* [[Plugins: Developer Guide]]
+* [[Code Style Guide]] -- Make your PHP, Smarty, CSS, JavaScript, and HTML look good.
+* [[Plugins: Developer Guide]] -- Get started with plugins.
 * [[Design Patterns]] -- Frontend design/UI patterns to follow.
 
-h2. Submitting Your Contributions
+h2. Submit Your Changes
 
-* [[Developer Guide: Pull Request Checklist]] -- Got code you want merged into the ThinkTank master development tree? Run through this checklist before you issue a pull request.
+* [[Developer Guide: Pull Request Checklist]] -- All done? Run through this checklist before you issue a pull request.
 
 
 h1(#mvc). ThinkTank's Model-View-Controller Implementation
