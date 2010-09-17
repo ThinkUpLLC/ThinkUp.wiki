@@ -18,7 +18,7 @@ ssh into your development server with git installed and run the following comman
 
 <pre>
 <code>
-$ git clone git://github.com/ginatrapani/thinkup.git 
+$ git clone git://github.com/ginatrapani/ThinkUp.git 
 $ git pull origin
 </code>
 </pre>
