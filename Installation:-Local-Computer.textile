@@ -10,8 +10,8 @@ A page on your public web server can redirect Twitter's OAuth token to your loca
 
 <pre>
 <?php
-header( 'Location: http://localhost/thinkup/account/oauth.php?oauth_token='.$_GET['oauth_token'] ) ;
-// http://localhost:8888/thinkup is the URL to access thinkup on your local server.
+header( 'Location: http://localhost/thinkup/plugins/twitter/auth.php?oauth_token='.$_GET['oauth_token'] ) ;
+// http://localhost/thinkup is the URL to access thinkup on your local server.
 ?>
 </pre>
 
