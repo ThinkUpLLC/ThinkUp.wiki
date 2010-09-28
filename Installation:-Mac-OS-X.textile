@@ -1,1 +1,66 @@
-TODO
+h2. Getting Started
+
+This guide will give you the basics for getting all the necessary components working so that you can successfully install and make configuration changes for the ThinkUp app as a local application on your Mac.
+
+# "Assumptions":#assumptions
+# "Needed Tools":#tools
+# "Install MAMP":#mamp-install
+# "Configure MAMP":#mamp-cfg
+# "Where does ThinkUp go?":#tu-unzip
+# "Configure ThinkUp":#tu-cfg
+# "Install ThinkUp":#tu-install
+
+h2(#assumptions). Assumptions
+
+* You are running at least OS X 10.5.8
+* You have administrator access on your machine.
+* You can find the Terminal app and copy/paste some commands.
+* You can edit some text-based files.
+
+h2(#tools). Tools
+
+* Good text editor. I prefer TextWrangler ("http://www.barebones.com/products/textwrangler/":http://www.barebones.com/products/textwrangler/), but any decent text editor will do. Stay away from editors that put their own formatting on like Word or Pages. You want to work with text only files!
+* The MAMP package ("http://www.mamp.info/":http://www.mamp.info/). MAMP will make it easy to install and configure Apache (web server), MySQL (database) and PHP (code engine) on your local machine. You don't need MAMP Pro. The basic version has everything necessary.
+
+h2(#mamp-install). Install MAMP
+
+Download the most recent version of MAMP, unzip the file somewhere you can find it, and double-click on the .dmg file. You should see a screen that looks something like this:
+
+<div style="text-align: center">
+<a href="http://www.flickr.com/photos/dmgallo/5033974249/" title="MAMP dmg Install Screen by dmgallo, on Flickr"><img src="http://farm5.static.flickr.com/4109/5033974249_efd06d797a.jpg" width="500" height="368" alt="MAMP dmg Install Screen" /></a><p>Figure 1.1 MAMP Install Screen</p></div>
+
+Click and drag the MAMP folder icon to the Applications folder icon to install MAMP. When that finishes, you should have a MAMP directory listing under Applications.
+
+<div style="text-align: center">
+<a href="http://www.flickr.com/photos/dmgallo/5034595154/" title="MAMP directory in Applications by dmgallo, on Flickr"><img src="http://farm5.static.flickr.com/4105/5034595154_137d6cb535.jpg" width="500" height="272" alt="MAMP directory in Applications" /></a><p>Figure 1.2 MAMP Directory listing</p></div>
+
+Double click on the MAMP application to start MAMP - this will automatically launch the Apache and MySQL servers. It will also load the MAMP start page in your browser.
+
+<div style="text-align: center">
+<a href="http://www.flickr.com/photos/dmgallo/5033974755/" title="MAMP Control Window by dmgallo, on Flickr"><img src="http://farm5.static.flickr.com/4104/5033974755_545469766a.jpg" width="463" height="384" alt="MAMP Control Window" /></a><p>Figure 1.3 MAMP Application Control Window</p>
+
+<a href="http://www.flickr.com/photos/dmgallo/5033975023/" title="MAMP Start Page by dmgallo, on Flickr"><img src="http://farm5.static.flickr.com/4152/5033975023_767f9d7c43.jpg" width="500" height="322" alt="MAMP Start Page" /></a><p>Figure 1.4 MAMP Start Page</p></div>
+
+From the start page, you can navigate to the PHPinfo screen to see what versions of software MAMP has configured and installed. You will also be able to go to PHPMyAdmin and create your database table for ThinkUp, which we will cover in the next section!
+
+h2(#mamp-cfg). Configure MAMP
+
+Click on PHPMyAdmin on the MAMP start page (it is located in the bar near the top of the page, under the logo). 
+
+<div style="text-align: center">
+<a href="http://www.flickr.com/photos/dmgallo/5033975247/" title="MAMP phpMyAdmin page by dmgallo, on Flickr"><img src="http://farm5.static.flickr.com/4090/5033975247_cb66ddefe2.jpg" width="500" height="322" alt="MAMP phpMyAdmin page" /></a><p>Figure 2.1 MAMP PHPMyAdmin Page</p></div>
+
+Go to the area "Create New Database". Type <code>tt_thinkup_db</code> in the text box and click the Create button.
+
+<div style="text-align: center">
+<a href="http://www.flickr.com/photos/dmgallo/5033975439/" title="Create ThinkUp db by dmgallo, on Flickr"><img src="http://farm5.static.flickr.com/4124/5033975439_3d912211c9.jpg" width="443" height="50" alt="Create ThinkUp db" /></a><p>Figure 2.2 Create ThinkUp Database</p></div>
+
+_*A brief word on security:* MAMP installs with default passwords. This install guide is not yet going to go through the process of changing passwords, because that could potentially make it more difficult to install ThinkUp. Eventually, we will try to add in that process. If you are going to try and expose your computer to the outside world, you REALLY need to change these to something more secure._
+
+TODO: Changing passwords in MAMP & setting up the config files to recognize the new passwords.
+
+h2(#tu-unzip). Where Does ThinkUp Go?
+
+h2(#tu-cfg). Configure ThinkUp
+
+h2(#tu-install). Install ThinkUp
