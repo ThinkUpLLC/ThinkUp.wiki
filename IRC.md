@@ -17,5 +17,5 @@ Here are some screenshots of setting up Colloquy (a popular IRC program for Maci
 
 <img src="http://anil.typepad.com/.a/6a00d8345409f069e2013487df7ba5970c-800wi" />
 
-<img src="http://anil.typepad.com/.a/6a00d8345409f069e20133f4bfb441970b-800wi.png" />
+<img src="http://anil.typepad.com/.a/6a00d8345409f069e20133f4bfb441970b-800wi" />
 
