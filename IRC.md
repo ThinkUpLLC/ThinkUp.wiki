@@ -13,7 +13,9 @@ If you don't have an IRC program, you can visit [[http://webchat.freenode.net/?c
 
 Here are some screenshots of setting up Colloquy (a popular IRC program for Macintosh computers) to work with the ThinkUp IRC channel:
 
-[[http://anil.typepad.com/.a/6a00d8345409f069e2013487df7b70970c-800wi]]
-[[http://anil.typepad.com/.a/6a00d8345409f069e2013487df7ba5970c-800wi]]
-[[http://anil.typepad.com/.a/6a00d8345409f069e20133f4bfb441970b-800wi]]
+[[http://anil.typepad.com/.a/6a00d8345409f069e2013487df7b70970c-800wi.png]]
+
+[[http://anil.typepad.com/.a/6a00d8345409f069e2013487df7ba5970c-800wi.png]]
+
+[[http://anil.typepad.com/.a/6a00d8345409f069e20133f4bfb441970b-800wi.png]]
 
