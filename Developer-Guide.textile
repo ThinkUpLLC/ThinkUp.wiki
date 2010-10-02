@@ -48,7 +48,7 @@ h1(#todo). What's left TODO?
 
 p. There is much to do. Here's a list of ThinkUp projects and tasks:
 
-* "ThinkUp To-do List":http://github.com/ginatrapani/thinkup/issues -- We've got a long to-do list, and they're kept in GitHub's Issue tracker. Found a bug? Post it to the mailing list, then, once verified/discussed, added to the "project Issues tracker":http://github.com/ginatrapani/thinkup/issues.
+* "ThinkUp To-do List":http://github.com/ginatrapani/thinkup/issues -- We've got a long to-do list, and they're kept in GitHub's Issue tracker. Found a bug? Post it to the mailing list, then, once verified/discussed, it will be added to the "project Issues tracker":http://github.com/ginatrapani/thinkup/issues.
 * ThinkUp Documentation -- Right here in this wiki, we need your keeping pages up-to-date, gardened, and formatted well. Be bold but not reckless.
 * [[ThinkUp Roadmap]] -- This page describes planned new features, and needed upgrades.
 * [[Google Summer of Code Ideas Page]] -- We're a Google Summer of Code project! That means we'll be getting help from some of the best and brightest new coders on the scene to help with projects on the [[Google Summer of Code Ideas Page]].
