@@ -62,7 +62,7 @@ p. Clone your GitHub fork to your development server and install ThinkUp.
 
 <pre>
 <code>
-$ git clone git@github.com:dash30/tThinkUp.git 
+$ git clone git@github.com:dash30/ThinkUp.git 
 </code>
 </pre>
 
