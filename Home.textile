@@ -4,7 +4,10 @@ h1. ThinkUp: a social media insights engine
 
 h2. ThinkUp for Users
 
-p. Interested in trying ThinkUp? "Download the latest release":http://github.com/ginatrapani/thinkup/downloads, unzip into a web-accessible folder on your web server, and run the web-based installer to get started.
+p. Interested in trying ThinkUp? "Download the latest release":http://github.com/ginatrapani/thinkup/downloads, unzip into a web-accessible folder on your web server, and run the web-based installer to get started. What's new in recent releases?
+* "Beta 0.3 Release Notes":http://groups.google.com/group/thinkupapp/browse_thread/thread/fb54106f4d4bdba9
+* "Beta 0.2 Release notes":http://groups.google.com/group/thinkupapp/browse_thread/thread/b384ccfce40ff7fc
+* "Beta 0.1 Release Notes":http://groups.google.com/group/thinkupapp/browse_thread/thread/879316197e4aeb7a/17d32d0a80712dc8
 
 h2. ThinkUp for Developers
 
