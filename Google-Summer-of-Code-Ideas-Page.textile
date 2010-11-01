@@ -1,4 +1,4 @@
-"Expert Labs":http://expertlabs.org has been accepted as a mentor organization in "Google Summer of Code 2010":http://socghop.appspot.com/! GSoC students will tackle a ThinkUp task either listed on this page or submitted to us for approval.
+"Expert Labs":http://expertlabs.org/ has been accepted as a mentor organization in "Google Summer of Code 2010":http://socghop.appspot.com/! GSoC students will tackle a ThinkUp task either listed on this page or submitted to us for approval.
 
 h1. Interested in applying? Here's what to do.
 
@@ -160,7 +160,7 @@ h2. RSSCloud and PubSubHubBub support
 
 h3. Current Student Proposals
 
-* "[RSS feed support for thinktank by msankhala]":http://wiki.github.com/ginatrapani/thinkup/rssfeed-support-for-thinktank-gsoc-2010-by-msankhala
+* "[RSS feed support for ThinkUp by msankhala]":http://github.com/ginatrapani/ThinkUp/wiki/[GSoC-2010]-msankhala's-RSSFeed-support
 
 
 h2. Messaging plugins/framework
