@@ -1,7 +1,7 @@
 p. ThinkUp does not use an MVC framework, but it does employ the "Model-View-Controller design pattern":http://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93controller.
 
-* *Model* - ThinkUp's model objects live in <code>/thinkup/webapp/_lib/model/</code>. Model object filenames start with the prefix <code>class.</code>. For example, the Post object is located in the <code>class.Post.php</code> file.
+* *Model* - ThinkUp's model objects live in <code>/thinkup/webapp/_lib/model/</code>. Model object filenames start with the prefix <code>class.</code>. For example, the <code>Post</code> object is located in the <code>class.Post.php</code> file.
 
 * *View* - ThinkUp's views are Smarty templates, files with the <code>.tpl</code> extension, located in the <code>/thinkup/webapp/_lib/view/</code> directory. As a general rule, HTML markup should never appear in a PHP file; only in a template file.
 
-* *Controller* - ThinkUp's controllers live in <code>/thinkup/webapp/_lib/controller/</code>. Each controller should extend either ThinkUpController or ThinkUpAuthController. Extend ThinkUpAuthController only if the user should be logged in to perform the action. The PHP pages which the user requests in the browser only instantiate the appropriate controller, and echo the results of its <code>go()</code> method. 
+* *Controller* - ThinkUp's controllers live in <code>/thinkup/webapp/_lib/controller/</code>. Each controller should extend either <code>ThinkUpController</code> or <code>ThinkUpAuthController</code>. Extend <code>ThinkUpAuthController</code> only if the user should be logged in to perform the action. The PHP pages which the user requests in the browser only instantiate the appropriate controller, and echo the results of its <code>go()</code> method. 
