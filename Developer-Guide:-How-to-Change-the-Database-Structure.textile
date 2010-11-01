@@ -2,17 +2,17 @@ p. If you need to alter the structure of the ThinkUp database, here's how.
 
 h1. Step 1. Create Your Migration Script
 
-p. In the <code>sql/mysql_migrations/</code> folder, create a new .sql file. The name should include the date, issue number, and a short description of what you're doing. 
+p. In the <code>sql/mysql_migrations/</code> folder, create a new <code>.sql</code> file. The name should include the date, issue number, and a short description of what you're doing. 
 
-p. For example, on May 3, 2010, if I'm altering the database for my work on Issue #200 and I want to add a field called "my_field" to the posts table, I'd create a file called: <code>2010-05-03_add-myfield-to-posts_issue200.sql</code>.
+p. For example, if I'm altering the database for my work on issue #200 on May 3, 2010 and I want to add a field called <code>my_field</code> to the posts table, I'd create a file called: <code>2010-05-03_add-myfield-to-posts_issue200.sql</code>.
 
 p. In that file, add the SQL alter statements. For example, <code>ALTER TABLE tu_posts ADD myfield VARCHAR( 255 ) NOT NULL;</code>.
 
-h1. Step 2. Re-generate the Database Creation Script
+h1. Step 2. Regenerate the Database Creation Script
 
-p. Once you have confirmed that your migration script works, regenerate the <code>sql/build-db_mysql.sql</code> file using the automated <code>migratedb</code> shell script.  *Never edit the build-db_mysql.sql</code> file by hand.*
+p. Once you have confirmed that your migration script works, regenerate the <code>sql/build-db_mysql.sql</code> file using the automated <code>migratedb</code> shell script.  *Never edit the <code>build-db_mysql.sql</code> file by hand.*
 
-p. To do so, run the <code>extras/scripts/migratedb</code> script at the command line. First you'll need to create and edit your configuration file. Check out the "README":http://github.com/ginatrapani/ThinkUp/tree/master/extras/scripts/ for instructions on doing that.
+p. To do so, run the <code>extras/scripts/migratedb</code> script at the command line. First you'll need to create and edit your configuration file. Check out the "README":http://github.com/ginatrapani/ThinkUp/tree/master/extras/scripts/ for instructions on how to do that.
 
 p. Run ThinkUp's tests to make sure the database creation script works. When you commit your work, make sure you add both the new migration file, and the auto-generated <code>build-db_mysql.sql</code> file.
 
