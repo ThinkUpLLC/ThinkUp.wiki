@@ -22,7 +22,7 @@ Something to consider as we write the upgrading mechanisms and API: "Semantic ve
 
 h1. Project: Refine the plug-in architecture
 
-**Immediate TODO'S:**
+**Immediate TODOs:**
 
 * Build plugin options interface so that configuration comes out of config.inc.php (Issue #66)
 * Give plugins the ability to register tabs on the front end (Issue #103)
