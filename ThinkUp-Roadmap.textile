@@ -22,13 +22,13 @@ Something to consider as we write the upgrading mechanisms and API: "Semantic ve
 
 h1. Project: Refine the plug-in architecture
 
-**IMMEDIATE TODO'S:**
+**Immediate TODO'S:**
 
 * Build plugin options interface so that configuration comes out of config.inc.php (Issue #66)
 * Give plugins the ability to register tabs on the front end (Issue #103)
 * Offer database creation methods so that plugins can make new tables, store and retrieve data from them
 
-**BACKGROUND:**
+**Background:**
 
 To make TU truly multi-service and enable users to build their own features into it, it's got to be pluggable. There should be allowances for both webapp plugins (data visualizations and custom listings, etc) as well as crawler plugins (new data sources like Facebook and Buzz).
 
