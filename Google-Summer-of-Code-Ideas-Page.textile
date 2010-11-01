@@ -183,4 +183,4 @@ Solving installation issues by giving ThinkUp as a complete package.
 
 h3. Current Student Proposals
 
-* [[GUI installer (Wamp/ Xampp) and Updates]] -- Hitesh
+* [[[GSoC-2010]-Hitesh's-GUI-installer-(Wamp--Xampp)-and-Updates]] -- Hitesh
