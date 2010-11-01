@@ -1,9 +1,1 @@
-Check the Twitter and Facebook plugins for examples of the state of the art of a ThinkUp plugin.
-
-A plugin is located in /path/to/thinkup/webapp/plugin/pluginname/. Some notes on folders within a plugin folder:
-
-* *assets* : Like the main webapp, assets is where you store images, CSS, and JS for your plugin.
-* *controller* : This folder contains the guts of your plugin, and all PHP files in this folder get auto-included in ThinkUp at runtime. Here you define the functions that run your plugin, and register them with the Crawler and Webapp objects.
-* *tests* : All your plugin's model and controller methods should have regression tests. Include the tests in this folder, and any test data in the testdata folder.
-* *view* : Your plugin's Smarty templates live here.
-* Any other files in your plugin's folder will be available as regular web pages, like authorization callback URLs.
+This page has moved to: [[Plugins: How to Build a ThinkUp Plugin]]
