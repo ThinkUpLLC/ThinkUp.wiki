@@ -1,10 +1,10 @@
 Welcome to the ThinkUp roadmap! 
 
-This page details the current ThinkUp projects-in-progress. A project will appear here if it involves a series of steps. Individual next actions or to-do's as related to a project will go in the "ThinkUp Issues list":http://github.com/ginatrapani/thinkup/issues.
+This page details the current ThinkUp projects-in-progress. A project will appear here if it involves a series of steps. Individual next actions or TODOs as related to a project will go in the "ThinkUp Issues list":http://github.com/ginatrapani/thinkup/issues.
 
 Join the "project mailing list":http://groups.google.com/group/thinkupapp to propose additions to this list.
 
-h1. Ongoing Project: Creating New Data Source Plug-ins
+h1. Ongoing Project: Creating New Data Source Plugins
 
 * "VIVO":http://www.vivoweb.org/
 * Google Buzz
@@ -20,12 +20,12 @@ See notes on this in the [[Google Summer of Code Ideas Page]].
 
 Something to consider as we write the upgrading mechanisms and API: "Semantic versioning":http://semver.org/
 
-h1. Project: Refine the plug-in architecture
+h1. Project: Refine the plugin architecture
 
 **Immediate TODOs:**
 
-* Build plugin options interface so that configuration comes out of config.inc.php (Issue #66)
-* Give plugins the ability to register tabs on the front end (Issue #103)
+* Build plugin options interface so that configuration comes out of config.inc.php ("Issue #66":http://github.com/ginatrapani/thinkup/issues#issue/66)
+* Give plugins the ability to register tabs on the front end ("Issue #103":http://github.com/ginatrapani/thinkup/issues#issue/103)
 * Offer database creation methods so that plugins can make new tables, store and retrieve data from them
 
 **Background:**
@@ -65,7 +65,7 @@ Two sections:
 ** Write user guide to app versions as "tagged here":http://github.com/ginatrapani/thinkup/downloads
 
 * For developers - [[Developer guide]] in progress
-** PHPDocumentor class documentation (See Issue #98)
+** PHPDocumentor class documentation (See "Issue #98":http://github.com/ginatrapani/thinkup/issues#issue/98)
 ** GitHub help and hints
 
 h1. Project: API
