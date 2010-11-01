@@ -26,7 +26,7 @@ Some general style guidelines:
 
 h2. File-naming conventions
 
-ThinkUp implements the "Model-View-Controller":http://wiki.github.com/ginatrapani/thinktank/developer-guide#mvc design pattern. All new code should follow suit. Read more about ThinkUp's "MVC implementation here":http://wiki.github.com/ginatrapani/thinktank/developer-guide#mvc.
+ThinkUp implements the "Model-View-Controller":http://github.com/ginatrapani/ThinkUp/wiki/Developer-Guide:-ThinkUp's-Model-View-Controller-Implementation design pattern. All new code should follow suit. Read more about ThinkUp's "MVC implementation here":http://github.com/ginatrapani/ThinkUp/wiki/Developer-Guide:-ThinkUp's-Model-View-Controller-Implementation.
 
 When organizing and naming new files, keep the following guidelines in mind.
 
