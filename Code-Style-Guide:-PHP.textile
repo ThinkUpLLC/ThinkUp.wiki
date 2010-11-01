@@ -22,7 +22,7 @@ p. Tip: Add a ruler to the 120 mark in Eclipse to see where you should break to 
 
 h1. Include Docblocks on All New Code
 
-p. ThinkUp uses PHPDocumentor to ease code maintenance and "auto-generate class documentation":http://thinktankapp.com/docs/. Include PHPDoc-style "docblocks" in all of your PHP code. When writing your documentation, please use "PHPDocumentor's syntax":http://wiki.github.com/ginatrapani/thinktank/thinktank-and-phpdocumentor-phpdoc.
+p. ThinkUp uses PHPDocumentor to ease code maintenance and "auto-generate class documentation":http://thinkupapp.com/docs/. Include PHPDoc-style "docblocks" in all of your PHP code. When writing your documentation, please use "PHPDocumentor's syntax":http://github.com/ginatrapani/ThinkUp/wiki/ThinkUp-and-PHPDocumentor-(PHPDoc).
 
 h1. Keyword case
 
@@ -30,7 +30,7 @@ p. Drupal style guide states use of uppercase value keywords (TRUE, FALSE, NULL)
 
 h1. MVC Architecture
 
-p. ThinkUp implements the "Model-View-Controller":http://wiki.github.com/ginatrapani/thinktank/developer-guide#mvc design pattern. All new PHP code should follow suit. Read more about ThinkUp's "MVC implementation":http://wiki.github.com/ginatrapani/thinktank/developer-guide#mvc.
+p. ThinkUp implements the "Model-View-Controller":http://github.com/ginatrapani/ThinkUp/wiki/Developer-Guide:-ThinkUp's-Model-View-Controller-Implementation design pattern. All new PHP code should follow suit. Read more about ThinkUp's "MVC implementation":http://github.com/ginatrapani/ThinkUp/wiki/Developer-Guide:-ThinkUp's-Model-View-Controller-Implementation.
 
 h1. Drupal conventions to take notice of
 
