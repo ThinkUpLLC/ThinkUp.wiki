@@ -1,13 +1,13 @@
-Draft-in-progress documenting ThinkTank's existing plugin architecture.
+Draft-in-progress documenting ThinkUp's existing plugin architecture.
 
 See also: 
 * [[Plugins: Architecture Wishlist]]
 * [[Plugins: Simple Plugins to Build]]
-* [[Plugins: How to Build a ThinkTank Plugin]]
+* [[Plugins: How to Build a ThinkUp Plugin]]
 
 
-h1. The PluginHook Parent Class
+h1. The <code>PluginHook</code> Parent Class
 
-The key parent class is PluginHook, in <code>/thinkup/webapp/common/</code>. You can register callback methods on the PluginHook class, but you don't do that directly. The Crawler and Webapp classes--both intialized on every page in <code>init.php</code> extend PluginHook--which means you can register callback methods on them. 
+The key parent class is <code>PluginHook</code>, in <code>/thinkup/webapp/common/</code>. You can register callback methods on the <code>PluginHook</code> class, but you don't do that directly. The <code>Crawler</code> and <code>Webapp</code> classes--both intialized on every page in <code>init.php</code> extend <code>PluginHook</code>--which means you can register callback methods on them.
 
-With Crawler and Webapp instantiated, the plugin files get included and register their callbacks. Webapp and Crawler execute those callbacks at the appropriate places in their execution. For example, the Webapp object executes the "configuration" callback on the plugin configuration screen.
+With <code>Crawler</code> and <code>Webapp</code> instantiated, the plugin files get included and register their callbacks. <code>Webapp</code> and <code>Crawler</code> execute those callbacks at the appropriate places in their execution. For example, the <code>Webapp</code> object executes the <code>configuration</code> callback on the plugin configuration screen.
