@@ -1,9 +1,10 @@
 h3. Applies to ThinkUp ver. 0.002
 
-Last revised: 4/6/2010
+Last revised: 11/1/2010
 Authors: dash30, ginatrapani
 
 Revision history:
+* 11/1: Fixed some links and changed the screenshots to the newer interface/name  _Note: I have to go back to work, my 20% time is up (self assigned... I wish I worked for Google ;) ... I'll finish it up tomorrow_ - NullFear
 * 09/05: Changed all references to "ThinkTank" to "ThinkUp" (excluding urls) - aptmunich
 * 4/6: Corrected Installation Guide links.
 * 3/27 - 3/28/2010: Fleshed out section on How to Use ThinkUp, included addition of screenshots, added references to Expert Labs and Google Summer of Code.
@@ -54,7 +55,8 @@ h1. Installation
 
 The following installation guides are available:
 
-* "README installation instructions":http://github.com/ginatrapani/thinktank/blob/master/README.textile
+* [[README installation instructions|http://github.com/ginatrapani/ThinkUp/blob/master/README.md]] (The recomended installation guide. Just run the PHP code and you're ready to go. Make sure you double check the hardware requirements first!)
+
 * [[Installation: Dreamhost]]
 * [[Installation: Windows]]
 * [[Installation: Mac OS X]]
@@ -65,7 +67,8 @@ h2. Registration
 
 After installation, you'll need to register as a user by clicking on the Registration link. You will receive an activation link at the e-mail address you provided. Click on the link in your e-mail to complete the registration process. If the authentication e-mail does not show up in your Inbox, be sure to check your spam folder.
 
-<a href="http://www.flickr.com/photos/62355492@N00/4467416376/" title="Screen shot 2010-03-27 at 11.39.23 AM by wfoxsitework, on Flickr"><img src="http://farm3.static.flickr.com/2791/4467416376_e359ecfc96.jpg" width="500" height="310" alt="Screen shot 2010-03-27 at 11.39.23 AM" /></a>
+<a href="http://www.flickr.com/photos/36131251@N04/5137515582"><img src="http://farm2.static.flickr.com/1238/5137515582_e4412cb270.jpg" width="500" height="261"/></a>
+_Note: The image above does not contain the CAPTCHA image. I was playing around with the code and didn't notice until just now. I will update the wiki with a more accurate image ASAP_
 
 You can register multiple users of a single ThinkUp installation. Each user can connect one or more of their social media accounts, including multiple accounts from the same service, i.e. Twitter.   
 
