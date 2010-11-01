@@ -92,7 +92,7 @@ h2. Installation Simplification and Auto-Updates
 
 h3. Current Student Proposals
 
-* [[[GSoC-2010]-Grigoruta-Adrian-Auto-Installer-and-Updater]]
+* [[[GSoC-2010] Grigoruta Adrian Auto Installer and Updater]]
 * [[Dwi Widiastuti Installation Simplification and Auto-Updates]]
 
 
@@ -159,7 +159,7 @@ h2. RSSCloud and PubSubHubBub support
 
 h3. Current Student Proposals
 
-* "[RSS feed support for ThinkUp by msankhala]":http://github.com/ginatrapani/ThinkUp/wiki/[GSoC-2010]-msankhala's-RSSFeed-support
+* "RSS feed support for ThinkUp by msankhala":http://github.com/ginatrapani/ThinkUp/wiki/[GSoC-2010]-msankhala's-RSSFeed-support
 
 
 h2. Messaging plugins/framework
@@ -171,7 +171,7 @@ This is just a few ideas: ThinkUp's ongoing list of open TODO's and bugs is loca
 
 h3. Current Student Proposals
 
-* "[Messaging Plugins and Framework by Bharadwaj]":http://wiki.github.com/ginatrapani/thinkup/gsoc-proposal-messaging-pluginsframework-web-api
+* "Messaging Plugins and Framework by Bharadwaj":http://wiki.github.com/ginatrapani/thinkup/gsoc-proposal-messaging-pluginsframework-web-api
 
 h2. GUI installer (Wamp/ Xampp) and Updates
 
@@ -182,4 +182,4 @@ Solving installation issues by giving ThinkUp as a complete package.
 
 h3. Current Student Proposals
 
-* [[[GSoC-2010]-Hitesh's-GUI-installer-(Wamp--Xampp)-and-Updates]] -- Hitesh
+* [[[GSoC-2010] Hitesh's GUI installer (Wamp  Xampp) and Updates]] -- Hitesh
