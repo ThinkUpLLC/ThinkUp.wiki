@@ -1,6 +1,6 @@
 When you visit a ThinkUp installation and you see the message, "ThinkUp is currently in the process of upgrading. Please try back again in a little while." that means that ThinkUp administrators need to complete the upgrade process.
 
-h1. If you are that installation's administrator:  check your email.
+# If you are that installation's administrator:  check your email.
 
 A message with a link to complete the upgrade process should be in your inbox.
 
