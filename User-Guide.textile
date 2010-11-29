@@ -63,24 +63,26 @@ h2. Registration
 
 Once ThinkUp is installed, you'll need to register as a user by clicking on the "Register" link. You will receive an activation link at the e-mail address you provided. Click on the link in your e-mail to complete the registration process. If the authentication e-mail does not show up in your Inbox, be sure to check your spam folder.
 
-<a style="float: right;" onclick="window.open( this.href, '_blank', 'width=640,height=480,scrollbars=no,resizable=no,toolbar=no,directories=no,location=no,menubar=no,status=no,left=0,top=0' ); return false" href="http://expertlabs.org/.a/6a00d8345409f069e20147e03e2315970b-popup"><img class="asset  asset-image at-xid-6a00d8345409f069e20147e03e2315970b" style="margin: 0px 0px 5px 5px;" title="Thinkup: Register a New User" src="http://expertlabs.org/.a/6a00d8345409f069e20147e03e2315970b-320wi" alt="Thinkup: Register a New User" /></a>
-
-<a href="http://www.flickr.com/photos/36131251@N04/5137515582"><img src="http://farm2.static.flickr.com/1238/5137515582_e4412cb270.jpg" width="500" height="261"/></a>
-_Note: The image above does not contain the CAPTCHA image. I was playing around with the code and didn't notice until just now. I will update the wiki with a more accurate image ASAP_
+<a href="http://expertlabs.org/.a/6a00d8345409f069e20147e03e2315970b-popup"><img class="asset  asset-image at-xid-6a00d8345409f069e20147e03e2315970b" style="margin: 0px 0px 5px 5px;" title="Thinkup: Register a New User" src="http://expertlabs.org/.a/6a00d8345409f069e20147e03e2315970b-320wi" alt="Thinkup: Register a New User" /></a>
 
 You can register multiple users of a single ThinkUp installation. Each user can connect one or more of their social media accounts, including multiple accounts from the same service, i.e. Twitter.
 
 h2. Authorizing social media accounts
 
-Log in with the e-mail address and password you selected. Upon first logging in, you will be directed to connect ThinkUp to one of your Twitter accounts. ThinkUp has built-in support for Twitter and Facebook along with the ability to accomodate custom plug-ins for additional services.
+Log in with the e-mail address and password you selected. Upon first logging in, you will be directed to connect ThinkUp to an account, so that it can begin collecting information from your social media services. By default ThinkUp prompts you for Twitter settings, but ThinkUp has built-in support for Twitter and Facebook along with the ability to accomodate custom plug-ins for additional services.
 
-<a href="http://www.flickr.com/photos/62355492@N00/4467523818/" title="Screen shot 2010-03-27 at 12.25.47 PM by wfoxsitework, on Flickr"><img src="http://farm5.static.flickr.com/4057/4467523818_94eddb2dfd.jpg" width="500" height="42" alt="Screen shot 2010-03-27 at 12.25.47 PM" /></a>
+<a href="http://expertlabs.org/.a/6a00d8345409f069e20134899a516f970c-popup"><img class="asset  asset-image at-xid-6a00d8345409f069e20134899a516f970c" alt="Thinkup-no-accounts" title="ThinkUp: Set up Twitter account" src="http://expertlabs.org/.a/6a00d8345409f069e20134899a516f970c-320wi" /></a>
 
-Click the button to "Authorize ThinkUp on Twitter." You will be taken to a Twitter page asking you to give ThinkUp access to one of your Twitter accounts. If you have multiple Twitter accounts, make sure you log into Twitter using the correct account before granting access.
+This page lets you configure ThinkUp to talk to Twitter. You will be taken to a Twitter page that sets up an application, which allows ThinkUp to interact with Twitter on your behalf. First, where it says "Set the callback URL to", you'll see a web address that Twitter will need to set up your application. Copy and paste this now, then click the link to "Register Your ThinkUp Application on Twitter."
 
-<a href="http://www.flickr.com/photos/62355492@N00/4466757655/" title="Screen shot 2010-03-27 at 12.29.33 PM by wfoxsitework, on Flickr"><img src="http://farm5.static.flickr.com/4061/4466757655_4dce345992.jpg" width="500" height="187" alt="Screen shot 2010-03-27 at 12.29.33 PM" /></a>
+*Note:* If you have multiple Twitter accounts, make sure you log into Twitter using the correct account before going forward.
 
-After clicking "Allow" Twitter will redirect you back to your ThinkUp installation where you will see a confirmation message that the new "instance" has been created and that you have been added as an owner of that instance.
+<a href="http://expertlabs.org/.a/6a00d8345409f069e20134899a578f970c-popup" ><img class="asset  asset-image at-xid-6a00d8345409f069e20134899a578f970c" alt="Thinkup-twitter-plugin-config" title="ThinkUp: Configure Twitter Plugin" src="http://expertlabs.org/.a/6a00d8345409f069e20134899a578f970c-320wi" /></a>
+
+Once you've clicked the link to Twitter, you'll see a link to "Register a new application". Click on that!
+
+
+<a shref="http://expertlabs.org/.a/6a00d8345409f069e20134899a63fb970c-popup" ><img class="asset  asset-image at-xid-6a00d8345409f069e20134899a63fb970c" alt="Thinkup-twitter-register-app" title="Thinkup: Register a Twitter App" src="http://expertlabs.org/.a/6a00d8345409f069e20134899a63fb970c-320wi" /></a> <br />
 
 Similarly, the Facebook plug-in provides a way to attach ThinkUp via Facebook Connect.
 
