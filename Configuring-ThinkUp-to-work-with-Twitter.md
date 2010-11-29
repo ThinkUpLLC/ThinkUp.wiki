@@ -1,4 +1,4 @@
-h2. Setting Up Twitter in ThinkUp
+
 
 Once you've installed ThinkUp and registered to sign in, you'll be prompted to connect ThinkUp to your Twitter account. Just follow along with the steps below.
 
