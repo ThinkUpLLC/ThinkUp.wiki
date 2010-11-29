@@ -69,7 +69,7 @@ h2. Authorizing social media accounts
 
 Log in with the e-mail address and password you selected. Upon first logging in, you will be directed to connect ThinkUp to an account, so that it can begin collecting information from your social media services. By default ThinkUp prompts you for Twitter settings, but ThinkUp has built-in support for Twitter and Facebook along with the ability to accomodate custom plug-ins for additional services.
 
-<a href="http://expertlabs.org/.a/6a00d8345409f069e20134899a516f970c-popup"><img class="asset  asset-image at-xid-6a00d8345409f069e20134899a516f970c" alt="Thinkup-no-accounts" title="ThinkUp: Set up Twitter account" src="http://expertlabs.org/.a/6a00d8345409f069e20134899a516f970c-320wi" /></a>
+<a href="http://expertlabs.org/.a/6a00d8345409f069e20134899a516f970c"><img class="asset  asset-image at-xid-6a00d8345409f069e20134899a516f970c" alt="Thinkup-no-accounts" title="ThinkUp: Set up Twitter account" src="http://expertlabs.org/.a/6a00d8345409f069e20134899a516f970c-320wi" /></a>
 
 h3. Setting Up Twitter
 
