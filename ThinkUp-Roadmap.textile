@@ -6,13 +6,15 @@ Join the "project mailing list":http://groups.google.com/group/thinkupapp to pro
 
 h1. Ongoing Project: Creating New Data Source Plugins
 
-* "VIVO":http://www.vivoweb.org/
-* Google Buzz
+
 * LinkedIn -- "API documentation":http://developer.linkedin.com/docs/DOC-1043 , "Status post with comments":http://www.linkedin.com/statusDiscussion?view=&scope=1500&topic=307&a=nIga&trk=eml_sta_com
 * StatusNet
+* Gmail and Yahoo Mail (OAuth/IMAP)
 * Flickr
 * YouTube
 * What else?
+* "VIVO":http://www.vivoweb.org/
+* Google Buzz
 
 h1. Project: Simplify Installation and Upgrades
 
