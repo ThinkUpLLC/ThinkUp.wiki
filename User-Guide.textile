@@ -11,7 +11,7 @@ With ThinkUp, you can ask your friends anything and easily synthesize the respon
 
 By archiving your content, ThinkUp gives you a copy of your social networking presence that you own and control. This preserves a rich history of the conversations you've had, and of the people who responded to it. All of the information and insights that ThinkUp collects can be easily exported into simple formats that you can open in a spreadsheet program.
 
-h2. History
+h2. History & Mission
 
 Launched in June 2009 as Twitalytic, the application was extended in 2010 beyond Twitter to include additional services such as Facebook and other emergent status-based communication applications. See "Twitalytic Alpha Preview -- Archiving, Curating and Threading Tweets":http://smarterware.org/2877/twitalytic-alpha-preview-archiving-curating-and-threading-tweets
 
