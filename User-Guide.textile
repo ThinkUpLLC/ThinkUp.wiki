@@ -61,7 +61,9 @@ h1. How to use ThinkUp
 
 h2. Registration
 
-After installation, you'll need to register as a user by clicking on the Registration link. You will receive an activation link at the e-mail address you provided. Click on the link in your e-mail to complete the registration process. If the authentication e-mail does not show up in your Inbox, be sure to check your spam folder.
+Once ThinkUp is installed, you'll need to register as a user by clicking on the "Register" link. You will receive an activation link at the e-mail address you provided. Click on the link in your e-mail to complete the registration process. If the authentication e-mail does not show up in your Inbox, be sure to check your spam folder.
+
+<a style="float: right;" onclick="window.open( this.href, '_blank', 'width=640,height=480,scrollbars=no,resizable=no,toolbar=no,directories=no,location=no,menubar=no,status=no,left=0,top=0' ); return false" href="http://expertlabs.org/.a/6a00d8345409f069e20147e03e2315970b-popup"><img class="asset  asset-image at-xid-6a00d8345409f069e20147e03e2315970b" style="margin: 0px 0px 5px 5px;" title="Thinkup: Register a New User" src="http://expertlabs.org/.a/6a00d8345409f069e20147e03e2315970b-320wi" alt="Thinkup: Register a New User" /></a>
 
 <a href="http://www.flickr.com/photos/36131251@N04/5137515582"><img src="http://farm2.static.flickr.com/1238/5137515582_e4412cb270.jpg" width="500" height="261"/></a>
 _Note: The image above does not contain the CAPTCHA image. I was playing around with the code and didn't notice until just now. I will update the wiki with a more accurate image ASAP_
