@@ -39,9 +39,9 @@ The following installation guides are available:
 * [[Installation: Windows]]
 * [[Installation: Mac OS X]]
 
-h1. How to use ThinkUp
+In general, setting up ThinkUp consists of putting the application into a web-accessible location on your server, making sure it has the appropriate permissions to function properly, using the setup wizard to enter in your database configuration information, and then completing the registration and social network connection steps outlined below.
 
-h2. Registration
+h1. Registration
 
 Once ThinkUp is installed, you'll need to register as a user by clicking on the "Register" link. You will receive an activation link at the e-mail address you provided. Click on the link in your e-mail to complete the registration process. If the authentication e-mail does not show up in your Inbox, be sure to check your spam folder.
 
@@ -49,13 +49,13 @@ Once ThinkUp is installed, you'll need to register as a user by clicking on the 
 
 You can register multiple users of a single ThinkUp installation. Each user can connect one or more of their social media accounts, including multiple accounts from the same service, i.e. Twitter.
 
-h2. Getting Started: Connecting to Twitter and Facebook
+h1. Getting Started: Connecting to Twitter and Facebook
 
 Log in with the e-mail address and password you selected. Upon first logging in, you will be directed to connect ThinkUp to an account, so that it can begin collecting information from your social media services. By default ThinkUp prompts you for Twitter settings, but ThinkUp has built-in support for Twitter and Facebook along with the ability to accomodate custom plug-ins for additional services.
 
 <a href="http://expertlabs.org/.a/6a00d8345409f069e20134899a516f970c" style="float : right;"><img class="asset  asset-image at-xid-6a00d8345409f069e20134899a516f970c" alt="Thinkup-no-accounts" title="ThinkUp: Set up Twitter account" src="http://expertlabs.org/.a/6a00d8345409f069e20134899a516f970c-320wi" /></a>
 
-h3. Setting Up Twitter
+h2. Setting Up Twitter
 
 This page lets you configure ThinkUp to talk to Twitter. You will be taken to a Twitter page that sets up an application, which allows ThinkUp to interact with Twitter on your behalf. First, where it says "Set the callback URL to", you'll see a web address that Twitter will need to set up your application. Copy and paste this now, then click the link to "Register Your ThinkUp Application on Twitter."
 
@@ -83,13 +83,13 @@ You paste those two bits of information from the Twitter app in to the matching 
 
 You probably don't need to worry about the other settings on this page &mdash; just hit "Save Options" and your Twitter configuration should be complete!
 
-h3. Setting Up Facebook
+h2. Setting Up Facebook
 
 Similarly, the Facebook plug-in provides a way to attach ThinkUp via Facebook Connect.
 
 <img src="http://farm3.static.flickr.com/2796/4463611904_d9f9f27531.jpg" />
 
-h2. Configuration
+h2. General ThinkUp Configuration
 
 From the ThinkUp Configuration screen, you can access details for each installed plug-in. Clicking on Twitter, for example, gives you the ability to pause and restart the crawler for each Twitter account, as well as select whether that account appears on the Public Timeline. You also can connect additional Twitter accounts.
 
