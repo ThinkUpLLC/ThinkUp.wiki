@@ -1,10 +1,14 @@
 Once you've installed ThinkUp and registered to sign in, you'll be prompted to connect ThinkUp to your Twitter account. Just follow along with the steps below.
 
+h3. Configure ThinkUp's Twitter Settings
+
 This page lets you configure ThinkUp to talk to Twitter. You will be taken to a Twitter page that sets up an application, which allows ThinkUp to interact with Twitter on your behalf. First, where it says "Set the callback URL to", you'll see a web address that Twitter will need to set up your application. Copy and paste this now, then click the link to "Register Your ThinkUp Application on Twitter."
 
 *Note:* If you have multiple Twitter accounts, make sure you log into Twitter using the correct account before going forward.
 
 <a href="http://expertlabs.org/.a/6a00d8345409f069e20134899a578f970c" ><img class="asset  asset-image at-xid-6a00d8345409f069e20134899a578f970c" alt="Thinkup-twitter-plugin-config" title="ThinkUp: Configure Twitter Plugin" src="http://expertlabs.org/.a/6a00d8345409f069e20134899a578f970c-320wi" /></a>
+
+h3. Make an "Application" on Twitter
 
 Once you've clicked the link to Twitter, you'll see a link to "Register a new application". Click on that!
 
@@ -16,12 +20,18 @@ Registering an application on Twitter is pretty self-explanatory; You can use pr
 
 <a href="http://expertlabs.org/.a/6a00d8345409f069e20147e03e3f73970b" ><img class="asset  asset-image at-xid-6a00d8345409f069e20147e03e3f73970b image-full" alt="Thinkup-twitter-app-config" title="Thinkup-twitter-app-config" src="http://expertlabs.org/.a/6a00d8345409f069e20147e03e3f73970b-320wi" border="0" /></a>
 
+h3. Get the Application Settings From Twitter
+
 Once you've jumped through all those hoops and finally got the CAPTCHA text correct, you'll be rewarded with the details of your Twitter application. The information on the first two lines is what you'll want to copy and paste back in to your ThinkUp install to finish the connection &mdash; that's the Consumer Key, which is about 22 characters of gibberish, and the Consumer Secret, which is a really big, long string of gibberish characters.
 
 <a href="http://expertlabs.org/.a/6a00d8345409f069e20134899a714b970c" ><img class="asset  asset-image at-xid-6a00d8345409f069e20134899a714b970c" alt="Thinkup-twitter-app-details" title="ThinkUp: Twitter App Details" src="http://expertlabs.org/.a/6a00d8345409f069e20134899a714b970c-320wi" /></a>
+
+h3. Enter Your Twitter Application Settings in ThinkUp
 
 You paste those two bits of information from the Twitter app in to the matching fields in your ThinkUp settings, like so:
 
 <a href="http://expertlabs.org/.a/6a00d8345409f069e20134899a75ac970c" ><img class="asset  asset-image at-xid-6a00d8345409f069e20134899a75ac970c image-full" alt="Thinkup-plugin-config-complete" title="ThinkUp: Completing Twitter Plugin Setup" src="http://expertlabs.org/.a/6a00d8345409f069e20134899a75ac970c-320wi" border="0" /></a>
 
 You probably don't need to worry about the other settings on this page &mdash; just hit "Save Options" and your Twitter configuration should be complete!
+
+* Return to the **[[User Guide &raquo;|User Guide]]**
