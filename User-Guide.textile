@@ -68,21 +68,19 @@ A second tab on the Configuration screen provides a way to change your password.
 
 If you are an administrator (owner) in the ThinkUp installation, you will see a third tab providing you access to all users and accounts in your installation.
 
-<a href="http://anil.typepad.com/.a/6a00d8345409f069e20134899b9c85970c-popup"><img class="asset  asset-image at-xid-6a00d8345409f069e20134899b9c85970c" alt="Thinkup-plugin-config" title="ThinkUp: Configuration" src="http://anil.typepad.com/.a/6a00d8345409f069e20134899b9c85970c-320wi" /></a> <br />
+<a href="http://expertlabs.org/.a/6a00d8345409f069e20134899b9c85970c-popup"><img class="asset  asset-image at-xid-6a00d8345409f069e20134899b9c85970c" alt="Thinkup-plugin-config" title="ThinkUp: Configuration" src="http://expertlabs.org/.a/6a00d8345409f069e20134899b9c85970c-320wi" /></a> <br />
 
 h2. Crawling
 
 Once you have authorized a social media account, ThinkUp will begin crawling content on that service at pre-arranged intervals depending on how cron'd the process. After the crawler has run once, you will begin seeing data on your pages. _Note: It may take more than one crawl for ThinkUp to collect detailed data on all of your posts and the users who have replied or forwarded those posts._
 
-h2. The Public Timeline
+h2. The Dashboard
 
-The Public Timeline gives non-registered users of your ThinkUp installation a public view of the data you have chosen to make public. Keep in mind that you can remove social media accounts from your Public Timeline view by way of the Configuration screen.
+The Dashboard gives you an overview of key stats and metrics about your connected social network accounts. Some simple charts and graphs illustrate important bits of data, and you can easily switch between different connected accounts using the link at the top of the dashboard.
 
-The Public Timeline displays data for all social media accounts marked as public regardless of owner. In other words, if you have two or more registered users of your ThinkUp application, the Public Timeline will display posts to all social media account for each user.
+<a style="display: inline;" href="http://anil.typepad.com/.a/6a00d8345409f069e20134899bac37970c-popup" onclick="window.open( this.href, '_blank', 'width=640,height=480,scrollbars=no,resizable=no,toolbar=no,directories=no,location=no,menubar=no,status=no,left=0,top=0' ); return false"><img class="asset  asset-image at-xid-6a00d8345409f069e20134899bac37970c" alt="Thinkup-public-dashboard" title="Thinkup-public-dashboard" src="http://anil.typepad.com/.a/6a00d8345409f069e20134899bac37970c-320wi" /></a> <br />
 
-<a href="http://www.flickr.com/photos/62355492@N00/4469092973/" title="Screen shot 2010-03-28 at 8.42.34 AM by wfoxsitework, on Flickr"><img src="http://farm5.static.flickr.com/4042/4469092973_f3afd2670f.jpg" width="500" height="341" alt="Screen shot 2010-03-28 at 8.42.34 AM" /></a>
-
-The Public Timeline can be sorted by date, most replied to, most forwarded, photos and links.
+On the side of the page, a menu displays different ways to view your ThinkUp data for the connected account, including insights into your tweets, replies, people you follow, people who follow you, and links and media that are shared. You can click on a heading like "All Tweets" to view a list of that data, and these list views can be sorted by columns such as date, most replied to, most forwarded, photos and links.
 
 Posts that have generated a reply or were forwarded will display numbers in the far right columns. Clicking on a number will display a detailed view of the post that includes data about how users responded to your content.
 
