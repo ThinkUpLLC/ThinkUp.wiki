@@ -95,7 +95,7 @@ Once you've jumped through all those hoops and finally got the CAPTCHA text corr
 
 You paste those two bits of information from the Twitter app in to the matching fields in your ThinkUp settings, like so:
 
-<a href="http://expertlabs.org/.a/6a00d8345409f069e20134899a75ac970c" ><img class="asset  asset-image at-xid-6a00d8345409f069e20134899a75ac970c image-full" alt="Thinkup-plugin-config-complete" title="ThinkUp: Completing Twitter Plugin Setup" src="http://expertlabs.org/.a/6a00d8345409f069e20134899a75ac970c-800wi" border="0" /></a>
+<a href="http://expertlabs.org/.a/6a00d8345409f069e20134899a75ac970c" ><img class="asset  asset-image at-xid-6a00d8345409f069e20134899a75ac970c image-full" alt="Thinkup-plugin-config-complete" title="ThinkUp: Completing Twitter Plugin Setup" src="http://expertlabs.org/.a/6a00d8345409f069e20134899a75ac970c-320wi" border="0" /></a>
 
 You probably don't need to worry about the other settings on this page &mdash; just hit "Save Options" and your Twitter configuration should be complete!
 
