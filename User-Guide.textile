@@ -70,9 +70,13 @@ If you are an administrator (owner) in the ThinkUp installation, you will see a 
 
 <a href="http://expertlabs.org/.a/6a00d8345409f069e20134899b9c85970c-popup"><img class="asset  asset-image at-xid-6a00d8345409f069e20134899b9c85970c" alt="Thinkup-plugin-config" title="ThinkUp: Configuration" src="http://expertlabs.org/.a/6a00d8345409f069e20134899b9c85970c-320wi" /></a> <br />
 
-h2. Crawling
+h3. Crawling
 
-Once you have authorized a social media account, ThinkUp will begin crawling content on that service at pre-arranged intervals depending on how cron'd the process. After the crawler has run once, you will begin seeing data on your pages. _Note: It may take more than one crawl for ThinkUp to collect detailed data on all of your posts and the users who have replied or forwarded those posts._
+Once you have connected ThinkUp to a social media account, ThinkUp will begin to retrieve your content from that service at pre-arranged intervals &mdash; this is called "crawling". Note: Until ThinkUp has had a chance to crawl your social network data, *you won't see any data in ThinkUp at first*. This is normal, and you'll just need to give the system a little while to run.
+
+After the crawler has run once, you will begin seeing data on your pages. It may take more than one crawl for ThinkUp to collect detailed data on all of your posts and the users who have replied or forwarded those posts. If you're savvy with command-line settings on your server, ThinkUp's crawler screen will tell you how to set up a recurring schedule (cron job) for the crawler, or if you just want to make it easy, you can subscribe to an RSS feed for your ThinkUp install and that will make sure the crawler runs automatically.
+
+_ThinkUp crawler/RSS config screenshot here_
 
 h2. The Dashboard
 
