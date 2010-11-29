@@ -5,7 +5,7 @@ h1. Introduction
 
 h2. What is ThinkUp?
 
-ThinkUp is a Web application you install on your web server, designed to capture, organize and archive the content you create on different social networks, and to give you insights into the conversations that happen when others reply to or forward your ideas.
+ThinkUp is a Web application you install on your web server, designed to capture, organize and archive the content you create on different social networks like Twitter and Facebook. ThinkUp gives you insights into the conversations that happen when others reply to or forward your ideas.
 
 With ThinkUp, you can ask your friends anything and easily synthesize the responses you get from a variety of channels. You can also get statistics and reports about key metrics of social network activity from you and your friends.
 
