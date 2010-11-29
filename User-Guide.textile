@@ -34,18 +34,23 @@ In March 2010, Google accepted Expert Labs as a mentoring organization in Google
 * "Expert Labs blog announcement":http://expertlabs.org/2010/03/thinktank-is-a-google-summer-of-code-2010-project.html
 * "Wiki page of student project proposals":http://github.com/ginatrapani/ThinkUp/wiki/Google-Summer-of-Code-Ideas-Page
 
-h1. ThinkUp requirements
+h1. ThinkUp Requirements
 
-ThinkUp is self-hosted. You'll need web server that you can access from a browser, and some experience installing web applications. (If you've ever installed WordPress.org or similar tools, ThinkUp should require the same skills.)
+ThinkUp needs to be installed on a web server to run, and you'll need some experience installing web applications to get it started. (If you've ever installed WordPress.org or similar tools, ThinkUp should require the same skills.)
 
 Your server should meet the following requirements:
 * PHP 5.x
 * MySQL 5.x
 * curl, gd and Smarty libraries
 
-ThinkUp is developed on, and runs best in, a LAMP environment, and many contributors do their development on Mac OS X as well. Because some external applications such as Twitter need to authenticate against ThinkUp, it's highly recommended that you install ThinkUp on a server with a fully-qualified domain name or IP address that's reachable on the Internet.
+ThinkUp is developed on, and runs best in, a LAMP environment. Many contributors do their development on Mac OS X as well. Because some external applications such as Twitter need to authenticate against ThinkUp, it's highly recommended that you install ThinkUp on a server with a fully-qualified domain name or IP address that's reachable on the Internet.
 
-To set up ThinkUp, you'll begin by installing the application. Then you'll register for an account with ThinkUp. And finally, you'll configure ThinkUp to connect to your social media accounts on Twitter and Facebook.
+h2. How to get started
+
+To set up ThinkUp, you follow three general steps:
+# You'll begin by installing the ThinkUp application on your web server
+# Then you'll register for an account with ThinkUp
+# Finally, you'll configure ThinkUp to connect to your social media accounts on Twitter and Facebook
 
 h1. Installation
 
