@@ -78,19 +78,24 @@ h2. The Dashboard
 
 The Dashboard gives you an overview of key stats and metrics about your connected social network accounts. Some simple charts and graphs illustrate important bits of data, and you can easily switch between different connected accounts using the link at the top of the dashboard.
 
-<a style="display: inline;" href="http://anil.typepad.com/.a/6a00d8345409f069e20134899bac37970c-popup" onclick="window.open( this.href, '_blank', 'width=640,height=480,scrollbars=no,resizable=no,toolbar=no,directories=no,location=no,menubar=no,status=no,left=0,top=0' ); return false"><img class="asset  asset-image at-xid-6a00d8345409f069e20134899bac37970c" alt="Thinkup-public-dashboard" title="Thinkup-public-dashboard" src="http://anil.typepad.com/.a/6a00d8345409f069e20134899bac37970c-320wi" /></a> <br />
+<a style="display: inline;" href="http://expertlabs.org/.a/6a00d8345409f069e20134899bac37970c-popup" onclick="window.open( this.href, '_blank', 'width=640,height=480,scrollbars=no,resizable=no,toolbar=no,directories=no,location=no,menubar=no,status=no,left=0,top=0' ); return false"><img class="asset  asset-image at-xid-6a00d8345409f069e20134899bac37970c" alt="Thinkup-public-dashboard" title="Thinkup-public-dashboard" src="http://expertlabs.org/.a/6a00d8345409f069e20134899bac37970c-320wi" /></a> <br />
 
 On the side of the page, a menu displays different ways to view your ThinkUp data for the connected account, including insights into your tweets, replies, people you follow, people who follow you, and links and media that are shared. You can click on a heading like "All Tweets" to view a list of that data, and these list views can be sorted by columns such as date, most replied to, most forwarded, photos and links.
 
-Posts that have generated a reply or were forwarded will display numbers in the far right columns. Clicking on a number will display a detailed view of the post that includes data about how users responded to your content.
+h3. Reply Pages
 
-<a href="http://www.flickr.com/photos/62355492@N00/4469448375/" title="Screen shot 2010-03-28 at 11.14.24 AM by wfoxsitework, on Flickr"><img src="http://farm5.static.flickr.com/4072/4469448375_98f890b895.jpg" width="500" height="302" alt="Screen shot 2010-03-28 at 11.14.24 AM" /></a>
+Social network messages that have generated a reply or were forwarded will show up on your dashboard with a count of replies and forwards. Click on those counts to see a detailed view of the post that includes data about how users responded to your content.
 
-h2. The Private Dashboard
+<a href="http://expertlabs.org/.a/6a00d8345409f069e20147e03f8a39970b-popup" ><img class="asset  asset-image at-xid-6a00d8345409f069e20147e03f8a39970b" alt="Thinkup-reply-page" title="Thinkup-reply-page" src="http://expertlabs.org/.a/6a00d8345409f069e20147e03f8a39970b-320wi" /></a>
 
-As a logged-in user, you have access to a private dashboard of your content. Here, you can drill deeper into the data and manually attach replies to posts in cases where ThinkUp has not automatically established the connection.
+ From this page, you can do some key tasks
 
-The Private Dashboard is made up of a number of components:
+* *Sort* the list of replies to your tweet or status update
+* *Search* within the replies for particular keywords
+* *Map* the replies to see how they break down by geography
+
+
+<a href="http://expertlabs.org/.a/6a00d8345409f069e20147e03f8a7b970b-popup" ><img class="asset  asset-image at-xid-6a00d8345409f069e20147e03f8a7b970b" alt="Thinkup-reply-map" title="Thinkup-reply-map" src="http://expertlabs.org/.a/6a00d8345409f069e20147e03f8a7b970b-320wi" /></a>
 
 h3. The Status Bar
 
@@ -105,10 +110,6 @@ h3. The Menu
 Beneath the status bar you'll find a menu of ThinkUp pages. The menu is your primary means of navigating through the application.
 
 When viewing your Private Dashboard, the menu displays a link to the dashboard home, a link to the Public Timeline and a link to the Configuration screen. When viewing your Public Timeline while logged in, the menu will display links to your Private Dashboard and Configuration.
-
-h3. ThinkUp Canvas
-
-This is the main content area of the application. The dashboard page includes a row of key statistics across the top displaying the number of posts, replies, followers, friends and links. Each number represents a tab and can be clicked to display detailed views.
 
 h4. Posts
 
