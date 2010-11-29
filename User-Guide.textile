@@ -87,7 +87,7 @@ Registering an application on Twitter is pretty self-explanatory; You can use pr
 
 *Note:* The "Callback URL" that you paste in to this page has to be accessible from the web for Twitter's connection to work. If your address is set to "localhost" or something that's not a full domain name or a usable IP address, this step isn't going to work without some complicated workarounds. (Some users have had success installing the domain on an external server to generate the Twitter authorization tokens, then cloning the database to an internal developmental server. See "Setting up ThinkUp locally":http://groups.google.com/group/thinkupapp/browse_thread/thread/94cb157df7ed1169 )
 
-<a href="http://expertlabs.org/.a/6a00d8345409f069e20147e03e3f73970b" ><img class="asset  asset-image at-xid-6a00d8345409f069e20147e03e3f73970b image-full" alt="Thinkup-twitter-app-config" title="Thinkup-twitter-app-config" src="http://expertlabs.org/.a/6a00d8345409f069e20147e03e3f73970b-800wi" border="0" /></a>
+<a href="http://expertlabs.org/.a/6a00d8345409f069e20147e03e3f73970b" ><img class="asset  asset-image at-xid-6a00d8345409f069e20147e03e3f73970b image-full" alt="Thinkup-twitter-app-config" title="Thinkup-twitter-app-config" src="http://expertlabs.org/.a/6a00d8345409f069e20147e03e3f73970b-320wi" border="0" /></a>
 
 Once you've jumped through all those hoops and finally got the CAPTCHA text correct, you'll be rewarded with the details of your Twitter application. The information on the first two lines is what you'll want to copy and paste back in to your ThinkUp install to finish the connection &mdash; that's the Consumer Key, which is about 22 characters of gibberish, and the Consumer Secret, which is a really big, long string of gibberish characters.
 
