@@ -81,7 +81,7 @@ This page lets you configure ThinkUp to talk to Twitter. You will be taken to a 
 
 Once you've clicked the link to Twitter, you'll see a link to "Register a new application". Click on that!
 
-<a shref="http://expertlabs.org/.a/6a00d8345409f069e20134899a63fb970c" ><img class="asset  asset-image at-xid-6a00d8345409f069e20134899a63fb970c" alt="Thinkup-twitter-register-app" title="Thinkup: Register a Twitter App" src="http://expertlabs.org/.a/6a00d8345409f069e20134899a63fb970c-320wi" /></a>
+<a href="http://expertlabs.org/.a/6a00d8345409f069e20134899a63fb970c" style="float: left;"><img class="asset  asset-image at-xid-6a00d8345409f069e20134899a63fb970c" alt="Thinkup-twitter-register-app" title="Thinkup: Register a Twitter App" src="http://expertlabs.org/.a/6a00d8345409f069e20134899a63fb970c-320wi" /></a>
 
 Registering an application on Twitter is pretty self-explanatory; You can use pretty much whatever information you want to fill in the Application Name, Description, Website, and Organization fields. (Twitter will complain if you leave the Description blank, so just put in something clever.) The key thing here is that you go to the "Callback URL" field and paste in the web address that you copied from your ThinkUp install. Everything else should be the default settings: It's a "Browser" type application (not "Client"), and doesn't use Twitter for login. ThinkUp only needs "Read" access (not "Read & Write"),  but future versions might make use of Read & Write features, so you can set this however you prefer.
 
