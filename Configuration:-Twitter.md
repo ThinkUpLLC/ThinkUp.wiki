@@ -1,5 +1,3 @@
-
-
 Once you've installed ThinkUp and registered to sign in, you'll be prompted to connect ThinkUp to your Twitter account. Just follow along with the steps below.
 
 This page lets you configure ThinkUp to talk to Twitter. You will be taken to a Twitter page that sets up an application, which allows ThinkUp to interact with Twitter on your behalf. First, where it says "Set the callback URL to", you'll see a web address that Twitter will need to set up your application. Copy and paste this now, then click the link to "Register Your ThinkUp Application on Twitter."
