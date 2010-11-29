@@ -1,33 +1,21 @@
-h3. Applies to ThinkUp ver. 0.002
-
-Last revised: 11/1/2010
-Authors: dash30, ginatrapani
-
-Revision history:
-* 11/1: Fixed some links. - finn
-* 11/1: Fixed some links and changed the screenshots to the newer interface/name  _Note: I have to go back to work, my 20% time is up (self assigned... I wish I worked for Google ;) ... I'll finish it up tomorrow_ - NullFear
-* 09/05: Changed all references to "ThinkTank" to "ThinkUp" (excluding urls) - aptmunich
-* 4/6: Corrected Installation Guide links.
-* 3/27 - 3/28/2010: Fleshed out section on How to Use ThinkUp, included addition of screenshots, added references to Expert Labs and Google Summer of Code.
-* 2/1 - 2/6/2010: Sketched out introductory information, including history and some broad concepts.
+h3. Applies to ThinkUp 0.5 (Beta 5)
+Last revised: 11/29/2010
 
 h1. Introduction
 
 h2. What is ThinkUp?
 
-ThinkUp is a self-hosted Web application designed to capture, organize and archive the ephemera of content that a user creates on a variety of Web services and platforms, as well as the ways in which others interact with that content whether by replying to it or redistributing  it.
+ThinkUp is a Web application you install on your web server, designed to capture, organize and archive the content you create on different social networks, and to give you insights into the conversations that happen when others reply to or forward your ideas.
 
-ThinkUp collects and collates a deep level of public data about the content, its dissemination across various Web platforms and the users who interact with it.
+With ThinkUp, you can ask your friends anything and easily synthesize the responses you get from a variety of channels. You can also get statistics and reports about key metrics of social network activity from you and your friends.
 
-With ThinkUp, you can ask your friends anything and easily synthesize the responses you get from a variety of channels.
-
-By archiving the user's content, ThinkUp creates independent permalinks to those conversations and preserves a rich history of the content a user has created and the people who responded to it. For those approaching the 3,200 tweet mark, ThinkUp will back up your tweets and let you export them into a simple text file.
+By archiving your content, ThinkUp gives you a copy of your social networking presence that you own and control. This preserves a rich history of the conversations you've had, and of the people who responded to it. All of the information and insights that ThinkUp collects can be easily exported into simple formats that you can open in a spreadsheet program.
 
 h2. History
 
 Launched in June 2009 as Twitalytic, the application was extended in 2010 beyond Twitter to include additional services such as Facebook and other emergent status-based communication applications. See "Twitalytic Alpha Preview -- Archiving, Curating and Threading Tweets":http://smarterware.org/2877/twitalytic-alpha-preview-archiving-curating-and-threading-tweets
 
-In February 2010,  Expert Labs announced that its first major technology initiative would involve using ThinkUp as a platform to help the White House refine the list of Grand Challenges facing us in the 21st century. Grand Challenges is part of President Obama's Strategy for American Innovation in the realms of health, clean energy, national security and education. Expert Labs named Gina Trapani Project Director to lead the effort.
+In February 2010,  Expert Labs announced that its first major technology initiative would involve using ThinkUp as a platform to help the White House refine the list of Grand Challenges facing us in the 21st century. Grand Challenges is part of President Obama's Strategy for American Innovation in the realms of health, clean energy, national security and education. Expert Labs named Gina Trapani, the creator of ThinkUp, as Project Director to lead the effort.
 
 bq.. Expert Labs will be working to create a technology platform to help refine this list of challenges, identify additional challenges, and to discover which leaders and communities will help address these challenges.
 
@@ -48,9 +36,16 @@ In March 2010, Google accepted Expert Labs as a mentoring organization in Google
 
 h1. ThinkUp requirements
 
-ThinkUp is self-hosted. You'll need a LAMP environment running PHP5.x with the php command-line interface (CLI), curl and the gd library enabled. You'll also need Smarty templates installed. Because some external applications such as Twitter need to authenticate against ThinkUp, it's highly recommended that you install ThinkUp on a server with a fully-qualified domain name reachable on the Internet.
+ThinkUp is self-hosted. You'll need web server that you can access from a browser, and some experience installing web applications. (If you've ever installed WordPress.org or similar tools, ThinkUp should require the same skills.)
 
-Some users have had success installing the domain on an external server to generate the Twitter authorization tokens, then cloning the database to an internal developmental server. See "Setting up ThinkUp locally":http://groups.google.com/group/thinkupapp/browse_thread/thread/94cb157df7ed1169
+Your server should meet the following requirements:
+* PHP 5.x
+* MySQL 5.x
+* curl, gd and Smarty libraries
+
+ThinkUp is developed on, and runs best in, a LAMP environment, and many contributors do their development on Mac OS X as well. Because some external applications such as Twitter need to authenticate against ThinkUp, it's highly recommended that you install ThinkUp on a server with a fully-qualified domain name or IP address that's reachable on the Internet.
+
+(Some users have had success installing the domain on an external server to generate the Twitter authorization tokens, then cloning the database to an internal developmental server. See "Setting up ThinkUp locally":http://groups.google.com/group/thinkupapp/browse_thread/thread/94cb157df7ed1169 )
 
 h1. Installation
 
@@ -167,3 +162,14 @@ h1. Additional references
 * "ThinkUp source code":http://github.com/ginatrapani/ThinkUp
 * "ThinkUp Web site":http://thinkupapp.com/
 * "ThinkUp Google group":http://groups.google.com/group/thinkupapp
+
+h4. Revision history:
+
+Authors: dash30, ginatrapani, anildash
+
+* 11/1: Fixed some links. - finn
+* 11/1: Fixed some links and changed the screenshots to the newer interface/name  _Note: I have to go back to work, my 20% time is up (self assigned... I wish I worked for Google ;) ... I'll finish it up tomorrow_ - NullFear
+* 09/05: Changed all references to "ThinkTank" to "ThinkUp" (excluding urls) - aptmunich
+* 4/6: Corrected Installation Guide links.
+* 3/27 - 3/28/2010: Fleshed out section on How to Use ThinkUp, included addition of screenshots, added references to Expert Labs and Google Summer of Code.
+* 2/1 - 2/6/2010: Sketched out introductory information, including history and some broad concepts.
