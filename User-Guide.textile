@@ -62,13 +62,13 @@ From here, you can read detailed guides about configuring various social network
 
 h2. Configuring ThinkUp settings
 
-From the ThinkUp Configuration screen, you can access details for each installed plug-in. Clicking on Twitter, for example, gives you the ability to pause and restart the crawler for each Twitter account, as well as select whether that account appears on the Public Timeline. You also can connect additional Twitter accounts.
+From the ThinkUp Configuration screen, you can access details for each installed plug-in. (Plug-ins are what connects ThinkUp to various services.) Clicking on Twitter, for example, gives you the ability to pause and restart the crawler for each Twitter account, as well as select whether that account appears on the Public Timeline. You also can connect additional Twitter accounts.
 
-A second tab on the Configuration screen provides a way to change your password. _Note: Changing your ThinkUp password will not cause any authentication issues with social media services you already have added._
+A second tab on the Configuration screen provides a way to change your password. _Note: Changing your ThinkUp password won't cause any authentication issues with social media services you already have added._
 
-If you "own" the ThinkUp installation, you will see a third tab providing you access to all users and accounts in your installation.
+If you are an administrator (owner) in the ThinkUp installation, you will see a third tab providing you access to all users and accounts in your installation.
 
-<a href="http://www.flickr.com/photos/62355492@N00/4469107447/" title="Screen shot 2010-03-28 at 8.32.56 AM by wfoxsitework, on Flickr"><img src="http://farm5.static.flickr.com/4065/4469107447_c99648c57e.jpg" width="500" height="195" alt="Screen shot 2010-03-28 at 8.32.56 AM" /></a>
+<a href="http://anil.typepad.com/.a/6a00d8345409f069e20134899b9c85970c-popup"><img class="asset  asset-image at-xid-6a00d8345409f069e20134899b9c85970c" alt="Thinkup-plugin-config" title="ThinkUp: Configuration" src="http://anil.typepad.com/.a/6a00d8345409f069e20134899b9c85970c-320wi" /></a> <br />
 
 h2. Crawling
 
