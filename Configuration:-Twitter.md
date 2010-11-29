@@ -4,7 +4,7 @@ Once you've installed ThinkUp and registered to sign in, you'll be prompted to c
 
 This page lets you configure ThinkUp to talk to Twitter. You will be taken to a Twitter page that sets up an application, which allows ThinkUp to interact with Twitter on your behalf. First, where it says "Set the callback URL to", you'll see a web address that Twitter will need to set up your application. Copy and paste this now, then click the link to "Register Your ThinkUp Application on Twitter."
 
-###  If you have multiple Twitter accounts, make sure you log into Twitter using the correct account before going forward.
+**Note:** If you have multiple Twitter accounts, make sure you log into Twitter using the correct account before going forward.
 
 <a href="http://expertlabs.org/.a/6a00d8345409f069e20134899a578f970c" ><img class="asset  asset-image at-xid-6a00d8345409f069e20134899a578f970c" alt="Thinkup-twitter-plugin-config" title="ThinkUp: Configure Twitter Plugin" src="http://expertlabs.org/.a/6a00d8345409f069e20134899a578f970c-320wi" /></a>
 
