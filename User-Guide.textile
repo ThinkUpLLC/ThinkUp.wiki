@@ -11,29 +11,6 @@ With ThinkUp, you can ask your friends anything and easily synthesize the respon
 
 By archiving your content, ThinkUp gives you a copy of your social networking presence that you own and control. This preserves a rich history of the conversations you've had, and of the people who responded to it. All of the information and insights that ThinkUp collects can be easily exported into simple formats that you can open in a spreadsheet program.
 
-h2. History & Mission
-
-Launched in June 2009 as Twitalytic, the application was extended in 2010 beyond Twitter to include additional services such as Facebook and other emergent status-based communication applications. See "Twitalytic Alpha Preview -- Archiving, Curating and Threading Tweets":http://smarterware.org/2877/twitalytic-alpha-preview-archiving-curating-and-threading-tweets
-
-In February 2010,  Expert Labs announced that its first major technology initiative would involve using ThinkUp as a platform to help the White House refine the list of Grand Challenges facing us in the 21st century. Grand Challenges is part of President Obama's Strategy for American Innovation in the realms of health, clean energy, national security and education. Expert Labs named Gina Trapani, the creator of ThinkUp, as Project Director to lead the effort.
-
-bq.. Expert Labs will be working to create a technology platform to help refine this list of challenges, identify additional challenges, and to discover which leaders and communities will help address these challenges.
-
-By sponsoring the platform, we hope to encourage its maturation into a robust tool appropriate for use in this effort and many others to come. -- Anil Dash, director of Expert Labs
-
-p. <b>Related links:</b>
-
-* "In Support of Grand Challenges":http://expertlabs.org/2010/02/in-support-of-grand-challenges.html
-* "Introducing ThinkUp on Expert Labs":http://expertlabs.org/2010/03/introducing-thinktank.html
-* "ThinkUp Home":http://thinkupapp.com/
-
-In March 2010, Google accepted Expert Labs as a mentoring organization in Google Summer of Code 2010 (GSoC), a global program that offers student developers stipends to write code for open source software projects.
-
-<b>Related links:</b>
-
-* "Expert Labs blog announcement":http://expertlabs.org/2010/03/thinktank-is-a-google-summer-of-code-2010-project.html
-* "Wiki page of student project proposals":http://github.com/ginatrapani/ThinkUp/wiki/Google-Summer-of-Code-Ideas-Page
-
 h1. ThinkUp Requirements
 
 ThinkUp needs to be installed on a web server to run, and you'll need some experience installing web applications to get it started. (If you've ever installed WordPress.org or similar tools, ThinkUp should require the same skills.)
@@ -184,6 +161,29 @@ Going forward, ThinkUp will make use of new features like Twitter lists and geol
 Newsrooms employing new channels to publish content into the social media stream will be able to track the path of that content and measure its dissemination. Marketers could measure the effectiveness of campaigns and draw conclusions about key influencers.
 
 It also will be possible to measure such things as the content's velocity and virality. How far has it traveled? How many touched it? How fast is it propagating? ThinkUp will be able to rank responses by relationship, rate of engagement or reputation of the people who made them.
+
+h2. History & Mission
+
+Launched in June 2009 as Twitalytic, the application was extended in 2010 beyond Twitter to include additional services such as Facebook and other emergent status-based communication applications. See "Twitalytic Alpha Preview -- Archiving, Curating and Threading Tweets":http://smarterware.org/2877/twitalytic-alpha-preview-archiving-curating-and-threading-tweets
+
+In February 2010,  Expert Labs announced that its first major technology initiative would involve using ThinkUp as a platform to help the White House refine the list of Grand Challenges facing us in the 21st century. Grand Challenges is part of President Obama's Strategy for American Innovation in the realms of health, clean energy, national security and education. Expert Labs named Gina Trapani, the creator of ThinkUp, as Project Director to lead the effort.
+
+bq.. Expert Labs will be working to create a technology platform to help refine this list of challenges, identify additional challenges, and to discover which leaders and communities will help address these challenges.
+
+By sponsoring the platform, we hope to encourage its maturation into a robust tool appropriate for use in this effort and many others to come. -- Anil Dash, director of Expert Labs
+
+p. <b>Related links:</b>
+
+* "In Support of Grand Challenges":http://expertlabs.org/2010/02/in-support-of-grand-challenges.html
+* "Introducing ThinkUp on Expert Labs":http://expertlabs.org/2010/03/introducing-thinktank.html
+* "ThinkUp Home":http://thinkupapp.com/
+
+In March 2010, Google accepted Expert Labs as a mentoring organization in Google Summer of Code 2010 (GSoC), a global program that offers student developers stipends to write code for open source software projects.
+
+<b>Related links:</b>
+
+* "Expert Labs blog announcement":http://expertlabs.org/2010/03/thinktank-is-a-google-summer-of-code-2010-project.html
+* "Wiki page of student project proposals":http://github.com/ginatrapani/ThinkUp/wiki/Google-Summer-of-Code-Ideas-Page
 
 h1. Additional references
 
