@@ -2,6 +2,7 @@ Many other platforms perform some of the same functions or provide some of the s
 
 * [[Momento|http://momentoapp.com/]]: An iOS (iPhone-optimized) app built around a journal concept, which begins by importing Twitter, Facebook, Vimeo, Foursquare, Gowalla, YouTube, and many more services to provide a view of your personal history. Very cleanly optimized for those who want to explore their own past actions/conversations in a beautiful UI.
 * Twapper Keeper ([[open-source|http://code.google.com/p/yourtwapperkeeper/]]/[[hosted|http://twapperkeeper.com/]]): Allows for archives to be created based on #hashtag, @person, or keywords, and also collections of archives.
+* [[TweeQL|https://github.com/marcua/tweeql]]: Performs roughly like an SQL for the Twitter API. Python-based, includes sentiment analysis.
 * [[TweetNest|http://pongsocket.com/tweetnest/]]: Very cool PHP/MySQL tweet archiving app. Has a beautiful UI and visualizations, but not trying to do multiple networks, etc. as ThinkUp does. It may make sense to collaborate with them on a JSON representation of tweets so that both platforms can use the same visualizations, etc.
 * [[The Archivist|http://archivist.visitmix.com/]] A clean tweet archiving/analytics app from a few Microsofties; Lead dev Karsten offered up his experiences and learnings on the ThinkUp list, and there's a [[nice history|http://visitmix.com/Writings?Tag=archivist]] of many of their decisions online.
 
