@@ -5,4 +5,4 @@ Many other platforms perform some of the same functions or provide some of the s
 * [[TweeQL|https://github.com/marcua/tweeql]]: Performs roughly like an SQL for the Twitter API. Python-based, includes sentiment analysis.
 * [[TweetNest|http://pongsocket.com/tweetnest/]]: Very cool PHP/MySQL tweet archiving app. Has a beautiful UI and visualizations, but not trying to do multiple networks, etc. as ThinkUp does. It may make sense to collaborate with them on a JSON representation of tweets so that both platforms can use the same visualizations, etc.
 * [[The Archivist|http://archivist.visitmix.com/]] A clean tweet archiving/analytics app from a few Microsofties; Lead dev Karsten offered up his experiences and learnings on the ThinkUp list, and there's a [[nice history|http://visitmix.com/Writings?Tag=archivist]] of many of their decisions online.
-
+* [[Socialware Sync|http://sync.socialware.com/]] Another archiving app.
