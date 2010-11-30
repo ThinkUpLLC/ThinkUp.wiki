@@ -43,11 +43,13 @@ h1. How to use ThinkUp
 
 h2. Registration
 
+<a href="http://expertlabs.org/.a/6a00d8345409f069e20147e03e2315970b" ><img class="asset  asset-image at-xid-6a00d8345409f069e20147e03e2315970b" style="margin: 0px 0px 5px 5px;" title="Thinkup: Register a New User"  align="left" padding="10" src="http://expertlabs.org/.a/6a00d8345409f069e20147e03e2315970b-320wi" alt="Thinkup: Register a New User" /></a>
+
 Once ThinkUp is installed, you'll need to register as a user by clicking on the "Register" link. You will receive an activation link at the email address you provided. Click on the link in your email to complete the registration process. If the authentication email does not show up in your Inbox, be sure to check your spam folder.
 
-<a href="http://expertlabs.org/.a/6a00d8345409f069e20147e03e2315970b" style="float: left;"><img class="asset  asset-image at-xid-6a00d8345409f069e20147e03e2315970b" style="margin: 0px 0px 5px 5px;" title="Thinkup: Register a New User"  style="float: left;" align="left" src="http://expertlabs.org/.a/6a00d8345409f069e20147e03e2315970b-320wi" alt="Thinkup: Register a New User" /></a>
-
 You can register multiple users of a single ThinkUp installation. Each user can connect one or more of their social media accounts, including multiple accounts from the same service, e.g. Twitter.
+
+<br clear="all" />
 
 h2. Getting Started: Connecting to Twitter and Facebook
 
@@ -62,13 +64,15 @@ From here, you can read detailed guides about configuring various social network
 
 h2. Configuring ThinkUp settings
 
+<a href="http://expertlabs.org/.a/6a00d8345409f069e20134899b9c85970c-popup"><img class="asset  asset-image at-xid-6a00d8345409f069e20134899b9c85970c" alt="Thinkup-plugin-config" title="ThinkUp: Configuration" src="http://expertlabs.org/.a/6a00d8345409f069e20134899b9c85970c-320wi"  align="left" padding="10"  /></a>
+
 From the ThinkUp Configuration screen, you can access details for each installed plug-in. (Plug-ins are what connects ThinkUp to various services.) Clicking on Twitter, for example, gives you the ability to pause and restart the crawler for each Twitter account, as well as select whether that account appears on the Public Timeline. You also can connect additional Twitter accounts.
 
 A second tab on the Configuration screen provides a way to change your password. _Note: Changing your ThinkUp password won't cause any authentication issues with social media services you already have added._
 
 If you are an administrator (owner) in the ThinkUp installation, you will see a third tab providing you access to all users and accounts in your installation.
 
-<a href="http://expertlabs.org/.a/6a00d8345409f069e20134899b9c85970c-popup"><img class="asset  asset-image at-xid-6a00d8345409f069e20134899b9c85970c" alt="Thinkup-plugin-config" title="ThinkUp: Configuration" src="http://expertlabs.org/.a/6a00d8345409f069e20134899b9c85970c-320wi" /></a> <br />
+<br clear="all" />
 
 h3. Crawling
 
@@ -80,17 +84,21 @@ _ThinkUp crawler/RSS config screenshot here_
 
 h2. The Dashboard
 
-The Dashboard gives you an overview of key stats and metrics about your connected social network accounts. Some simple charts and graphs illustrate important bits of data, and you can easily switch between different connected accounts using the link at the top of the dashboard.
+<a style="display: inline;" href="http://expertlabs.org/.a/6a00d8345409f069e20134899bac37970c-popup" onclick="window.open( this.href, '_blank', 'width=640,height=480,scrollbars=no,resizable=no,toolbar=no,directories=no,location=no,menubar=no,status=no,left=0,top=0' ); return false"><img class="asset  asset-image at-xid-6a00d8345409f069e20134899bac37970c" alt="ThinkUp Dashboard" title="ThinkUp Dashboard" align="left" padding="10px" src="http://expertlabs.org/.a/6a00d8345409f069e20134899bac37970c-320wi" /></a>
 
-<a style="display: inline;" href="http://expertlabs.org/.a/6a00d8345409f069e20134899bac37970c-popup" onclick="window.open( this.href, '_blank', 'width=640,height=480,scrollbars=no,resizable=no,toolbar=no,directories=no,location=no,menubar=no,status=no,left=0,top=0' ); return false"><img class="asset  asset-image at-xid-6a00d8345409f069e20134899bac37970c" alt="Thinkup-public-dashboard" title="Thinkup-public-dashboard" src="http://expertlabs.org/.a/6a00d8345409f069e20134899bac37970c-320wi" /></a> <br />
+The Dashboard gives you an overview of key stats and metrics about your connected social network accounts. Some simple charts and graphs illustrate important bits of data, and you can easily switch between different connected accounts using the link at the top of the dashboard.
 
 On the side of the page, a menu displays different ways to view your ThinkUp data for the connected account, including insights into your tweets, replies, people you follow, people who follow you, and links and media that are shared. You can click on a heading like "All Tweets" to view a list of that data, and these list views can be sorted by columns such as date, most replied to, most forwarded, photos and links.
 
+<br clear="all" />
+
 h3. Reply Pages
 
-Social network messages that have generated a reply or were forwarded will show up on your dashboard with a count of replies and forwards. Click on those counts to see a detailed view of the post that includes data about how users responded to your content.
+<a href="http://expertlabs.org/.a/6a00d8345409f069e20147e03f8a39970b-popup" ><img class="asset  asset-image at-xid-6a00d8345409f069e20147e03f8a39970b" alt="ThinkUp Reply Page" title="ThinkUp Reply Page" align="left" padding="10" margin="10" spacing="10" src="http://expertlabs.org/.a/6a00d8345409f069e20147e03f8a39970b-320wi" /></a>
 
-<a href="http://expertlabs.org/.a/6a00d8345409f069e20147e03f8a39970b-popup" ><img class="asset  asset-image at-xid-6a00d8345409f069e20147e03f8a39970b" alt="Thinkup-reply-page" title="Thinkup-reply-page" src="http://expertlabs.org/.a/6a00d8345409f069e20147e03f8a39970b-320wi" /></a>
+<a href="http://expertlabs.org/.a/6a00d8345409f069e20147e03f8a7b970b-popup" ><img class="asset  asset-image at-xid-6a00d8345409f069e20147e03f8a7b970b" alt="ThinkUp Reply Map" align="right" title="ThinkUp Reply Map" src="http://expertlabs.org/.a/6a00d8345409f069e20147e03f8a7b970b-320wi" /></a>
+
+Social network messages that have generated a reply or were forwarded will show up on your dashboard with a count of replies and forwards. Click on those counts to see a detailed view of the post that includes data about how users responded to your content.
 
  From this page, you can do some key tasks
 
@@ -99,7 +107,7 @@ Social network messages that have generated a reply or were forwarded will show 
 * *Map* the replies to see how they break down by geography
 
 
-<a href="http://expertlabs.org/.a/6a00d8345409f069e20147e03f8a7b970b-popup" ><img class="asset  asset-image at-xid-6a00d8345409f069e20147e03f8a7b970b" alt="Thinkup-reply-map" title="Thinkup-reply-map" src="http://expertlabs.org/.a/6a00d8345409f069e20147e03f8a7b970b-320wi" /></a>
+
 
 h3. The Status Bar
 
