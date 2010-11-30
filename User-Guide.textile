@@ -45,7 +45,7 @@ h2. Registration
 
 Once ThinkUp is installed, you'll need to register as a user by clicking on the "Register" link. You will receive an activation link at the email address you provided. Click on the link in your email to complete the registration process. If the authentication email does not show up in your Inbox, be sure to check your spam folder.
 
-<a href="http://expertlabs.org/.a/6a00d8345409f069e20147e03e2315970b" style="float: left;"><img class="asset  asset-image at-xid-6a00d8345409f069e20147e03e2315970b" style="margin: 0px 0px 5px 5px;" title="Thinkup: Register a New User" src="http://expertlabs.org/.a/6a00d8345409f069e20147e03e2315970b-320wi" alt="Thinkup: Register a New User" /></a>
+<a href="http://expertlabs.org/.a/6a00d8345409f069e20147e03e2315970b" style="float: left;"><img class="asset  asset-image at-xid-6a00d8345409f069e20147e03e2315970b" style="margin: 0px 0px 5px 5px;" title="Thinkup: Register a New User"  style="float: left;" align="left" src="http://expertlabs.org/.a/6a00d8345409f069e20147e03e2315970b-320wi" alt="Thinkup: Register a New User" /></a>
 
 You can register multiple users of a single ThinkUp installation. Each user can connect one or more of their social media accounts, including multiple accounts from the same service, e.g. Twitter.
 
