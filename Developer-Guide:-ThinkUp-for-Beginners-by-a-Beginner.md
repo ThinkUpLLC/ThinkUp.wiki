@@ -1,4 +1,4 @@
-# ThinkUp for Beginners by a Beginner
+# Developer Guide: ThinkUp for Beginners by a Beginner
 
 For a beginner developer, finding an open source project to work on can be difficult and daunting. Lots of the projects you know and love are already well established with large communities of developers and their own best practices that might seem alien to you. This is where ThinkUp starts to look really good. ThinkUp has a small developer base (at the time of writing this, [[24 developers total|https://github.com/ginatrapani/ThinkUp/contributors]]) and a well designed and executed development process.
 
