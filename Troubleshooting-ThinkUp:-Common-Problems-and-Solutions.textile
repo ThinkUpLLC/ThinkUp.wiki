@@ -1,4 +1,4 @@
-ThinkUp is a work in progress, and certain problems can occur on different server setups. Here's a list of known problems and solutions. If you've got one which doesn't appear here, please add it to this page.
+ThinkUp is a work in progress, and certain known problems with simple solutions can occur on different server setups. Here's a list. If you've got one which doesn't appear here, please add it to this page.
 
 h3. Contents
 
