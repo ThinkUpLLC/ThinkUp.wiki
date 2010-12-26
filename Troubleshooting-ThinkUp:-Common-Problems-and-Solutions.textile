@@ -2,16 +2,16 @@ ThinkUp is a work in progress, and certain known problems with simple solutions 
 
 h3. Contents
 
-Click on a problem to see its solution; right click to share on the mailing list.
+Click on a problem to see its solution; each item has its own permalink for easy sharing on the mailing list and in IRC.
 
 * "Crawler constantly encounters Twitter API errors, ERROR 502 (Increase API error rate)":#api-errors
 * "Friends/followers or other Twitter data never shows up no matter how many times it crawls (Increase API error rate)":#outdated-data
-* "Can't add Facebook page":#facebook-page
-* "Always have to manually update (set up RSS or cron auto-updates)":#auto-updates
-* ""Error starting crawler; another crawl is already in progress" (crawl.pid file, etc)":#crawl-in-progress
-* ""Fatal error: Maximum execution time of 30 seconds exceeded" (Add the following line to your config.inc.php: set_time_limit ( 500 ); )":#max-exec-time
+* "Trouble adding a Facebook page account to ThinkUp":#facebook-page
+* "Account data always out of date (set up RSS or cron auto-updates)":#auto-updates
+* "Error starting crawler; another crawl is already in progress (crawl.pid file, etc)":#crawl-in-progress
+* "Fatal error: Maximum execution time of 30 seconds exceeded (Add the following line to your config.inc.php: set_time_limit ( 500 ); )":#max-exec-time
 * "Maximum memory allowance (Add memory line to config.inc.php)":#max-memory
-* ""SSL3_GET_SERVER_CERTIFICATE:certificate verify failed" ([[Mailing list thread|http://groups.google.com/group/thinkupapp/browse_thread/thread/b86557dbd6747ee7]])":#ssl-cert=error
+* "SSL3_GET_SERVER_CERTIFICATE:certificate verify failed":#ssl-cert-error
 
 
 h2(#api-errors). Crawler constantly encounters Twitter API errors (ERROR 502)
@@ -23,6 +23,21 @@ h2(#outdated-data). Friends/followers or other Twitter data never shows up no ma
 
 Twitter's API serves a lot of "fail whales", or HTTP errors. Every time ThinkUp encounters one, you will see it listed in red in your crawler log. By default, the ThinkUp crawler will give up after receiving 5 error responses from Twitter.com. To increase the number of errors ThinkUp tolerates, in the Twitter plugin's advanced options area, increase the number to something higher (like 50).
 
-h2(#facebook-page). Can't add a Facebook page to ThinkUp
+h2(#auto-updates). Account data always out of date
+
+ThinkUp won't update itself unless you have a scheduled task running on the server or are requesting the crawler's RSS feed. Instructions for setting up both appear on the crawler update page. Click on the last updated date in ThinkUp's status bar and see the instructions at the bottom of the page.
+
+h2(#facebook-page). Trouble adding a Facebook page to ThinkUp
 
 Register user profile, make sure that user "likes" the page, and then add it from the Likes dropdown in ThinkUp.
+
+h2(#ssl-cert-error). "SSL3_GET_SERVER_CERTIFICATE:certificate verify failed"
+
+[[Mailing list thread|http://groups.google.com/group/thinkupapp/browse_thread/thread/b86557dbd6747ee7]]
+
+h2(#max-exec-time). Fatal error: Maximum execution time of 30 seconds exceeded
+
+ThinkUp's crawler script can take a long time because it can make hundreds of requests to external web sites during the course of one crawl. By default PHP is set to only allow a script take 30 seconds. If you run into this error, you must set ThinkUp to allow scripts to run longer. to do so,  add the following line anywhere in your config.inc.php file
+```php
+  set_time_limit ( 500 );
+```
