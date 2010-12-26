@@ -1,5 +1,9 @@
 ThinkUp is a work in progress, and certain known problems which can occur on different server setups have simple solutions. Here's a list. If you've got one which doesn't appear here, please add it to this page.
 
+h2. Account data always out of date
+
+ThinkUp won't update itself unless you have a scheduled task running on the server or are requesting the crawler's RSS feed. Instructions for setting up both appear on the crawler update page. Click on the last updated date in ThinkUp's status bar and see the instructions at the bottom of the page.
+
 h2. Crawler constantly encounters Twitter API errors (ERROR 502)
 
 Twitter's API serves a lot of "fail whales", or HTTP errors. Every time ThinkUp encounters one, you will see it listed in red in your crawler log. By default, the ThinkUp crawler will give up after receiving 5 error responses from Twitter.com. To increase the number of errors ThinkUp tolerates, in the Twitter plugin's advanced options area, increase the number to something higher (like 50).
@@ -11,10 +15,6 @@ Twitter's API serves a lot of "fail whales", or HTTP errors. Every time ThinkUp 
 h2. Trouble adding a Facebook page to ThinkUp
 
 ThinkUp's Facebook plugin works with Facebook pages, but it can only connect with regular Facebook user accounts. To add a Facebook page, connect a regular Facebook user account to ThinkUp. Make sure that user "likes" the page, and then add it to ThinkUp from the Likes dropdown in ThinkUp.
-
-h2. Account data always out of date
-
-ThinkUp won't update itself unless you have a scheduled task running on the server or are requesting the crawler's RSS feed. Instructions for setting up both appear on the crawler update page. Click on the last updated date in ThinkUp's status bar and see the instructions at the bottom of the page.
 
 h2. "Error starting crawler; another crawl is already in progress"
 
