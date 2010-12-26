@@ -7,6 +7,7 @@ h2. ThinkUp for Users
 p. Interested in trying ThinkUp? "Download the latest release":http://github.com/ginatrapani/thinkup/downloads, unzip into a web-accessible folder on your web server, and run the web-based installer to get started.
 
 * "Start with the *User Guide*":https://github.com/ginatrapani/ThinkUp/wiki/User-Guide
+* Trouble? Try [[Troubleshooting ThinkUp: Common Problems and Solutions]]
 
 Want to know what's new in recent releases? Check out the release notes:
 
