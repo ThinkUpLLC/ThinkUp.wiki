@@ -33,5 +33,6 @@ p. Where to find everything you need to know about ThinkUp:
 * "ThinkUp code repository":http://github.com/ginatrapani/thinkup
 * "ThinkUp bug tracker and to-do list":http://github.com/ginatrapani/thinkup/issues
 * "ThinkUp code documentation":http://thinkupapp.com/docs/
+* [[ThinkUp Inspirations]]
 
 p. Thanks for your interest. It is nice to be nice.
