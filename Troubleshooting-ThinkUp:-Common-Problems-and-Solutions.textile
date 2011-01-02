@@ -10,7 +10,7 @@ Twitter's API serves a lot of "fail whales", or HTTP errors. Every time ThinkUp 
 
 h2. Friends/followers or other Twitter data never shows up no matter how many times ThinkUp crawls
 
-Twitter's API serves a lot of "fail whales", or HTTP errors. Every time ThinkUp encounters one, you will see it listed in red in your crawler log. By default, the ThinkUp crawler will give up after receiving 5 error responses from Twitter.com. To increase the number of errors ThinkUp tolerates, in the Twitter plugin's advanced options area, increase the number to something higher (like 50).
+Twitter's API serves a lot of "fail whales", or HTTP errors. Every time ThinkUp encounters one, you will see it listed in red in your crawler log. By default, the ThinkUp crawler will give up after receiving 5 error responses from Twitter.com. To increase the number of errors ThinkUp tolerates, in the Twitter plugin's advanced options area, increase the number to something higher (like 50). That will help the crawler run longer and progress beyond tweets and mentions to your social graph.
 
 h2. Trouble adding a Facebook page to ThinkUp
 
