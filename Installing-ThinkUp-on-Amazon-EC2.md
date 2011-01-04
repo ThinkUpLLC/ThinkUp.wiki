@@ -16,11 +16,7 @@ Here's a step-by-step walkthrough, using Amazon's Web Services Dashboard to crea
 
 [[https://img.skitch.com/20110104-xsgscjrhefku22yqnis2iebjd8.jpg|width=600px|align=center]]
 
-**5.** On the Instance Details page, use the following settings: 
-Number of Instances: 1
-Availability Zone: No Preference
-Instance Type: Micro
-(x)  Launch Instances
+**5.** On the Instance Details page, use the following settings.  Number of Instances => 1, Availability Zone => No Preference, Instance Type => "Micro."  Choose "Launch Instances" and click Continue.
 
 [[https://img.skitch.com/20110104-grjbybta71je4wk824kc1wredh.jpg|width=600px|align=center]]
 
