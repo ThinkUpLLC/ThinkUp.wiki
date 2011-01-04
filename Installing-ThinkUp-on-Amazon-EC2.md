@@ -4,7 +4,7 @@ Here's a step-by-step walkthrough, using Amazon's Web Services Dashboard to crea
 
 **1.** Sign up for an EC2 account.  New users should [[start here|http://aws.amazon.com/free/]] to get the first year free, existing users can [[sign up for EC2|http://aws.amazon.com/ec2/]] here. A valid credit card is required for registration, even with the free trial.
 
-**2.** When you're finished, sign in to the [[EC2 Dashboard]]. See the text underneath the big "Launch Instance" button that says which region your instance will launch in?  Remember that for Step 4.
+**2.** When you're finished, sign in to the [[EC2 Dashboard|https://console.aws.amazon.com/ec2/home]]. See the text underneath the big "Launch Instance" button that says which region your instance will launch in?  Remember that for Step 4.
 
 [[https://img.skitch.com/20110104-8qtwafd4fcwhyujewpqdnc6pim.jpg|width=600px|align=center]]
 
