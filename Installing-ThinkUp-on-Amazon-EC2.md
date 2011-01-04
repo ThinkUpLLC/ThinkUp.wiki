@@ -20,7 +20,7 @@ Here's a step-by-step walkthrough, using Amazon's Web Services Dashboard to crea
 
 [[https://img.skitch.com/20110104-grjbybta71je4wk824kc1wredh.jpg|width=600px|align=center]]
 
-**6.** On the next screen, under Advanced Instance Options, you can leave all the existing defaults.  In "User Data," we're going to supply Amazon with all the commands to run to get ThinkUp (and all its prerequisites) up-and-running after the instance is created.  Copy the contents of [[this install script|https://gist.github.com/764396]] into the "User Data" field.  Note: Be sure to replace both "NEWPASSWORDHERE" placeholders at the end of the script with the root password you'd like to set for MySQL.  When you're done, it should look something like this:
+**6.** On the next screen, under Advanced Instance Options, you can leave all the existing defaults.  In "User Data," we're going to supply Amazon with all the commands to run to get ThinkUp (and all its prerequisites) up-and-running after the instance is created.  Copy the contents of [[this install script|https://gist.github.com/764396]] into the "User Data" field.  **Important:** Be sure to replace both "NEWPASSWORDHERE" placeholders at the end of the script with the root password you'd like to set for MySQL, and *remember that password!*  (You'll need it to configure ThinkUp.)  When you're done, it should look something like this:
 
 [[https://img.skitch.com/20110104-jwr7qgmxbmeeiatb4ckmku1c7y.jpg|width=600px|align=center]]
 
