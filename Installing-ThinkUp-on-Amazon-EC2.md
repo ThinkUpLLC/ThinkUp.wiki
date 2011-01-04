@@ -12,11 +12,11 @@ Here's a step-by-step walkthrough, using Amazon's Web Services Dashboard to crea
 
 **3.** Click the big "Launch Instance" button, and click the "Community AMIs" tab to see all the user-submitted disk images.  It looks like this:
 
-[[https://img.skitch.com/20110104-c4ge6xwniittfws7ctf6719xsm.jpg]]
+[[https://img.skitch.com/20110104-c4ge6xwniittfws7ctf6719xsm.jpg|width=600px|align=center]]
 
 **4.** We want to install the latest official 64-bit Ubuntu 10.10 image in your area.  Go to [[this page|http://uec-images.ubuntu.com/releases/10.10/release/]] maintained by Ubuntu, and look up the AMI ID for the 64-bit EBS image in your area (as shown in step 2).  For example, my instances are in us-east, so my 64-bit EBS ID is "ami-cef405a7".  Now, search for that ID in the Community AMIs tab, and select the image that's returned.  Your search form should look something like this:
 
-[[https://img.skitch.com/20110104-xsgscjrhefku22yqnis2iebjd8.jpg]]
+[[https://img.skitch.com/20110104-xsgscjrhefku22yqnis2iebjd8.jpg|width=600px|align=center]]
 
 **5.** On the Instance Details page, use the following settings: 
 Number of Instances: 1
@@ -24,17 +24,17 @@ Availability Zone: No Preference
 Instance Type: Micro
 (x)  Launch Instances
 
-[[https://img.skitch.com/20110104-grjbybta71je4wk824kc1wredh.jpg]]
+[[https://img.skitch.com/20110104-grjbybta71je4wk824kc1wredh.jpg|width=600px|align=center]]
 
 **6.** On the next screen, under Advanced Instance Options, you can leave all the existing defaults.  In "User Data," we're going to supply Amazon with all the commands to run to get ThinkUp (and all its prerequisites) up-and-running after the instance is created.  Copy the contents of [[this install script|https://gist.github.com/764396]] into the "User Data" field.  Note: Be sure to replace both "NEWPASSWORDHERE" placeholders at the end of the script with the root password you'd like to set for MySQL.  When you're done, it should look something like this:
 
-[[https://img.skitch.com/20110104-jwr7qgmxbmeeiatb4ckmku1c7y.jpg]]
+[[https://img.skitch.com/20110104-jwr7qgmxbmeeiatb4ckmku1c7y.jpg|width=600px|align=center]]
 
 **7.** On the next screen, skip defining tags for your instance by clicking "Continue."  Create and download your keypair.  Save this for later, it will be required if you ever need to SSH to your server.  When you're finished, click "Continue."
 
 **8.** On the next screen, you can configure your firewall.  Click "Create A New Security Group," and name it "web" (or whatever you like) with the description "web."  Using the "Select..." box, add rules for SSH, HTTP, and HTTPS.  When you're done, it should roughly look like this.
 
-[[https://img.skitch.com/20110104-c5uw8fpt5h9wkmny1xmr5hpe37.jpg]]
+[[https://img.skitch.com/20110104-c5uw8fpt5h9wkmny1xmr5hpe37.jpg|width=600px|align=center]]
 
 **9.** Review all your changes, and click the "Launch" button!  You can now watch as your instance spins up.  When the status goes from "Pending" to "Running," you're alive!  
 
