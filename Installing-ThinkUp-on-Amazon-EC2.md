@@ -34,4 +34,4 @@ Here's a step-by-step walkthrough, using Amazon's Web Services Dashboard to crea
 
 **10.** Click on your new instance, and scroll down in the bottom frame to "Public DNS."  That hostname is your new webserver!  (It should look something like "ec2-184-73-51-39.compute-1.amazonaws.com".)  You can now configure your ThinkUp install at http://yourhostnamehere.amazonaws.com/thinkup/install/
 
-Good luck, and have fun!
+Good luck, and have fun!  (Special thanks to Sophia for the initial [[Ubuntu install script|http://sproke.blogspot.com/2010/12/install-script-for-thinkup-07-on-ubuntu.html]].)
