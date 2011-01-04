@@ -8,7 +8,7 @@ Here's a step-by-step walkthrough, using Amazon's Web Services Dashboard to crea
 
 **2.** When you're finished, sign in to the [[EC2 Dashboard]]. See the text underneath the big "Launch Instance" button that says which region your instance will launch in?  Remember that for Step 4.
 
-[[https://img.skitch.com/20110104-8qtwafd4fcwhyujewpqdnc6pim.jpg]]
+[[https://img.skitch.com/20110104-8qtwafd4fcwhyujewpqdnc6pim.jpg|width=600px|align=center]]
 
 **3.** Click the big "Launch Instance" button, and click the "Community AMIs" tab to see all the user-submitted disk images.  It looks like this:
 
