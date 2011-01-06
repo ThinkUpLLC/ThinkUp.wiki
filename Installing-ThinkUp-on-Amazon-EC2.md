@@ -1,4 +1,4 @@
-Installing ThinkUp on Amazon's Elastic Computing Cloud (EC2) is one of the cheapest and easiest ways to get started with ThinkUp. The entire thing can be done in a web browser, start to finish, in about ten minutes. No downloads, installations, or commandline knowledge required.  Plus, Amazon's Micro instances (their smallest available server) are [[free for a year|http://aws.amazon.com/free/]] for new Amazon Web Services users, and a little over $5/year for everyone else.
+Installing ThinkUp on Amazon's Elastic Computing Cloud (EC2) is one of the cheapest and easiest ways to get started with ThinkUp. The entire thing can be done in a web browser, start to finish, in about ten minutes. No downloads, installations, or commandline knowledge required.  Plus, Amazon's Micro instances (their smallest available server) are [[free for a year|http://aws.amazon.com/free/]] for new Amazon Web Services users, and about $15/month for everyone else.
 
 Here's a step-by-step walkthrough, using Amazon's Web Services Dashboard to create and configure a new instance running the latest version of Ubuntu and ThinkUp.
 
