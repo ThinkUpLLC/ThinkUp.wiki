@@ -36,6 +36,7 @@ The following installation guides are available:
 * [[README installation instructions|http://github.com/ginatrapani/ThinkUp/blob/master/README.md]] (The recommended installation guide. Just run the PHP code and you're ready to go. Make sure you double check the hardware requirements first!)
 
 * [[Installation: Dreamhost]]
+* [[Installation: Amazon EC2|Installing ThinkUp on Amazon EC2]]
 * [[Installation: Windows]]
 * [[Installation: Mac OS X]]
 
