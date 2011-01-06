@@ -30,7 +30,7 @@ Here's a step-by-step walkthrough, using Amazon's Web Services Dashboard to crea
 
 [[https://img.skitch.com/20110104-c5uw8fpt5h9wkmny1xmr5hpe37.jpg|width=600px|align=center]]
 
-**9.** Review all your changes, and click the "Launch" button!  You can now watch as your instance spins up.  When the status goes from "Pending" to "Running," you're alive!  
+**9.** Review all your changes, and click the "Launch" button!  You can now watch as your instance spins up.  When the status goes from "Pending" to "Running," you're alive!  (It generally takes 1-3 minutes for PHP, MySQL, and other prerequisites to install, behind the scenes.)
 
 **10.** Click on your new instance, and scroll down in the bottom frame to "Public DNS."  That hostname is your new webserver!  (It should look something like "ec2-184-73-51-39.compute-1.amazonaws.com".)  You can now configure your ThinkUp install at http://yourhostnamehere.amazonaws.com/thinkup/install/
 
