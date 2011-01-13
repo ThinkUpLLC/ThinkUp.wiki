@@ -10,15 +10,53 @@ This page is aimed at the beginners. People who have not done much open source w
 
 This page does, however, assume that you're familiar with object orientation, inheritance, abstraction, version control and the purpose of ThinkUp. If any of these concepts look alien to you, I recommend you look them up before continuing. 
 
-## The Code
+## Getting The Code and Understanding Open Source
 
 First things first, you need to get yourself a copy of the code. I won't go through this because there is already a fantastic guide written for it which can be found [[here|https://github.com/ginatrapani/ThinkUp/wiki/Developer-Guide:-Get-the-Source-Code-from-GitHub-and-Keep-It-Updated]]. I will make a few notes for beginners, though.
 
-When I first started developing for ThinkUp the scariest thing was the version control. I had never used Git before and it was totally alien to me (parts of it still are). I also didn't understand how open source software was developed so here is a brief run down for you. (If you want more information on Git and how to use it, there is plenty of documentation online. This is still something I have to do so I can't offer too much help. Maybe someone will edit this wiki page in future to include more Git info? :))
+When I first started developing for ThinkUp the scariest thing was the version control. I had never used Git before and it was totally alien to me (parts of it still are, but that's for the next section). I also didn't understand how open source software was developed so here is a brief run down for you.
 
 You may be wondering: How does open source software get developed with lots of people making changes at the same time without descending into total chaos? The answer is very simple: version control and branching. Examples of version control packages are Subversion, Mercurial, CVS and, of course, Git. A branch is simply a part of the project that is being developed on by someone. For example, one of my branches is "429-wordpress-plugin-cleanup", the 429 is the issue number related to it and the rest is a description of what I'm doing on the branch.
 
 A lot of open source software uses the branch model and the way it works is that there is a branch called "master" which is the main branch of the project. All changes that are made will eventually end up in there (provided they pass review). You, as a developer, create your own branch of development, write your own code on it and, when you think it's ready, you submit it to Gina for review and she provides you with feedback if changes need to be made. If it's all good and doesn't need changing, Gina will merge your changes into the master branch and you'll end up on the Contributor list. Cool, huh?
+
+## Version (difficult-to) Control with Git
+
+While version control sounds like a fantastic idea, it is the opposite of beginner friendly. It is best to do it from the command line which sounds scary if you haven't used the command line before but once you get used to it, it's really not that bad. I'm assuming at this point that you've read the [[guide to getting the ThinkUp source code|https://github.com/ginatrapani/ThinkUp/wiki/Developer-Guide:-Get-the-Source-Code-from-GitHub-and-Keep-It-Updated]] and know some basic command line skills such as navigating directories. I'm also assuming that you have navigated to the ThinkUp directory as none of the following commands will work unless you're in the directory you fetched to Git source code to.
+
+The key to developing on ThinkUp is branching. All of the commits you do will go onto your own branch that you create. What you have to do is create a branch, commit changes to it, send it to Gina. Here's how you do it.
+
+Creating a branch is easy but there are a few checks you need to do before you do it. Most of your branches will branch off from the "master" branch. When you create a branch in git via the command line, the branch is created as an off-shoot from the branch you're currently on. This may or may not be the master branch. To check, use the ```git status``` command. This will display the branch you are on and what changes exist. 
+
+So make sure you're on the master branch using the ```git status``` command. In the event that you aren't on the master branch, execute the following command:
+
+```git checkout master```
+
+And that should switch you to the master branch (if you want to make sure, you know how!). Branches usually correspond to issues from the [[issues list|https://github.com/ginatrapani/ThinkUp/issues]]. Every issue has a number and this number is what the name of your branch would start with. For example, if you wanted to tackle [[issue 338, broken links when install directory has a space in it|https://github.com/ginatrapani/ThinkUp/issues/labels/_minor#issue/338]] you would create your branch like this:
+
+```git branch 338-fix-broken-link-when-install-dir-contains-space```
+
+Or something along those lines. Then you need to checkout (switch to) that branch to start work on it.
+
+```git checkout 338-fix-broken-link-when-install-dir-contains-space```
+
+Now you're ready. If you do some work on the code and you're *not* on the right branch don't worry, you can just checkout the branch you were meant to be working on and everything will be fine. The problem arises (and I assure you everyone has done this at one point) when you commit to the wrong branch but first we need to cover commits.
+
+What's a commit? When you've written some code and you get to a point where you feel you're done or you've got to a point where you're happy and ready to have the code looked at by other people you do what's called "committing". This saves the changes you've made to the branch along with a little message that explains what you've done. Before you commit you need to "add" files to the commit. If you do a ```git status``` after making changes to the code, you should see a list of files that you've edited with "modified" to their left and under the heading "Changed but not updated". These files need to be added to what's called the "stage", to demonstrate this let's imagine we edited the "class.AppConfig.php" file in the "model" folder. Listed in our modified files would be ```webapp/_lib/model/class.AppConfig.php```, so let's add that to the "stage":
+
+```git add webapp/_lib/model/class.AppConfig.php```
+
+That should do it. Now when you do ```git status``` the file should be listed under "Changes to be committed". This means that when you commit, this file will be part of the changes you submit to the main ThinkUp project. Make sure they work! When you're ready:
+
+```git commit -m "Issue 338: Fixed the broken flux capacitor."```
+
+Obviously your commit message won't include references to time travel but rather references to what the commit achieves. Now, what if you file your commit only to realise you accidentally did it on the master branch? Not to worry! There's a command for that:
+
+```git reset --soft HEAD^```
+
+That command will undo the last commit on the current branch in "soft" mode, meaning that all of the changes get put back into the "changes to be committed" list. You may be thinking, what's all this HEAD lark? And why is there a caret after it? It's easy to explain: HEAD is a keyword that refers to the latest commit on a given branch. The caret after means the commit before the HEAD commit. 2 caret characters would mean 2 commits before HEAD, 3 carets would mean 3 and so on. I think this ends at 3 because if you want to go back 4 commits you would do this:
+
+```git reset --soft HEAD~4```
 
 ## Test Driven Development
 
