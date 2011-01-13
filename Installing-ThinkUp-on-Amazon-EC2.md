@@ -32,11 +32,10 @@ Here's a step-by-step walkthrough, using Amazon's Web Services Dashboard to crea
 
 **9.** Review all your changes, and click the "Launch" button!  You can now watch as your instance spins up.  When the status goes from "Pending" to "Running," you're alive!  (It generally takes 1-3 minutes for PHP, MySQL, and other prerequisites to install, behind the scenes.)
 
-**10.** Click on your new instance, and scroll down in the bottom frame to "Public DNS."  That hostname is your new webserver!  (It should look something like "ec2-184-73-51-39.compute-1.amazonaws.com".)  You can now configure your ThinkUp install at http://yourhostnamehere.amazonaws.com/thinkup/install/
+**10.** Click on your new instance, and scroll down in the bottom frame to "Public DNS."  That hostname is your new webserver!  (It should look something like "ec2-184-73-51-39.compute-1.amazonaws.com".)  You can now configure your ThinkUp install at http://yourhostnamehere.amazonaws.com/thinkup/install/  **Note:** When configuring ThinkUp, your database username is "root" and the password is whatever you set in Step 6.
 
-**11.** You can log into your EC2 instance as the 'ubuntu' user via ssh using the .pem key you downloaded:
-
-      ssh -v -i your-downloaded-pem-key.pem ubuntu@hostname.compute-1.amazonaws.com
+**11.** Advanced user?  To SSH to your new server, set the permission of the private key you saved in Step 7 to be readable by you alone (e.g. `chmod 600 your-downloaded-pem-key.pem`).  You can log into your EC2 instance as the 'ubuntu' user: 
+`ssh -v -i your-downloaded-pem-key.pem ubuntu@hostname.compute-1.amazonaws.com`
 
   
 Good luck, and have fun!  (Special thanks to Sophia for the initial [[Ubuntu install script|http://sproke.blogspot.com/2010/12/install-script-for-thinkup-07-on-ubuntu.html]].)
