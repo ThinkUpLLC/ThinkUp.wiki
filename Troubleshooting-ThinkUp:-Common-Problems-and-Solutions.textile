@@ -84,7 +84,8 @@ KyleHase explains that this is a problem with non-Latin characters written to th
 
 h2. Change the email address to one that works
 
-If you find your email isn't being received and you are sure it's because of the destination address, you can change it in the database. You will need to log in to mysql:
+If you find your email isn't being received and you are sure it's because of the destination address, you can change it in the database. 
+You will need to log in to mysql, locally or via ssh:
 
 <pre><code>
 $ mysql -uroot -p  database_name (assuming user is root, you will be prompted for the password)
@@ -99,5 +100,6 @@ mysql> update tu_owners set email='your_new_email@somewhere.com', is_activated =
 
 If there are plural owners in the table, you'll need to find the actual owner record and update it:
 <pre><code>
-mysql> update tu_owners set email='your_new_email@somewhere.com', is_activated = '1' WHERE email='oldbad_email@somewhere.com' LIMIT 1;
+mysql> update tu_owners set email='your_new_email@somewhere.com', is_activated = '1' 
+ WHERE email='oldbad_email@somewhere.com' LIMIT 1;
 </code></pre>
