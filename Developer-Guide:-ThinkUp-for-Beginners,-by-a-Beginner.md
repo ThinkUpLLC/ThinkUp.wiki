@@ -84,6 +84,8 @@ If you've used JUnit in Java or any other unit testing package in any other lang
 
 You create a test case. For example, with the installer I would test making a connection to the database with false credentials (I'm fairly sure I used "localcheese" instead of "localhost" as the database server). Then I would analyse the page that returned from that to search for a specific error string. For some simple example tests, check out the TestOfConfig.php in the tests/ directory.
 
+Phew! That was a lot of reading. If you're feeling confident and want to learn some more nitty gritty stuff about Git, there are some fantastic screencasts at [[GitCasts|http://gitcasts.com/]].
+
 ## Model View Controller... what?
 
 Yeah, it was a pretty alien concept to me when I started, too. It makes a lot of sense, though, and you'll come to love it in time. ThinkUp has a brief page on their [[movel-view-controller implementation|https://github.com/ginatrapani/ThinkUp/wiki/Developer-Guide:-ThinkUp's-Model-View-Controller-Implementation]] which links off to the Wikipedia page on MVC which isn't very helpful to a new developer so I'll do my best to explain.
