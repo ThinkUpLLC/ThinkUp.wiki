@@ -22,7 +22,7 @@ h3. Names according to function
 getData* Data Parsing Methods used internally in DAO, do not use this namespace for data accessing.
 get* (e.g. getUsersByID) SELECT queries - It is encouraged that you try to use the noun in Singular or Plural according to single or multi-row return.
 set* (e.g. setActive) UPDATE Queries
-add* (e.g. insertUser) INSERT Queries - It is encouraged that you try to use the noun in Singular or Plural according to single or multi-row insert.
+add* (e.g. addUser) INSERT Queries - It is encouraged that you try to use the noun in Singular or Plural according to single or multi-row insert.
 delete* (e.g. deleteUser) DELETE queries
 is* (e.g. isActive) IF check returns boolean,  i.e., <code>if ($user_dao->isUserActive($id))</code> or <code>if ($post_dao->isPostInStorage($id))</code>
 count* (e.g. countUsers) Returns integer with the item count.
