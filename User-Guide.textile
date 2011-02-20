@@ -16,8 +16,8 @@ h1. ThinkUp Requirements
 ThinkUp needs to be installed on a web server to run, and you'll need some experience installing web applications to get it started. (If you've ever installed WordPress or similar tools, ThinkUp requires the same skills.)
 
 Your server should meet the following requirements:
-* PHP 5.x
-* MySQL 5.x
+* PHP 5.2 or higher
+* MySQL 5.0.3 or higher
 * PHP's curl, gd and Smarty support
 
 ThinkUp is developed on, and runs best in, a LAMP environment. Many contributors do their development on Mac OS X as well. Because some external applications such as Twitter need to authenticate against ThinkUp, it's highly recommended that you install ThinkUp on a server with a fully-qualified domain name or IP address that's reachable on the internet.
