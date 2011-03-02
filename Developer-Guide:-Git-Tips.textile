@@ -1,5 +1,9 @@
 Tips and tools for working with git. Add yours here.
 
+h2. Beginner's guide to Git and github
+
+p. Github wrote up a bootcamp guide to Git, available "here":http://help.github.com/#github_bootcamp which walks you through how to take a quick crash course on git, set up git, create a repo, and fork a repo.  These are also available on your GitHub account dashboard.
+
 h2. Set up git tab completion
 
 p. Download "git-completion.bash":http://tinyurl.com/25xque7 and put it in your ~/bin/ and do a:
