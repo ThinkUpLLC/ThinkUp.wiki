@@ -2,7 +2,7 @@ If you're a developer who wants to work on the ThinkUp source code and submit yo
 
 h1. Quickfire Do's and Don't's
 
-p. If you're familiar with git and GitHub, here's the short version of what you need to know. Once you fork and download the ThinkUp code:
+p. If you aren't familiar with git and GitHub, try reading the "ThinkUp Beginner's Guide":https://github.com/ginatrapani/ThinkUp/wiki/Developer-Guide:-ThinkUp-for-Beginners,-by-a-Beginner and the "GitHub bootcamp documentation":http://help.github.com/#github_bootcamp. If you're familiar with git and GitHub, here's the short version of what you need to know. Once you fork and download the ThinkUp code:
 
 *  *Don't develop on the master branch.* Always create a development branch specific to "the issue":http://github.com/ginatrapani/thinkup/issues you're working on. Name it by issue # and description. For example, if you're working on Issue #100, a retweet bugfix, your development branch should be called 100-retweet-bugfix. If you decide to work on another issue mid-stream, create a new branch for that issue--don't work on both in one branch.
 
