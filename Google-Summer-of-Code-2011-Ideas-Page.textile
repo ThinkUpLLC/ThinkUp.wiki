@@ -4,7 +4,11 @@ In the meantime, potential GSoC students can review this potential list of Think
 
 h1. Suggested Google Summer of Code 2011/ThinkUp Projects
 
-Here are some suggested projects GSoC students might work on this summer. Students, if you're working on a proposal, add it in a new wiki page with the title prefaced [GSoC 2011], and link to it under the appropriate heading.
+Here are some suggested projects GSoC students might work on this summer. 
+
+Potential students, to submit a proposal, create a new wiki page with the title prefaced [GSoC 2011] (for example [GSoC 2011] Gina Trapani's Facebook plugin proposal). Link to it under the appropriate heading. Proposals which **SELL your idea** with screenshots and clearly-outlined use cases are much more likely to get accepted.
+
+Here are some starter project ideas:
 
 h2. Bring ThinkUp's Facebook plugin to parity with Twitter
 
