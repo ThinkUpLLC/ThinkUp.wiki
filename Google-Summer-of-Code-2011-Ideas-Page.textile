@@ -8,7 +8,7 @@ Here are some suggested projects GSoC students might work on this summer. Studen
 
 h2. Improve ThinkUp's Facebook plugin to offer the same features the Twitter plugin does
 
-****Web API experience, Facebook API experience preferable but not required**
+**Web API experience, Facebook API experience preferable but not required**
 
 * ThinkUp's Facebook plugin is missing many of the features the Twitter plugin offers: like friend counts
 * Improve the Facebook plugin to take better advantage of Facebook's API and store richer data in ThinkUp
@@ -53,6 +53,17 @@ h2. Data Visualization Plugins
 * Build plugins that create useful data visualization of conversations archived in ThinkUp's database. If the White House (or @aplusk) asks a question on Twitter, what are some good ways to visualize the responses?
 
 "Relevant mailing list thread":http://groups.google.com/group/thinkupapp/browse_thread/thread/80306a224f2ea5bd
+
+h3. Current Student Proposals
+
+* Students, add a link to your proposal here
+
+h2. Improve ThinkUp's plugin architecture
+
+* Enable plugins to define their own data migrations, and automatically run those when the plugin is enabled
+* Create a plugin modifiable data model that separates plugin-specific tables/columns from ThinkUp's core tables
+* Give ThinkUp the ability to support plugin dependencies, so that if one plugin captures a certain kind of data, another can use that data in its operation
+* Add hooks for ThinkUp plugins to display data and inject code into more parts of the user interface than they currently can
 
 h3. Current Student Proposals
 
