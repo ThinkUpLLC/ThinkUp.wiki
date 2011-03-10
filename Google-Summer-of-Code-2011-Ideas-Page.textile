@@ -1,10 +1,32 @@
-"Expert Labs":http://expertlabs.org/ has applied to be a mentor organization in "Google Summer of Code 2011":http://www.google-melange.com/! We won't find out if we've been accepted until "March 18th":http://www.google-melange.com/document/show/gsoc_program/google/gsoc2011/timeline
+"Expert Labs":http://expertlabs.org/ has applied to be a mentor organization in "Google Summer of Code 2011":http://www.google-melange.com/. We won't find out if we've been accepted until "March 18th":http://www.google-melange.com/document/show/gsoc_program/google/gsoc2011/timeline.
 
 In the meantime, potential GSoC students can review this potential list of ThinkUp projects; if we're accepted, students will tackle a task either listed on this page or submitted to us for approval.
 
 h1. Suggested Google Summer of Code 2011/ThinkUp Projects
 
 Here are some suggested projects GSoC students might work on this summer. Students, if you're working on a proposal, add it in a new wiki page with the title prefaced [GSoC 2011], and link to it under the appropriate heading.
+
+h2. Improve ThinkUp's Facebook plugin to offer the same features the Twitter plugin does
+
+****Web API experience, Facebook API experience preferable but not required**
+
+* ThinkUp's Facebook plugin is missing many of the features the Twitter plugin offers: like friend counts
+* Improve the Facebook plugin to take better advantage of Facebook's API and store richer data in ThinkUp
+* Here's "the full list of Facebook-related issues":https://github.com/ginatrapani/ThinkUp/issues/labels/facebook%20plugin
+
+h3. Current Student Proposals
+
+* Students, add a link to your wiki page proposal here
+
+h2. Data Source Input Plugins
+
+**Web API experience**
+
+* Create ThinkUp plugins that pull data from sources like Klout, Bit.ly, LinkedIn, Flickr, Google Moderator, and YouTube
+
+h3. Current Student Proposals
+
+* Students, add a link to your proposal here
 
 h2. Reply "Smart Playlists" and News Feed
 
@@ -22,8 +44,7 @@ h2. Reply "Smart Playlists" and News Feed
 
 h3. Current Student Proposals
 
-* Students, add a link to your proposal here
-
+* Students, add a link to your wiki page proposal here
 
 h2. Data Visualization Plugins
 
@@ -32,17 +53,6 @@ h2. Data Visualization Plugins
 * Build plugins that create useful data visualization of conversations archived in ThinkUp's database. If the White House (or @aplusk) asks a question on Twitter, what are some good ways to visualize the responses?
 
 "Relevant mailing list thread":http://groups.google.com/group/thinkupapp/browse_thread/thread/80306a224f2ea5bd
-
-h3. Current Student Proposals
-
-* Students, add a link to your proposal here
-
-
-h2. Data Source Input Plugins
-
-**Web API experience**
-
-* Create ThinkUp plugins that pull data from sources like Klout, Bit.ly, LinkedIn, Flickr, Google Moderator, and YouTube
 
 h3. Current Student Proposals
 
@@ -69,7 +79,6 @@ h3. Current Student Proposals
 
 * Students, add a link to your proposal wiki page here
 
-
 h2. Messaging plugins/framework
 **Web API experience**
 
@@ -78,7 +87,6 @@ h2. Messaging plugins/framework
 h3. Current Student Proposals
 
 * Students, add a link to your proposal wiki page here
-
 
 h2. Other Ideas
 
