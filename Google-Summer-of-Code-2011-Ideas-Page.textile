@@ -24,7 +24,7 @@ h3. Current Student Proposals
 
 * Students, add a link to your wiki page proposal here
 
-h2. Data Source Input Plugins
+h2. Build New Data Source Input Plugins
 
 **Web API experience**
 
@@ -34,7 +34,7 @@ h3. Current Student Proposals
 
 * Students, add a link to your proposal here
 
-h2. Reply "Smart Playlists" and News Feed
+h2. Create Reply "Smart Playlists" and News Feed
 
 **Must have JavaScript/jQuery/AJAX experience**
 
@@ -52,7 +52,7 @@ h3. Current Student Proposals
 
 * Students, add a link to your wiki page proposal here
 
-h2. Data Visualization Plugins
+h2. Build New Data Visualization Plugins
 
 **Web API experience**
 
@@ -75,7 +75,7 @@ h3. Current Student Proposals
 
 * Students, add a link to your proposal here
 
-h2. OAuth Support/Proxy
+h2. Add OAuth Support/Proxy Support
 
 **OAuth API experience**
 
@@ -86,7 +86,7 @@ h3. Current Student Proposals
 * Students, add a link to your proposal wiki page here
 
 
-h2. RSSCloud and PubSubHubBub support
+h2. Add RSSCloud and PubSubHubBub Support
 
 **Realtime feed experience**
 
@@ -96,7 +96,7 @@ h3. Current Student Proposals
 
 * Students, add a link to your proposal wiki page here
 
-h2. Messaging plugins/framework
+h2. Build Messaging plugins/framework
 **Web API experience**
 
 * Create a system for direct messaging people who respond to a ThinkUp question, using the DM API on Twitter, messaging API on Facebook, or other network-appropriate systems.
@@ -108,5 +108,3 @@ h3. Current Student Proposals
 h2. Other Ideas
 
 This pages contains just a few ideas: ThinkUp's ongoing list of open TODO's and bugs is located in GitHub's "Issues Tracker":http://github.com/ginatrapani/thinkup/issues.
-
-
