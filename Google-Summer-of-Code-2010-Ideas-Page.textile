@@ -15,9 +15,9 @@ Eligible GSoC students interested in applying to work on ThinkUp this summer sho
 5. Finally, fill out your application on "the GSoC web site":http://socghop.appspot.com/. As per "the program timeline":http://socghop.appspot.com/document/show/gsoc_program/google/gsoc2010/timeline, application review will begin mid-April.
 
 
-h2. GSoC applications are due April 9th.
+h2. GSoC applications are due April 9th, 2010.
 
-Between now and April 9th, you'll increase your application's chances of acceptance by making a good impression on the project community and on your potential mentors. We'll start to work with refining promising proposals on April 15th.
+Between now and April 9th 2010, you'll increase your application's chances of acceptance by making a good impression on the project community and on your potential mentors. We'll start to work with refining promising proposals on April 15th, 2010.
 
 You'll make a good impression by:
 
@@ -46,7 +46,7 @@ If you have a ThinkUp/GSoC related question that is not answered anywhere else, 
 
 Thanks for your interest!
 
-h1. Suggested Google Summer of Code/ThinkUp Projects
+h1. Suggested Google Summer of Code 2010/ThinkUp Projects
 
 Here are some suggested projects GSoC students might work on this summer. Students, if you're working on a proposal, add it in a new wiki page, and link to it under the appropriate heading.
 
