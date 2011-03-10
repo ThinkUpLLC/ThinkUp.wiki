@@ -6,11 +6,11 @@ h1. Suggested Google Summer of Code 2011/ThinkUp Projects
 
 Here are some suggested projects GSoC students might work on this summer. Students, if you're working on a proposal, add it in a new wiki page with the title prefaced [GSoC 2011], and link to it under the appropriate heading.
 
-h2. Improve ThinkUp's Facebook plugin to offer the same features the Twitter plugin does
+h2. Bring ThinkUp's Facebook plugin to parity with Twitter
 
 **Web API experience, Facebook API experience preferable but not required**
 
-* ThinkUp's Facebook plugin is missing many of the features the Twitter plugin offers: like friend counts
+* ThinkUp's Facebook plugin is missing many of the features the Twitter plugin offers
 * Improve the Facebook plugin to take better advantage of Facebook's API and store richer data in ThinkUp
 * Here's "the full list of Facebook-related issues":https://github.com/ginatrapani/ThinkUp/issues/labels/facebook%20plugin
 
