@@ -31,7 +31,8 @@ p. Where to find everything you need to know about ThinkUp:
 
 * "ThinkUp application homepage":http://thinkupapp.com
 * "ThinkUp downloads":http://github.com/ginatrapani/thinkup/downloads
-* "ThinkUp mailing list":http://groups.google.com/group/thinkupapp
+* "ThinkUp community mailing list":http://groups.google.com/group/thinkupapp
+* "ThinkUp developer mailing list":http://groups.google.com/a/expertlabs.org/group/thinkup-dev
 * "ThinkUp code repository":http://github.com/ginatrapani/thinkup
 * "ThinkUp bug tracker and to-do list":http://github.com/ginatrapani/thinkup/issues
 * "ThinkUp code documentation":http://thinkupapp.com/docs/
