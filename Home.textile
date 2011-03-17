@@ -11,6 +11,7 @@ p. Interested in trying ThinkUp? "Download the latest release":http://github.com
 
 Want to know what's new in recent releases? Check out the release notes:
 
+* "Beta 0.9 Release Notes":http://groups.google.com/group/thinkupapp/browse_thread/thread/71a3bc3c8f9f14f?hl=en_US (17 Mar 2011)
 * "Beta 0.8 Release Notes":http://groups.google.com/group/thinkupapp/browse_thread/thread/6931355e49a546f5 (28 Jan 2011)
 * "Beta 0.7 Release Notes":http://groups.google.com/group/thinkupapp/browse_thread/thread/62a4cc4d6b948ff1 (27 Dec 2010)
 * "Beta 0.6 Release Notes":https://groups.google.com/forum/#topic/thinkupapp/DxuKJmAdB-c (13 Dec 2010)
