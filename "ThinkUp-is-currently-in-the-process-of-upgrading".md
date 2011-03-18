@@ -6,7 +6,7 @@ A message with a link to complete the upgrade process should be in your inbox.
 
 If your ThinkUp server's email function doesn't work, do the following:
 
-Open the webapp/_lib/view/compiled_view/upgrade_token on your web server and copy the upgrade token to your clipboard.
+Open the _lib/view/compiled_view/upgrade_token on your web server and copy the upgrade token to your clipboard.
 
 Visit the following URL, but substitute http://yourserver.com/thinkup/ with your installations URL and path, and XXXXXX with the token you just copied:
 
