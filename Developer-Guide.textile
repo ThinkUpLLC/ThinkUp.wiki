@@ -20,7 +20,7 @@ p. Whether you're a beginner programmer or experienced veteran, here's a collect
 
 h2. Get Acquainted
 
-* "Familiarize Yourself with ThinkUp's Objects and Interfaces":http://thinkupapp.com/docs/ -- Browse our PHPDocumentor-based, auto-generated source code docs.
+* "ThinkUp Source Code documentation":http://thinkupapp.com/docs/ -- Familiarize Yourself with ThinkUp's Objects and Interfaces using our PHPDocumentor-based, auto-generated source code docs.
 * [[Developer Guide: ThinkUp's Model-View-Controller Implementation]] -- See how ThinkUp implements the MVC design pattern.
 
 h2. Get Set Up
