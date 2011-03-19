@@ -95,8 +95,8 @@ The default installation of XAMPP includes phpMyAdmin, a web-based MySQL client.
 Now we need to create a special database user to access the ThinkUp database
 
 * Go back to phpMyAdmin's home screen. 
-* Click the Privileges tab to create a new user for accessing the database (say, _thinkup_). Give this new user a good password.
-* Give it SELECT, INSERT, UPDATE and DELETE privileges on the tt_thinkup_db database.
+* Click the Privileges tab to create a new user for accessing the database (say, _thinkup_). Give this new user a good password. (Leave all of the Global privileges  checkboxes blank, then press Go.
+* In the Database-specific privileges section, choose tt_thinkup_db, then select the SELECT, INSERT, UPDATE and DELETE privileges and press Go.
 
 
 
