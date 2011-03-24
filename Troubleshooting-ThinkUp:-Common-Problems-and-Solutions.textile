@@ -16,6 +16,10 @@ h2. Trouble adding a Facebook page to ThinkUp
 
 ThinkUp's Facebook plugin works with Facebook pages, but it can only connect with regular Facebook user accounts. To add a Facebook page, connect a regular Facebook user account to ThinkUp. Make sure that user "likes" the page, and then add it to ThinkUp from the Likes dropdown in ThinkUp.
 
+h2. Something's going wrong during crawls, but the log on the updatenow.php page doesn't give enough information
+
+To closely troubleshoot crawler activity, [[enable the crawler's verbose developer log]], which provides detailed information like memory usage, class and method names, and line numbers.
+
 h2. "Error starting crawler; another crawl is already in progress"
 
 ThinkUp's crawler won't start if a previous crawl process is still running. If you run into this error, make sure you wait for the first crawl to complete and try again. If you constantly get this error always and ThinkUp's data isn't updating, something is wrong. There are a few things you can try:
