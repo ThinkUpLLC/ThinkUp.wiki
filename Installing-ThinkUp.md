@@ -1,24 +1,24 @@
-### Applies to ThinkUp 0.9 (Beta 9)
+## Applies to ThinkUp 0.9 (Beta 9)
 Last revised: 03/24/11
 
 The following is a general tutorial for how to install ThinkUp on an arbitrary web host.  This document assumes some familiar with basic web hosting concepts; you may need to refer to your hosting company's documentation for specifics, or find an environment-specific tutorial to assist you (see the appendix).
 
-## Pre-Requisites
+# Pre-Requisites
 
 - File-system access to a web host, preferably over FTP or SFTP.
 - [PHP 5.2](http://php.net) or higher with cURL, GD, JSON, and the PDO MySQL driver enabled.
 - [MySQL 5.0.3](http://mysql.com/) or higher.
 - A publicly available web server. (Twitter authorization requires a public callback URL, so you'll need to expose non-public servers to the internet for initial authorization; after that, the server no longer needs to be publicly available.)
 
-## Installation
+# Installation
 
-### Download
+## Download
 
 [[http://vjarmy.com/images/thinkup/download.png|frame]]
 
 You can download the [latest distribution](http://github.com/ginatrapani/ThinkUp/downloads) of ThinkUp from GitHub.  The most recent packages are located at the top of the page.
 
-### Extract
+## Extract
 
 [[http://vjarmy.com/images/thinkup/extract.png|frame]]
 
@@ -26,7 +26,7 @@ Once the download has completed, you should extract the contents using whatever 
 
 If your operating system does not automatically remove the .zip installation archive, you can delete it at this time.
 
-### Upload
+## Upload
 
 [[http://vjarmy.com/images/thinkup/upload.png|frame]]
 
@@ -34,7 +34,7 @@ With the installation extracted, connect to your web host using your usual FTP/S
 
 (There's no requirement to put ThinkUp in the root directory of your website - we just find it easier.  If you place it somewhere else, remember what folder it's in - you'll need to recall this later.)
 
-### Recommended: Create Database
+## Recommended: Create Database
 
 At this point, you might want to create a MySQL database for ThinkUp to use.  Instructions for how to do this varies from host to host - many web hosting companies provide a control panel for database management, others may give you direct access into MySQL.  Please contact your web host's support desk if you're unclear on how to do this.
 
@@ -48,7 +48,7 @@ Before proceeding to the next step, make sure you have:
 - the name of the database you either just created, are already using, or want to use;
 - a username and password that has rights to manipulate this database
 
-### Launch The Installer
+## Launch The Installer
 
 [[http://vjarmy.com/images/thinkup/launchinstaller.png|frame]]
 
@@ -58,7 +58,7 @@ You're ready to begin the installation process.  If you put the ThinkUp installa
 
 If you put ThinkUp into a different folder than the site root, you may need to add additional folders to the URL.
 
-### Seeing A Permissions Error Message?
+## Seeing A Permissions Error Message?
 
 [[http://vjarmy.com/images/thinkup/permissionserror2.png|frame]]
 
@@ -68,19 +68,19 @@ But if you are - ThinkUp needs to be able to write to a few files within its own
 
 If you're not that technical, don't worry - this is still easy to fix!  Reconnect to your FTP/SFTP session, and find the ThinkUp folder you uploaded.  Select it, and then look for a menu command named something like "Get Info" or "Manage Permissions".  You will likely find a list of "permission bits" you can assign to the folder - just enable the "World/Write" permission and apply it to the folder.  (If your client gives you the option of applying the permission to the enclosed items, do so.)
 
-### Create The Configuration File
+## Create The Configuration File
 
 [[http://vjarmy.com/images/thinkup/startinstall.png|frame]]
 
 ThinkUp will now prompt you to create a configuration file.  Click the "installing ThinkUp" link to begin.
 
-#### Requirements Check
+### Requirements Check
 
 [[http://vjarmy.com/images/thinkup/reqcheck.png|frame]]
 
 The first screen in the install process is a requirements check, to ensure your environment matches the requirements listed above.  If you see any "No" items here, you will probably need to speak to your web hosting company about getting additional PHP modules enabled.
 
-#### Configuration Details
+### Configuration Details
 
 The second screen asks you for some information to help configure ThinkUp.
 
@@ -106,19 +106,19 @@ The second section is where ThinkUp need the details about your database:
 
 A third section is available, entitled "Advanced Options", which may be necessary for some hosting environments where you are given a specific MySQL socket or port to connect against.  This section also allows you to set a *table prefix*, which can be very useful if you're reusing an existing database.  Most people can leave this section alone.
 
-### Activate Your Account
+## Activate Your Account
 
 [[http://vjarmy.com/images/thinkup/activate.png|frame]]
 
 You're in the home stretch!  You should now receive an email with a subject of "Activate Your New ThinkUp Account".  Click the link found within the email and your account will be activated - and you'll be ready to use ThinkUp!
 
-## You're Done!
+# You're Done!
 
 Congratulations!  (That wasn't so bad, was it?)
-
+ 
 At this point you're probably interested in actually using ThinkUp - and there's still some more configuration to do - but for those details, you should visit the [[User Guide]]
 
-## If You Get Stuck
+# If You Get Stuck
 
 Installing web software is always difficult - every host is a little different, and small things can cause large problems.  Luckily, help is here!
 
@@ -126,7 +126,7 @@ Installing web software is always difficult - every host is a little different, 
 * Live help is available around the clock from the ThinkUp community on [[IRC]].
 * Non-live (but still pretty snappy!) help is available on the [ThinkUp mailing list](http://groups.google.com/group/thinkupapp).
 
-## Appendix: Environment-Specific Tutorials
+# Appendix: Environment-Specific Tutorials
 
 * [[Installing ThinkUp on Amazon EC2]]
 * [[Installation: Dreamhost]]
