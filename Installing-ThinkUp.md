@@ -54,13 +54,13 @@ Before proceeding to the next step, make sure you have:
 
 You're ready to begin the installation process.  If you put the ThinkUp installation in the root document folder of your web site, then visit the following URL (replacing yoursite.com with the appropriate domain name):
 
-[http://yoursite.com/thinkup]
+[[http://yoursite.com/thinkup/]]
 
 If you put ThinkUp into a different folder than the site root, you may need to add additional folders to the URL.
 
 ### Seeing A Permissions Error Message?
 
-[[http://vjarmy.com/images/thinkup/permissionserror.png|frame]]
+[[http://vjarmy.com/images/thinkup/permissionserror2.png|frame]]
 
 If you're not seeing an error about the permissions being wrong, congrats!  Move on to the next step.
 
@@ -93,7 +93,7 @@ The opening section creates your administrative account for the system:
 - Enter your preferred password twice, once in *Choose Password* and again into *Confirm Password*.
 - Select the nearest city to you in "Your Time Zone".
 
-(TODO: needs image)
+[[http://vjarmy.com/images/thinkup/configdb.png|frame]]
 
 The second section is where ThinkUp need the details about your database:
 
@@ -101,10 +101,14 @@ The second section is where ThinkUp need the details about your database:
 - Under *Database Name*, type the name of the database you created earlier, *or* the name of the database you plan on reusing, *or* the name of the database you'd like to create (if you have permissions to create them directly through MySQL).
 - Under *User Name*, type the MySQL user name you have been given to access the database.
 - Under *Password*, type the MySQL password you have been given to access the database.
-  
+
+[[http://vjarmy.com/images/thinkup/configadvanced.png|frame]]
+
 A third section is available, entitled "Advanced Options", which may be necessary for some hosting environments where you are given a specific MySQL socket or port to connect against.  This section also allows you to set a *table prefix*, which can be very useful if you're reusing an existing database.  Most people can leave this section alone.
 
 ### Activate Your Account
+
+[[http://vjarmy.com/images/thinkup/activate.png|frame]]
 
 You're in the home stretch!  You should now receive an email with a subject of "Activate Your New ThinkUp Account".  Click the link found within the email and your account will be activated - and you'll be ready to use ThinkUp!
 
