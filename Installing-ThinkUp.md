@@ -108,11 +108,19 @@ A third section is available, entitled "Advanced Options", which may be necessar
 
 You're in the home stretch!  You should now receive an email with a subject of "Activate Your New ThinkUp Account".  Click the link found within the email and your account will be activated - and you'll be ready to use ThinkUp!
 
-### You're Done!
+## You're Done!
 
-Congratulations!  That wasn't so bad, was it?
+Congratulations!  (That wasn't so bad, was it?)
 
 At this point you're probably interested in actually using ThinkUp - and there's still some more configuration to do - but for those details, you should visit the [[User Guide]]
+
+## If You Get Stuck
+
+Installing web software is always difficult - every host is a little different, and small things can cause large problems.  Luckily, help is here!
+
+* [[Troubleshooting ThinkUp: Common Problems and Solutions]]
+* Live help is available around the clock from the ThinkUp community on [[IRC]].
+* Non-live help is available on the [ThinkUp mailing list](http://groups.google.com/group/thinkupapp)
 
 ## Appendix: Environment-Specific Tutorials
 
