@@ -118,9 +118,9 @@ At this point you're probably interested in actually using ThinkUp - and there's
 
 Installing web software is always difficult - every host is a little different, and small things can cause large problems.  Luckily, help is here!
 
-* [[Troubleshooting ThinkUp: Common Problems and Solutions]]
+* [[Troubleshooting ThinkUp: Common Problems and Solutions]] contains answers to the most common installation issues.
 * Live help is available around the clock from the ThinkUp community on [[IRC]].
-* Non-live help is available on the [ThinkUp mailing list](http://groups.google.com/group/thinkupapp)
+* Non-live (but still pretty snappy!) help is available on the [ThinkUp mailing list](http://groups.google.com/group/thinkupapp).
 
 ## Appendix: Environment-Specific Tutorials
 
