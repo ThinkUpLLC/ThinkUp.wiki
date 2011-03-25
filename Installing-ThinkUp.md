@@ -6,7 +6,7 @@ The following is a general tutorial for how to install ThinkUp on an arbitrary w
 ## Pre-Requisites
 
 - File-system access to a web host, preferably over FTP or SFTP.
-- [PHP 5.2](http://php.net) or higher with cURL, GD, and the PDO MySQL driver enabled.
+- [PHP 5.2](http://php.net) or higher with cURL, GD, JSON, and the PDO MySQL driver enabled.
 - [MySQL 5.0.3](http://mysql.com/) or higher.
 - A publicly available web server. (Twitter authorization requires a public callback URL, so you'll need to expose non-public servers to the internet for initial authorization; after that, the server no longer needs to be publicly available.)
 
@@ -14,15 +14,21 @@ The following is a general tutorial for how to install ThinkUp on an arbitrary w
 
 ### Download
 
+[[http://vjarmy.com/images/thinkup/download.png|frame]]
+
 You can download the [latest distribution](http://github.com/ginatrapani/ThinkUp/downloads) of ThinkUp from GitHub.  The most recent packages are located at the top of the page.
 
 ### Extract
+
+[[http://vjarmy.com/images/thinkup/extract.png|frame]]
 
 Once the download has completed, you should extract the contents using whatever tools your operating system provides.  When completed, you should be left with a folder named "thinkup".
 
 If your operating system does not automatically remove the .zip installation archive, you can delete it at this time.
 
 ### Upload
+
+[[http://vjarmy.com/images/thinkup/upload.png|frame]]
 
 With the installation extracted, connect to your web host using your usual FTP/SFTP client.  Navigate to the root folder of your website and upload the "thinkup" folder into it.
 
@@ -44,15 +50,17 @@ Before proceeding to the next step, make sure you have:
 
 ### Launch The Installer
 
+[[http://vjarmy.com/images/thinkup/launchinstaller.png|frame]]
+
 You're ready to begin the installation process.  If you put the ThinkUp installation in the root document folder of your web site, then visit the following URL (replacing yoursite.com with the appropriate domain name):
 
 [http://yoursite.com/thinkup]
 
 If you put ThinkUp into a different folder than the site root, you may need to add additional folders to the URL.
 
-### Seeing An Permissions Error Message?
+### Seeing A Permissions Error Message?
 
-(TODO: Needs screenshot)
+[[http://vjarmy.com/images/thinkup/permissionserror.png|frame]]
 
 If you're not seeing an error about the permissions being wrong, congrats!  Move on to the next step.
 
@@ -62,9 +70,13 @@ If you're not that technical, don't worry - this is still easy to fix!  Reconnec
 
 ### Create The Configuration File
 
+[[http://vjarmy.com/images/thinkup/startinstall.png|frame]]
+
 ThinkUp will now prompt you to create a configuration file.  Click the "installing ThinkUp" link to begin.
 
 #### Requirements Check
+
+[[http://vjarmy.com/images/thinkup/reqcheck.png|frame]]
 
 The first screen in the install process is a requirements check, to ensure your environment matches the requirements listed above.  If you see any "No" items here, you will probably need to speak to your web hosting company about getting additional PHP modules enabled.
 
@@ -72,13 +84,17 @@ The first screen in the install process is a requirements check, to ensure your 
 
 The second screen asks you for some information to help configure ThinkUp.
 
+[[http://vjarmy.com/images/thinkup/createaccount.png|frame]]
+
 The opening section creates your administrative account for the system:
 
 - Type your name into the *Name* field.
-- Type your preferred email address into the *Email Address* field.  (Note that you will need to receive an email to activate your account.)
+- Type your preferred email address into the *Email Address* field.  (Note that you will need to receive an email to activate your account, so don't type just anything here.)
 - Enter your preferred password twice, once in *Choose Password* and again into *Confirm Password*.
 - Select the nearest city to you in "Your Time Zone".
-  
+
+(TODO: needs image)
+
 The second section is where ThinkUp need the details about your database:
 
 - Under *Database Host*, enter the address of the server for your database.
@@ -99,3 +115,9 @@ Congratulations!  That wasn't so bad, was it?
 At this point you're probably interested in actually using ThinkUp - and there's still some more configuration to do - but for those details, you should visit the [[User Guide]]
 
 ## Appendix: Environment-Specific Tutorials
+
+* [[Installing ThinkUp on Amazon EC2]]
+* [[Installation: Dreamhost]]
+* [[Installation: Local Computer]]
+* [[Installation: Mac OS X]]
+* [[Installation: Windows]]
