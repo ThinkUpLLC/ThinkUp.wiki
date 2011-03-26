@@ -96,11 +96,19 @@ If your ThinkUp install is sharing a database with another app that uses the sam
 * Configuration variable: `$THINKUP_CFG['table_prefix']`
 * Default value: `tu_`
 
+### PDO Database Character Set
+
+If you'd like to explicitly set the character set of your PDO object's database connection (presumably to utf8), you can do so with this value. Otherwise, ThinkUp won't explicitly define the character set. If you have no idea what this is, don't worry, you don't need it.
+
+* Configuration variable:`$THINKUP_CFG['set_pdo_charset']`
+* Default value: `false`
+
+
 ## Developer configuration settings
 
 These settings are probably only used if you're troubleshooting or doing development on ThinkUp.
 
-## Log Location
+### Log Location
 Putting in a file system path for this setting will cause ThinkUp to start logging all of its activity in detail, which can be very helpful for debugging errors or if you just want more information on what's going on. Also see [[Enable the crawler's verbose developer log]]
 
 * Configuration variable: `$THINKUP_CFG['log_location']`
@@ -120,17 +128,42 @@ If the SQL Query Log is enabled (see above), ThinkUp can also keep track of quer
 * Configuration variable: `$THINKUP_CFG['slow_query_log_threshold']`
 * Default value: `2.0`
 
-$THINKUP_CFG['debug']                     = true;
+### Enable Debugging
 
-$THINKUP_CFG['enable_profiler']           = false;
+This simple true/false setting determines whether ThinkUp will show detailed information about its operation right within the user interface of the app while you're working with it. That's handy if you want more performance data right from your web browser.
 
-// Set this to true if you want your PDO object's database connection's charset to be explicitly set to utf8.
-// If false (or unset), the database connection's charset will not be explicitly set.
-$THINKUP_CFG['set_pdo_charset']           = false;
+* Configuration variable: `$THINKUP_CFG['debug']`
+* Default value: `true`
 
-//Test database override: Set this to run tests against the tests database
-if ((isset($_SESSION["MODE"]) && $_SESSION["MODE"] == "TESTS") || getenv("MODE")=="TESTS") {
-    $THINKUP_CFG['db_user']                   = 'your_test_database_username';
-    $THINKUP_CFG['db_password']               = 'your_test_database_password';
-    $THINKUP_CFG['db_name']                   = 'your_test_database_name'; //by default, thinkup_tests
-}
+### Enable Profiler
+
+This setting determines whether ThinkUp shows its peformance profiling data.
+
+* Configuration variable: `$THINKUP_CFG['enable_profiler']`
+* Default value: `false`
+
+### Testing Database Settings
+
+Define these settings so that ThinkUp can make a separate database when it needs to run its code tests. That keeps the data in your primary database safe. These work just like the same values for your non-test data. 
+
+**IMPORTANT: **Make sure these values go within the block of code at the end of _config.inc.php_ that looks like:
+
+> if ((isset($_SESSION["MODE"]) && $_SESSION["MODE"] == "TESTS") || getenv("MODE")=="TESTS") {
+> }
+
+### Database User Name
+
+* Configuration variable: `$THINKUP_CFG['db_user']`
+* Default value: `your_test_database_username`
+
+### Database Password
+
+* Configuration variable: `$THINKUP_CFG['db_password']`
+* Default value: `your_test_database_password`
+
+### Database Name
+(This isn't your name, it's the name of the database where ThinkUp stores its information.)
+
+* Configuration variable: `$THINKUP_CFG['db_name'] `
+* Default value: `thinkup_tests`
+
