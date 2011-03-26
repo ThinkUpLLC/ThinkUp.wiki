@@ -7,7 +7,7 @@
 ## Core Developer Configuration Settings
 
 ### Log Location
-Putting in a file system path for this setting will cause ThinkUp to start logging all of its activity in detail, which can be very helpful for debugging errors or if you just want more information on what's going on. Also see [[Configuration:-Enable-the-crawler's-verbose-developer-log]]
+Putting in a file system path for this setting will cause ThinkUp to start logging all of its activity in detail, which can be very helpful for debugging errors or if you just want more information on what's going on. Also see [[Configuration: Enable the crawler's verbose developer log]]
 
 * Configuration variable: `$THINKUP_CFG['log_location']`
 * Default value: `false`
