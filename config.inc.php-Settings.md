@@ -13,37 +13,37 @@ These affect the behavior and appearance of your ThinkUp install.
 ### Application title
 This is the name ThinkUp uses as a title on public-facing parts of its user interface. Changing this value lets you rebrand ThinkUp to whatever you'd like to call it.
 
-* Configuration variable: `$THINKUP_CFG['app_title']`
+* Configuration variable: `**$THINKUP_CFG['app_title']**`
 * Default value: `ThinkUp`
 
 ### Application's public directory
 Enter the public path of thinkup's /webapp/ folder on your web server. (For example, if the /webapp/ folder is located at http://example.com/thinkup/, set to '/thinkup/'.)
 
-* Configuration variable: `$THINKUP_CFG['site_root_path']`
+* Configuration variable: `**$THINKUP_CFG['site_root_path']**`
 * Default value: `/`
 
 ### Application's server directory
 This is the file system path to the /thinkup/ folder. Note: The value listed here is _literally_ the default value for the server directory, so if it's not changed, your ThinkUp install won't work correctly.
 
-* Configuration variable: `$THINKUP_CFG['source_root_path']`
+* Configuration variable: `**$THINKUP_CFG['source_root_path']**`
 * Default value:  `/your-server-path-to/thinkup/`
 
 ### Your timezone
 Ugh. Los Angeles. You can see [PHP's list of timezone values](http://www.php.net/manual/en/timezones.php).
 
-* Configuration variable: `$THINKUP_CFG['timezone']`
+* Configuration variable: `**$THINKUP_CFG['timezone']**`
 * Default value: `America/Los_Angeles`
 
 ### Smarty caching enabled
 Smarty is the templating system ThinkUp uses to cache pages in the user interface. If you'd like to disable this caching, you can set the value to false.
 
-* Configuration variable: `$THINKUP_CFG['cache_pages']`
+* Configuration variable: `**$THINKUP_CFG['cache_pages']**`
 * Default value: `true`
 
 ### Crawler time period
 The crawler collects new updates from your networks. This value sets the minimum time in minutes that must elapse before the next crawl begins. It's set to 20 minutes by default to keep services like Twitter from getting upset by your ThinkUp install making too many requests.
 
-* Configuration variable: `$THINKUP_CFG['rss_crawler_refresh_rate']`
+* Configuration variable: `**$THINKUP_CFG['rss_crawler_refresh_rate']**`
 * Default value: `20`
 
 ## Database Settings
@@ -56,28 +56,28 @@ For many web hosts, you may have to change the first variable's default of "loca
 
 ### Database Host Name
 
-* Configuration variable: `$THINKUP_CFG['db_host']`
+* Configuration variable: `**$THINKUP_CFG['db_host']**`
 * Default value: `localhost`
 
 ### Database Type
 
-* Configuration variable: `$THINKUP_CFG['db_type']`
+* Configuration variable: `**$THINKUP_CFG['db_type']**`
 * Default value: `mysql`
 
 ### Database User Name
 
-* Configuration variable: `$THINKUP_CFG['db_user']`
+* Configuration variable: `**$THINKUP_CFG['db_user']**`
 * Default value: `your_database_username`
 
 ### Database Password
 
-* Configuration variable: `$THINKUP_CFG['db_password']`
+* Configuration variable: `**$THINKUP_CFG['db_password']**`
 * Default value: `your_database_password`
 
 ### Database Name
 (This isn't your name, it's the name of the database where ThinkUp stores its information.)
 
-* Configuration variable: `$THINKUP_CFG['db_name'] `
+* Configuration variable: `**$THINKUP_CFG['db_name']**`
 * Default value: `your_thinkup_database_name`
 
 **Advanced Database Settings**
@@ -86,16 +86,16 @@ The first two values are blank by default.
 
 ### Database Socket
 
-* Configuration variable: `$THINKUP_CFG['db_socket']`
+* Configuration variable: `**$THINKUP_CFG['db_socket']**`
 * Default value: _none_
 
 ### Database Port
 
-* Configuration variable: `$THINKUP_CFG['db_port']`
+* Configuration variable: `**$THINKUP_CFG['db_port']**`
 * Default value: _none_
 
 ### Database Table Prefix
 If your ThinkUp install is sharing a database with another app that uses the same configuration, or you have more than one ThinkUp install on the same database, this prefix can be defined to keep the different applications from accidentally conflicting with each other's tables.
 
-* Configuration variable: `$THINKUP_CFG['table_prefix']`
+* Configuration variable: `**$THINKUP_CFG['table_prefix']**`
 * Default value: `tu_`
