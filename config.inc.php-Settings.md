@@ -100,14 +100,25 @@ If your ThinkUp install is sharing a database with another app that uses the sam
 
 These settings are probably only used if you're troubleshooting or doing development on ThinkUp.
 
-// Full server path to crawler.log.
-$THINKUP_CFG['log_location']              = false;
+## Log Location
+Putting in a file system path for this setting will cause ThinkUp to start logging all of its activity in detail, which can be very helpful for debugging errors or if you just want more information on what's going on. Also see [[Enable the crawler's verbose developer log]]
 
-// Full server path to sql.log. To not log queries, set to null.
-$THINKUP_CFG['sql_log_location']          = null;
+* Configuration variable: `$THINKUP_CFG['log_location']`
+* Default value: `false`
 
-// How many seconds does a query take before it gets logged as a slow query?
-$THINKUP_CFG['slow_query_log_threshold']  = 2.0;
+### SQL Query Log Location
+
+In addition to the application log, above, you can log every SQL query that ThinkUp makes to its database. To do so, provide a file system path to where ThinkUp should store these logs. By default, the "null" value means these logs are not recorded.
+
+* Configuration variable: `$THINKUP_CFG['sql_log_location']`
+* Default value: `null`
+
+### Slow SQL Query Timing
+
+If the SQL Query Log is enabled (see above), ThinkUp can also keep track of queries which take a particularly long time. How long is "particularly long"? Well, it's up to you; This variable lets you define that, in seconds and tenths of a second.
+
+* Configuration variable: `$THINKUP_CFG['slow_query_log_threshold']`
+* Default value: `2.0`
 
 $THINKUP_CFG['debug']                     = true;
 
