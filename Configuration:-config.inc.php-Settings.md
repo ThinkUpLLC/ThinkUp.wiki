@@ -4,7 +4,7 @@
 
 * **Application Settings:** Define the behavior and appearance of your ThinkUp install.
 * **Database Settings:** Define how and where ThinkUp stores your data.
-* Also see: [[config.inc.php Settings for Developers]]
+* Also see: [[Configuration: config.inc.php Settings for Developers]]
 
 ## Application Settings
 
