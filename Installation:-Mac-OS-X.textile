@@ -86,7 +86,9 @@ Open your favorite web browser and go to this address:
 
 That will start you on the process for installing ThinkUp.
 
-Last item: Open config.inc.php in your text editor of choice and add this line:
+h2(#tu-dbrepair). Future Proof Database Repair
+
+After install, open config.inc.php in your text editor of choice and add this line:
 
 <code>$THINKUP_CFG['repair'] = true;</code> somewhere before the end of the file and save the file. This will future-proof your install for any database repairs.
 
