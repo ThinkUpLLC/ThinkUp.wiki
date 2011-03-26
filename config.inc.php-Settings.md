@@ -142,13 +142,14 @@ This setting determines whether ThinkUp shows its peformance profiling data.
 * Configuration variable: `$THINKUP_CFG['enable_profiler']`
 * Default value: `false`
 
-### Testing Database Settings
+### Database Settings For Running Tests
 
 Define these settings so that ThinkUp can make a separate database when it needs to run its code tests. That keeps the data in your primary database safe. These work just like the same values for your non-test data. 
 
 **IMPORTANT: **Make sure these values go within the block of code at the end of _config.inc.php_ that looks like:
 
 > if ((isset($_SESSION["MODE"]) && $_SESSION["MODE"] == "TESTS") || getenv("MODE")=="TESTS") {
+
 > }
 
 ### Database User Name
