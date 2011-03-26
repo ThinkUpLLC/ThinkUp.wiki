@@ -1,0 +1,81 @@
+### What is config.inc.php?
+
+`config.inc.php` is the file located in the `/webapp` directory of your ThinkUp install that defines many of the basic configuration settings that ThinkUp uses to run. If you complete the web-based installer for ThinkUp, these should automatically be defined correctly for you. If this does not work, or you want to further customize your ThinkUp installation, these are the values you can change:
+
+## Application Settings
+
+These affect the configuration of your entire ThinkUp install.
+
+### Application title
+This is the name ThinkUp uses as a title on public-facing parts of its user interface. Changing this value lets you rebrand ThinkUp to whatever you'd like to call it.
+
+* Configuration variable: `$THINKUP_CFG['app_title']`
+* Default value: `ThinkUp`
+
+### Application's public directory
+Enter the public path of thinkup's /webapp/ folder on your web server. (For example, if the /webapp/ folder is located at http://example.com/thinkup/, set to '/thinkup/'.)
+
+* Configuration variable: `$THINKUP_CFG['site_root_path']`
+* Default value: `/`
+
+### Application's server directory
+This is the file system path to the /thinkup/ folder.
+* Configuration variable: `$THINKUP_CFG['source_root_path']`
+* Default value:  `/your-server-path-to/thinkup/`
+** Note -- that is _literally_ the default value for server directory, so if it's not changed, your ThinkUp install won't work correctly.
+
+### Your timezone
+Ugh. Los Angeles. You can see [[PHP's list of timezone values http://www.php.net/manual/en/timezones.php]].
+* Configuration variable: `$THINKUP_CFG['timezone']`
+* Default value: `America/Los_Angeles`
+
+### Smarty caching enabled
+Smarty is the templating system ThinkUp uses to cache pages in the user interface. If you'd like to disable this caching, you can set the value to false.
+* Configuration variable: `$THINKUP_CFG['cache_pages']`
+* Default value: `true`
+
+### Crawler time period
+The crawler collects new updates from your networks. This value sets the minimum time in minutes that must elapse before the next crawl begins. It's set to 20 minutes by default to keep services like Twitter from getting upset by your ThinkUp install making too many requests.
+* Configuration variable: `$THINKUP_CFG['rss_crawler_refresh_rate']`
+* Configuration variable: `20`
+
+/************************************************/
+/***  DATABASE CONFIG                         ***/
+/************************************************/
+
+$THINKUP_CFG['db_host']                   = 'localhost'; //On a shared host? Try mysql.yourdomain.com, or see your web host's documentation.
+$THINKUP_CFG['db_type']                   = 'mysql';
+$THINKUP_CFG['db_user']                   = 'your_database_username';
+$THINKUP_CFG['db_password']               = 'your_database_password';
+$THINKUP_CFG['db_name']                   = 'your_thinkup_database_name';
+$THINKUP_CFG['db_socket']                 = '';
+$THINKUP_CFG['db_port']                   = '';
+$THINKUP_CFG['table_prefix']              = 'tu_';
+
+/************************************************/
+/***  DEVELOPER CONFIG                        ***/
+/************************************************/
+
+// Full server path to crawler.log.
+$THINKUP_CFG['log_location']              = false;
+
+// Full server path to sql.log. To not log queries, set to null.
+$THINKUP_CFG['sql_log_location']          = null;
+
+// How many seconds does a query take before it gets logged as a slow query?
+$THINKUP_CFG['slow_query_log_threshold']  = 2.0;
+
+$THINKUP_CFG['debug']                     = true;
+
+$THINKUP_CFG['enable_profiler']           = false;
+
+// Set this to true if you want your PDO object's database connection's charset to be explicitly set to utf8.
+// If false (or unset), the database connection's charset will not be explicitly set.
+$THINKUP_CFG['set_pdo_charset']           = false;
+
+//Test database override: Set this to run tests against the tests database
+if ((isset($_SESSION["MODE"]) && $_SESSION["MODE"] == "TESTS") || getenv("MODE")=="TESTS") {
+    $THINKUP_CFG['db_user']                   = 'your_test_database_username';
+    $THINKUP_CFG['db_password']               = 'your_test_database_password';
+    $THINKUP_CFG['db_name']                   = 'your_test_database_name'; //by default, thinkup_tests
+}
