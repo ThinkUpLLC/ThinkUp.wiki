@@ -23,6 +23,7 @@ This is the file system path to the /thinkup/ folder.
 
 * Configuration variable: `$THINKUP_CFG['source_root_path']`
 * Default value:  `/your-server-path-to/thinkup/`
+
 ** Note -- that is _literally_ the default value for server directory, so if it's not changed, your ThinkUp install won't work correctly.
 
 ### Your timezone
