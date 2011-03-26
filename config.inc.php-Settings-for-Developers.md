@@ -2,7 +2,7 @@
 
 **NOTE: ** These settings for the `config.inc.php` file are probably only used if you're **troubleshooting** or **doing development** on ThinkUp.
 
-* Also see: [[config.inc.php settings]] for standard ThinkUp configuration.
+* Also see: [[config.inc.php Settings]] for standard ThinkUp configuration.
 
 ### Log Location
 Putting in a file system path for this setting will cause ThinkUp to start logging all of its activity in detail, which can be very helpful for debugging errors or if you just want more information on what's going on. Also see [[Enable the crawler's verbose developer log]]
