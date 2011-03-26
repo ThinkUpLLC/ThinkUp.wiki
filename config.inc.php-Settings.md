@@ -4,7 +4,7 @@
 
 ## Application Settings
 
-These affect the configuration of your entire ThinkUp install.
+These affect the behavior and appearance of your ThinkUp install.
 
 ### Application title
 This is the name ThinkUp uses as a title on public-facing parts of its user interface. Changing this value lets you rebrand ThinkUp to whatever you'd like to call it.
@@ -25,7 +25,7 @@ This is the file system path to the /thinkup/ folder. Note: The value listed her
 * Default value:  `/your-server-path-to/thinkup/`
 
 ### Your timezone
-Ugh. Los Angeles. You can see [[http://www.php.net/manual/en/timezones.php PHP's list of timezone values]].
+Ugh. Los Angeles. You can see [PHP's list of timezone values](http://www.php.net/manual/en/timezones.php).
 
 * Configuration variable: `$THINKUP_CFG['timezone']`
 * Default value: `America/Los_Angeles`
@@ -42,22 +42,45 @@ The crawler collects new updates from your networks. This value sets the minimum
 * Configuration variable: `$THINKUP_CFG['rss_crawler_refresh_rate']`
 * Configuration variable: `20`
 
-/************************************************/
-/***  DATABASE CONFIG                         ***/
-/************************************************/
+## Database Settings
 
-$THINKUP_CFG['db_host']                   = 'localhost'; //On a shared host? Try mysql.yourdomain.com, or see your web host's documentation.
-$THINKUP_CFG['db_type']                   = 'mysql';
-$THINKUP_CFG['db_user']                   = 'your_database_username';
-$THINKUP_CFG['db_password']               = 'your_database_password';
-$THINKUP_CFG['db_name']                   = 'your_thinkup_database_name';
-$THINKUP_CFG['db_socket']                 = '';
-$THINKUP_CFG['db_port']                   = '';
-$THINKUP_CFG['table_prefix']              = 'tu_';
+These are the fundamental settings for how ThinkUp stores your data.
 
-/************************************************/
-/***  DEVELOPER CONFIG                        ***/
-/************************************************/
+### Core Database Settings
+
+For many web hosts, you may have to change the first variable's default of "localhost" into something specific to your account. This information should be on the same web page or email that you get your password and other database information from.
+
+* Configuration variable: `$THINKUP_CFG['db_host']`
+* Default value: `localhost`
+
+* Configuration variable: `$THINKUP_CFG['db_type']`
+* Default value: `mysql`
+
+* Configuration variable: `$THINKUP_CFG['db_user']`
+* Default value: `your_database_username`
+
+* Configuration variable: `$THINKUP_CFG['db_password']`
+* Default value: `your_database_password`
+
+* Configuration variable: `$THINKUP_CFG['db_name'] `
+* Default value: `your_thinkup_database_name`
+
+### Advanced Database Settings
+
+The first two values are blank by default.
+
+* Configuration variable: `$THINKUP_CFG['db_socket']`
+* Default value: _none_
+
+* Configuration variable: `$THINKUP_CFG['db_port']`
+* Default value: _none_
+
+* Configuration variable: `$THINKUP_CFG['table_prefix']`
+* Default value: `tu_`
+
+## Developer configuration settings
+
+These settings are probably only used if you're troubleshooting or doing development on ThinkUp.
 
 // Full server path to crawler.log.
 $THINKUP_CFG['log_location']              = false;
