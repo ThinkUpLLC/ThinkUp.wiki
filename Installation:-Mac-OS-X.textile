@@ -78,10 +78,6 @@ Before we install ThinkUp, we need to change the permissions on the ThinkUp fold
 
 <code>chmod -R 777 /applications/mamp/htdocs/thinkup/</code> then hit <code>return</code>. This makes sure that all files and folders in the ThinkUp folder will have full read, write and execute access.
 
-Copy config.sample.inc.php to config.inc.php. Open config.inc.php in your text editor of choice and add this line:
-
-<code>$THINKUP_CFG['repair'] = true;</code> somewhere before the end of the file and save the file. This will future-proof your install for any database repairs.
-
 h2(#tu-install). Install ThinkUp
 
 Open your favorite web browser and go to this address:
@@ -89,6 +85,10 @@ Open your favorite web browser and go to this address:
 <code>http://127.0.0.1:8888/thinkup/install/</code>
 
 That will start you on the process for installing ThinkUp.
+
+Last item: Open config.inc.php in your text editor of choice and add this line:
+
+<code>$THINKUP_CFG['repair'] = true;</code> somewhere before the end of the file and save the file. This will future-proof your install for any database repairs.
 
 h2(#notes). Other Notes
 
