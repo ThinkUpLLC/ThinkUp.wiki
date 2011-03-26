@@ -57,6 +57,14 @@ Go to the area "Create New Database". Type <code>tt_thinkup_db</code> in the tex
 <div style="text-align: center">
 <a href="http://www.flickr.com/photos/dmgallo/5033975439/" title="Create ThinkUp db by dmgallo, on Flickr"><img src="http://farm5.static.flickr.com/4124/5033975439_3d912211c9.jpg" width="443" height="50" alt="Create ThinkUp db" /></a><p>Figure 2.2 Create ThinkUp Database</p></div>
 
+Find the build-db_mysql.sql file and load (source) it into the database.
+
+<div style="text-align: center">
+<a href="http://www.flickr.com/photos/innovationcreation/5561182707/" title="import thinkup sql setup file by jlblue, on Flickr"><img src="http://farm6.static.flickr.com/5142/5561182707_d210aec2eb.jpg" width="500" height="154" alt="import thinkup sql setup file" /></a><p>Figure 2.2.1 Source ThinkUp Database SQL Setup File</p></div>
+
+<div style="text-align: center">
+<a href="http://www.flickr.com/photos/innovationcreation/5561757840/" title="find thinkup sql setup by jlblue, on Flickr"><img src="http://farm6.static.flickr.com/5223/5561757840_76727b07c0.jpg" width="500" height="270" alt="find thinkup sql setup" /></a><p>Figure 2.2.2 Find ThinkUp Database SQL Setup File for sourcing</p></div>
+
 _*A brief word on security:* MAMP installs with default passwords. This install guide is not yet going to go through the process of changing passwords, because that could potentially make it more difficult to install ThinkUp. Eventually, we will try to add in that process. If you are going to try and expose your computer to the outside world, you REALLY need to change these to something more secure._
 
 TODO: Changing passwords in MAMP & setting up the config files to recognize the new passwords.
