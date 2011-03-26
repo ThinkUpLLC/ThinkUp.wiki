@@ -2,12 +2,12 @@
 
 * **Core Developer Configuration Settings:** These are the basic changes you can make to get more insights and information about your ThinkUp application and environment.
 * **Database Settings for Running Tests:** You'll need to define database connection information for ThinkUp to use if you want to run the code test suite without disturbing your real application data.
-* Also see: [[config.inc.php Settings]] for standard ThinkUp configuration.
+* Also see: [[Configuration: config.inc.php Settings]] for standard ThinkUp configuration.
 
 ## Core Developer Configuration Settings
 
 ### Log Location
-Putting in a file system path for this setting will cause ThinkUp to start logging all of its activity in detail, which can be very helpful for debugging errors or if you just want more information on what's going on. Also see [[Enable the crawler's verbose developer log]]
+Putting in a file system path for this setting will cause ThinkUp to start logging all of its activity in detail, which can be very helpful for debugging errors or if you just want more information on what's going on. Also see [[Configuration:-Enable-the-crawler's-verbose-developer-log]]
 
 * Configuration variable: `$THINKUP_CFG['log_location']`
 * Default value: `false`
