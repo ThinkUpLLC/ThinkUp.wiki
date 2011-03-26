@@ -20,22 +20,26 @@ Enter the public path of thinkup's /webapp/ folder on your web server. (For exam
 
 ### Application's server directory
 This is the file system path to the /thinkup/ folder.
+
 * Configuration variable: `$THINKUP_CFG['source_root_path']`
 * Default value:  `/your-server-path-to/thinkup/`
 ** Note -- that is _literally_ the default value for server directory, so if it's not changed, your ThinkUp install won't work correctly.
 
 ### Your timezone
 Ugh. Los Angeles. You can see [[PHP's list of timezone values http://www.php.net/manual/en/timezones.php]].
+
 * Configuration variable: `$THINKUP_CFG['timezone']`
 * Default value: `America/Los_Angeles`
 
 ### Smarty caching enabled
 Smarty is the templating system ThinkUp uses to cache pages in the user interface. If you'd like to disable this caching, you can set the value to false.
+
 * Configuration variable: `$THINKUP_CFG['cache_pages']`
 * Default value: `true`
 
 ### Crawler time period
 The crawler collects new updates from your networks. This value sets the minimum time in minutes that must elapse before the next crawl begins. It's set to 20 minutes by default to keep services like Twitter from getting upset by your ThinkUp install making too many requests.
+
 * Configuration variable: `$THINKUP_CFG['rss_crawler_refresh_rate']`
 * Configuration variable: `20`
 
