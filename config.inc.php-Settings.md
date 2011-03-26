@@ -19,12 +19,10 @@ Enter the public path of thinkup's /webapp/ folder on your web server. (For exam
 * Default value: `/`
 
 ### Application's server directory
-This is the file system path to the /thinkup/ folder.
+This is the file system path to the /thinkup/ folder. Note: The value listed here is _literally_ the default value for the server directory, so if it's not changed, your ThinkUp install won't work correctly.
 
 * Configuration variable: `$THINKUP_CFG['source_root_path']`
 * Default value:  `/your-server-path-to/thinkup/`
-
-** Note -- that is _literally_ the default value for server directory, so if it's not changed, your ThinkUp install won't work correctly.
 
 ### Your timezone
 Ugh. Los Angeles. You can see [[PHP's list of timezone values http://www.php.net/manual/en/timezones.php]].
