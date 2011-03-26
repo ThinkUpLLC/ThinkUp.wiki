@@ -53,7 +53,7 @@ Define these settings so that ThinkUp can make a separate database when it needs
 **IMPORTANT: **Make sure these values go within the block of code at the end of _config.inc.php_ that looks like:
 
 `if ((isset($_SESSION["MODE"]) && $_SESSION["MODE"] == "TESTS") || getenv("MODE")=="TESTS") {`
-` `
+
 `}`
 
 ### Database User Name
