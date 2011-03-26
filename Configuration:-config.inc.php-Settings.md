@@ -29,7 +29,7 @@ This is the file system path to the /thinkup/ folder. Note: The value listed her
 * Default value:  `/your-server-path-to/thinkup/`
 
 ### Your timezone
-Ugh. Los Angeles. You can see [PHP's list of timezone values](http://www.php.net/manual/en/timezones.php).
+This is your local time zone, which allows ThinkUp to show dates and times that are correct for your location. The value should be set to one of [PHP's supported timezone values](http://www.php.net/manual/en/timezones.php).
 
 * Configuration variable: `$THINKUP_CFG['timezone']`
 * Default value: `America/Los_Angeles`
