@@ -80,7 +80,7 @@ Before we install ThinkUp, we need to change the permissions on the ThinkUp fold
 
 Now open config.inc.php in your text editor of choice and add this line:
 
-<code>$THINKUP_CFG['repair'] = true;</code> somewhere before the line that reads <code>?></code> and save the file. This will future-proof your install for any database repairs.
+<code>$THINKUP_CFG['repair'] = true;</code> somewhere before the end of the file and save the file. This will future-proof your install for any database repairs.
 
 h2(#tu-install). Install ThinkUp
 
