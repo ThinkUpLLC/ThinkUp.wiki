@@ -1,8 +1,7 @@
-
 **NOTE: ** These settings for the `config.inc.php` file are probably only used if you're **troubleshooting** or **doing development** on ThinkUp.
 
-* Core Developer Configuration Settings: These are the basic changes you can make to get more insights and information about your ThinkUp application and environment.
-* Database Settings for Running Tests: You'll need to define database connection information for ThinkUp to use if you want to run the code test suite without disturbing your real application data.
+* **Core Developer Configuration Settings:** These are the basic changes you can make to get more insights and information about your ThinkUp application and environment.
+* **Database Settings for Running Tests:** You'll need to define database connection information for ThinkUp to use if you want to run the code test suite without disturbing your real application data.
 * Also see: [[config.inc.php Settings]] for standard ThinkUp configuration.
 
 ## Core Developer Configuration Settings
