@@ -1,4 +1,4 @@
-"Expert Labs":http://expertlabs.org/ has applied to be a mentor organization in "Google Summer of Code 2011":http://www.google-melange.com/. We won't find out if we've been accepted until "March 18th":http://www.google-melange.com/document/show/gsoc_program/google/gsoc2011/timeline.
+"Expert Labs":http://expertlabs.org/ has applied to be a mentor organization in "Google Summer of Code 2011":http://www.google-melange.com/. We found out on "March 18th":http://www.google-melange.com/document/show/gsoc_program/google/gsoc2011/timeline. that ThinkUp has not been selected for 2011.
 
 In the meantime, potential GSoC students can review this potential list of ThinkUp projects; if we're accepted, students will tackle a task either listed on this page or submitted to us for approval.
 
