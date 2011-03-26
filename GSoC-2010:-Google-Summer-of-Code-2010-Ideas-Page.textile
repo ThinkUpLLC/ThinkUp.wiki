@@ -1,3 +1,5 @@
+*ARCHIVED FROM 2010*
+
 "Expert Labs":http://expertlabs.org/ has been accepted as a mentor organization in "Google Summer of Code 2010":http://socghop.appspot.com/! GSoC students will tackle a ThinkUp task either listed on this page or submitted to us for approval.
 
 h1. Interested in applying? Here's what to do.
