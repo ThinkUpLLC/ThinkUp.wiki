@@ -1,6 +1,6 @@
 ## Developer configuration settings
 
-**NOTE: **These settings are probably only used if you're **troubleshooting** or **doing development** on ThinkUp.
+**NOTE: ** These settings for the `config.inc.php` file are probably only used if you're **troubleshooting** or **doing development** on ThinkUp.
 
 * Also see: [[config.inc.php settings]] for standard ThinkUp configuration.
 
