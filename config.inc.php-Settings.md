@@ -2,6 +2,8 @@
 
 `config.inc.php` is the file located in the `/webapp` directory of your ThinkUp install that defines many of the basic configuration settings that ThinkUp uses to run. If you complete the web-based installer for ThinkUp, these should automatically be defined correctly for you. If this does not work, or you want to further customize your ThinkUp installation, these are the values you can change.
 
+* **Application Settings:** Define the behavior and appearance of your ThinkUp install.
+* **Database Settings:** Define how and where ThinkUp stores your data.
 * Also see: [[config.inc.php Settings for Developers]]
 
 ## Application Settings
