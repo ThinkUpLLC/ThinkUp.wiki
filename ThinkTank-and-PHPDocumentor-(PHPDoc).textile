@@ -1,1 +1,0 @@
-Moved to [[ThinkUp and PHPDocumentor (PHPDoc)]]
