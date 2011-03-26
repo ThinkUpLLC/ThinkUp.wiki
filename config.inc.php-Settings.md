@@ -40,40 +40,58 @@ Smarty is the templating system ThinkUp uses to cache pages in the user interfac
 The crawler collects new updates from your networks. This value sets the minimum time in minutes that must elapse before the next crawl begins. It's set to 20 minutes by default to keep services like Twitter from getting upset by your ThinkUp install making too many requests.
 
 * Configuration variable: `$THINKUP_CFG['rss_crawler_refresh_rate']`
-* Configuration variable: `20`
+* Default value: `20`
 
 ## Database Settings
 
 These are the fundamental settings for how ThinkUp stores your data.
 
-### Core Database Settings
+**Core Database Settings**
 
 For many web hosts, you may have to change the first variable's default of "localhost" into something specific to your account. This information should be on the same web page or email that you get your password and other database information from.
+
+### Database Host Name
 
 * Configuration variable: `$THINKUP_CFG['db_host']`
 * Default value: `localhost`
 
+### Database Type
+
 * Configuration variable: `$THINKUP_CFG['db_type']`
 * Default value: `mysql`
+
+### Database User Name
 
 * Configuration variable: `$THINKUP_CFG['db_user']`
 * Default value: `your_database_username`
 
+### Database Password
+
 * Configuration variable: `$THINKUP_CFG['db_password']`
 * Default value: `your_database_password`
+
+### Database Name
+(This isn't your name, it's the name of the database where ThinkUp stores its information.)
 
 * Configuration variable: `$THINKUP_CFG['db_name'] `
 * Default value: `your_thinkup_database_name`
 
-### Advanced Database Settings
+**Advanced Database Settings**
 
 The first two values are blank by default.
+
+### Database Socket
 
 * Configuration variable: `$THINKUP_CFG['db_socket']`
 * Default value: _none_
 
+### Database Port
+
 * Configuration variable: `$THINKUP_CFG['db_port']`
 * Default value: _none_
+
+### Database Table Prefix
+If your ThinkUp install is sharing a database with another app that uses the same configuration, or you have more than one ThinkUp install on the same database, this prefix can be defined to keep the different applications from accidentally conflicting with each other's tables.
 
 * Configuration variable: `$THINKUP_CFG['table_prefix']`
 * Default value: `tu_`
