@@ -1,9 +1,9 @@
-h1. Gina
+h2. Gina
 * Redirect thinktankapp.com to new domain
 * Fix cron script to generate thinkupapp.com/docs/
 * Check GAnalytics and CSS/JS got transferred from thinktankapp.com to thinkupapp.com
 
-h2. Done
+h3. Done
 * Rename project on GitHub
 * Rename Google Group
 ** Post new name announcement to list
@@ -17,7 +17,7 @@ h2. Done
 * Move thinktank01.aaas.org installations to appropriate URL (keep subdomain, just change folder)
 
 
-h1. Anil
+h2. Anil
 ** Tweet new name/new handle on @anildash and on Facebook
 * Update AAAS communications about rename
 * Update GroupSystems on name change
