@@ -46,10 +46,6 @@ Gets a single post.
 
     If set to true, this flag strips the user part of the output to just the user's ID and nothing else. Defaults to false. This argument can be set to true by making it equal to either **1**, **t** or **true**.
 
-* **human_readable**
-
-    Whether or not to output human readable JSON. This affects the amount of whitespace in the result. If set to true, the JSON output will be indented and formatted in a human readable way. Defaults to false. This argument can be set to true by making it equal to either **1**, **t** or **true**.
-
 # post_retweets
 
 Gets all retweets to a post.
@@ -93,10 +89,6 @@ Gets all retweets to a post.
 * **trim_user**
 
     If set to true, this flag strips the user part of the output to just the user's ID and nothing else. Defaults to false. This argument can be set to true by making it equal to either **1**, **t** or **true**.
-
-* **human_readable**
-
-    Whether or not to output human readable JSON. This affects the amount of whitespace in the result. If set to true, the JSON output will be indented and formatted in a human readable way. Defaults to false. This argument can be set to true by making it equal to either **1**, **t** or **true**.
 
 # post_replies
 
@@ -142,10 +134,6 @@ Gets the replies to a post.
 
     If set to true, this flag strips the user part of the output to just the user's ID and nothing else. Defaults to false. This argument can be set to true by making it equal to either **1**, **t** or **true**.
 
-* **human_readable**
-
-    Whether or not to output human readable JSON. This affects the amount of whitespace in the result. If set to true, the JSON output will be indented and formatted in a human readable way. Defaults to false. This argument can be set to true by making it equal to either **1**, **t** or **true**.
-
 # related_posts
 
 Gets posts that are related to a post. By this we mean replies and retweets.
@@ -181,10 +169,6 @@ Gets posts that are related to a post. By this we mean replies and retweets.
 * **trim_user**
 
     If set to true, this flag strips the user part of the output to just the user's ID and nothing else. Defaults to false. This argument can be set to true by making it equal to either **1**, **t** or **true**.
-
-* **human_readable**
-
-    Whether or not to output human readable JSON. This affects the amount of whitespace in the result. If set to true, the JSON output will be indented and formatted in a human readable way. Defaults to false. This argument can be set to true by making it equal to either **1**, **t** or **true**.
 
 # user_posts_most_replied_to
 
@@ -222,10 +206,6 @@ Gets a user's most replied to posts.
 
     If set to true, this flag strips the user part of the output to just the user's ID and nothing else. Defaults to false. This argument can be set to true by making it equal to either **1**, **t** or **true**.
 
-* **human_readable**
-
-    Whether or not to output human readable JSON. This affects the amount of whitespace in the result. If set to true, the JSON output will be indented and formatted in a human readable way. Defaults to false. This argument can be set to true by making it equal to either **1**, **t** or **true**.
-
 # user_posts_most_retweeted
 
 Gets a user's most retweeted posts.
@@ -261,10 +241,6 @@ Gets a user's most retweeted posts.
 * **trim_user**
 
     If set to true, this flag strips the user part of the output to just the user's ID and nothing else. Defaults to false. This argument can be set to true by making it equal to either **1**, **t** or **true**.
-
-* **human_readable**
-
-    Whether or not to output human readable JSON. This affects the amount of whitespace in the result. If set to true, the JSON output will be indented and formatted in a human readable way. Defaults to false. This argument can be set to true by making it equal to either **1**, **t** or **true**.
 
 # user_posts
 
@@ -309,10 +285,6 @@ Gets a user's posts.
 * **trim_user**
 
     If set to true, this flag strips the user part of the output to just the user's ID and nothing else. Defaults to false. This argument can be set to true by making it equal to either **1**, **t** or **true**.
-
-* **human_readable**
-
-    Whether or not to output human readable JSON. This affects the amount of whitespace in the result. If set to true, the JSON output will be indented and formatted in a human readable way. Defaults to false. This argument can be set to true by making it equal to either **1**, **t** or **true**.
 
 # user_mentions
 
@@ -362,10 +334,6 @@ Gets posts that a user is mentioned in.
 
     If set to true, this flag strips the user part of the output to just the user's ID and nothing else. Defaults to false. This argument can be set to true by making it equal to either **1**, **t** or **true**.
 
-* **human_readable**
-
-    Whether or not to output human readable JSON. This affects the amount of whitespace in the result. If set to true, the JSON output will be indented and formatted in a human readable way. Defaults to false. This argument can be set to true by making it equal to either **1**, **t** or **true**.
-
 # user_questions
 
 Gets question posts by a user. This will return all of the posts a user has made that contain questions.
@@ -410,10 +378,6 @@ Gets question posts by a user. This will return all of the posts a user has made
 
     If set to true, this flag strips the user part of the output to just the user's ID and nothing else. Defaults to false. This argument can be set to true by making it equal to either **1**, **t** or **true**.
 
-* **human_readable**
-
-    Whether or not to output human readable JSON. This affects the amount of whitespace in the result. If set to true, the JSON output will be indented and formatted in a human readable way. Defaults to false. This argument can be set to true by making it equal to either **1**, **t** or **true**.
-
 # user_replies
 
 Gets the replies to a specific user.
@@ -457,7 +421,3 @@ Gets the replies to a specific user.
 * **trim_user**
 
     If set to true, this flag strips the user part of the output to just the user's ID and nothing else. Defaults to false. This argument can be set to true by making it equal to either **1**, **t** or **true**.
-
-* **human_readable**
-
-    Whether or not to output human readable JSON. This affects the amount of whitespace in the result. If set to true, the JSON output will be indented and formatted in a human readable way. Defaults to false. This argument can be set to true by making it equal to either **1**, **t** or **true**.
