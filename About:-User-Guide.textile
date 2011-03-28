@@ -35,8 +35,10 @@ The following installation guides are available:
 
 * [[Installing ThinkUp]]: The recommended installation guide. Just run the PHP code and you're ready to go. Make sure you double check the hardware requirements first!
 
-* [[Installation: Dreamhost]]
+For more detail, there are platform-specific installation documents, but these can be slightly out of date.
+
 * [[Installation: Amazon EC2]]
+* [[Installation: Dreamhost]]
 * [[Installation: Windows]]
 * [[Installation: Mac OS X]]
 
