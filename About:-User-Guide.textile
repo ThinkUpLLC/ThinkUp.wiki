@@ -1,4 +1,4 @@
-h3. Applies to ThinkUp 0.5 (Beta 5)
+h3. Applies to ThinkUp 0.9 (Beta 9)
 Last revised: 11/29/2010
 
 h1. Introduction
@@ -33,7 +33,7 @@ h1. Installation
 
 The following installation guides are available:
 
-* [[README installation instructions|http://github.com/ginatrapani/ThinkUp/blob/master/README.md]] (The recommended installation guide. Just run the PHP code and you're ready to go. Make sure you double check the hardware requirements first!)
+* [[Installing ThinkUp]]: The recommended installation guide. Just run the PHP code and you're ready to go. Make sure you double check the hardware requirements first!
 
 * [[Installation: Dreamhost]]
 * [[Installation: Amazon EC2]]
