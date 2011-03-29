@@ -1,3 +1,4 @@
+h1. ThinkUp: a social media insights engine
 
 !http://thinkupapp.com/assets/img/thinkup-logo.png!:http://thinkupapp.com
 
