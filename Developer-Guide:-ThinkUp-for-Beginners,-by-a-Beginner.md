@@ -1,0 +1,1 @@
+Moved to here: [[Developer Guide: ThinkUp for Beginners by a Beginner]]
