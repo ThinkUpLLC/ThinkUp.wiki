@@ -22,7 +22,7 @@ h2. Get Acquainted
 
 * "ThinkUp Source Code documentation":http://thinkupapp.com/docs/ -- Familiarize Yourself with ThinkUp's Objects and Interfaces using our PHPDocumentor-based, auto-generated source code docs.
 * [[Developer Guide: ThinkUp's Model-View-Controller Implementation]] -- See how ThinkUp implements the MVC design pattern.
-* [[Developer Guide: ThinkUp for Beginners, by a Beginner]]
+* [[Developer Guide: ThinkUp for Beginners by a Beginner]]
 
 h2. Get Set Up
 
