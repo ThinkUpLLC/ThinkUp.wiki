@@ -6,7 +6,9 @@ The ThinkUp Post API is still a work in progress but it has reached a stage wher
 
 The file to query for API results is located in <thinkup>/webapp/api/v1/post.php. There are a number of API call "types" and these can be specified in the "type" GET variable. Different API call types have their own set of required and optional parameters. Some of these are mapped to work in exactly the same way as the Twitter API but some are ThinkUp specific.
 
-The output from the API is going to be modelled to look as much like the [[Twitter Mentions API|http://dev.twitter.com/doc/get/statuses/mentions]] as possible. This, however, is still a work in progress.
+The output from the API is going has been modelled to look as much like the [[Twitter Mentions API|http://dev.twitter.com/doc/get/statuses/mentions]] as possible. Any ThinkUp specific data can be found in a "thinkup" variable in each post and user when the output has been JSON decoded.
+
+**Important:** The ThinkUp API currently does not support any authentication methods. Because of this, you will not be able to query for protected posts using the API. The API will only return posts that are publicly visible on Twitter.
 
 ## How do I use it?
 
@@ -14,9 +16,15 @@ Using it is quite simple. Let's say you wanted to make an API call of type "user
 
 `http://example.com/your_thinkup_install/webapp/api/v1/post.php?type=user_posts&username=samwhoo`
 
-And that will output the latest 20 posts made by samwhoo. 
+And that will output the latest 20 posts made by samwhoo (as the default number of posts to return is 20).
 
-# API Call Types
+## Consistency
+
+Unlike the Twitter API, the ThinkUp API tries its best to return to you the same format of data for every call to the API. The format that posts (tweets) are returned in remains consistent regardless of what API call you are making.
+
+This [[Anatomy of a Tweet|http://www.scribd.com/doc/30146338/map-of-a-tweet]] pdf is what was following when determining the fields to use and what data to put in them. It's a very good start for anyone wishing to learn the Twitter or ThinkUp API.
+
+## API Call Types
 
 * [[Post|The ThinkUp Post API: Post]]
 * [[Post Retweets|The ThinkUp Post API: Post Retweets]]
@@ -29,3 +37,10 @@ And that will output the latest 20 posts made by samwhoo.
 * [[User Questions|The ThinkUp Post API: User Questions]]
 * [[User Replies|The ThinkUp Post API: User Replies]]
 * [[User Posts in Range|The ThinkUp Post API: User Posts in Range]]
+
+## Error types
+
+* [[NotFoundException|The ThinkUp API: NotFoundException]]
+* [[APICallTypeNotRecognised|The ThinkUp API: APICallTypeNotRecognised]]
+* [[UserNotFoundException|The ThinkUp API: UserNotFoundException]]
+* [[RequiredArgumentMissingException|The ThinkUp API: RequiredArgumentMissingException]]
