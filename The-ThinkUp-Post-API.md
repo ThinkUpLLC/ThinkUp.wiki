@@ -22,7 +22,7 @@ And that will output the latest 20 posts made by samwhoo (as the default number 
 
 Unlike the Twitter API, the ThinkUp API tries its best to return to you the same format of data for every call to the API. The format that posts (tweets) are returned in remains consistent regardless of what API call you are making.
 
-This [[Anatomy of a Tweet|http://www.scribd.com/doc/30146338/map-of-a-tweet]] pdf is what was following when determining the fields to use and what data to put in them. It's a very good start for anyone wishing to learn the Twitter or ThinkUp API.
+This [[Anatomy of a Tweet|http://www.scribd.com/doc/30146338/map-of-a-tweet]] pdf is what was followed when determining the fields to use and what data to put in them. It's a very good start for anyone wishing to learn the Twitter or ThinkUp API.
 
 ## API Call Types
 
