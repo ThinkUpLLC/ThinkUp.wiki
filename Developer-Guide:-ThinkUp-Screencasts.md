@@ -12,7 +12,7 @@ Concepts: SQL migrations, generating build-db_mysql.sql programmatically using t
 
 ## How to use a Data Access Object
 
-Use a DAO to insert, update, or delete data from the ThinkUp data store. For example, add an "incrementFailedLogins" method on the OwnerDAO.
+Use a DAO to insert, update, or delete data from the ThinkUp data store. For example, add an "incrementFailedLogins" method on the OwnerDAO and write tests for its use.
 
 Concepts: DAOs, DAO interfaces, the DAO factory, and tests; in general, ThinkUp's layer of abstraction for database agnosticism.
 
