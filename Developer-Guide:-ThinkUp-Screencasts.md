@@ -1,6 +1,6 @@
 A video tutorial of a developer performing a task can be a lot more informative and fun than reading a how-to, so the ThinkUp developer community hopes to produce a series of screencasts.
 
-Each screencast should be between short and to the point. Each should complete a single, small, real-world task in between 1 and 5 minutes. (Screencasting software recommendation: ScreenFlow for Mac.)
+Each screencast should be between short and to the point. Each should complete a single, small, real-world task and run between 3 and 5 minutes. (Screencasting software recommendation: ScreenFlow for Mac.)
 
 While we haven't recorded one yet, here's an initial draft of possible episode topics for a series of ThinkUp Developer Screencasts.
 
