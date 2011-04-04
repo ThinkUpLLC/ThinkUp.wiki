@@ -24,6 +24,10 @@ Unlike the Twitter API, the ThinkUp API tries its best to return to you the same
 
 This [[Anatomy of a Tweet|http://www.scribd.com/doc/30146338/map-of-a-tweet]] pdf is what was followed when determining the fields to use and what data to put in them. It's a very good start for anyone wishing to learn the Twitter or ThinkUp API.
 
+## Facebook Support
+
+As of this moment, you **can** use the API to search for Facebook posts but it is untested and experimental. The aim of this first iteration of the API was to nail Twitter support. 
+
 ## API Call Types
 
 * [[Post|The ThinkUp Post API: Post]]
