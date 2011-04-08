@@ -4,17 +4,20 @@ h1. ThinkUp: a social media insights engine
 
 "ThinkUp":http://thinkupapp.com is an installable PHP/MySQL application that archives your and your friends' activity on Twitter, Facebook and beyond and helps you harvest new ideas from those conversations. If you're testing or developing ThinkUp and have information to share, be bold but not reckless: please add to and update the pages in this wiki. 
 
-h2. ThinkUp for Users
+h1. ThinkUp for Users
 
-p. Interested in trying ThinkUp?
+p. *Getting Started*
 
-* "*Download the latest release*":http://github.com/ginatrapani/thinkup/downloads
+* Interested in trying ThinkUp? "*Download the latest release*":http://github.com/ginatrapani/thinkup/downloads
 ** Unzip the package into a web-accessible folder on your web server, and run the web-based installer to get started.
+* Start with the [[User Guide|About: User Guide]].
+* Having trouble? Try [[About: Troubleshooting Common Problems and Solutions]].
 
-* Start with the [[User Guide|About: User Guide]]
-* Trouble? Try [[About: Troubleshooting Common Problems and Solutions]]
+p. *Experimental Plugins*
 
-Want to know what's new in our recent releases? Check out the release notes:
+* Learn about the alpha [[Twitter Realtime Plugin]].
+
+p. *Release Notes: What's new?*
 
 * "Beta 0.9 Release Notes":http://groups.google.com/group/thinkupapp/browse_thread/thread/71a3bc3c8f9f14f?hl=en_US (17 Mar 2011)
 * "Beta 0.8 Release Notes":http://groups.google.com/group/thinkupapp/browse_thread/thread/6931355e49a546f5 (28 Jan 2011)
@@ -26,9 +29,11 @@ Want to know what's new in our recent releases? Check out the release notes:
 * "Beta 0.2 Release notes":http://groups.google.com/group/thinkupapp/browse_thread/thread/b384ccfce40ff7fc (4 Oct 2010)
 * "Beta 0.1 Release Notes":http://groups.google.com/group/thinkupapp/browse_thread/thread/879316197e4aeb7a/17d32d0a80712dc8 (27 Sept 2010)
 
-h2. ThinkUp for Developers
+h1. ThinkUp for Developers
 
-p. Want to contribute to ThinkUp? Head straight to the [[Developer Guide]].
+p. *Want to contribute to ThinkUp?*
+
+* Head straight to the [[Developer Guide]].
 
 h1. ThinkUp Vitals
 
