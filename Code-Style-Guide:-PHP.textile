@@ -1,4 +1,4 @@
-p. This is the Code Style guide for PHP. See the main [[Code Style Guide]] page for other languages.
+p. This is the Code Style guide for PHP. See the main [[Code Style Guide]] page for general guidelines and guides specific to other languages.
 
 p. Assume we're using "the Drupal PHP coding style":http://drupal.org/coding-standards unless otherwise noted here.
 
