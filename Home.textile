@@ -4,16 +4,6 @@ h1. ThinkUp: a social media insights engine
 
 "ThinkUp":http://thinkupapp.com is an installable PHP/MySQL application that archives your and your friends' activity on Twitter, Facebook and beyond and helps you harvest new ideas from those conversations. If you're testing or developing ThinkUp and have information to share, be bold but not reckless: please add to and update the pages in this wiki. 
 
-h1. ThinkUp for Users
-
-p. *Getting Started*
-
-* Interested in trying ThinkUp? "*Download the latest release*":http://github.com/ginatrapani/thinkup/downloads
-** Unzip the package into a web-accessible folder on your web server, and run the web-based installer to get started.
-* Start with the [[User Guide|About: User Guide]].
-* Having trouble? Try [[About: Troubleshooting Common Problems and Solutions]].
-
-
 h1. ThinkUp Vitals
 
 p. Where to find everything you need to know about ThinkUp:
@@ -22,8 +12,15 @@ p. Where to find everything you need to know about ThinkUp:
 * "ThinkUp downloads":http://github.com/ginatrapani/thinkup/downloads
 * "ThinkUp community mailing list":http://groups.google.com/group/thinkupapp
 
+h1. About ThinkUp
 
-h1. About ThinkUp:
+p. *Getting Started*
+
+* Interested in trying ThinkUp? "*Download the latest release*":http://github.com/ginatrapani/thinkup/downloads
+** Unzip the package into a web-accessible folder on your web server, and run the web-based installer to get started.
+* Start with the [[User Guide|About: User Guide]].
+* Having trouble? Try [[Troubleshooting Common Problems and Solutions|About: Troubleshooting Common Problems and Solutions]].
+
 
 <a href="About:-ThinkUp-Roadmap">Roadmap</a>  &bull; <a href="About:-ThinkUp-Inspirations">Inspirations</a> &bull; <a href="About:-User-Guide">User Guide</a> &bull; <a href="IRC">IRC</a> 
 
