@@ -42,6 +42,7 @@ h2. Help
 
 * <a href="About:-Troubleshooting-Common-Problems-and-Solutions">Troubleshooting Common Problems and Solutions</a>
 * <a href="IRC">IRC</a>
+* "ThinkUp community mailing list":http://groups.google.com/group/thinkupapp
 
 h3. Error messages:
 
