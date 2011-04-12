@@ -21,13 +21,7 @@ p. Where to find everything you need to know about ThinkUp:
 * "ThinkUp application homepage":http://thinkupapp.com
 * "ThinkUp downloads":http://github.com/ginatrapani/thinkup/downloads
 * "ThinkUp community mailing list":http://groups.google.com/group/thinkupapp
-* "ThinkUp developer mailing list":http://groups.google.com/a/expertlabs.org/group/thinkup-dev
-* "ThinkUp IRC channel":https://github.com/ginatrapani/ThinkUp/wiki/IRC
-* "ThinkUp code repository":http://github.com/ginatrapani/thinkup
-* "ThinkUp bug tracker and to-do list":http://github.com/ginatrapani/thinkup/issues
-* "ThinkUp code documentation":http://thinkupapp.com/docs/
-* [[About: ThinkUp Inspirations]]
-* [[About: ThinkUp Roadmap]]
+
 
 h1. About ThinkUp:
 
@@ -66,6 +60,12 @@ h3. Error messages:
 
 
 h1. ThinkUp for Developers
+
+* "ThinkUp developer mailing list":http://groups.google.com/a/expertlabs.org/group/thinkup-dev
+* "ThinkUp IRC channel":https://github.com/ginatrapani/ThinkUp/wiki/IRC
+* "ThinkUp code repository":http://github.com/ginatrapani/thinkup
+* "ThinkUp bug tracker and to-do list":http://github.com/ginatrapani/thinkup/issues
+* "ThinkUp code documentation":http://thinkupapp.com/docs/
 
 <a href="About:-Working-with-ThinkUp-and-Git">Working with ThinkUp and Git</a> &bull; <a href="Design-Patterns">Design Patterns</a> &bull; <a href="ThinkUp-and-PHPDocumentor-(PHPDoc)">ThinkUp and PHPDocumentor (PHPDoc)</a> &bull; <a href="Configuration:-config.inc.php-Settings-for-Developers">config.inc.php Settings for Developers</a> &bull; <a href="Configuration:-Enable-the-crawler's-verbose-developer-log">Enable the crawler's verbose developer log</a> 
 
