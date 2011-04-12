@@ -10,22 +10,19 @@ h1. ThinkUp: a social media insights engine
 * "ThinkUp downloads":http://github.com/ginatrapani/thinkup/downloads
 * "ThinkUp community mailing list":http://groups.google.com/group/thinkupapp
 
-h1. About ThinkUp
-
-p. *Getting Started*
+h1. Getting Started
 
 # "*Download the latest release*":http://github.com/ginatrapani/thinkup/downloads
 # Follow the [[User Guide|About: User Guide]].
-# Try [[Troubleshooting Common Problems and Solutions|About: Troubleshooting Common Problems and Solutions]] if you have trouble
-
-
-<a href="About:-ThinkUp-Roadmap">Roadmap</a>  &bull; <a href="About:-ThinkUp-Inspirations">Inspirations</a> &bull; <a href="IRC">IRC</a> 
+# Try [[Troubleshooting Common Problems and Solutions|About: Troubleshooting Common Problems and Solutions]] or join <a href="IRC">IRC</a> if you have trouble
 
 h3. *<a href="Installing-ThinkUp">How To Install ThinkUp</a>*
 
 Additional details: <a href="Installation:-Amazon-EC2">Amazon EC2</a> &bull; <a href="Installation:-Dreamhost">Dreamhost</a> &bull; <a href="Installation:-Local-Computer">Local Computer</a> &bull; <a href="Installation:-Mac-OS-X">Mac OS X</a> &bull; <a href="Installation:-Windows">Windows</a>
 
-h3. *Release Notes: What's new?*
+h3. About The Platform
+
+<a href="About:-ThinkUp-Roadmap">Roadmap</a>  &bull; <a href="About:-ThinkUp-Inspirations">Inspirations</a> &bull;  
 
 * "Beta 0.9 Release Notes":http://groups.google.com/group/thinkupapp/browse_thread/thread/71a3bc3c8f9f14f?hl=en_US (17 Mar 2011)
 * "Beta 0.8 Release Notes":http://groups.google.com/group/thinkupapp/browse_thread/thread/6931355e49a546f5 (28 Jan 2011)
