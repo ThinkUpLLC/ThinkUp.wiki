@@ -18,7 +18,7 @@ h1. Getting Started
 
 h3. *<a href="Installing-ThinkUp">How To Install ThinkUp</a>*
 
-* Additional details: <a href="Installation:-Amazon-EC2">Amazon EC2</a> &bull; <a href="Installation:-Dreamhost">Dreamhost</a> &bull; <a href="Installation:-Local-Computer">Local Computer</a> &bull; <a href="Installation:-Mac-OS-X">Mac OS X</a> &bull; <a href="Installation:-Windows">Windows</a>
+* Additional details: <a href="wiki/Installation:-Amazon-EC2">Amazon EC2</a> &bull; <a href="Installation:-Dreamhost">Dreamhost</a> &bull; <a href="Installation:-Local-Computer">Local Computer</a> &bull; <a href="Installation:-Mac-OS-X">Mac OS X</a> &bull; <a href="Installation:-Windows">Windows</a>
 
 h3. About The Platform
 
