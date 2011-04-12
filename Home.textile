@@ -29,10 +29,6 @@ p. Where to find everything you need to know about ThinkUp:
 * [[About: ThinkUp Inspirations]]
 * [[About: ThinkUp Roadmap]]
 
-p. Thanks for your interest. It is nice to be nice.
-
-***
-
 h1. About ThinkUp:
 
 <a href="About:-ThinkUp-Roadmap">Roadmap</a>  &bull; <a href="About:-ThinkUp-Inspirations">Inspirations</a> &bull; <a href="About:-User-Guide">User Guide</a> &bull; <a href="IRC">IRC</a> 
@@ -102,3 +98,6 @@ h2. <a href="The-ThinkUp-Post-API">The ThinkUp Post API</a>
 * <a href="The-ThinkUp-Post-API:-User-Posts-in-Range">User Posts in Range</a> 
 * <a href="The-ThinkUp-Post-API:-User-Questions">User Questions</a> 
 * <a href="The-ThinkUp-Post-API:-User-Replies">User Replies</a> 
+
+***
+p. Thanks for your interest. It is nice to be nice.
