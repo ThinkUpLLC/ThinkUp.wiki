@@ -29,11 +29,6 @@ p. *Release Notes: What's new?*
 * "Beta 0.2 Release notes":http://groups.google.com/group/thinkupapp/browse_thread/thread/b384ccfce40ff7fc (4 Oct 2010)
 * "Beta 0.1 Release Notes":http://groups.google.com/group/thinkupapp/browse_thread/thread/879316197e4aeb7a/17d32d0a80712dc8 (27 Sept 2010)
 
-h1. ThinkUp for Developers
-
-p. *Want to contribute to ThinkUp?*
-
-* Head straight to the [[Developer Guide]].
 
 h1. ThinkUp Vitals
 
@@ -51,3 +46,63 @@ p. Where to find everything you need to know about ThinkUp:
 * [[About: ThinkUp Roadmap]]
 
 p. Thanks for your interest. It is nice to be nice.
+
+***
+
+h1. About ThinkUp:
+
+<a href="About:-ThinkUp-Roadmap">Roadmap</a>  &bull; <a href="About:-ThinkUp-Inspirations">Inspirations</a> &bull; <a href="About:-User-Guide">User Guide</a> &bull; <a href="IRC">IRC</a> 
+
+h2. Installing ThinkUp 
+
+*<a href="Installing-ThinkUp">How To Install ThinkUp</a>* Additional details: <a href="Installation:-Amazon-EC2">Amazon EC2</a> &bull; <a href="Installation:-Dreamhost">Dreamhost</a> &bull; <a href="Installation:-Local-Computer">Local Computer</a> &bull; <a href="Installation:-Mac-OS-X">Mac OS X</a> &bull; <a href="Installation:-Windows">Windows</a>
+
+h2. Configuration
+
+<a href="Configuration:-Twitter">Twitter</a> &bull; <a href="Configuration:-Facebook">Facebook</a> &bull; <a href="Configuration:-config.inc.php-Settings">config.inc.php Settings</a> &bull; <a href="Twitter-Realtime-Plugin">Advanced: About the Twitter Realtime Plugin</a> &bull; <a href="Twitter-Realtime-Plugin:-Configuring-and-Running">Advanced: Configuring the Twitter Realtime Plugin</a> 
+
+h2. Help
+
+<a href="About:-Troubleshooting-Common-Problems-and-Solutions">Troubleshooting Common Problems and Solutions</a>
+
+h3. Error messages:
+
+* <a href="Help:--sorry,-registration-is-closed-on-this-thinkup-installati...">Sorry, registration is closed on this ThinkUp installation.</a> 
+* <a href="Help:-ThinkUp-is-currently-in-the-process-of-upgrading">ThinkUp is currently in the process of upgrading</a> 
+* <a href="Help:-you-must-log-in-to-do-this">You must log in to do this.</a> 
+* <a href="%22ThinkUp-is-currently-in-the-process-of-upgrading%22">&quot;ThinkUp is currently in the process of upgrading&quot;</a> 
+
+
+h1. ThinkUp for Developers
+
+<a href="About:-Working-with-ThinkUp-and-Git">Working with ThinkUp and Git</a> &bull; <a href="Design-Patterns">Design Patterns</a> &bull; <a href="ThinkUp-and-PHPDocumentor-(PHPDoc)">ThinkUp and PHPDocumentor (PHPDoc)</a> &bull; <a href="Configuration:-config.inc.php-Settings-for-Developers">config.inc.php Settings for Developers</a> &bull; <a href="Configuration:-Enable-the-crawler's-verbose-developer-log">Enable the crawler's verbose developer log</a> 
+
+h2. <a href="Code-Style-Guide">Code Style Guide</a>
+
+<a href="Code-Style-Guide:-CSS">CSS</a>  &bull; <a href="Code-Style-Guide:-HTML">HTML</a> &bull; <a href="Code-Style-Guide:-JavaScript">JavaScript</a>  &bull; <a href="Code-Style-Guide:-PHP">PHP</a> &bull; <a href="Code-Style-Guide:-Smarty-Template-Language">Smarty</a> &bull; <a href="Code-Style-Guide:-SQL">SQL</a>
+
+h2. <a href="Developer-Guide">ThinkUp Developer Guide</a>
+
+<a href="Developer-Guide:-Data-Access-Objects-(DAO's)">Data Access Objects (DAO's)</a> &bull; <a href="Developer-Guide:-File-Naming-Conventions">File Naming Conventions</a> &bull; <a href="Developer-Guide:-Get-the-Source-Code-from-GitHub-and-Keep-It-Updated">Get the Source Code from GitHub and Keep It Updated</a> &bull; <a href="Developer-Guide:-Git-Tips">Git Tips</a>  &bull; <a href="Developer-Guide:-How-to-Change-the-Database-Structure">How to Change the Database Structure</a>  &bull; <a href="Developer-Guide:-How-to-Write-Great-Unit-Tests">How to Write Great Unit Tests</a> &bull; <a href="Developer-Guide:-Manually-Installing-ThinkUp-for-Development-Purposes">Manually Installing ThinkUp for Development Purposes</a>  &bull; <a href="Developer-Guide:-Pull-Request-Checklist">Pull Request Checklist</a> &bull; <a href="Developer-Guide:-Setting-Up-Eclipse-PDT">Setting Up Eclipse PDT</a> &bull; <a href="Developer-Guide:-ThinkUp-for-Beginners-by-a-Beginner">ThinkUp for Beginners by a Beginner</a> &bull; <a href="Developer-Guide:-ThinkUp-for-Beginners,-by-a-Beginner">ThinkUp for Beginners, by a Beginner</a> &bull; <a href="Developer-Guide:-ThinkUp-Screencasts">ThinkUp Screencasts</a> &bull; <a href="Developer-Guide:-ThinkUp's-Model-View-Controller-Implementation">ThinkUp's Model View Controller (MVC) Implementation</a> 
+
+h2. <a href="Plugins:-Developer-Guide">Plugins: Developer Guide</a>
+
+<a href="Plugins:-Architecture-Wishlist">Architecture Wishlist</a> &bull; <a href="Plugins:-How-to-Build-a-ThinkUp-Plugin">How to Build a ThinkUp Plugin</a> &bull; <a href="Plugins:-Simple-Plugins-to-Build">Simple Plugins to Build</a> 
+
+h2. <a href="The-ThinkUp-Post-API">The ThinkUp Post API</a>
+
+* <a href="The-ThinkUp-API:-APICallTypeNotRecognised">APICallTypeNotRecognised</a> 
+* <a href="The-ThinkUp-Post-API:-Most-Replied-to-Posts">Most Replied to Posts</a> 
+* <a href="The-ThinkUp-Post-API:-Most-Retweeted-Posts">Most Retweeted Posts</a> 
+* <a href="The-ThinkUp-API:-NotFoundException">NotFoundException</a> 
+* <a href="The-ThinkUp-Post-API:-Post">Post</a> 
+* <a href="The-ThinkUp-Post-API:-Post-Replies">Post Replies</a> 
+* <a href="The-ThinkUp-Post-API:-Post-Retweets">Post Retweets</a> 
+* <a href="The-ThinkUp-Post-API:-Related-Posts">Related Posts</a> 
+* <a href="The-ThinkUp-API:-RequiredArgumentMissingException">RequiredArgumentMissingException</a> 
+* <a href="The-ThinkUp-Post-API:-User-Mentions">User Mentions</a> 
+* <a href="The-ThinkUp-API:-UserNotFoundException">UserNotFoundException</a> 
+* <a href="The-ThinkUp-Post-API:-User-Posts">User Posts</a> 
+* <a href="The-ThinkUp-Post-API:-User-Posts-in-Range">User Posts in Range</a> 
+* <a href="The-ThinkUp-Post-API:-User-Questions">User Questions</a> 
+* <a href="The-ThinkUp-Post-API:-User-Replies">User Replies</a> 
