@@ -14,13 +14,12 @@ h1. About ThinkUp
 
 p. *Getting Started*
 
-* "*Download the latest release*":http://github.com/ginatrapani/thinkup/downloads
-** Unzip the package into a web-accessible folder on your web server, and run the web-based installer to get started.
-* Start with the [[User Guide|About: User Guide]].
-* Having trouble? Try [[Troubleshooting Common Problems and Solutions|About: Troubleshooting Common Problems and Solutions]].
+# "*Download the latest release*":http://github.com/ginatrapani/thinkup/downloads
+# Follow the [[User Guide|About: User Guide]].
+# Try [[Troubleshooting Common Problems and Solutions|About: Troubleshooting Common Problems and Solutions]] if you have trouble
 
 
-<a href="About:-ThinkUp-Roadmap">Roadmap</a>  &bull; <a href="About:-ThinkUp-Inspirations">Inspirations</a> &bull; <a href="About:-User-Guide">User Guide</a> &bull; <a href="IRC">IRC</a> 
+<a href="About:-ThinkUp-Roadmap">Roadmap</a>  &bull; <a href="About:-ThinkUp-Inspirations">Inspirations</a> &bull; <a href="IRC">IRC</a> 
 
 h3. *<a href="Installing-ThinkUp">How To Install ThinkUp</a>*
 
