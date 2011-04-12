@@ -13,22 +13,6 @@ p. *Getting Started*
 * Start with the [[User Guide|About: User Guide]].
 * Having trouble? Try [[About: Troubleshooting Common Problems and Solutions]].
 
-p. *Experimental Plugins*
-
-* Learn about the alpha [[Twitter Realtime Plugin]].
-
-p. *Release Notes: What's new?*
-
-* "Beta 0.9 Release Notes":http://groups.google.com/group/thinkupapp/browse_thread/thread/71a3bc3c8f9f14f?hl=en_US (17 Mar 2011)
-* "Beta 0.8 Release Notes":http://groups.google.com/group/thinkupapp/browse_thread/thread/6931355e49a546f5 (28 Jan 2011)
-* "Beta 0.7 Release Notes":http://groups.google.com/group/thinkupapp/browse_thread/thread/62a4cc4d6b948ff1 (27 Dec 2010)
-* "Beta 0.6 Release Notes":https://groups.google.com/forum/#topic/thinkupapp/DxuKJmAdB-c (13 Dec 2010)
-* "Beta 0.5 Release Notes":http://groups.google.com/group/thinkupapp/browse_thread/thread/4a55784c0b758a3a (22 Nov 2010)
-* "Beta 0.4 Release Notes":http://groups.google.com/group/thinkupapp/browse_thread/thread/606567695212e687 (14 Nov 2010)
-* "Beta 0.3 Release Notes":http://groups.google.com/group/thinkupapp/browse_thread/thread/fb54106f4d4bdba9 (19 Oct 2010)
-* "Beta 0.2 Release notes":http://groups.google.com/group/thinkupapp/browse_thread/thread/b384ccfce40ff7fc (4 Oct 2010)
-* "Beta 0.1 Release Notes":http://groups.google.com/group/thinkupapp/browse_thread/thread/879316197e4aeb7a/17d32d0a80712dc8 (27 Sept 2010)
-
 
 h1. ThinkUp Vitals
 
@@ -53,11 +37,23 @@ h1. About ThinkUp:
 
 <a href="About:-ThinkUp-Roadmap">Roadmap</a>  &bull; <a href="About:-ThinkUp-Inspirations">Inspirations</a> &bull; <a href="About:-User-Guide">User Guide</a> &bull; <a href="IRC">IRC</a> 
 
-h2. Installing ThinkUp 
+h3. Installing ThinkUp 
 
 *<a href="Installing-ThinkUp">How To Install ThinkUp</a>* Additional details: <a href="Installation:-Amazon-EC2">Amazon EC2</a> &bull; <a href="Installation:-Dreamhost">Dreamhost</a> &bull; <a href="Installation:-Local-Computer">Local Computer</a> &bull; <a href="Installation:-Mac-OS-X">Mac OS X</a> &bull; <a href="Installation:-Windows">Windows</a>
 
-h2. Configuration
+h3. *Release Notes: What's new?*
+
+* "Beta 0.9 Release Notes":http://groups.google.com/group/thinkupapp/browse_thread/thread/71a3bc3c8f9f14f?hl=en_US (17 Mar 2011)
+* "Beta 0.8 Release Notes":http://groups.google.com/group/thinkupapp/browse_thread/thread/6931355e49a546f5 (28 Jan 2011)
+* "Beta 0.7 Release Notes":http://groups.google.com/group/thinkupapp/browse_thread/thread/62a4cc4d6b948ff1 (27 Dec 2010)
+* "Beta 0.6 Release Notes":https://groups.google.com/forum/#topic/thinkupapp/DxuKJmAdB-c (13 Dec 2010)
+* "Beta 0.5 Release Notes":http://groups.google.com/group/thinkupapp/browse_thread/thread/4a55784c0b758a3a (22 Nov 2010)
+* "Beta 0.4 Release Notes":http://groups.google.com/group/thinkupapp/browse_thread/thread/606567695212e687 (14 Nov 2010)
+* "Beta 0.3 Release Notes":http://groups.google.com/group/thinkupapp/browse_thread/thread/fb54106f4d4bdba9 (19 Oct 2010)
+* "Beta 0.2 Release notes":http://groups.google.com/group/thinkupapp/browse_thread/thread/b384ccfce40ff7fc (4 Oct 2010)
+* "Beta 0.1 Release Notes":http://groups.google.com/group/thinkupapp/browse_thread/thread/879316197e4aeb7a/17d32d0a80712dc8 (27 Sept 2010)
+
+h3. Configuration
 
 <a href="Configuration:-Twitter">Twitter</a> &bull; <a href="Configuration:-Facebook">Facebook</a> &bull; <a href="Configuration:-config.inc.php-Settings">config.inc.php Settings</a> &bull; <a href="Twitter-Realtime-Plugin">Advanced: About the Twitter Realtime Plugin</a> &bull; <a href="Twitter-Realtime-Plugin:-Configuring-and-Running">Advanced: Configuring the Twitter Realtime Plugin</a> 
 
