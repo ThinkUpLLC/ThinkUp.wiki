@@ -40,7 +40,8 @@ h3. Configuration
 
 h2. Help
 
-<a href="About:-Troubleshooting-Common-Problems-and-Solutions">Troubleshooting Common Problems and Solutions</a>
+* <a href="About:-Troubleshooting-Common-Problems-and-Solutions">Troubleshooting Common Problems and Solutions</a>
+* <a href="IRC">IRC</a>
 
 h3. Error messages:
 
