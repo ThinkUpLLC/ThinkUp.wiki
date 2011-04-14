@@ -16,7 +16,7 @@ h1. Getting Started
 # Follow the [[User Guide|About: User Guide]].
 # Try [[Troubleshooting Common Problems and Solutions|About: Troubleshooting Common Problems and Solutions]] or join <a href="IRC">IRC</a> if you have trouble
 
-h3. *<a href="Installing-ThinkUp">How To Install ThinkUp</a>*
+h3. *[[How To Install ThinkUp|Installing Thinkup]]</a>*
 
 * Additional details: <a href="wiki/Installation:-Amazon-EC2">Amazon EC2</a> &bull; <a href="wiki/Installation:-Dreamhost">Dreamhost</a> &bull; <a href="wiki/Installation:-Local-Computer">Local Computer</a> &bull; <a href="wiki/Installation:-Mac-OS-X">Mac OS X</a> &bull; <a href="wiki/Installation:-Windows">Windows</a>
 
