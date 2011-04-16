@@ -2,6 +2,8 @@
 
 The ThinkUp Post API is still a work in progress but it has reached a stage where some formal documentation will be very useful for those helping test it and ensure that it's everything it can be. 
 
+**Keep in mind that this is not yet merged into the master branch. It is currently an experimental feature found only in [[this branch|https://github.com/samwho/ThinkUp/tree/565-post-reply-json-output]].**
+
 ## How does it work?
 
 The file to query for API results is located in <thinkup>/webapp/api/v1/post.php. There are a number of API call "types" and these can be specified in the "type" GET variable. Different API call types have their own set of required and optional parameters. Some of these are mapped to work in exactly the same way as the Twitter API but some are ThinkUp specific.
