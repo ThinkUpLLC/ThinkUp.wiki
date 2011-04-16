@@ -42,8 +42,8 @@ h3. Configuration
 
 Advanced:
 
-* <a href="Twitter-Realtime-Plugin">About the Twitter Realtime Plugin</a> 
-* <a href="Twitter-Realtime-Plugin:-Configuring-and-Running">Configuring the Twitter Realtime Plugin</a> 
+* <a href="wiki/Twitter-Realtime-Plugin">About the Twitter Realtime Plugin</a> 
+* <a href="wiki/Twitter-Realtime-Plugin:-Configuring-and-Running">Configuring the Twitter Realtime Plugin</a> 
 
 h2. Help
 
