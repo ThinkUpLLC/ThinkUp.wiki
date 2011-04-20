@@ -36,9 +36,9 @@ h3. About The Platform
 
 h3. Configuration
 
-* <a href="wiki/Configuration:-Twitter">Twitter</a>
-* <a href="wiki/Configuration:-Facebook">Facebook</a>
-* <a href="wiki/Configuration:-config.inc.php-Settings">config.inc.php Settings</a>
+* <a href="Configuration:-Twitter">Twitter</a>
+* <a href="Configuration:-Facebook">Facebook</a>
+* <a href="Configuration:-config.inc.php-Settings">config.inc.php Settings</a>
 
 Advanced:
 
