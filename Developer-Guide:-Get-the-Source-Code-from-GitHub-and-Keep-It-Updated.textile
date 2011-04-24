@@ -20,8 +20,6 @@ p. A visual representation of what a ThinkUp contributor's GitHub/git workflow s
 
 !http://farm6.static.flickr.com/5103/5650265962_584e1b3e97_b.jpg!:http://www.flickr.com/photos/unruthless/5650265962/sizes/o/
 
-!http://farm5.static.flickr.com/4012/4702060815_a1a7357768.jpg!:http://www.flickr.com/photos/ginatrapani/4702060815/sizes/l/
-
 h3. Step-by-step (the short version)
 
 # Fork on GitHub (click Fork button)
