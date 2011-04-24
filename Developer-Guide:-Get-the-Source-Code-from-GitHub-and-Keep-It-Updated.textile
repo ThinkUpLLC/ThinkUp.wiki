@@ -23,18 +23,12 @@ p. A visual representation of what a ThinkUp contributor's GitHub/git workflow s
 h3. Step-by-step (the short version)
 
 # Fork on GitHub (click Fork button)
-# Clone to computer ($ git clone git@github.com:you/ThinkUp.git )
-# Set up remote upstream ($ git remote add upstream git://github.com/ginatrapani/ThinkUp.git)
-# Branch for new issue ($ git branch 100-new-feature;git checkout 100-new-feature)
-# Develop on issue branch. _[Time passes, the originating ThinkUp repository accumulates new commits]_
-# Fetch upstream ($ git fetch upstream)
-# Rebase master ($ git checkout master; git rebase upstream/master)
-# Rebase issue branch ($ git checkout 100-new-feature; git rebase master)
-# Repeat steps 5-9 till dev is complete
-# Branch from dev branch to release candidate branch ($ git checkout 100-new-feature;git branch 100-new-feature-rc;git checkout 100-new-feature-rc)
-# Squash multiple commits into clean, descriptive tree ($ git rebase -i HEAD~5)
-# Push RC branch to GitHub ($ git push origin 100-new-feature-rc)
-# Issue pull request (Click Pull Request button) 
+# Clone to your server (<code>$ git clone git@github.com:you/ThinkUp.git</code>)
+# Set up remote upstream (<code>$ git remote add upstream git://github.com/ginatrapani/ThinkUp.git</code>)
+# Branch for new issue (<code>$ git branch ###-description; git checkout ###-description</code>) and develop on issue branch. _As time passes, the upstream ThinkUp repository accumulates new commits. Keep your working copy's master branch and issue branch up to date by periodically rebasing: fetch upstream, rebase master, rebase issue branch (<code>$ git fetch upstream; git checkout master; git rebase upstream/master; git checkout ###-description; git rebase master</code>)_
+# When development is complete, rebase one more time, then branch from dev branch to release candidate branch (<code>$ git checkout ###-description; git branch ###-description-rc; git checkout ###-description-rc</code>). Squash all _X_ commits that pertain to the issue into one clean, descriptive commit (<code>$ git rebase -i HEAD~X</code>)
+# Push release candidate branch to GitHub (<code>$ git push origin ###-description-rc</code>)
+# Issue pull request on GitHub (Click Pull Request button) 
 
 p. If you're new to git and GitHub, here's the longer version of these instructions.
 
