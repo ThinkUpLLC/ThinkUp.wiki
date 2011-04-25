@@ -2,7 +2,7 @@
 
 ThinkUp Talks is a monthly discussion among ThinkUp developers and users.  It is recorded live and available as a podcast. A brand new site, http://thinkuptalk.com is beginning to collect all the information in one place.
 
-# Listening to ThinkUp Talks
+# Listening to Recorded ThinkUp Talks
 
 ThinkUp Talks is now available on the iTunes podcast directory or you can subscribe to it in iTunes via itpc://recordings.talkshoe.com/rss31431.xml or in other podcatchers via http://recordings.talkshoe.com/rss31431.xml
 
@@ -16,7 +16,7 @@ You can read and participate in the text chat at http://webchat.freenode.net/?ch
 
 # Making your voice heard on ThinkUp Talks
 
-To speak during the recording of ThinkUp Talks, you can use Skype, a SIP client or Google Talk (Gtalk).  Please check http://thinkuptalk.com/join-live/ for the various ways to join the discussion.
+To speak during the recording of ThinkUp Talks, you can use Skype, a SIP client or Google Talk (Gtalk).  Please check http://thinkuptalk.com/join-live/ for the various ways to join the discussion. You can also leave comments via a "Call Me widget" on that page.
 
 (Geeks: The Skype number is bridged to SIP, so calling via SIP will usually be more stable and sound better, but if you use Skype a lot and have it set up properly, it's fine.)
 
