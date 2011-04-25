@@ -1,10 +1,10 @@
 # Introduction
 
-ThinkUp Talks is a monthly discussion among ThinkUp developers and users.  It is recorded live and available as a podcast.
+ThinkUp Talks is a monthly discussion among ThinkUp developers and users.  It is recorded live and available as a podcast. A brand new site, http://thinkuptalk.com is beginning to collect all the information in one place.
 
 # Listening to ThinkUp Talks
 
-ThinkUp Talks is not yet listed in the iTunes podcast directory but you can subscribe to it in iTunes via itpc://recordings.talkshoe.com/rss31431.xml or in other podcatchers via http://recordings.talkshoe.com/rss31431.xml
+ThinkUp Talks is now available on the iTunes podcast directory or you can subscribe to it in iTunes via itpc://recordings.talkshoe.com/rss31431.xml or in other podcatchers via http://recordings.talkshoe.com/rss31431.xml
 
 # Listening Live to ThinkUp Talks
 
@@ -16,7 +16,7 @@ You can read and participate in the text chat at http://webchat.freenode.net/?ch
 
 # Making your voice heard on ThinkUp Talks
 
-To speak during the recording of ThinkUp Talks, you can use Skype or a SIP client.  Please check the mailing list to know which Skype number to use.
+To speak during the recording of ThinkUp Talks, you can use Skype, a SIP client or Google Talk (Gtalk).  Please check http://thinkuptalk.com/join-live/ for the various ways to join the discussion.
 
 (Geeks: The Skype number is bridged to SIP, so calling via SIP will usually be more stable and sound better, but if you use Skype a lot and have it set up properly, it's fine.)
 
@@ -26,7 +26,7 @@ If you register for a free account at http://www.talkshoe.com everyone who is al
 
 ## Using Linphone as your SIP client during ThinkUp Talks
 
-You are welcome to use any SIP client to participate in ThinkUp Talks, but Linphone is recommended.  It is free and open source and can be downloaded from http://www.linphone.org
+You are welcome to use any SIP client to participate in ThinkUp Talks, but Linphone is recommended.  It is free and open source and can be downloaded from http://www.linphone.org 
 
 After installing Linphone, about 10 minutes prior to show, please test your connection by launching Linphone entering the SIP URI and clicking the large green "connect" button.
 
