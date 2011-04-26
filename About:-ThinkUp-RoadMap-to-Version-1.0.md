@@ -6,7 +6,7 @@ As of writing, ThinkUp has about 30 open issues on its [[1.0 Release Candidate |
 
 As of April 25, 2011, all pull requests related to closing 1.0 issues will get top priority. All other new features that aren't on the 1.0RC critical path may well get put off until after our 1.0 release.
 
-That said, if you build an awesome feature in time for the 1.0 release that's fully tested, peer-reviewed, and passes muster, it may get merged. But Gina and the Expert Labs team will focus their dev and code review time on 1.0 issues until release.
+That said, if you build an awesome feature in time for the 1.0 release that's fully tested, documented, peer-reviewed, and passes muster, it may get merged. But Gina and the Expert Labs team will focus their dev and code review time on 1.0 issues until release.
 
 ## What Makes Version 1.0?
 
