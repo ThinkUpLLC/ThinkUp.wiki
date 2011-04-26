@@ -50,4 +50,6 @@ The best place to see exactly what needs to be done for our [[1.0RC is in the is
 
 ## How You Can Help
 
-Dive into the [[1.0 Release Candidate | https://github.com/ginatrapani/ThinkUp/issues?milestone=2]] issues, claim one for yourself, and close it. Once we release 1.0, we can move onto bigger and better goals in our overall application roadmap. Thanks for your help!
+Dive into the [[1.0 Release Candidate | https://github.com/ginatrapani/ThinkUp/issues?milestone=2]] issues, claim one for yourself, and close it. Once we release 1.0, we can move onto bigger and better goals detailed in the in our overall application roadmap, [[About: ThinkUp Roadmap]]. 
+
+Thanks for your help!
