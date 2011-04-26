@@ -38,19 +38,20 @@ The best place to see exactly what needs to be done for our [[1.0RC is in the is
 
 ### Major Known Bugs to Fix
 
-* Timezone bug
-* SlickGrid bugs
-* Embed Thread fixes
+* Timezone "updated 15 hours ago" bug
+* SlickGrid pop-up vs inset style and other bugfixes
+* Embed Thread bugfixes
 
 ### Security Hardening
 
-* Clean JavaScript form input (avoid XSS)
+* Clean JavaScript form input to avoid XSS vulnerabilities
 * Decouple API auth key from user password
 * Fully support https installations
+* Add the ability to turn off JSON API access
 
-## Will This List Change?
+## Will This TODO List Change?
 
-The list may change, but if it does, it won't be by very much. Expert Labs may shuffle around the 1.0 issue list if there's a good case to remove or add a feature to it. Of course, if we become aware of a major bug with any current feature, it will get added to the list as well.
+Expert Labs may shuffle around the 1.0 issue list if there's a good case for removing or adding an item to it. If you want to make a case for a particular change, we're all ears--please do. Of course, if a major bug with any current feature arises, it will get added to the 1.0 todo list as well.
 
 ## How You Can Help
 
