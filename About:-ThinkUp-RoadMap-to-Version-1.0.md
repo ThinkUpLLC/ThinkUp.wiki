@@ -1,16 +1,16 @@
-In the coming weeks, the ThinkUp community's main goal is to grow the ThinkUp application from beta to a Version 1.0 release. Time to focus! This roadmap outlines what our "run to one" path looks like.
+In the coming weeks, the ThinkUp community's main goal is to grow the ThinkUp application from beta to a version 1.0 release. Time to focus! This roadmap outlines what our "run to one" path looks like.
 
-As of writing, ThinkUp has about 30 open issues on its [[1.0 Release Candidate | https://github.com/ginatrapani/ThinkUp/issues?milestone=2]] critical path.  [[Browse the full list here| https://github.com/ginatrapani/ThinkUp/issues?milestone=2]].
+As of writing, ThinkUp has about 30 open issues on its [[1.0 Release Candidate | https://github.com/ginatrapani/ThinkUp/issues?milestone=2]] critical path.  Grab one and make it your own! [[Browse the full list here| https://github.com/ginatrapani/ThinkUp/issues?milestone=2]].
 
 ## Taking Pull Requests for 1.0 Issues Now
 
 Developers: As of April 25, 2011, all pull requests related to closing 1.0 issues will get top priority. All other new features that aren't on the 1.0RC critical path may well get put off until after our 1.0 release.
 
-That said, if you build an awesome feature in time for the 1.0 release that's fully tested, reviewed, and passes muster, it may get merged--but Gina will be focusing her dev and code review time on 1.0 issues.
+That said, if you build an awesome feature in time for the 1.0 release that's fully tested, reviewed, and passes muster, it may get merged. But Gina and the Expert Labs team will focus their dev and code review time on 1.0 issues until release.
 
 ## What Makes Version 1.0?
 
-We define Version 1.0 as software which is:
+We define version 1.0 as software which is:
 
 * **Feature-complete.** All major, initial features of the software are built.
 * **Documentation-complete.** All major user and developer documentation is written and published.
