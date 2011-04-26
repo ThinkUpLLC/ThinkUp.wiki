@@ -1,8 +1,12 @@
 The ThinkUp community's main goal is to grow ThinkUp from beta to a Version 1.0 release in the coming weeks. This roadmap outlines what our "run to one" looks like.
 
-As of writing, ThinkUp has about 30 open issues associated with its [[1.0 Release Candidate | https://github.com/ginatrapani/ThinkUp/issues?milestone=2]]. 
+As of writing, ThinkUp has about 30 open issues associated with its [[1.0 Release Candidate | https://github.com/ginatrapani/ThinkUp/issues?milestone=2]]. [[Browse the list| https://github.com/ginatrapani/ThinkUp/issues?milestone=2]].
 
-_All new pull requests from now until release should be for issues in this list._ Everything else will be put off until after Version 1.0 is released.
+## From April 25 Onward, Only Pull Requests for 1.0 Issues Will Be Accepted
+
+Developers: All pull requests that come in from April 25th forward will only get reviewed/considered if they are related to 1.0 issues. 
+
+All other new code will be put off until after our 1.0 release.
 
 ## What Makes Version 1.0?
 
