@@ -1,4 +1,4 @@
-The ThinkUp community's main goal is to grow ThinkUp from beta to a Version 1.0 release in the coming weeks. This roadmap outlines what our "run to one" path looks like.
+In the coming weeks, the ThinkUp community's main goal is to grow the ThinkUp application from beta to a Version 1.0 release. Time to focus! This roadmap outlines what our "run to one" path looks like.
 
 As of writing, ThinkUp has about 30 open issues on its [[1.0 Release Candidate | https://github.com/ginatrapani/ThinkUp/issues?milestone=2]] critical path.  [[Browse the full list here| https://github.com/ginatrapani/ThinkUp/issues?milestone=2]].
 
