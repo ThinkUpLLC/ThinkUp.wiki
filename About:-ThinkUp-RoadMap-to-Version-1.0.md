@@ -12,7 +12,7 @@ That said, if you build an awesome feature in time for the 1.0 release that's fu
 
 We define Version 1.0 as software which is:
 
-* **Feature complete.** All major, initial features of the software are built.
+* **Feature-complete.** All major, initial features of the software are built.
 * **Documentation-complete.** All major user and developer documentation is written and published.
 * **Reasonably bug-free.** All major known bugs are fixed. 
 * **Security-hardened.** The software implements best practices around security and privacy. All major, known security and privacy bugs are fixed, and best practices for software administrators are well-documented.
@@ -23,12 +23,12 @@ The best place to see exactly what needs to be done for our [[1.0RC is in the is
 
 ### New Features to Build
 
-* User invitation system
-* New version alert notifications
-* Contextual help framework
-* Twitter Realtime/Streaming support
+* User invitation system (in progress)
+* New version alert notifications (in progress)
+* Contextual help framework (in progress)
+* Twitter Realtime/Streaming support (in progress)
 * Facebook plugin parity with Twitter
-* Extensible data structure for new plugins
+* Extensible data structure for new plugins (in progress)
 
 ### Documentation to Write
 
@@ -48,3 +48,6 @@ The best place to see exactly what needs to be done for our [[1.0RC is in the is
 * Decouple API auth key from user password
 * Fully support https installations
 
+## How You Can Help
+
+Dive into the [[1.0 Release Candidate | https://github.com/ginatrapani/ThinkUp/issues?milestone=2]] issues, claim one for yourself, and close it. Once we release 1.0, we can move onto bigger and better goals in our overall application roadmap. Thanks for your help!
