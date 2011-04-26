@@ -48,6 +48,10 @@ The best place to see exactly what needs to be done for our [[1.0RC is in the is
 * Decouple API auth key from user password
 * Fully support https installations
 
+## Will This List Change?
+
+The list may change, but if it does, it won't be by very much. Expert Labs may shuffle around the 1.0 issue list if there's a good case to remove or add a feature to it. Of course, if we become aware of a major bug with any current feature, it will get added to the list as well.
+
 ## How You Can Help
 
 Dive into the [[1.0 Release Candidate | https://github.com/ginatrapani/ThinkUp/issues?milestone=2]] issues, claim one for yourself, write the patch to close it, and send on your pull request. Once we release 1.0, we can move onto bigger and better goals detailed in the in our overall application roadmap, [[About: ThinkUp Roadmap]]. 
