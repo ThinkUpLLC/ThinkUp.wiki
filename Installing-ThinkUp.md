@@ -128,7 +128,7 @@ Installing web software is always difficult - every host is a little different, 
 
 # Appendix: Environment-Specific Tutorials
 
-* [[Installing ThinkUp on Amazon EC2]]
+* [[Installation: Amazon EC2]]
 * [[Installation: Dreamhost]]
 * [[Installation: Local Computer]]
 * [[Installation: Mac OS X]]
