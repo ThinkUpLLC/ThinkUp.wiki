@@ -1,4 +1,4 @@
-## Applies to ThinkUp 0.9 (Beta 9)
+## Applies to ThinkUp 0.11 (Beta 11)
 Last revised: 03/24/11
 
 The following is a general tutorial for how to install ThinkUp on an arbitrary web host.  This document assumes some familiar with basic web hosting concepts; you may need to refer to your hosting company's documentation for specifics, or find an environment-specific tutorial to assist you (see the appendix).
