@@ -63,7 +63,7 @@ TODO: Changing passwords in MAMP & setting up the config files to recognize the 
 
 h2(#tu-unzip). Where Does ThinkUp Go?
 
-Grab the most recent install of ThinkUp (ThinkUp-0.1.zip as of Sept 28, 2010). You can also follow the instructions for setting up Git ([[Developer-Guide:-Get-the-Source-Code-from-GitHub-and-Keep-It-Updated]]) to stay up to date with the most recent version.
+Grab the most recent install of ThinkUp (ThinkUp-0.1.zip as of Sept 28, 2010). You can also follow the instructions for setting up Git ([[About: Working with ThinkUp and Git]]) to stay up to date with the most recent version.
 
 For the purposes of this documentation, we will assume that you have chose to get the most recent archive directly from the downloads section.
 
