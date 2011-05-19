@@ -22,7 +22,7 @@ h3. *[[How To Install ThinkUp|Installing Thinkup]]</a>*
 
 h3. About The Platform
 
-<a href="wiki/About:-ThinkUp-Roadmap">Roadmap</a>  &bull; <a href="wiki/About:-ThinkUp-Inspirations">Inspirations</a>
+[[Roadmap|About: ThinkUp Roadmap]] &bull; [[Inspirations|About: ThinkUp Inspirations]]
 
 * "Beta 0.9 Release Notes":http://groups.google.com/group/thinkupapp/browse_thread/thread/71a3bc3c8f9f14f?hl=en_US (17 Mar 2011)
 * "Beta 0.8 Release Notes":http://groups.google.com/group/thinkupapp/browse_thread/thread/6931355e49a546f5 (28 Jan 2011)
@@ -36,27 +36,26 @@ h3. About The Platform
 
 h3. Configuration
 
-* <a href="wiki/Configuration:-Twitter">Twitter</a>
-* <a href="wiki/Configuration:-Facebook">Facebook</a>
-* <a href="wiki/Configuration:-config.inc.php-Settings">config.inc.php Settings</a>
+* [[Twitter|Configuration: Twitter]]
+* [[Facebook|Configuration: Facebook]]
+* [[config.inc.php Settings|Configuration: config.inc.php Settings]]
 
 Advanced:
 
-* <a href="wiki/Twitter-Realtime-Plugin">About the Twitter Realtime Plugin</a> 
-* <a href="wiki/Twitter-Realtime-Plugin:-Configuring-and-Running">Configuring the Twitter Realtime Plugin</a> 
+* [[About the Twitter Realtime Plugin|Twitter Realtime Plugin]]
+* [[Configuring the Twitter Realtime Plugin|Twitter Realtime Plugin: Configuring and Running]]
 
 h2. Help
 
-* <a href="wiki/About:-Troubleshooting-Common-Problems-and-Solutions">Troubleshooting Common Problems and Solutions</a>
-* <a href="wiki/IRC">IRC</a>
+* [[Troubleshooting Common Problems and Solutions|About: Troubleshooting Common Problems and Solutions]]
+* [[IRC]]
 * "ThinkUp community mailing list":http://groups.google.com/group/thinkupapp
 
 h3. Error messages:
 
-* <a href="wiki/Help:--sorry,-registration-is-closed-on-this-thinkup-installati...">Sorry, registration is closed on this ThinkUp installation.</a> 
-* <a href="wiki/Help:-ThinkUp-is-currently-in-the-process-of-upgrading">ThinkUp is currently in the process of upgrading</a> 
-* <a href="wiki/Help:-you-must-log-in-to-do-this">You must log in to do this.</a> 
-* <a href="wiki/%22ThinkUp-is-currently-in-the-process-of-upgrading%22">&quot;ThinkUp is currently in the process of upgrading&quot;</a> 
+* [[Sorry, registration is closed on this ThinkUp installation.|Help:  sorry, registration is closed on this thinkUp installati...]]
+* [[ThinkUp is currently in the process of upgrading|Help: ThinkUp is currently in the process of upgrading]]
+* [[You must log in to do this.|Help: you must log in to do this]]
 
 
 h1. ThinkUp for Developers
