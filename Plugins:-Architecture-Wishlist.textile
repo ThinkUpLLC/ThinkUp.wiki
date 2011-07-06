@@ -19,8 +19,3 @@ Some initial ideas on capabilities we want to add for plugins.
 * Plugin Data Models and Migrations -- Plugins should be able to create and modify their own meta-tables which left join onto core app tables. This work has begun: tu_instances has one plugin metatable, tu_instances_twitter. Plugin migrations should happen when the core app updates for activated plugins. If a plugin is deactivated, the migration should be performed when it is activated.
 
 * Plugin Objects -- Along with their own db tables, plugins should be able to define their own model objects which extend core app objects. For example, the Twitter plugin could create a tu_posts_twitter meta-table, and extend the core app's Post object into a Tweet object. The Tweet object would have all the member variables of the core app's Post object, as well as tweet-specific fields defined in tu_posts_twitter.
-
-
-
-
-
