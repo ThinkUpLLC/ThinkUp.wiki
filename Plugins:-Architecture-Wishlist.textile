@@ -1,23 +1,26 @@
 What should the plugin architecture grow into? This page is an ongoing draft of an answer to that question.
 
-h1. Proposed Plugin Types
+h1. Current Plugin Types
 
-* Crawler plugin/Network Plugin -- this is done, demonstrated with Twitter and Facebook plugins
+* ThinkUp Plugin -- Abstract parent of all plugins. Comes with configuration options and activate/deactivate callbacks.
 
-* Statistical analysis (runs during cron)
-** User Quality Metering (network specific) 
-** Universal User quality metering (needs to be bolted down to certain network according to config)
+* Crawler Plugin -- Performs data gathering and crunching during scheduled cron jobs. Example: Twitter and Facebook plugins.
 
-* Webapp Plugins
-** Data view plugin
-** Registration_plugin (useful if you want to make a paid, or invite only version)
+* Dashboard Plugin -- Views of a set of posts or user or follower count data, like most replied-to posts, or follower count over time. Example: Facebook and Twitter plugins.
 
-h1. Plugin Hooks to Build
+* Post Detail Plugin -- Views of data associated with a single post and its replies, like a list of replies, a map of replies, a list of users who favorited that post, etc. Example: Twitter plugin.
 
-h2. TODO
-* Register Webapp Data View
-* Add Datafield - User, Post, Thread
+h1. Plugin Capabilities Needed
 
-h2. Done
-* <code>crawl</code> - Call per crawler run (like for follow trustrank calculating, and actual crawling)
-* <code>configuration</code> - Call in the plugin configuration screen for user to set plugin options
+Some initial ideas on capabilities we want to add for plugins.
+
+* Plugin Dependences -- Set a plugin to be dependent on another, and aware of whether or not the other is enabled. Example: The Twitter Realtime plugin is dependent upon the Twitter plugin.
+
+* Plugin Data Models and Migrations -- Plugins should be able to create and modify their own meta-tables which left join onto core app tables. This work has begun: tu_instances has one plugin metatable, tu_instances_twitter. Plugin migrations should happen when the core app updates for activated plugins. If a plugin is deactivated, the migration should be performed when it is activated.
+
+* Plugin Objects -- Along with their own db tables, plugins should be able to define their own model objects which extend core app objects. For example, the Twitter plugin could create a tu_posts_twitter meta-table, and extend the core app's Post object into a Tweet object. The Tweet object would have all the member variables of the core app's Post object, as well as tweet-specific fields defined in tu_posts_twitter.
+
+
+
+
+
