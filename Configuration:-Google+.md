@@ -14,8 +14,6 @@ After clicking the link, the user should now be on the settings page. The defaul
 
 <center>![ThinkUp plugin page](http://i1178.photobucket.com/albums/x379/randi2kewl/ThinkUp/plugin_page-1.png)</center>
 
-
-
 One of the plugins will be title "Google+." If the button to the right is labeled "Activate" then click this to turn on the plugin. Now click the Google+ title or plugin icon to go to this plugin's settings page.
 
 ###Obtaining The Client ID
