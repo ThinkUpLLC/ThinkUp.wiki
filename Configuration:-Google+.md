@@ -16,6 +16,6 @@ After clicking the link user should now be on the settings page. The default tab
 
 One of the plugins will be title "Google+." If the button to the right is labeled "Activate" then click this to turn on the plugin. Now click the Google+ title or plugin icon to go to that this plugins settings page.
 
-##Configure Google+ Plugin's Settings
+###Configure Google+ Plugin's Settings
 
 In order for the Google+ plugin to work there needs to be a "Client ID" to get the data from the Google servers.
