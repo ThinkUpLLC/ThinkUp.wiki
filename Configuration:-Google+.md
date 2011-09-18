@@ -44,7 +44,7 @@ Enter the name that you want to give this Client ID in the "Product name" box. A
 
 You will now come to the Client ID Settings box. First, make sure the "Web Application" is ticked in the Application Type choices. In the "Your site or hostname" box, enter the location of your ThinkUp server or hosting directory followed by "/webapp/account/?p=googleplus". Most people that are hosting locally will use "http://localhost/ThinkUp/webapp/account/?p=googleplus" for their hostname. Finally, click the "Create Client ID" button to finish up.
 
-<center>![Google API Client Settings](http://i1178.photobucket.com/albums/x379/randi2kewl/ThinkUp/client_id_2.png)</center
+<center>![Google API Client Settings](http://i1178.photobucket.com/albums/x379/randi2kewl/ThinkUp/client_id_2.png)</center>
 
 Copy the Client ID on the API Access page and return to the Google+ settings page in your ThinkUp application. Paste the Client ID in and click "Save options" to save the ID in your application.
 
