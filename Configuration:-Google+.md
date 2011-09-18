@@ -8,7 +8,7 @@ There are two ways to activate the Google+ plugin.
 
 2. When there is already a service installed on ThinkUp use the settings link in the top right corner. 
 
-![ThinkUp top navigation and settings bar](http://i1178.photobucket.com/albums/x379/randi2kewl/ThinkUp/top_navigation_bar.png)
+    ![ThinkUp top navigation and settings bar](http://i1178.photobucket.com/albums/x379/randi2kewl/ThinkUp/top_navigation_bar.png)
 
 After clicking the link user should now be on the settings page. The default tab should be the plugins tab already, but if this is not the current tab then click the one labeled "Plugins." Here you will see a list of available plugins that can be activated. 
 
