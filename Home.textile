@@ -38,6 +38,7 @@ h3. Configuration
 
 * [[Twitter|Configuration: Twitter]]
 * [[Facebook|Configuration: Facebook]]
+* [[Google+|Configuration: Google+]]
 * [[config.inc.php Settings|Configuration: config.inc.php Settings]]
 
 Advanced:
