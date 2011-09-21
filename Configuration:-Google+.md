@@ -16,9 +16,9 @@ After clicking the link, the user should now be on the settings page. The defaul
 
 One of the plugins will be title "Google+." If the button to the right is labeled "Activate" then click this to turn on the plugin. Now click the Google+ title or plugin icon to go to this plugin's settings page.
 
-###Obtaining The Client ID
+###Obtaining The Client ID and Secret
 
-In order for the Google+ plugin to work, there needs to be a "Client ID" to get the data from the Google servers. To obtain this ID the user will need to be on the Google+ plugin's settings page and click the link that says, "Create a project in the Google APIs Console." 
+In order for the Google+ plugin to work, there needs to be a "Client ID" and "Client Secret" to get the data from the Google servers. To obtain this ID and secret the user will need to be on the Google+ plugin's settings page and click the link that says, "Create a project in the Google APIs Console." 
 
 <center>![ThinkUp Google+ plugin settings page](http://i1178.photobucket.com/albums/x379/randi2kewl/ThinkUp/google_plus_settings-1.png)</center>
 
