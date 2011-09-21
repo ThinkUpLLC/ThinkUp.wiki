@@ -46,7 +46,7 @@ You will now come to the Client ID Settings box. First, make sure the "Web Appli
 
 <center>![Google API Client Settings](http://i1178.photobucket.com/albums/x379/randi2kewl/ThinkUp/client_id_2.png)</center>
 
-Copy the Client ID on the API Access page and return to the Google+ settings page in your ThinkUp application. Paste the Client ID in and click "Save options" to save the ID in your application.
+Copy the Client ID on the API Access page and return to the Google+ settings page in your ThinkUp application. Paste the Client ID in and click "Save options" to save the ID in your application. Also, copy the Client Secret then paste that into the appropriate box on the Google+ Plugin settings page.
 
 <center>![ThinkUp Google+ Plugin Settings](http://i1178.photobucket.com/albums/x379/randi2kewl/ThinkUp/google_api_access.png)</center>
 
