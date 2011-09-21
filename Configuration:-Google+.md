@@ -12,7 +12,7 @@ There are two ways to activate the Google+ plugin.
 
 After clicking the link, the user should now be on the settings page. The default tab should be the plugins tab already, but if this is not the current tab then click the one labeled "Plugins." Here you will see a list of available plugins that can be activated. 
 
-    <center>![ThinkUp Plugin Page](http://i1178.photobucket.com/albums/x379/randi2kewl/ThinkUp/plugin_settings.png)</center>
+<center>![ThinkUp Plugin Page](http://i1178.photobucket.com/albums/x379/randi2kewl/ThinkUp/plugin_settings.png)</center>
 
 One of the plugins will be title "Google+." If the button to the right is labeled "Activate" then click this to turn on the plugin. Now click the Google+ title or plugin icon to go to this plugin's settings page.
 
