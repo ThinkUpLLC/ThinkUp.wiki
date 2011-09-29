@@ -1,8 +1,8 @@
 p. ThinkUp does not use an MVC framework, but it does employ the "Model-View-Controller design pattern":http://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93controller. The Wikipedia page makes the idea sound confusing to new comers so here's a basic run down of what the MVC design pattern is and how ThinkUp uses it.
 
-p. The idea behind the MVC design pattern is to separate programming logic from the presentation of an application. Ever embedded large amounts of HTML in strings concatenated with lots of variables? The MVC pattern is the solution to that problem.
+p. The idea behind the MVC design pattern is to separate programming logic from the presentation of an application. Have you ever embedded large amounts of HTML in strings concatenated with lots of variables? The MVC pattern is the solution to that problem.
 
-p. Under the MVC design pattern, an application will have 3 specific types of component: models, views and controllers. *Models* are designed to take data and process it, *views* are designed to take processed data and display it, and *controllers* are designed to decide what data gets processed by which model and which view is used to display it.
+p. Under the MVC design pattern, an application will have 3 specific types of components: models, views and controllers. *Models* are designed to take data and process it, *views* are designed to take processed data and display it, and *controllers* are designed to decide what data gets processed by which model and which view is used to display it.
 
 p. In our case:
 
