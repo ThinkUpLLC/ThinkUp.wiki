@@ -35,3 +35,7 @@ You paste those two bits of information from the Twitter app in to the matching 
 You probably don't need to worry about the other settings on this page &mdash; just hit "Save Options" and your Twitter configuration should be complete!
 
 * Return to the **[[User Guide &raquo;|User Guide]]**
+
+### What the Twitter plugin collects
+
+The Twitter plugin collects your tweets, your friends' tweets, mentions of your @username, retweets of any of your tweets, your favorite tweets, the tweets you've replied to, your follower count (every crawl), the users you follow, the users who follow you, all links in all the tweets captured, image thumbnails from links in all the captured tweets, individual places (lat/long, place name), places as they are related to individual tweets and users, hashtags (realtime only), what tweets of yours anyone has favorited (realtime only), and relationships between users (whether or not they've friended/followed each other).
