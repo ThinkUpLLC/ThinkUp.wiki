@@ -1,6 +1,6 @@
 Welcome to the ThinkUp Code style guide. When submitting pull requests, please make sure that your changes conform to the styles below.
 
-Styles loosely based upon Drupal's "coding standards":http://drupal.org/coding-standards, which are themselves loosely based on the "PEAR coding standards":http://pear.php.net/manual/en/standards.php.
+Styles are loosely based upon Drupal's "coding standards":http://drupal.org/coding-standards, which are themselves loosely based on the "PEAR coding standards":http://pear.php.net/manual/en/standards.php.
 
 This document is a work in progress. When in doubt, follow the same style as existing ThinkUp code.
 
@@ -22,7 +22,7 @@ Some general style guidelines:
 
 * Comments, class, and variable names should use US English spelling.
 
-* Require_once statements should use single quotes, no parentheses, ie, <code>require_once 'init.php';</code>
+* require_once statements should use single quotes, no parentheses, ie, <code>require_once 'init.php';</code>
 
 h2. File-naming conventions
 
@@ -46,7 +46,7 @@ Prefix filenames with <code>class.</code> for classes, and <code>interface.</cod
 
 h2. Variable and method naming convention
 
-**Variables:** Use lowercase with underscores to name variables, i.e., <code>$view_template</code>, unless its a constant. For constants, use underscores with all uppercase, i.e., <code>const KEY_SEPARATOR="|";</code>
+**Variables:** Use lowercase with underscores to name variables, i.e., <code>$view_template</code>, unless it's a constant. For constants, use underscores with all uppercase, i.e., <code>const KEY_SEPARATOR="|";</code>
 
 **Methods:** Use CamelCase to name methods, i.e., <code>public function isUserInDB($user_id);</code>
 
