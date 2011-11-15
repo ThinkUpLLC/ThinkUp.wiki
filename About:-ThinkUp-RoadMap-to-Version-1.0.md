@@ -1,6 +1,6 @@
 In the coming weeks, the ThinkUp community's main goal is to grow the ThinkUp application from beta to a version 1.0 release. Time to focus! This roadmap outlines what our "run to one" path looks like.
 
-As of writing, ThinkUp has about 30 open issues on its [[1.0 Release Candidate | https://github.com/ginatrapani/ThinkUp/issues?milestone=2]] critical path. [[Browse the full list here| https://github.com/ginatrapani/ThinkUp/issues?milestone=2]].
+As of writing, ThinkUp has about 30 open issues on its [[1.0 Release Candidate | https://github.com/ginatrapani/ThinkUp/issues?milestone=8]] critical path. [[Browse the full list here| https://github.com/ginatrapani/ThinkUp/issues?milestone=8]].
 
 ## Taking Pull Requests for 1.0 Issues Now
 
@@ -19,7 +19,7 @@ We define version 1.0 as software which is:
 
 ## What's Left TODO for Version 1.0?
 
-The best place to see exactly what needs to be done for our [[1.0RC is in the issue tracker| https://github.com/ginatrapani/ThinkUp/issues?milestone=2]]. But, here's a skimmable overview.
+The best place to see exactly what needs to be done for our [[1.0RC is in the issue tracker| https://github.com/ginatrapani/ThinkUp/issues?milestone=8]]. But, here's a skimmable overview.
 
 ### New Features to Build
 
@@ -55,6 +55,6 @@ Expert Labs may shuffle around the 1.0 issue list if there's a good case for rem
 
 ## How You Can Help
 
-Dive into the [[1.0 Release Candidate | https://github.com/ginatrapani/ThinkUp/issues?milestone=2]] issues, claim one for yourself, write the patch to close it, and send on your pull request. Once we release 1.0, we can move onto bigger and better goals detailed in the in our overall application roadmap, [[About: ThinkUp Roadmap]]. 
+Dive into the [[1.0 Release Candidate | https://github.com/ginatrapani/ThinkUp/issues?milestone=8]] issues, claim one for yourself, write the patch to close it, and send on your pull request. Once we release 1.0, we can move onto bigger and better goals detailed in the in our overall application roadmap, [[About: ThinkUp Roadmap]]. 
 
 Thanks for your help!
