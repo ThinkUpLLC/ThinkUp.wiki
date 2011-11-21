@@ -1,1 +1,1 @@
-See [[Help: ThinkUp is currently in the process of upgrading]]
+Page moved to: http://thinkupapp.com/docs/troubleshoot/messages/upgrading.html
