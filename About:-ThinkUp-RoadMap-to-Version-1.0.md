@@ -1,14 +1,14 @@
-Update: ThinkUp 1.0 is now available! Therefore, this document has been deprecated.
+Update (Nov 2011): ThinkUp 1.0 is now available! Therefore, this document has been deprecated.
 
-In the coming weeks, the ThinkUp community&#39;s main goal is to grow the ThinkUp application from beta to a version 1.0 release. Time to focus! This roadmap outlines what our &quot;run to one&quot; path looks like.
+In the coming weeks, the ThinkUp community&amp;#39;s main goal is to grow the ThinkUp application from beta to a version 1.0 release. Time to focus! This roadmap outlines what our &amp;quot;run to one&amp;quot; path looks like.
 
 As of writing, ThinkUp has about 30 open issues on its [[1.0 Release Candidate | https://github.com/ginatrapani/ThinkUp/issues?milestone=8]] critical path. [[Browse the full list here| https://github.com/ginatrapani/ThinkUp/issues?milestone=8]].
 
 ## Taking Pull Requests for 1.0 Issues Now
 
-As of April 25, 2011, all pull requests related to closing 1.0 issues will get top priority. All other new features that aren&#39;t on the 1.0RC critical path may well get put off until after our 1.0 release.
+As of April 25, 2011, all pull requests related to closing 1.0 issues will get top priority. All other new features that aren&amp;#39;t on the 1.0RC critical path may well get put off until after our 1.0 release.
 
-That said, if you build an awesome feature in time for the 1.0 release that&#39;s fully tested, documented, peer-reviewed, and passes muster, it may get merged. But Gina and the Expert Labs team will focus their dev and code review time on 1.0 issues until release.
+That said, if you build an awesome feature in time for the 1.0 release that&amp;#39;s fully tested, documented, peer-reviewed, and passes muster, it may get merged. But Gina and the Expert Labs team will focus their dev and code review time on 1.0 issues until release.
 
 ## What Makes Version 1.0?
 
@@ -19,9 +19,9 @@ We define version 1.0 as software which is:
 * **Reasonably bug-free.** All major known bugs are fixed. 
 * **Security-hardened.** The software implements best practices around security and privacy. All major, known security and privacy bugs are fixed, and best practices for software administrators are well-documented.
 
-## What&#39;s Left TODO for Version 1.0?
+## What&amp;#39;s Left TODO for Version 1.0?
 
-The best place to see exactly what needs to be done for our [[1.0RC is in the issue tracker| https://github.com/ginatrapani/ThinkUp/issues?milestone=8]]. But, here&#39;s a skimmable overview.
+The best place to see exactly what needs to be done for our [[1.0RC is in the issue tracker| https://github.com/ginatrapani/ThinkUp/issues?milestone=8]]. But, here&amp;#39;s a skimmable overview.
 
 ### New Features to Build
 
@@ -34,13 +34,13 @@ The best place to see exactly what needs to be done for our [[1.0RC is in the is
 
 ### Documentation to Write
 
-* Complete all current TODO&#39;s in [[ThinkUp&#39;s application docs|http://thinkupapp.com/docs/]]
+* Complete all current TODO&amp;#39;s in [[ThinkUp&amp;#39;s application docs|http://thinkupapp.com/docs/]]
 * Port docs from wiki to reStructuredText
 * Further define any missing documentation
 
 ### Major Known Bugs to Fix
 
-* Timezone &quot;updated 15 hours ago&quot; bug
+* Timezone &amp;quot;updated 15 hours ago&amp;quot; bug
 * SlickGrid pop-up vs inset style and other bugfixes
 * Embed Thread bugfixes
 
@@ -53,7 +53,7 @@ The best place to see exactly what needs to be done for our [[1.0RC is in the is
 
 ## Will This TODO List Change?
 
-Expert Labs may shuffle around the 1.0 issue list if there&#39;s a good case for removing or adding an item to it. If you want to make a case for a particular change, we&#39;re all ears--please do. Of course, if a major bug with any current feature arises, it will get added to the 1.0 todo list as well.
+Expert Labs may shuffle around the 1.0 issue list if there&amp;#39;s a good case for removing or adding an item to it. If you want to make a case for a particular change, we&amp;#39;re all ears--please do. Of course, if a major bug with any current feature arises, it will get added to the 1.0 todo list as well.
 
 ## How You Can Help
 
