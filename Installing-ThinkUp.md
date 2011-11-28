@@ -1,6 +1,6 @@
-Page moved to: http://thinkupapp.com/docs/install/index.html
+See our [full step-by-step guide to installing ThinkUp](http://thinkupapp.com/docs/install/index.html).
 
-# Appendix: Environment-Specific Tutorials
+# Environment-Specific Tutorials
 
 * [Installation: Amazon EC2](http://expertlabs.aaas.org/thinkup-launcher/)
 * [[Installation: Local Computer]]
