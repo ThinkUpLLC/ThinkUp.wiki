@@ -7,3 +7,4 @@ Page moved to: http://thinkupapp.com/docs/install/index.html
 * [[Installation: Local Computer]]
 * [[Installation: Mac OS X]]
 * [[Installation: Windows]]
+* [Installing ThinkUp to the cloud with juju](http://cloud.ubuntu.com/2011/11/deploying-thinkup-to-the-cloud-with-juju/)
