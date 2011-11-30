@@ -7,47 +7,22 @@ h1. ThinkUp: a social media insights engine
 *Starting Points:*
 
 * "ThinkUp application homepage":http://thinkupapp.com
+* "ThinkUp documentation":http://thinkupapp.com/docs/
 * "ThinkUp downloads":http://github.com/ginatrapani/thinkup/downloads
 * "ThinkUp community mailing list":http://groups.google.com/group/thinkupapp
 
 h1. Getting Started
 
 # "*Download the latest release*":http://github.com/ginatrapani/thinkup/downloads
-# Follow the [[User Guide|About: User Guide]].
-# Try [[Troubleshooting Common Problems and Solutions|About: Troubleshooting Common Problems and Solutions]] or join <a href="IRC">IRC</a> if you have trouble
+# "Install ThinkUp":http://thinkupapp.com/docs/install/install.html
+# Follow the "User Guide":http://thinkupapp.com/docs/userguide/index.html
+# Try "Troubleshooting Common Problems and Solutions":http://thinkupapp.com/docs/troubleshoot/index.html
 
-h3. *[[How To Install ThinkUp|Installing Thinkup]]</a>*
-
-* Additional details: [[Amazon EC2|Installation: Amazon EC2]] &bull; [[Dreamhost|Installation: Dreamhost]] &bull; [[Local Computer|Installation: Local Computer]] &bull; [[Mac OS X|Installation: Mac OS X]] &bull; [[Windows|Installation: Windows]]
+Environment specific details: [[Amazon EC2|Installation: Amazon EC2]] &bull;  [[Local Computer|Installation: Local Computer]] &bull; [[Mac OS X|Installation: Mac OS X]] &bull; [[Windows|Installation: Windows]]
 
 h3. About The Platform
 
-[[Roadmap|About: ThinkUp Roadmap]] &bull; [[Inspirations|About: ThinkUp Inspirations]]
-
-* "Beta 0.17 Release Notes":https://groups.google.com/d/msg/thinkupapp/s_HC83MOQBc/Q0YKV6AE0nUJ (8 November 2011)
-* "Beta 0.16 Release Notes":https://groups.google.com/d/msg/thinkupapp/4IkW6u-RoD0/v4uEKEzaTGEJ (10 October 2011)
-* "Beta 0.15 Release Notes":https://groups.google.com/forum/?hl=en_US#!searchin/thinkupapp/beta$20.15/thinkupapp/KisrPjPAVqA/dQL1Kj3k8MUJ (31 August 2011)
-* "Beta 0.14 Release Notes":https://groups.google.com/forum/?hl=en_US#!searchin/thinkupapp/beta$20.14/thinkupapp/7mv7UrAg5gQ/WlNl0uNXfnoJ (9 August 2011)
-* "Beta 0.13 Release Notes":https://groups.google.com/forum/?hl=en_US#!searchin/thinkupapp/beta$20.13/thinkupapp/KRn2m45Xnuc/qOB3ySVPeGMJ (21 June 2011)
-* "Beta 0.12 Release Notes":https://groups.google.com/forum/?hl=en_US#!searchin/thinkupapp/beta$20.12/thinkupapp/nVmipWlr21Q/1SWCczk-fO0J (17 May 2011)
-* "Beta 0.11 Release Notes":https://groups.google.com/forum/?hl=en_US#!searchin/thinkupapp/beta$20.11/thinkupapp/JJUY-7U30oM/vPntB23FBu8J (25 April 2011)
-* "Beta 0.10 Release Notes":https://groups.google.com/forum/?hl=en_US#!searchin/thinkupapp/beta/thinkupapp/h5MWGX5K63o/yC1xgAot0xcJ (21 April 2011)
-* "Beta 0.9 Release Notes":http://groups.google.com/group/thinkupapp/browse_thread/thread/71a3bc3c8f9f14f?hl=en_US (17 Mar 2011)
-* "Beta 0.8 Release Notes":http://groups.google.com/group/thinkupapp/browse_thread/thread/6931355e49a546f5 (28 Jan 2011)
-* "Beta 0.7 Release Notes":http://groups.google.com/group/thinkupapp/browse_thread/thread/62a4cc4d6b948ff1 (27 Dec 2010)
-* "Beta 0.6 Release Notes":https://groups.google.com/forum/#topic/thinkupapp/DxuKJmAdB-c (13 Dec 2010)
-* "Beta 0.5 Release Notes":http://groups.google.com/group/thinkupapp/browse_thread/thread/4a55784c0b758a3a (22 Nov 2010)
-* "Beta 0.4 Release Notes":http://groups.google.com/group/thinkupapp/browse_thread/thread/606567695212e687 (14 Nov 2010)
-* "Beta 0.3 Release Notes":http://groups.google.com/group/thinkupapp/browse_thread/thread/fb54106f4d4bdba9 (19 Oct 2010)
-* "Beta 0.2 Release notes":http://groups.google.com/group/thinkupapp/browse_thread/thread/b384ccfce40ff7fc (4 Oct 2010)
-* "Beta 0.1 Release Notes":http://groups.google.com/group/thinkupapp/browse_thread/thread/879316197e4aeb7a/17d32d0a80712dc8 (27 Sept 2010)
-
-h3. Configuration
-
-* [[Twitter|Configuration: Twitter]]
-* [[Facebook|Configuration: Facebook]]
-* [[Google+|Configuration: Google+]]
-* [[config.inc.php Settings|Configuration: config.inc.php Settings]]
+[[Roadmap|About: ThinkUp Roadmap]] &bull; [[Inspirations|About: ThinkUp Inspirations]] &bull; "Changelogs":http://thinkupapp.com/docs/changelog.html
 
 Advanced:
 
@@ -56,16 +31,9 @@ Advanced:
 
 h2. Help
 
-* [[Troubleshooting Common Problems and Solutions|About: Troubleshooting Common Problems and Solutions]]
+* "Troubleshooting Common Problems and Solutions":http://thinkupapp.com/docs/troubleshoot/index.html
 * [[IRC]]
 * "ThinkUp community mailing list":http://groups.google.com/group/thinkupapp
-
-h3. Error messages:
-
-* [[Sorry, registration is closed on this ThinkUp installation.|Help:  sorry, registration is closed on this thinkUp installati...]]
-* [[ThinkUp is currently in the process of upgrading|Help: ThinkUp is currently in the process of upgrading]]
-* [[You must log in to do this.|Help: you must log in to do this]]
-
 
 h1. ThinkUp for Developers
 
@@ -73,39 +41,12 @@ h1. ThinkUp for Developers
 * "ThinkUp IRC channel":https://github.com/ginatrapani/ThinkUp/wiki/IRC
 * "ThinkUp code repository":http://github.com/ginatrapani/thinkup
 * "ThinkUp bug tracker and to-do list":http://github.com/ginatrapani/thinkup/issues
-* "ThinkUp code documentation":http://thinkupapp.com/docs/
+* "ThinkUp developer documentation":http://thinkupapp.com/docs/contribute/developers/index.html
 
-<a href="wiki/About:-Working-with-ThinkUp-and-Git">Working with ThinkUp and Git</a> &bull; <a href="wiki/Design-Patterns">Design Patterns</a> &bull; <a href="wiki/ThinkUp-and-PHPDocumentor-(PHPDoc)">ThinkUp and PHPDocumentor (PHPDoc)</a> &bull; <a href="wiki/Configuration:-config.inc.php-Settings-for-Developers">config.inc.php Settings for Developers</a> &bull; <a href="wiki/Configuration:-Enable-the-crawler's-verbose-developer-log">Enable the crawler's verbose developer log</a> 
 
-h3. <a href="wiki/Code-Style-Guide">Code Style Guide</a>
+h3. API
 
-<a href="wiki/Code-Style-Guide:-CSS">CSS</a>  &bull; <a href="wiki/Code-Style-Guide:-HTML">HTML</a> &bull; <a href="wiki/Code-Style-Guide:-JavaScript">JavaScript</a>  &bull; <a href="wiki/Code-Style-Guide:-PHP">PHP</a> &bull; <a href="wiki/Code-Style-Guide:-Smarty-Template-Language">Smarty</a> &bull; <a href="wiki/Code-Style-Guide:-SQL">SQL</a>
-
-h3. <a href="Developer-Guide">ThinkUp Developer Guide</a>
-
-<a href="wiki/Developer-Guide:-Data-Access-Objects-(DAO's)">Data Access Objects (DAO's)</a> &bull; <a href="wiki/Developer-Guide:-File-Naming-Conventions">File Naming Conventions</a> &bull; <a href="wiki/Developer-Guide:-Get-the-Source-Code-from-GitHub-and-Keep-It-Updated">Get the Source Code from GitHub and Keep It Updated</a> &bull; <a href="wiki/Developer-Guide:-Git-Tips">Git Tips</a>  &bull; <a href="wiki/Developer-Guide:-How-to-Change-the-Database-Structure">How to Change the Database Structure</a>  &bull; <a href="wiki/Developer-Guide:-How-to-Write-Great-Unit-Tests">How to Write Great Unit Tests</a> &bull; <a href="wiki/Developer-Guide:-Manually-Installing-ThinkUp-for-Development-Purposes">Manually Installing ThinkUp for Development Purposes</a>  &bull; <a href="wiki/Developer-Guide:-Pull-Request-Checklist">Pull Request Checklist</a> &bull; <a href="wiki/Developer-Guide:-Setting-Up-Eclipse-PDT">Setting Up Eclipse PDT</a> &bull; <a href="wiki/Developer-Guide:-ThinkUp-for-Beginners-by-a-Beginner">ThinkUp for Beginners by a Beginner</a> &bull; <a href="wiki/Developer-Guide:-ThinkUp-for-Beginners,-by-a-Beginner">ThinkUp for Beginners, by a Beginner</a> &bull; <a href="wiki/Developer-Guide:-ThinkUp-Screencasts">ThinkUp Screencasts</a> &bull; <a href="wiki/Developer-Guide:-ThinkUp's-Model-View-Controller-Implementation">ThinkUp's Model View Controller (MVC) Implementation</a> 
-
-h3. <a href="wiki/Plugins:-Developer-Guide">Plugins: Developer Guide</a>
-
-<a href="wiki/Plugins:-Architecture-Wishlist">Architecture Wishlist</a> &bull; <a href="wiki/Plugins:-How-to-Build-a-ThinkUp-Plugin">How to Build a ThinkUp Plugin</a> &bull; <a href="wiki/Plugins:-Simple-Plugins-to-Build">Simple Plugins to Build</a> 
-
-h3. <a href="wiki/The-ThinkUp-Post-API">The ThinkUp Post API</a>
-
-* <a href="wiki/The-ThinkUp-API:-APICallTypeNotRecognised">APICallTypeNotRecognised</a> 
-* <a href="wiki/The-ThinkUp-Post-API:-Most-Replied-to-Posts">Most Replied to Posts</a> 
-* <a href="wiki/The-ThinkUp-Post-API:-Most-Retweeted-Posts">Most Retweeted Posts</a> 
-* <a href="wiki/The-ThinkUp-API:-NotFoundException">NotFoundException</a> 
-* <a href="wiki/The-ThinkUp-Post-API:-Post">Post</a> 
-* <a href="wiki/The-ThinkUp-Post-API:-Post-Replies">Post Replies</a> 
-* <a href="wiki/The-ThinkUp-Post-API:-Post-Retweets">Post Retweets</a> 
-* <a href="wiki/The-ThinkUp-Post-API:-Related-Posts">Related Posts</a> 
-* <a href="wiki/The-ThinkUp-API:-RequiredArgumentMissingException">RequiredArgumentMissingException</a> 
-* <a href="wiki/The-ThinkUp-Post-API:-User-Mentions">User Mentions</a> 
-* <a href="wiki/The-ThinkUp-API:-UserNotFoundException">UserNotFoundException</a> 
-* <a href="wiki/The-ThinkUp-Post-API:-User-Posts">User Posts</a> 
-* <a href="wiki/The-ThinkUp-Post-API:-User-Posts-in-Range">User Posts in Range</a> 
-* <a href="wiki/The-ThinkUp-Post-API:-User-Questions">User Questions</a> 
-* <a href="wiki/The-ThinkUp-Post-API:-User-Replies">User Replies</a> 
+* "ThinkUp Post API documentation":http://thinkupapp.com/docs/userguide/api/index.html
 
 ***
 p. Thanks for your interest. It is nice to be nice.
