@@ -10,4 +10,4 @@ p. Download "git-completion.bash":http://tinyurl.com/25xque7 and put it in your 
 
 <code>echo "source ~/bin/git-completion.bash" >> ~/.bash_profile</code>
 
-p. Then you can type <code>git b</code> to auto-complete "branch" or type <code>git branch s</code> and press tab to see a list of branches that start with S.
+p. Then you can type <code>git b</code> to auto-complete "branch" or type <code>git branch s</code> and press tab to see a list of branches that start with 'S'.
