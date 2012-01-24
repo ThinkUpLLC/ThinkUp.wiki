@@ -1,4 +1,4 @@
-Now that you've mastered [[working with ThinkUp and git]], you've made changes to the application code you want Gina to merge into the master development tree. Awesome! We're thrilled to have you as a contributor. This page lists a few things you should know.
+Now that you've mastered [[working with ThinkUp and git|About: Working with ThinkUp and Git]], you've made changes to the application code you want Gina to merge into the master development tree. Awesome! We're thrilled to have you as a contributor. This page lists a few things you should know.
 
 h1. Pull Request Checklist
 
