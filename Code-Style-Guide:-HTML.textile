@@ -4,8 +4,6 @@ h3. Indentation
 
 Use an indent of 2 spaces, with no tabs.
 
-TO-DO: Integrate ideas from http://css-tricks.com/what-beautiful-html-code-looks-like/
-
 h3. Doctype and Character Encoding
 
 Use the HTML5 doctype and the UTF-8 character encoding for all templates. Specify each document's character encoding by using the @<meta charset="utf-8">@ element, which must be the very first element in @<head>@.The syntax is as follows:
