@@ -14,7 +14,7 @@ http://dev.appfog.com/features/article/getting_started_pf_command_line
 
 Substitute step 6 with the following:
 
-Download the latest version of ThinkUp from thinkupapp.com. Unzip the files into your PHPFog app directory, replacing the ones already there. Then continue to step 7 to push the updated files.
+[Download the latest version of ThinkUp.](http://thinkupapp.com/download/) Unzip the files into your PHPFog app directory, replacing the ones already there. Then continue to step 7 to push the updated files.
 
 ## Windows / Linux Users
 
@@ -24,7 +24,7 @@ http://dev.appfog.com/features/article/getting_started_custom_application
 
 Substitute step 7 with the following:
 
-Download the latest version of ThinkUp from thinkupapp.com. Unzip the files into your PHPFog app directory, replacing the ones already there. Then continue to step 8 to push the updated files.
+[Download the latest version of ThinkUp.](http://thinkupapp.com/download/) Unzip the files into your PHPFog app directory, replacing the ones already there. Then continue to step 8 to push the updated files.
 
 Finally, visit your ThinkUp installation and log in as an administrator to upgrade your installation.
 
