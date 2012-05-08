@@ -27,3 +27,5 @@ Substitute step 7 with the following:
 Download the latest version of ThinkUp from thinkupapp.com. Unzip the files into your PHPFog app directory, replacing the ones already there. Then continue to step 8 to push the updated files.
 
 Finally, visit your ThinkUp installation and log in as an administrator to upgrade your installation.
+
+**Once you upgrade ThinkUp to version 1.0.5 or greater on PHPFog, you will never have to perform these steps again.** We apologize for this one-time upgrade inconvenience, and look forward to no one having to do this again.
