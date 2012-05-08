@@ -1,6 +1,8 @@
-PHPFog has provided a single-click installer for ThinkUp since version 1.0. Since version 1.0.5, ThinkUp contains a web-based upgrader. **If you are running version 1.0.5 of ThinkUp or greater on PHPFog, to upgrade your installation, click on the green "Upgrade ThinkUp" button in the application's status bar.**
+PHPFog has provided a single-click installer for ThinkUp since version 1.0. Since version 1.0.5, ThinkUp contains a web-based upgrader. 
 
-If you are running any version of ThinkUp lower than 1.0.5 on PHPFog, these are the steps to manually upgrade your application.
+**If you are running version 1.0.5 of ThinkUp or greater on PHPFog, to upgrade your installation, click on the green "Upgrade ThinkUp" button in the application's status bar.**
+
+If you are running any version of ThinkUp lower than 1.0.5 on PHPFog, these are the steps to manually upgrade your application. **Once you upgrade ThinkUp to version 1.0.5 or greater on PHPFog, you will never have to perform these steps again.**
 
 PHPFog does not offer FTP or SSH access to your files there. It only offers git-based access. Here's how to update ThinkUp using git.
 
