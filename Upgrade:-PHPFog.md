@@ -1,0 +1,27 @@
+PHPFog has provided a single-click installer for ThinkUp since version 1.0. Since version 1.0.5, ThinkUp contains a web-based upgrader. **If you are running version 1.0.5 of ThinkUp or greater on PHPFog, to upgrade your installation, click on the green "Upgrade ThinkUp" button in the application's status bar.**
+
+If you are running any version of ThinkUp lower than 1.0.5 on PHPFog, these are the steps to manually upgrade your application.
+
+PHPFog does not offer FTP or SSH access to your files there. It only offers git-based access. Here's how to update ThinkUp using git.
+
+## Mac OS X Users
+
+PHPFog's command line pf tool makes it easy to push new files to your cloud app. Use the following instructions to use pf to pull down your ThinkUp installation files:
+
+http://dev.appfog.com/features/article/getting_started_pf_command_line
+
+Substitute step 6 with the following:
+
+Download the latest version of ThinkUp from thinkupapp.com. Unzip the files into your PHPFog app directory, replacing the ones already there. Then continue to step 7 to push the updated files.
+
+## Windows / Linux Users
+
+Follow PHPFog's instructions for using git to pull down, modify, and push updates to your cloud app here:
+
+http://dev.appfog.com/features/article/getting_started_custom_application
+
+Substitute step 7 with the following:
+
+Download the latest version of ThinkUp from thinkupapp.com. Unzip the files into your PHPFog app directory, replacing the ones already there. Then continue to step 8 to push the updated files.
+
+Finally, visit your ThinkUp installation and log in as an administrator to upgrade your installation.
