@@ -18,7 +18,7 @@ h1. Getting Started
 # Follow the "User Guide":http://thinkupapp.com/docs/userguide/index.html
 # Try "Troubleshooting Common Problems and Solutions":http://thinkupapp.com/docs/troubleshoot/index.html
 
-Environment specific details: [[Dreamhost|Installation: Dreamhost]] &bull; [[Amazon EC2|Installation: Amazon EC2]] &bull;  [[Local Computer|Installation: Local Computer]] &bull; [[Mac OS X|Installation: Mac OS X]] &bull; [[Windows|Installation: Windows]]
+Environment specific details: [[Dreamhost|Installation: Dreamhost]] &bull; [[Amazon EC2|Installation: Amazon EC2]] &bull;  [[Local Computer|Installation: Local Computer]] &bull; [[Mac OS X|Installation: Mac OS X]] &bull; [[Windows|Installation: Windows]] &bull; [[PHPFog|Upgrade: PHPFog]]
 
 h3. About The Platform
 
