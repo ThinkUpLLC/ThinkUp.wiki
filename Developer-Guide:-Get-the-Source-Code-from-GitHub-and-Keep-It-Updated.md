@@ -1,0 +1,1 @@
+Moved to: http://thinkupapp.com/docs/contribute/developers/devfromsource.html
