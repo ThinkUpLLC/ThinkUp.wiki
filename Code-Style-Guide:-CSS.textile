@@ -2,7 +2,7 @@ _This is the Code Style guide for CSS. See the main [[Code Style Guide]] page fo
 
 h3. Indentation
 
-Use an indent of 2 spaces, with no tabs.
+Use an indent of two spaces, with no tabs.
 
 h3. Names & Capitalization
 
