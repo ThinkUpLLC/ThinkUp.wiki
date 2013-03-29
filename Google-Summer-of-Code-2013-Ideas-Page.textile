@@ -1,30 +1,32 @@
-"ThinkUp":https://thinkup.com/ has applied to be a mentor organization in "Google Summer of Code 2013":http://www.google-melange.com/. 
+"ThinkUp":https://thinkup.com/ has applied to be a mentor organization in "Google Summer of Code 2013":http://www.google-melange.com/! 
 
-Potential GSoC students can review this list of possible ThinkUp projects; if we're accepted, students will tackle a task either listed on this page or submitted to us for approval.
+h2. Starter project ideas
 
-h1. Suggested Projects
+Potential GSoC students can review this list of possible ThinkUp projects. If we're accepted, students will tackle a task either listed on this page or submitted to us for approval.
 
-Here is a list of projects GSoC 2013 students might work on this summer. Students, you may submit a proposal for one of these projects, or suggest your own project.
+h3. Create new ThinkUp insights
 
-To submit a student proposal, create a new wiki page with the title prefaced [GSoC 2013]. (For example, my page might be titled **[GSoC 2013] Gina Trapani's Facebook plugin proposal**). Link to it under the appropriate heading below (and show us you know how to edit wiki pages effectively).
+* What new and interesting insights can ThinkUp surface for users? Build pluggable insights that will show up in the ThinkUp stream.
 
-Keep in mind that student proposals which **SELL your idea** with screenshots and clearly-outlined use cases are much more likely to get accepted.
+h3. Build New Data Source Input Plugins (like YouTube or Flickr)
 
-Here are some starter project ideas:
+* Create ThinkUp plugins that pull data from sources like YouTube, Flickr, Instagram, Google Moderator and surface insights from those networks
 
-h2. Build New Data Source Input Plugins (like YouTube or Flickr)
+h3. Create new data visualizations
 
-**Web API experience**
+* Design new ways to display ThinkUp insights visually using the Google Charts API
 
-* Create ThinkUp plugins that pull data from sources like Klout, Bit.ly, LinkedIn, Flickr, Instagram, Google Moderator, and YouTube
+h3. Localize ThinkUp
 
-h2. Create new data visualizations
-
-**Google Charts API experience**
-
-h2. Localize ThinkUp
+* Add support for multiple languages in ThinkUp
 
 
-h3. Current Student Proposals
+h2. Current Student Proposals
 
-* Students, add a link to your wiki page proposal here
+Students, you may submit a proposal for one of these projects, or suggest your own project.
+
+To submit a student proposal, create a new wiki page with the title prefaced [GSoC 2013]. (For example, my page might be titled [GSoC 2013] Gina Trapani’s Instagram plugin proposal).
+
+Then, add a link to your wiki page proposal here:
+
+* Student proposal list
