@@ -1,6 +1,6 @@
 h1. ThinkUp: a social media insights engine
 
-!http://thinkupapp.com/assets/img/thinkup-logo.png!:http://thinkupapp.com
+!https://thinkup.com/assets/img/thinkup-logo.png!:https://thinkup.com
 
 "ThinkUp":http://thinkupapp.com is an installable PHP/MySQL application that archives your and your friends' activity on Twitter, Facebook and beyond and helps you harvest new ideas from those conversations. If you're testing or developing ThinkUp and have information to share, be bold but not reckless: please add to and update the pages in this wiki. 
 
