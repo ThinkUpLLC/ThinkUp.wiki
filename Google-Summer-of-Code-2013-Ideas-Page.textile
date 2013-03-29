@@ -2,24 +2,23 @@
 
 h2. Starter project ideas
 
-Potential GSoC students can review this list of possible ThinkUp projects. If we're accepted, students will tackle a task either listed on this page or submitted to us for approval.
+Potential GSoC students can review this list of possible ThinkUp projects to get some ideas. If we're accepted, students can tackle a project either listed on this page or submitted to us for approval.
 
 h3. Create new ThinkUp insights
 
-* What new and interesting insights can ThinkUp surface for users? Build pluggable insights that will show up in the ThinkUp stream.
+* What new and interesting insights can ThinkUp surface for users? Build new pluggable insights that will show up in the ThinkUp stream.
 
 h3. Build New Data Source Input Plugins (like YouTube or Flickr)
 
-* Create ThinkUp plugins that pull data from sources like YouTube, Flickr, Instagram, Google Moderator and surface insights from those networks
+* Create ThinkUp plugins that pull data from sources such as YouTube, Flickr, Instagram, Google Moderator and surface insights from those networks.
 
 h3. Create new data visualizations
 
-* Design new ways to display ThinkUp insights visually using the Google Charts API
+* Design new ways to display ThinkUp insights visually using the Google Charts API.
 
 h3. Localize ThinkUp
 
-* Add support for multiple languages in ThinkUp
-
+* Add support for multiple languages in ThinkUp.
 
 h2. Current Student Proposals
 
