@@ -6,15 +6,18 @@ Potential GSoC students can review this list of possible ThinkUp projects to get
 
 h3. Create new ThinkUp insights
 
-* What new and interesting insights can ThinkUp surface for users? Build new pluggable insights that will show up in the ThinkUp stream.
+* ThinkUp wants to help people find more meaning from their activity on social networks. What new and interesting insights can ThinkUp surface for users? Build new pluggable insights that will show up in the ThinkUp stream.
+* Artistic or expressive new kinds of ThinkUp insights. Instead of charts & graphs or numbers-based insights, could we look at ThinkUp data through the lens of poetry or linguistic analysis? What deeper connections could be exposed through code?
 
 h3. Build New Data Source Input Plugins (like YouTube or Flickr)
 
-* Create ThinkUp plugins that pull data from sources such as YouTube, Flickr, Instagram, Google Moderator and surface insights from those networks.
+* Create ThinkUp plugins that pull data from sources such as YouTube, Pinterest, Flickr, Instagram, Google Moderator and surface insights from those networks.
+* It may also be interesting to explore the idea of pulling in data from analytics applications such as Google Analytics, Chartbeat, Facebook Insights, and other platforms.
 
 h3. Create new data visualizations
 
 * Design new ways to display ThinkUp insights visually using the Google Charts API.
+* Enhance or replace existing insights with better visualizations and different ways of exploring the data. Right now ThinkUp often shows straightforward presentations of data from its database, but these could be made much more elaborate, with animations or time series or interactive displays.
 
 h3. Localize ThinkUp
 
