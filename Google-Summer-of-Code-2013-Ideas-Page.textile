@@ -4,6 +4,10 @@ h2. Starter project ideas
 
 Potential GSoC students can review this list of possible ThinkUp projects to get some ideas. If we're accepted, students can tackle a project either listed on this page or submitted to us for approval.
 
+h3. Build a WordPress plugin that bootstraps ThinkUp's installation
+
+Enable any WordPress.org user to easily install ThinkUp on their web server via their WP install.
+
 h3. Create new ThinkUp insights
 
 * ThinkUp wants to help people find more meaning from their activity on social networks. What new and interesting insights can ThinkUp surface for users? Build new pluggable insights that will show up in the ThinkUp stream.
