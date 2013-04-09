@@ -32,7 +32,7 @@ h3. Localize ThinkUp
 
 h3. Build a WordPress plugin that bootstraps ThinkUp's installation
 
-Enable any WordPress.org user to easily install ThinkUp on their web server via their WP install.
+* Enable any WordPress.org user to easily install ThinkUp on their web server via their WP install.
 
 h3. Extend ThinkUp's API
 * Find new ways to export or expose data within ThinkUp for third-party applications to build on.
