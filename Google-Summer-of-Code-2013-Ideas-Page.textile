@@ -8,6 +8,8 @@ h3. Create new ThinkUp insights
 
 * ThinkUp wants to help people find more meaning from their activity on social networks. What new and interesting insights can ThinkUp surface for users? Build new pluggable insights that will show up in the ThinkUp stream.
 * Artistic or expressive new kinds of ThinkUp insights. Instead of charts & graphs or numbers-based insights, could we look at ThinkUp data through the lens of poetry or linguistic analysis? What deeper connections could be exposed through code?
+* *Automatic Insight Installation*: Make a smart way of retrieving new insights from the Internet (from ThinkUp.com or from other ThinkUp installs) to make it easier to test out and share new insights.
+* *Insight Builder:* Make a simple tool for non-coders to generate their own simple insights and share them.
 
 h3. Expand ThinkUp Search
 * Add new facets to ThinkUp's existing search capability, providing ways to slice and dice the data in the system.
