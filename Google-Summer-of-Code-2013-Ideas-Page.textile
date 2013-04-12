@@ -50,3 +50,5 @@ To submit a student proposal, create a new wiki page with the title prefaced [GS
 Then, add a link to your wiki page proposal here:
 
 * Student proposal list
+
+# "ThinkUp iOS App":https://github.com/ginatrapani/ThinkUp/wiki/%5BGSoC-2013%5D-Ankit-Aggarwal's-iOS-app-proposal
