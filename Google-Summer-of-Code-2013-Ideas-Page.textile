@@ -6,7 +6,8 @@ h2. Top Priority projects
 
 h3. Create new, rich ThinkUp insights and improve existing insights
 
-* In the context of ThinkUp, an insight is one of the individual modules in ThinkUp's main stream, which tells an interesting narrative about a facet of ThinkUp's data. See an "example ThinkUp stream here":http://demo.thinkupapp.com/gov/. An example insight is a message like "17 weeks till @jack reaches 100,000 followers at the current growth rate."
+In the context of ThinkUp, an insight is one of the individual modules in ThinkUp's main stream, which tells an interesting narrative about a facet of ThinkUp's data. See an "example ThinkUp stream here":http://demo.thinkupapp.com/gov/. An example insight is a message like "17 weeks till @jack reaches 100,000 followers at his current growth rate."
+
 * ThinkUp wants to help people find more meaning from their activity on social networks. What new and interesting insights can ThinkUp surface for users? Build new pluggable insights that will show up in the ThinkUp stream.
 * Artistic or expressive new kinds of ThinkUp insights. Instead of charts & graphs or numbers-based insights, could we look at ThinkUp data through the lens of poetry or linguistic analysis? What deeper connections could be exposed through code?
 * Design new ways to display ThinkUp insights visually using the Google Charts API, D3, or other visualization engines.
