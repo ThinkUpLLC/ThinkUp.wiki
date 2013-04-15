@@ -1,45 +1,51 @@
-"ThinkUp":https://thinkup.com/ is "a mentor organization in Google Summer of Code 2013":http://www.google-melange.com/gsoc/org/google/gsoc2013/thinkup! 
-
-h2. Starter project ideas
+"ThinkUp":https://thinkup.com/ is "a mentor organization in Google Summer of Code 2013":http://www.google-melange.com/gsoc/org/google/gsoc2013/thinkup! If you're a student interested in applying, "here's how to get started":https://groups.google.com/a/expertlabs.org/d/msg/thinkup-dev/LQvRZI0Zn8Q/8y5Q4-z2oTUJ.
 
 Potential GSoC students can review this list of possible ThinkUp projects to get some ideas. Student applicants can tackle a project either listed on this page or submitted to us for approval.
 
-h3. Create new ThinkUp insights
+h2. Top Priority projects
 
+h3. Create new, rich ThinkUp insights and improve existing insights
+
+* In the context of ThinkUp, an insight is one of the individual modules in ThinkUp's main stream, which tells an interesting narrative about a facet of ThinkUp's data. See an "example ThinkUp stream here":http://demo.thinkupapp.com/gov/. An example insight is a message like "17 weeks till @jack reaches 100,000 followers at the current growth rate."
 * ThinkUp wants to help people find more meaning from their activity on social networks. What new and interesting insights can ThinkUp surface for users? Build new pluggable insights that will show up in the ThinkUp stream.
 * Artistic or expressive new kinds of ThinkUp insights. Instead of charts & graphs or numbers-based insights, could we look at ThinkUp data through the lens of poetry or linguistic analysis? What deeper connections could be exposed through code?
-* *Automatic Insight Installation*: Make a smart way of retrieving new insights from the Internet (from ThinkUp.com or from other ThinkUp installs) to make it easier to test out and share new insights.
-* *Insight Builder:* Make a simple tool for non-coders to generate their own simple insights and share them.
-
-h3. Expand ThinkUp Search
-* Add new facets to ThinkUp's existing search capability, providing ways to slice and dice the data in the system.
-* Consider creating a search API so that other apps could build on top of ThinkUp's search abilities.
-* Enable a responsive, mobile-native user interface for ThinkUp search.
-
-h3. Build New Data Source Input Plugins (like YouTube or Flickr)
-
-* Create ThinkUp plugins that pull data from sources such as YouTube, Pinterest, Flickr, Instagram, Google Moderator and surface insights from those networks.
-* Expand existing Data Source plugins to capture more data, such as updating Google+ to capture Business pages, or collecting more data from Facebook.
-* Add Import functionality for bringing in data from the downloadable archives that Twitter and Facebook use to provide users with a copy of their data.
-* It may also be interesting to explore the idea of pulling in data from analytics applications such as Google Analytics, Chartbeat, Facebook Insights, and other platforms.
-
-h3. Create new data visualizations
-
 * Design new ways to display ThinkUp insights visually using the Google Charts API.
 * Enhance or replace existing insights with better visualizations and different ways of exploring the data. Right now ThinkUp often shows straightforward presentations of data from its database, but these could be made much more elaborate, with animations or time series or interactive displays.
+
+Insights are discrete plugin code files which perform calculations on ThinkUp's existing data sets. Students would be expected to create 1 to 2 new insights (with tests and documentation) per week, about 6-8 before midterm evaluations, and another 8-12 before final evaluations.
+
+To apply for this project, propose 3 or 4 new insights you'd like to add to ThinkUp's stream.
+
+h3. Create a YouTube plugin
+
+* Create a new ThinkUp data source plugin which pulls data from YouTube and stores it in ThinkUp's data structure.
+* Capture likes, comments, and views on YouTube videos.
+* Create new insights which display spikes in likes or comments for YouTube videos.
+
+To apply for this project, tell us what your experience with the YouTube API or other web APIs is. How will YouTube's data sets fit into ThinkUp's current data structure? What potential insights into YouTube activity can ThinkUp reveal?
+
+h3. Create backend and frontend performance profiling and tests
+
+* ThinkUp has a simple SQL query profiler built into it already. How can we expand it to identify problematic queries on an ongoing basis and speed them up?
+* Using large, publicly-available datasets, set up automated performance tests which identify non-performant SQL queries during the development process.
+* Set up front-end performance tests which optimize ThinkUp's use of JavaScript and CSS to make the speediest mobile and desktop experience possible.
+
+To apply for this project, tell us about your experience optimizing webapps on the frontend and backend. What tools can we use to performance-test and automate those tests for future use?
+
+h2. Medium Priority Projects
+
+h3. Make ThinkUp Section 508 compliant (accessibility)
+* Implement current web accessibility optimizations to make ThinkUp usable by people of all abilities and disabilities
+
+h3. Create build scripts for most popular web host control panels
+* Identify top 10 webapp deployment environments (like CPanel and Fantastico)
+* Create build scripts which install ThinkUp for each
+
+h2. Other Projects
 
 h3. Localize ThinkUp
 
 * Add support for multiple languages in ThinkUp.
-
-h3. Build a WordPress plugin that bootstraps ThinkUp's installation
-
-* Enable any WordPress.org user to easily install ThinkUp on their web server via their WP install.
-
-h3. Extend ThinkUp's API
-* Find new ways to export or expose data within ThinkUp for third-party applications to build on.
-* Create a new API to surface ThinkUp's insights in a way that applications could connect to.
-* Enable ThinkUp discovery, so that individual installations of ThinkUp can advertise their APIs or discover other ThinkUp installations' APIs for sharing data between systems.
 
 h2. Current Student Proposals
 
