@@ -19,7 +19,8 @@ To apply for this project, propose 6 new insights you'd like to add to ThinkUp's
 
 h3. Create a YouTube plugin
 
-* Create a new ThinkUp data source plugin which pulls data from YouTube and stores it in ThinkUp's data structure.
+Create a new ThinkUp data source plugin which pulls data from YouTube and stores it in ThinkUp's data structure.
+
 * Capture likes, comments, and views on YouTube videos.
 * Create new insights which display spikes in likes or comments for YouTube videos, or which offer you information about your fans and subscribers on YouTube.
 
@@ -27,7 +28,8 @@ To apply for this project, tell us what your experience with the YouTube API or 
 
 h3. Create backend and frontend performance profiling and tests
 
-* ThinkUp has a simple SQL query profiler built into it already. How can we expand it to identify problematic queries on an ongoing basis and speed them up?
+ThinkUp has a simple SQL query profiler built into it already. How can we expand it to identify problematic queries on an ongoing basis and speed them up?
+
 * Using large, publicly-available datasets, set up automated performance tests which identify non-performant SQL queries during the development process.
 * Set up front-end performance tests which optimize ThinkUp's use of JavaScript and CSS to make the speediest mobile and desktop experience possible. Are there particular ways that Bootstrap or jQuery interact with mobile browsers which may be slowing down ThinkUp?
 
@@ -36,7 +38,8 @@ To apply for this project, tell us about your experience optimizing webapps on t
 h2. Medium Priority Projects
 
 h3. Make ThinkUp Section 508 compliant (accessibility)
-* Implement current web accessibility optimizations to make ThinkUp usable by people of all abilities and disabilities.
+
+Implement current web accessibility optimizations to make ThinkUp usable by people of all abilities and disabilities.
 
 h3. Create build or deploy scripts for most popular cloud infrastructures or web host control panels
 * Identify top control panels or administration tools used by popular web hosts (like CPanel and Fantastico)
