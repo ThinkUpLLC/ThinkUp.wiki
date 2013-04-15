@@ -14,7 +14,7 @@ h3. Create new, rich ThinkUp insights and improve existing insights
 
 Insights are discrete plugin code files which perform calculations on ThinkUp's existing data sets. Students would be expected to create 1 to 2 new insights (with tests and documentation) per week, about 6-8 before midterm evaluations, and another 8-12 before final evaluations.
 
-To apply for this project, propose 3 or 4 new insights you'd like to add to ThinkUp's stream.
+To apply for this project, propose 6 new insights you'd like to add to ThinkUp's stream.
 
 h3. Create a YouTube plugin
 
