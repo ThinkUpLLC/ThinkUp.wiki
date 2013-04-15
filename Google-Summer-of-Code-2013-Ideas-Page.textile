@@ -38,7 +38,7 @@ h3. Make ThinkUp Section 508 compliant (accessibility)
 * Implement current web accessibility optimizations to make ThinkUp usable by people of all abilities and disabilities
 
 h3. Create build scripts for most popular web host control panels
-* Identify top 10 webapp deployment environments (like CPanel and Fantastico)
+* Identify top 10 control panels used by popular web hosts (like CPanel and Fantastico)
 * Create build scripts which install ThinkUp for each
 
 h2. Other Projects
