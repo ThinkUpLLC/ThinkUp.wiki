@@ -9,12 +9,12 @@ h3. Create new, rich ThinkUp insights and improve existing insights
 * In the context of ThinkUp, an insight is one of the individual modules in ThinkUp's main stream, which tells an interesting narrative about a facet of ThinkUp's data. See an "example ThinkUp stream here":http://demo.thinkupapp.com/gov/. An example insight is a message like "17 weeks till @jack reaches 100,000 followers at the current growth rate."
 * ThinkUp wants to help people find more meaning from their activity on social networks. What new and interesting insights can ThinkUp surface for users? Build new pluggable insights that will show up in the ThinkUp stream.
 * Artistic or expressive new kinds of ThinkUp insights. Instead of charts & graphs or numbers-based insights, could we look at ThinkUp data through the lens of poetry or linguistic analysis? What deeper connections could be exposed through code?
-* Design new ways to display ThinkUp insights visually using the Google Charts API.
+* Design new ways to display ThinkUp insights visually using the Google Charts API, D3, or other visualization engines.
 * Enhance or replace existing insights with better visualizations and different ways of exploring the data. Right now ThinkUp often shows straightforward presentations of data from its database, but these could be made much more elaborate, with animations or time series or interactive displays.
 
 Insights are discrete plugin code files which perform calculations on ThinkUp's existing data sets. Students would be expected to create 1 to 2 new insights (with tests and documentation) per week, about 6-8 before midterm evaluations, and another 8-12 before final evaluations.
 
-To apply for this project, propose 6 new insights you'd like to add to ThinkUp's stream. Images, potential charts, or references from other sites, infographics and apps will all help make your proposal more compelling.
+To apply for this project, propose 6 new insights you'd like to add to ThinkUp's stream. Images, potential visuals, or references from other sites, infographics and apps will all help make your proposal more compelling.
 
 h3. Create a YouTube plugin
 
