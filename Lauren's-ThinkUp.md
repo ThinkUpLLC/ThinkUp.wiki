@@ -1,1 +1,0 @@
-Testing application for twitter
