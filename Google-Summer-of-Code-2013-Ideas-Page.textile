@@ -48,8 +48,6 @@ h3. Create build or deploy scripts for most popular cloud infrastructures or web
 * Create automated hooks which can generate appropriate update/install scripts whenever new versions of ThinkUp are released
 * Identify whether other applications or platforms (such as WordPress) could be used to deploy ThinkUp or bootstrap its deployment
 
-h2. Other Projects
-
 h3. Localize ThinkUp
 
 * Add support for multiple languages in ThinkUp.
