@@ -66,4 +66,4 @@ Then, add a link to your wiki page proposal here:
 * "Localize ThinkUp":https://github.com/ginatrapani/ThinkUp/wiki/%5BGSOC-2013%5D-Thibault-Miclo%27s-Localize-ThinkUp-Proposal
 * "Stream Pattern Analysis":https://github.com/ginatrapani/ThinkUp/wiki/%5BGSoC-2013%5D-Cassio-Melo's-Stream-Pattern-Analysis-proposal-(in-progress)
 * "Create a YouTube plugin":https://github.com/ginatrapani/ThinkUp/wiki/_new?wiki[name]=%5BGSoC%202013%5D%20Bhavesh%20Sharma%20YouTube%20plugin%20proposal
-* "Some new Insights":https://github.com/ginatrapani/ThinkUp/wiki/_new?wiki[name]=%5BGSoC%202013%5D%20Some%20new%20Insights
+* "Some new Insights - Joe Mathai":https://github.com/ginatrapani/ThinkUp/wiki/%5BGSoC-2013%5D-Some-new-Insights-by-Joe-Mathai
