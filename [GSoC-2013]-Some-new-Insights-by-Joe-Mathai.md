@@ -22,4 +22,20 @@ https://google-developers.appspot.com/chart/interactive/docs/gallery/gauge
 
 ***
 
-2.
+2.Additional feature to standout plugin --AMPLIFICATION factor
+
+The standout plugin currently just shows if someone interesting(based on followers followed you).But it would be an interesting and productive insight if we can calculate a Amplification factor for the same that is the amount of possible people you reach if that (standout) person re-tweets your tweet.
+Amplification factor data also helps you gain an insight into the audience you miss out on when some one stops following you and possible projections can be made.
+
+Implementation:
+The basic idea is to compare the followers of that person to your followers and then identify the number of unique followers.This again is a probability factor and just predicts the extend you possibly gain from that person added to your followers. 
+
+alternative:
+Along with an amplification factor one can also form a word cloud from the followers of the standout person 
+(using the most common words in their bio's)this again gives you and insight into the kind of people you are further reaching out to by comparing the word cloud of your followers with his/hers.
+
+Visualization:
+Possibly a word cloud haven't decided yet on the visualization for the amplification factor. 
+Links:
+http://en.wikipedia.org/wiki/Tag_cloud
+
