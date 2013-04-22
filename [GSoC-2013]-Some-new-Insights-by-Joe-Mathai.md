@@ -39,3 +39,33 @@ Possibly a word cloud haven't decided yet on the visualization for the amplifica
 Links:
 http://en.wikipedia.org/wiki/Tag_cloud
 
+3. Track-me plugin
+
+This plugin aims at giving the user an insight into his movements on the map and trace it for a week/month/year from the data he generates.The idea is to collect the data from Facebook check ins, Foursquare check-in  and also data about the place from the tweets and then plot the movement on a map similar to the "Going global !" plugin but with lines to show the movement back and forth.
+
+This allows the user to have an insight about from where he generates different data and the frequency of the visit to a particular visit.Additionally a time stamp can be associated with each location to show where the user was at the exact time and the content he generated at that place.
+
+In addition to that there could also be a feature that shows the most popular tweets generated from that particular place and also a comparison of the movement over this week to that with the last week or month.
+
+
+Implementation:
+The facebook api has the required documentation for the check-in and data can be fetched directly.The same goes for the foursquare as well as g+ they too has the check-in feature and the required documentation.
+The challenge lies in extracting the location from the twitter.I have gone through their forums and the search api's geocode feature doesn't quiet work the way it is with other api's.
+Alternative:
+An alternative to twitter checkin is to extract locations from tweet and mark it in the map.
+
+Example: @joe_mathai hey i am at xyz restaurant with my friends and ....
+
+Code can be written to extract the location xyz resturant and check if it exists(using the places api from google) or is map-able.This is just a possibility.
+
+Visualisation:
+The google map api would best suit this plugin as it offers a feature that lets you draw lines of differnt specification on the map and this could be used to track movements.
+
+Links:
+https://developers.google.com/maps/documentation/javascript/v2/overlays 
+https://developers.facebook.com/docs/reference/api/checkin/
+https://developers.google.com/places/documentation/search
+https://developer.foursquare.com/docs/
+
+***
+
