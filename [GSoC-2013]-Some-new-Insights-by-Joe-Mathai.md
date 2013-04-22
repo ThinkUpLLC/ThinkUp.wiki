@@ -39,6 +39,9 @@ Possibly a word cloud haven't decided yet on the visualization for the amplifica
 Links:
 http://en.wikipedia.org/wiki/Tag_cloud
 
+***
+
+
 3. Track-me plugin
 
 This plugin aims at giving the user an insight into his movements on the map and trace it for a week/month/year from the data he generates.The idea is to collect the data from Facebook check ins, Foursquare check-in  and also data about the place from the tweets and then plot the movement on a map similar to the "Going global !" plugin but with lines to show the movement back and forth.
