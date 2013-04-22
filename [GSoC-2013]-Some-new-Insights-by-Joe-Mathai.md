@@ -1,4 +1,4 @@
-1. Uniqueness meter _for TWEET/POST_
+1 Uniqueness meter _for TWEET/POST_
 
 An average tweet Savvy person might have greater than 4000 tweets to his credits.The probability of a same idea repeating in this 4000 tweets is very high and if the person is very conscious about what he tweets it would be a great help if a uniqueness meter is provided as a plugin and alert the user a ratio or a percentage match to a previous tweet(s) in the past and display that to.
 The same idea can be implemented across to posts too.
@@ -22,7 +22,7 @@ https://google-developers.appspot.com/chart/interactive/docs/gallery/gauge
 
 ***
 
-2. Additional feature to standout plugin --AMPLIFICATION factor
+2 Additional feature to standout plugin --AMPLIFICATION factor
 
 The standout plugin currently just shows if someone interesting(based on followers followed you).But it would be an interesting and productive insight if we can calculate a Amplification factor for the same that is the amount of possible people you reach if that (standout) person re-tweets your tweet.
 Amplification factor data also helps you gain an insight into the audience you miss out on when some one stops following you and possible projections can be made.
@@ -42,7 +42,7 @@ http://en.wikipedia.org/wiki/Tag_cloud
 ***
 
 
-3. Track-me plugin
+3 Track-me plugin
 
 This plugin aims at giving the user an insight into his movements on the map and trace it for a week/month/year from the data he generates.The idea is to collect the data from Facebook check ins, Foursquare check-in  and also data about the place from the tweets and then plot the movement on a map similar to the "Going global !" plugin but with lines to show the movement back and forth.
 
