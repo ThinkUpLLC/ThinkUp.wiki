@@ -52,7 +52,7 @@ In addition to that there could also be a feature that shows the most popular tw
 
 
 Implementation:
-The facebook api has the required documentation for the check-in and data can be fetched directly.The same goes for the foursquare as well as g+ they too has the check-in feature and the required documentation.
+The Facebook api has the required documentation for the check-in and data can be fetched directly.The same goes for the foursquare as well as g+ they too has the check-in feature and the required documentation.
 The challenge lies in extracting the location from the twitter.I have gone through their forums and the search api's geocode feature doesn't quiet work the way it is with other api's.
 Alternative:
 An alternative to twitter checkin is to extract locations from tweet and mark it in the map.
@@ -71,4 +71,22 @@ https://developers.google.com/places/documentation/search
 https://developer.foursquare.com/docs/
 
 ***
+
+4.Acceptance level 
+
+This plugin aims at giving the user(who shares some opinion) a sense of how a particular tweet of his is being accepted by his followers.The idea is to analyse replies to a particular tweet(Sentiment Analysis) and then depending on them calculate a level of acceptance of the tweet and then represent it on a bar graph that can be placed above the current insights like "conversation starter".
+
+Implementation:
+
+In the thinkup plugins there is  wordfrequency.php that already is used for conversation starter insight and has the necessary data for this plugin and can also be implemented as a subroutine to it.The analysis can be done with the help of sentiment analysis model by using Google's Prediction API.
+https://developers.google.com/prediction/docs/sentiment_analysis
+The Google prediction API lets you create a model for the data and associate labels with each.It should not be very difficult to train a model for tweet analysis and after a few test run it can be configured to the need.
+Depending on the labels returned one can easily calculate the net acceptance.
+
+
+Visualization:
+A level indicating bar graph might be suitable for representation.
+
+***
+
 
