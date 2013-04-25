@@ -10,7 +10,7 @@ h2. General Principles:
 * Try to learn from other contributors - pick a minor issue that needs fixed, RUN THE TESTS and make sure they pass, and see if you can get a pull request merged into the app. We favor people who show, not tell.
 * If your proposal has to do with insights, provide example language (or visuals) that shows what a user would actually see. Got a sense of humor, or a particularly artistic or thoughtful insight? That matters as much as technical acumen.
 * We value design, good copy writing, and expressive visualizations just as much as powerful analytics and advanced algorithms, so focus on the thing that you can do uniquely well.
-* Our community is made of 100% nice people. Helping other people in the community is also a great way to be welcome as a contributor. And we avidly welcome new developers or those who are traditionally underrepresented in software development or open source communities.
+* Our community is made of **100% nice people**. Helping other people in the community is also a great way to be welcome as a contributor. And we avidly welcome new developers or those who are traditionally underrepresented in software development or open source communities.
 
 h2. Most-Wanted Example projects
 
