@@ -1,6 +1,6 @@
 "ThinkUp":https://thinkup.com/ is "a mentor organization in Google Summer of Code 2013":http://www.google-melange.com/gsoc/org/google/gsoc2013/thinkup! If you're a student interested in applying, "here's how to get started":https://groups.google.com/a/expertlabs.org/d/msg/thinkup-dev/LQvRZI0Zn8Q/8y5Q4-z2oTUJ.
 
-Potential GSoC students can review this list of possible ThinkUp projects to get some ideas. Student applicants can tackle a project either listed on this page or submitted to us for approval.
+Potential GSoC students can review this list of possible ThinkUp projects to get some ideas. **This is just a suggested list** - if you have a great idea that isn't described here, don't be shy about proposing it. Student applicants can tackle a project either listed on this page or submitted to us for approval.
 
 h2. Top Priority projects
 
