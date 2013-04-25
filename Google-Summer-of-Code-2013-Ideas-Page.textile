@@ -4,7 +4,15 @@ Potential GSoC students can review this list of possible ThinkUp projects to get
 
 **This is just a suggested list** - if you have a great idea that isn't described here, don't be shy about proposing it. Student applicants can tackle a project either listed on this page or submitted to us for approval.
 
-h2. Top Priority projects
+h2. General Principles:
+
+* The most important thing to communicate in your proposal is how your work on ThinkUp will help people get more meaning and delight out of the time they spend on social networks. Of course your code matters, but if you can connect how your code will make people *feel* when they use ThinkUp, that's a huge point in your favor.
+* Try to learn from other contributors - pick a minor issue that needs fixed, RUN THE TESTS and make sure they pass, and see if you can get a pull request merged into the app. We favor people who show, not tell.
+* If your proposal has to do with insights, provide example language (or visuals) that shows what a user would actually see. Got a sense of humor, or a particularly artistic or thoughtful insight? That matters as much as technical acumen.
+* We value design, good copy writing, and expressive visualizations just as much as powerful analytics and advanced algorithms, so focus on the thing that you can do uniquely well.
+* Our community is made of 100% nice people. Helping other people in the community is also a great way to be welcome as a contributor.
+
+h2. Most-Wanted Example projects
 
 h3. Create new, rich ThinkUp insights and improve existing insights
 
@@ -37,7 +45,7 @@ ThinkUp has a simple SQL query profiler built into it already. How can we expand
 
 To apply for this project, tell us about your experience optimizing webapps on the frontend and backend. What tools can we use to performance-test and automate those tests for future use?
 
-h2. Medium Priority Projects
+h2. Medium Priority Example Projects
 
 h3. Make ThinkUp Section 508 compliant (accessibility)
 
