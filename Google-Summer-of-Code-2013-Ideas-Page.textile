@@ -36,15 +36,6 @@ Create a new ThinkUp data source plugin which pulls data from YouTube and stores
 
 To apply for this project, tell us what your experience with the YouTube API or other web APIs is. How will YouTube's data sets fit into ThinkUp's current data structure? What potential insights into YouTube activity can ThinkUp reveal?
 
-h3. Create backend and frontend performance profiling and tests
-
-ThinkUp has a simple SQL query profiler built into it already. How can we expand it to identify problematic queries on an ongoing basis and speed them up?
-
-* Using large, publicly-available datasets, set up automated performance tests which identify non-performant SQL queries during the development process.
-* Set up front-end performance tests which optimize ThinkUp's use of JavaScript and CSS to make the speediest mobile and desktop experience possible. Are there particular ways that Bootstrap or jQuery interact with mobile browsers which may be slowing down ThinkUp?
-
-To apply for this project, tell us about your experience optimizing webapps on the frontend and backend. What tools can we use to performance-test and automate those tests for future use?
-
 h2. Medium Priority Example Projects
 
 h3. Make ThinkUp Section 508 compliant (accessibility)
@@ -57,6 +48,15 @@ h3. Create build or deploy scripts for most popular cloud infrastructures or web
 * Create build scripts which install ThinkUp for each
 * Create automated hooks which can generate appropriate update/install scripts whenever new versions of ThinkUp are released
 * Identify whether other applications or platforms (such as WordPress) could be used to deploy ThinkUp or bootstrap its deployment
+
+h3. Create backend and frontend performance profiling and tests
+
+ThinkUp has a simple SQL query profiler built into it already. How can we expand it to identify problematic queries on an ongoing basis and speed them up?
+
+* Using large, publicly-available datasets, set up automated performance tests which identify non-performant SQL queries during the development process.
+* Set up front-end performance tests which optimize ThinkUp's use of JavaScript and CSS to make the speediest mobile and desktop experience possible. Are there particular ways that Bootstrap or jQuery interact with mobile browsers which may be slowing down ThinkUp?
+
+To apply for this project, tell us about your experience optimizing webapps on the frontend and backend. What tools can we use to performance-test and automate those tests for future use?
 
 h3. Localize ThinkUp
 
