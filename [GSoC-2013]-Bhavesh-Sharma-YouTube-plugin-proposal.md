@@ -8,15 +8,13 @@ Phase I
 ----Likes
 ----Dislikes
 ----Subscribers
-
+----Average Minutes watched
 
 Phase II
 
-1) Notify when Favourites have been added/removed .
+1) Performance Index : It may be calculated to give OverAll performance of the video ,eg lets me use give a formula 0.6*(Likes)+0.4*(ViewCount) .We can Think of a more Complex function involving likes ,dislikes,viewCount ,comments-count , average minutes watched etc.
 
-2) Performance Index : It may be calculated to give OverAll performance of the video ,eg lets me use give a formula 0.6*(Likes)+0.4*(ViewCount) .We can Think of a more                        Complex function involving likes ,dislikes,viewCount ,average minutes watched etc.
-
-3) Location Index : It gives the distribution of the variation of the number of views throughout the world . 
+2) Location Index : It gives the distribution of the variation of the number of views throughout the world 
 
 3) Location-Like Index : It gives a Index which tells the distribution of Likes through various Countries or various locations of same country /state.
 
