@@ -1,3 +1,4 @@
+-------------------------------------------------
 Installations
 ==============
 cURL, ZendFramework, PHP version > 5.0, MySQL
@@ -10,14 +11,14 @@ Steps:
 
 2. Once A User has been authenticated, we can retrieve  a list of videos user "might" like. Hence a search can be created categorically based upon:
 
-*Standard feed for a user: _(Source: https://developers.google.com/youtube/2.0/reference#Standard_feeds)_  
-*Region Specific Feed for a user _(Source: https://developers.google.com/youtube/2.0/reference#Region_specific_feeds)_  
-*Category specific Feed _(source: https://developers.google.com/youtube/2.0/reference#Category_specific_standard_feeds)_  
+**Standard feed for a user: _(Source: https://developers.google.com/youtube/2.0/reference#Standard_feeds)_  
+**Region Specific Feed for a user _(Source: https://developers.google.com/youtube/2.0/reference#Region_specific_feeds)_  
+**Category specific Feed _(source: https://developers.google.com/youtube/2.0/reference#Category_specific_standard_feeds)_  
 
 3. Feeds
 ---------
-> _function printVideoEntry($videoEntry)   
->   _{   
+> _function printVideoEntry($videoEntry)_   
+>   _{_   
 >   _// the videoEntry object contains many helper functions_   
 >   _// that access the underlying mediaGroup object_   
   _echo 'Video: ' . $videoEntry->getVideoTitle() . "\n";_   
@@ -45,16 +46,16 @@ Steps:
 >  _}_   
 
   
-  _echo "Thumbnails:\n";_   
-  _$videoThumbnails = $videoEntry->getVideoThumbnails();_   
+>  _echo "Thumbnails:\n";_   
+>  _$videoThumbnails = $videoEntry->getVideoThumbnails();_   
 
   
-  _foreach($videoThumbnails as $videoThumbnail) {_   
-    _echo $videoThumbnail['time'] . ' - ' . $videoThumbnail['url'];_   
+>  _foreach($videoThumbnails as $videoThumbnail) {_   
+>    _echo $videoThumbnail['time'] . ' - ' . $videoThumbnail['url'];_   
     _echo ' height=' . $videoThumbnail['height'];_   
     _echo ' width=' . $videoThumbnail['width'] . "\n";_   
   _}_   
-}
+_}_
 
 But this feed can only be obtained for an authenticated User's Video. To check whether the user "owns" the video, getEditLink method has to be called on that entry.
 
@@ -66,7 +67,8 @@ We can have a graphical structure just like Git has where we can put the X-Axis 
 
 ![Alt text](http://goo.gl/4qWwJ)
 
-We can use a bar graph to show the number of likes and dislikes for a given time frame.
+The above structure is very easy to understand and depicts the data in a wide range of details.
+Also, We can use a bar graph to show the number of likes and dislikes for a given time frame.
 
 
 
