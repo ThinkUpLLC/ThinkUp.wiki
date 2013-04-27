@@ -1,10 +1,11 @@
 -------------------------------------------------
-Installations
-==============
+# Installations
+================
 cURL, ZendFramework, PHP version > 5.0, MySQL
 
-Steps:
-======
+# Steps:
+========
+
 1. Authentication
 ------------------
 "The PHP client library can be used to retrieve public feeds or to execute authenticated operations. All public feeds are read-only and do not require any authentication. Authenticated operations, on the other hand, include the retrieval of private feeds, such as a user's inbox feed, as well as write, upload, update and delete operations. You will need to sign up for a developer key to be able to execute authenticated operations." - _Source: https://developers.google.com/youtube/2.0/developers_guide_php#Authentication_
