@@ -69,7 +69,8 @@ We can have a graphical structure just like Git has where we can put the X-Axis 
 ![Alt text](http://goo.gl/4qWwJ)
 
 The above structure is very easy to understand and depicts the data in a wide range of details.
-Also, We can use a bar graph to show the number of likes and dislikes for a given time frame.
+Also, We can use this layout to show any data with time (eg. number of viewers, number of likes versus time)
+
 
 
 
