@@ -67,15 +67,18 @@ We can also get the number of likes and dislikes, thumbnails, user comments.
 
 4. Utilizing Data
 ------------------
-We can have a graphical structure just like Git has where we can put the X-Axis as the time frame in Days/months/years, while keeping the Y-Axis as a stage below what X-axis is. Say X-Axis is in years, then We can put Y-Axis in months. Different colors will identify the number of views.
+* We can have a graphical structure just like Git has where we can put the X-Axis as the time frame in Days/months/years, while keeping the Y-Axis as a stage below what X-axis is. Say X-Axis is in years, then We can put Y-Axis in months. Different colors will identify the number of views.
 
 ![Alt text](http://goo.gl/4qWwJ)
 
 I am fond of this description of a data because, it speaks of everything. For example with just a look we can say when a video was viewed the maximum or, thhe time time when most people commented on it. so for any data when plot with respect with time, this method can be used.  And to get this representation a (very)basic idea of CSS is required. 
 
-A pie Chart can be used to show the number of likes and dislikes in a given time frame.
+* A **pie Chart** can be used to show the number of likes and dislikes in a given time frame.
 
-Although I have not yet read anything about the geographical location of users who viewed the video, but in case I get that information, then We can get an idea of the region where the video is more popular
+* _Although I have not yet read anything about obtaining the geographical location of users who viewed the video, but in case I get that information, then We can get an idea of the region where the video is more popular._
 
+* We can also get **Demographics**. Thus we can create a pie chart depicting the number of users in various age groups who have viewed the video.
 
-
+------------------------------------------------------------------
+_Source: https://developers.google.com/youtube/_
+------------------------------------------------------------------
