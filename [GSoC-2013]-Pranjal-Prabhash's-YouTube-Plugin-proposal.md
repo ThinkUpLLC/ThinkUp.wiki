@@ -18,6 +18,9 @@ cURL, ZendFramework, PHP version > 5.0, MySQL
 
 3. Feeds
 ---------
+
+The feed which we will get will consist of Views, Likes, Comments and more which can be seen from the code extract from Google Youtube ZendFramework GData API
+
 > _function printVideoEntry($videoEntry)_   
 >   _{_   
 >   _// the videoEntry object contains many helper functions_   
@@ -58,7 +61,7 @@ cURL, ZendFramework, PHP version > 5.0, MySQL
   _}_   
 _}_
 
-But this feed can only be obtained for an authenticated User's Video. To check whether the user "owns" the video, getEditLink method has to be called on that entry.
+But this feed can only be obtained for an authenticated User's Video. To check whether the user "owns" the video, "getEditLink" method has to be called on that entry.
 
 We can also get the number of likes and dislikes, thumbnails, user comments.
 
@@ -68,9 +71,11 @@ We can have a graphical structure just like Git has where we can put the X-Axis 
 
 ![Alt text](http://goo.gl/4qWwJ)
 
-The above structure is very easy to understand and depicts the data in a wide range of details.
-Also, We can use this layout to show any data with time (eg. number of viewers, number of likes versus time)
+I am fond of this description of a data because, it speaks of everything. For example with just a look we can say when a video was viewed the maximum or, thhe time time when most people commented on it. so for any data when plot with respect with time, this method can be used.  And to get this representation a (very)basic idea of CSS is required. 
 
+A pie Chart can be used to show the number of likes and dislikes in a given time frame.
+
+Although I have not yet read anything about the geographical location of users who viewed the video, but in case I get that information, then We can get an idea of the region where the video is more popular
 
 
 
