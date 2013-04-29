@@ -77,3 +77,4 @@ Then, add a link to your wiki page proposal here:
 * "Stream Pattern Analysis":https://github.com/ginatrapani/ThinkUp/wiki/%5BGSoC-2013%5D-Cassio-Melo's-Stream-Pattern-Analysis-proposal-(in-progress)
 * "Create a YouTube plugin":https://github.com/ginatrapani/ThinkUp/wiki/%5BGSoC-2013%5D-Bhavesh-Sharma-YouTube-plugin-proposal
 * "Some new Insights - Joe Mathai":https://github.com/ginatrapani/ThinkUp/wiki/%5BGSoC-2013%5D-Some-new-Insights-by-Joe-Mathai
+* "Create a YouTube Plugin":https://github.com/ginatrapani/ThinkUp/wiki/%5BGSoC-2013%5D-Pranjal-Prabhash%27s-YouTube-Plugin-proposal - Pranjal
