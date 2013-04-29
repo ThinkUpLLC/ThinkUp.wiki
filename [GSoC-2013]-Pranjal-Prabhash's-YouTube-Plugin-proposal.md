@@ -80,5 +80,3 @@ I am fond of this description of a data because, it speaks of everything. For ex
 * We can also get **Demographics**. Thus we can create a pie chart depicting the number of users in various age groups who have viewed the video.
 
 ------------------------------------------------------------------
-_Source: https://developers.google.com/youtube/_
-------------------------------------------------------------------
