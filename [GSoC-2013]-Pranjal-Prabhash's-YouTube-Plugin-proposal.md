@@ -65,8 +65,8 @@ But this feed can only be obtained for an authenticated User's Video. To check w
 
 We can also get the number of likes and dislikes, thumbnails, user comments.
 
-4. Utilizing Data
-------------------
+4. Utilizing Data (Insights)
+----------------------------
 * We can have a graphical structure just like Git has where we can put the X-Axis as the time frame in Days/months/years, while keeping the Y-Axis as a stage below what X-axis is. Say X-Axis is in years, then We can put Y-Axis in months. Different colors will identify the number of views.
 
 ![Alt text](http://goo.gl/4qWwJ)
