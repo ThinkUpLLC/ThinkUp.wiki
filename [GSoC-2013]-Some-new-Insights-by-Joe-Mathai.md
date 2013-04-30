@@ -27,6 +27,7 @@ https://google-developers.appspot.com/chart/interactive/docs/gallery/gauge
 2 Additional feature to standout plugin --AMPLIFICATION factor
 
 ![Standout Addon](http://joemathai.files.wordpress.com/2013/04/untitled1.png)
+The word cloud associated with the users followers is :
 ![Standout Addon](http://joemathai.files.wordpress.com/2013/04/untitled2.png)
 
 
