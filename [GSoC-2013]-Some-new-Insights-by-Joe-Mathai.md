@@ -52,6 +52,8 @@ http://en.wikipedia.org/wiki/Tag_cloud
 
 3 Track-me plugin
 
+![Standout Addon](http://joemathai.files.wordpress.com/2013/04/untitled5.png)
+![Standout Addon](http://joemathai.files.wordpress.com/2013/04/untitled4.png)
 This plugin aims at giving the user an insight into his movements on the map and trace it for a week/month/year from the data he generates.The idea is to collect the data from Facebook check ins, Foursquare check-in  and also data about the place from the tweets and then plot the movement on a map similar to the "Going global !" plugin but with lines to show the movement back and forth.
 
 This allows the user to have an insight about from where he generates different data and the frequency of the visit to a particular visit.Additionally a time stamp can be associated with each location to show where the user was at the exact time and the content he generated at that place.
