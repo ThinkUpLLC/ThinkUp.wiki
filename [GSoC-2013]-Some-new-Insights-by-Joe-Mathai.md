@@ -27,6 +27,8 @@ https://google-developers.appspot.com/chart/interactive/docs/gallery/gauge
 2 Additional feature to standout plugin --AMPLIFICATION factor
 
 ![Standout Addon](http://joemathai.files.wordpress.com/2013/04/untitled1.png)
+![Standout Addon](http://joemathai.files.wordpress.com/2013/04/untitled2.png)
+
 
 The standout plugin currently just shows if someone interesting(based on followers followed you).But it would be an interesting and productive insight if we can calculate a Amplification factor for the same that is the amount of possible people you reach if that (standout) person re-tweets your tweet.
 Amplification factor data also helps you gain an insight into the audience you miss out on when some one stops following you and possible projections can be made.
@@ -92,4 +94,3 @@ Visualization:
 A level indicating bar graph might be suitable for representation.
 
 ***
-
