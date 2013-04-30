@@ -54,11 +54,11 @@ http://en.wikipedia.org/wiki/Tag_cloud
 
 ![Standout Addon](http://joemathai.files.wordpress.com/2013/04/untitled5.png)
 ![Standout Addon](http://joemathai.files.wordpress.com/2013/04/untitled4.png)
-This plugin aims at giving the user an insight into his movements on the map and trace it for a week/month/year from the data he generates.The idea is to collect the data from Facebook check ins, Foursquare check-in  and also data about the place from the tweets and then plot the movement on a map similar to the "Going global !" plugin but with lines to show the movement back and forth.
+Why this Insight ?
+*This plugin aims at giving the user an insight into his movements on the map and trace it for a week/month/year from the data he generates.The idea is to collect the data from Facebook check ins, Foursquare check-in  and also data about the place from the tweets and then plot the movement on a map.
+*This allows the user to have an insight about from where he generates what data and the frequency of the visit to a particular Place.
 
-This allows the user to have an insight about from where he generates different data and the frequency of the visit to a particular visit.Additionally a time stamp can be associated with each location to show where the user was at the exact time and the content he generated at that place.
-
-In addition to that there could also be a feature that shows the most popular tweets generated from that particular place and also a comparison of the movement over this week to that with the last week or month.
+*In addition to that there could also be a feature that shows the most popular tweets generated from that particular place,most frequent time of visit and also a comparison of the movement over this week to that with the last week or month.
 
 
 Implementation:
