@@ -28,7 +28,7 @@ https://google-developers.appspot.com/chart/interactive/docs/gallery/gauge
 
 2 Additional feature to standout plugin --AMPLIFICATION factor
 
-![Standout Addon](http://joemathai.files.wordpress.com/2013/04/untitled1.png)
+![Standout Addon](http://joemathai.files.wordpress.com/2013/04/ass.png)
 ![Standout Addon](http://joemathai.files.wordpress.com/2013/04/untitled2.png)
 
 
@@ -84,17 +84,21 @@ https://developer.foursquare.com/docs/
 
 4.Acceptance level 
 
-This plugin aims at giving the user(who shares some opinion) a sense of how a particular tweet of his is being accepted by his followers.The idea is to analyse replies to a particular tweet(Sentiment Analysis) and then depending on them calculate a level of acceptance of the tweet and then represent it on a bar graph that can be placed above the current insights like "conversation starter".
+![Standout Addon](http://joemathai.files.wordpress.com/2013/04/accept.png)
+
+Why this Insight?
+
+This insight aims at giving the user(who shares some opinion) a sense of how a particular tweet of his is being accepted by his followers.The idea is to analyse replies to a particular tweet(Sentiment Analysis) and then depending on them calculate a level of acceptance of the tweet and then represent it on a bar graph that can be placed above the current insights like "conversation starter".
 
 Implementation:
 
-In the thinkup plugins there is  wordfrequency.php that already is used for conversation starter insight and has the necessary data for this plugin and can also be implemented as a subroutine to it.The analysis can be done with the help of sentiment analysis model by using Google's Prediction API.
+The analysis can be done with the help of sentiment analysis model by using Google's Prediction API.
 https://developers.google.com/prediction/docs/sentiment_analysis
 The Google prediction API lets you create a model for the data and associate labels with each.It should not be very difficult to train a model for tweet analysis and after a few test run it can be configured to the need.
 Depending on the labels returned one can easily calculate the net acceptance.
 
 
 Visualization:
-A level indicating bar graph might be suitable for representation.
+A level indicating bar graph might be suitable for representation.In the above picture the level indicator is the one used for YouTube video's like/dislike.
 
 ***
