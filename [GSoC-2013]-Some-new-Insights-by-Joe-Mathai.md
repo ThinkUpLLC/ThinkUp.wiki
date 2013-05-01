@@ -102,3 +102,11 @@ Visualization:
 A level indicating bar graph might be suitable for representation.In the above picture the level indicator is the one used for YouTube video's like/dislike.
 
 ***
+
+5.time-re-tweet frequency distribution graph
+
+Why this Insight ?
+* The idea is to give the user an insight into when his followers are the most active and tap the maximum potential for his tweet.
+* Many a time what you tweet doesn't reach the maximum audience as different users have different time for their twitter activity.
+* this plugin plots a distribution graph for your most re-tweeted vs the time,so that next time you can get a better idea when to post something that doesn't have a time constraint on it . 
+
