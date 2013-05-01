@@ -103,10 +103,16 @@ A level indicating bar graph might be suitable for representation.In the above p
 
 ***
 
-5.time-re-tweet frequency distribution graph
+5.Time vs Re-Tweet frequency 
+
+![Standout Addon](http://joemathai.files.wordpress.com/2013/04/frq.png)
+![Standout Addon](http://joemathai.files.wordpress.com/2013/04/graph.png)
+
 
 Why this Insight ?
 * The idea is to give the user an insight into when his followers are the most active and tap the maximum potential for his tweet.
 * Many a time what you tweet doesn't reach the maximum audience as different users have different time for their twitter activity.
 * this plugin plots a distribution graph for your most re-tweeted vs the time,so that next time you can get a better idea when to post something that doesn't have a time constraint on it . 
 
+Implementation:
+The implementation should be fairly simple as the time and no of re-tweets can be extracted and the visualization used above is a scatter chart from Google Charts API.(note:In the above graph the time scale is not properly set)
