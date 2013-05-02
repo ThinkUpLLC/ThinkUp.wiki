@@ -30,6 +30,7 @@ I'm currently in my last semester and I have already completed all of my exams, 
 *	Sep 2 – Sep 15 (2 weeks): Extra time buffer for unexpected events.
 *	Sep 16 – Sep 29 (2 week): Tidy up the code. Prepare for the release.
 *	Sep 23 – Sep 29: Final evaluation.
+
 ##Why ThinkUp?
 I admire ThinkUp for providing top-notch open source tools for developers. 
 
