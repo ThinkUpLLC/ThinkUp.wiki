@@ -116,3 +116,22 @@ Why this Insight ?
 
 Implementation:
 The implementation should be fairly simple as the time and no of re-tweets can be extracted and the visualization used above is a scatter chart from Google Charts API.(note:In the above graph the time scale is not properly set)
+
+***
+6.Photo's like projection :
+
+![Standout Addon](http://joemathai.files.wordpress.com/2013/04/untitled6.png)
+
+Why this Insight ?
+* Facebook has always been a more complete experience because of the photos you share or are tagged in.This plugin aims to give a tool for the user to identify how well a photo of his is doing among his friends by giving a projection of the likes it about to receive based on the number of likes its already received(similar to upcoming milestone).
+* This also shows an insight into the maximum no of likes you received for a photo you were tagged in with the same people or a subset of current people and also display that photo.
+
+Implementation:
+* user_photos permission can grant access to photos of you and the ones you were tagged in.And the other required documentation for the project is given in the link : http://developers.facebook.com/docs/reference/api/photo/
+which can be used to return the likes and the people tagged in.
+* if an album is uploaded it will display only those photos with a like rate of a particular preset value.
+
+***
+7.Additional feature for time machine
+
+instead of just tweets from the past pull and show the photos you published in the past that recieved.
