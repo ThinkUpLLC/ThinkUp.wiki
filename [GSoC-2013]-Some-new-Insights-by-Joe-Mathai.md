@@ -130,6 +130,20 @@ Implementation:
 * user_photos permission can grant access to photos of you and the ones you were tagged in.And the other required documentation for the project is given in the link : http://developers.facebook.com/docs/reference/api/photo/
 which can be used to return the likes and the people tagged in.
 * if an album is uploaded it will display only those photos with a like rate of a particular preset value.
+* the projection algorithm will be a simple rate based one where the time of achieving the number of likes will be shown in days or hours.(similar to upcoming milestone insight)
 
 ***
+7.Additional Feature to Time Machine :
+
+![Standout Addon](http://joemathai.files.wordpress.com/2013/04/untitled7.png)
+
+why this Feature ?
+* The aim here is to induce a sense of nostalgia by showing a relevant photo or embedding a video published by the user in the past on the same day(if multiple of these based on most commented or most liked) along with their Post/tweet.
+
+Implementation:
+* Again using the facebook graph API.
+
+
+***
+
 
