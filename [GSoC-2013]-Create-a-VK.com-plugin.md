@@ -19,6 +19,11 @@ I am a student at the Faculty Computer Science and Technology East Ukrainian Nat
 ###Short description:
 VK is the largest European social network with more than a 100 million active users. The VK.com ThinkUp plugin will retrieve posts from vk.com user profiles and vk.com pages used VK API. During the crawl process, the vk.com plugin will retrieve posts on user profiles and pages and inserts them and their comments into the ThinkUp database...
 
+##small sketch
+
+![VK Plugin](https://dl.dropboxusercontent.com/u/10265045/vk_plugin.png)
+![VK Plugin Settings](https://dl.dropboxusercontent.com/u/10265045/vk_plugin_settings.png)
+
 ##Proposed timeline
 I'm currently in my last semester and I have already completed all of my exams, therefore I can work full time on this project.
 *	May 27 – Jun 16 (3 weeks): Preparation period.
