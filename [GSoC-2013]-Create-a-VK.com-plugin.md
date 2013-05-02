@@ -41,4 +41,4 @@ I like the ThinkUp project idea a lot, I would like to contribute to make it eve
 ##Get Set Up
 * Install ThinkUp on your local or public web server and capture your social data. [success]
 * Pull the git repository and run ThinkUp's test suite. If you need help, ask on the mailing list or in the IRC channel. [success]
-* Report success on the mailing list, and include a link to that report. [success]
+* Report success on the mailing list, and include a link to that report. [success](https://groups.google.com/a/expertlabs.org/d/msg/thinkup-dev/LQvRZI0Zn8Q/NV-LiQrJ3MQJ)
