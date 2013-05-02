@@ -1,1 +1,1 @@
-Update, Nov 2011: To install ThinkUp on Amazon EC2, use our EC2 ThinkUp Launcher located at http://expertlabs.aaas.org/thinkup-launcher/
+Update, May 2013: The ThinkUp Launcher is no longer available. However, [there is a free stack in the AWS Marketplace, provided by BitNami.](https://aws.amazon.com/marketplace/pp/B009SV6PKG/ref=srh_res_product_title?ie=UTF8&sr=0-2&qid=1367514749234)
