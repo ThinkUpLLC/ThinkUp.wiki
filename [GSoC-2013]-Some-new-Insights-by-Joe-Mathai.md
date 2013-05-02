@@ -132,6 +132,4 @@ which can be used to return the likes and the people tagged in.
 * if an album is uploaded it will display only those photos with a like rate of a particular preset value.
 
 ***
-7.Additional feature for time machine
 
-instead of just tweets from the past pull and show the photos you published in the past that recieved.
