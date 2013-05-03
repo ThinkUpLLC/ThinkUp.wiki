@@ -35,7 +35,7 @@ During each "Insight" phase the goal is to produce insights and visualizations.
 **July 16 - August 12:** Sentiment Insights phase. <br/> 
 **July 29 - August 2:** Mid-term evaluation.<br/>
 **August 3 - September 9:** Pattern Analysis Insights phase. <br/> 
-**August 4 - September 22:** Tests & Enhancements phase. <br/> 
+**August 4 - September 22:** Tests & Improvements phase. <br/> 
 **September 23-29:** Final evaluation.<br/>
 
 This plan will be reviewed by the mentor(s) and changes can be made through the process.
