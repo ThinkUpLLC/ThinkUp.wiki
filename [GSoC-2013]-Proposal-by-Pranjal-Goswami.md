@@ -1,11 +1,18 @@
 ## **Perosnal Inofrmation**
 Name : Pranjal Goswami
+
 Email : pranjal.b.goswami@gmail.com	
+
 University: Indian Institute of Technology, Kharagpur, India.
+
 Twitter : @pranjal_goswami
+
 Website: http://pranjalgoswami.in
+
 LinkedIn: http://www.linkedin.com/in/goswamipranjal
+
 Github : https://github.com/pranjal-goswami
+
 
 ## Project
 ThinkUp provides extensively analyzed data and portrays them to the user in a unique fashion. In the limited time I had to look into the project, I have observed that the application extensively harnesses the abilities of the twitter API.  The insights cater interesting facts about their actions on the social network. 
