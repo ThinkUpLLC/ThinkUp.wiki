@@ -45,7 +45,7 @@ The posts and tweets can be used to grab the interest of the user. Also, the ‘
 ### Generating breadcrumb trail
 
 
-Using the geoLocation data from check-ins using different social network applications, a breadcrumb trail of the user can be visualized using the google map API. This data can be generated weekly and then comparision can be shown as an insight. 
+Using the Geo-Location data from check-ins using different social network applications, a breadcrumb trail of the user can be visualized using the Google map API. This data can be generated weekly and then comparison can be shown as an insight. 
 “You have checked-in at a lot more places than last week”
 ***
 ### Using Google’s sentiment analysis
