@@ -83,3 +83,4 @@ Then, add a link to your wiki page proposal here:
 * "ThinkUp Localization":https://github.com/ginatrapani/ThinkUp/wiki/Think-Up-Localization---Vinh
 * "Muhammad Sumon Molla Selim's Localize ThinkUp Proposal":https://github.com/ginatrapani/ThinkUp/wiki/%5BGSoC-2013%5D-Muhammad-Sumon-Molla-Selim%27s-Localize-ThinkUp-Proposal
 * "Front-end optimization":https://github.com/ginatrapani/ThinkUp/wiki/Front-end-and-back-end-optimization
+* "Designing Maximum Accessibility for ThinkUp":https://github.com/ginatrapani/ThinkUp/wiki/Designing-Maximum-Accessibility-for-ThinkUp
