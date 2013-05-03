@@ -80,3 +80,4 @@ Then, add a link to your wiki page proposal here:
 * "Create a YouTube Plugin":https://github.com/ginatrapani/ThinkUp/wiki/%5BGSoC-2013%5D-Pranjal-Prabhash%27s-YouTube-Plugin-proposal - Pranjal
 * "Create a VK.com Plugin":https://github.com/ginatrapani/ThinkUp/wiki/%5BGSoC-2013%5D-Create-a-VK.com-plugin
 * "Create A new Youtube Plugin":https://github.com/ginatrapani/ThinkUp/wiki/Create-a-new-Youtube-Plugin---Supan-Shah
+* "ThinkUp Localization":https://github.com/ginatrapani/ThinkUp/wiki/Think-Up-Localization---Vinh
