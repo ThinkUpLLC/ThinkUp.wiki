@@ -49,11 +49,15 @@ Followers with similarity above a certain threshold would be suggested to follow
 ### Using Google’s sentiment analysis
 1.	To get a response/feedback about a place wants to visit(restaurant/hotel/holiday spot), the application will perform a sentiment analysis on the tweets with #tag of the keyword(place) and then returns a feedback/rating/score for the particular place.
 2.	For every new tweet of the user, the hash-tags/keywords used will be grabbed and a sentiment analysis will be performed on the tweets of followers/posts by friends containing the similar keywords/hash-tags. The result will show how similar is the user’s response with his followers/friends. The keywords will primarily be proper nouns.
+
 For Example a user tweets: 
+
 @pranjal-goswami  : today chirs #gayle was awesome!!!!
 
+
 The application will show the similarity of this tweet with the responses of the followers who tweeted about gayle, using the sentiment analysis
-3.	Using Sentiment Analysis on the posts and tweets of the user, the mood changes of the user can be gauged. Also, by making a sensitivity analysis of the replies, we can gauge the overall feedback to that tweet or post.
+
+3. Using Sentiment Analysis on the posts and tweets of the user, the mood changes of the user can be gauged. Also, by making a sensitivity analysis of the replies, we can gauge the overall feedback to that tweet or post.
 “Your tweet _____ received a negative response”.
  
 
