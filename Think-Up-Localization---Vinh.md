@@ -1,6 +1,7 @@
 Personal Information:
 
 Name: Vinh Phu Vu
+
 Email address (the one you used to post on ThinkUp mailing lists): vpvu222@l.uky.edu
 What university/college are you currently enrolled in? University of Kentucky
 What city, country and timezone will you spend this summer in? Seattle, WA, USA; Pacific Time Zone
