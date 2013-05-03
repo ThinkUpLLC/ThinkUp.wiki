@@ -21,7 +21,7 @@ The images below illustrate an example of one insight based on frequent pattern 
 
 ### Other Insights
 
-I had developed statistic indexes to measure influence, information spread and event characterization on Twitter during a Masters internship at INRIA, Paris. An article with use cases can be found [here](http://www.cin.ufpe.br/~cam2/wordpress/wp-content/uploads/2010/05/report.pdf). I can easily implement the indexes as insights for ThinkUp.
+I had developed statistic indexes to measure influence, information spread and event characterization on Twitter during a Masters internship at INRIA, Paris. A case study article can be found [here](http://www.cin.ufpe.br/~cam2/wordpress/wp-content/uploads/2010/05/report.pdf). I can easily implement the indexes as insights for ThinkUp.
 
 ### Schedule
 
