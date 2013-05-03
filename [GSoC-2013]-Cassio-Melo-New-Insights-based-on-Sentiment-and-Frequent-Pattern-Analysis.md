@@ -1,9 +1,9 @@
 This proposal aims at creating new qualitative insights based on Sentiment Analysis (Opinion Mining) and Frequent Pattern Analysis to complement ThinkUp's existing analytics.
 
-Machine learning algorithms will be employed to look for non-trivial relationships and semantics in the text, as opposed to purely number crunching approaches. Several insights may emerge from the output of the algorithms. An additional challenge is to efficiently manage storage space and handling of incremental updates (without the need to re-compute from scratch). Moreover, the design of the algorithm should be modular enough to be extended by other developers in the future. A brief description of each method followed by application examples is given below.
+Machine learning algorithms will be employed to look for non-trivial relationships and semantics in the text, as opposed to purely number crunching approaches. Several insights may emerge from the output of the algorithms. An additional challenge is to efficiently manage storage space and handling of incremental updates (without the need to re-compute from scratch). Moreover, the design of the algorithm should be modular enough to be extended by other developers in the future. A brief description of each method followed by application examples are given below.
 
 ### Sentiment Analysis
-A basic task in sentiment analysis is classifying the user "opinion" of a given text at the document, word — whether it is positive, negative, or neutral. [Sentiment140](http://www.sentiment140.com) is a good example on how sentiment analysis can be done in Twitter.
+A basic task in sentiment analysis is classifying user's "opinion" of a given text at the document, word — whether it is positive, negative, or neutral. Insights based on sentiment analysis can describe user's reputation over time or provide statistics about his or her sentiment (e.g. which words are associated to a happy or sad state). [Sentiment140](http://www.sentiment140.com) is a good example on how sentiment analysis can be done in Twitter.
 
 ![Sentiment Analysis Insight](http://s10.postimg.org/4nk5yaqzd/sentiment.png)
 
