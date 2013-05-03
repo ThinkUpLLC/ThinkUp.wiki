@@ -26,7 +26,7 @@ I intend to show more data in form of graphs (using d3).
  
 Usually, it happens that a person visits a place and tells about it to other people. Many a times, people check-in at the place or post it as a status message. They may also recommend this to their friends. This insight gives an idea of the impact of this positive feedback.
 Implementing this feature is easy as check-in data is available using facebook graph API
-![[[Image:trend-setter]]](http://i41.tinypic.com/30kawc6.png)
+![Image:trend-setter](http://i41.tinypic.com/30kawc6.png)
 
 ### Milestone:
 ***
