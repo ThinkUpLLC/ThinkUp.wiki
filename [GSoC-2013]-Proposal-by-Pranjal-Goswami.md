@@ -1,4 +1,4 @@
-## **Personal Inofrmation**
+## **Personal Information**
 Name : Pranjal Goswami
 
 Email : pranjal.b.goswami@gmail.com	
