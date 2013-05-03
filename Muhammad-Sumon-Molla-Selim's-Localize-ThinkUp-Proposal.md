@@ -4,17 +4,17 @@
 
 **Personal Information:**
 
-Name: **Muhammad Sumon Molla Selim**
+**Name:** Muhammad Sumon Molla Selim
 
-Email address (the one you used to post on ThinkUp mailing lists): **smseleem@gmail.com**
+**Email address (the one you used to post on ThinkUp mailing lists):** smseleem@gmail.com
 
-What university/college are you currently enrolled in?: **International University of Business Agriculture and Technology**
+**What university/college are you currently enrolled in?:** International University of Business Agriculture and Technology
 
-What city, country and timezone will you spend this summer in?: **Dhaka, Bangladesh (GMT +06)**
+**What city, country and timezone will you spend this summer in?:** Dhaka, Bangladesh (GMT +06)
 
-What's your Twitter username?: **smseleem**
+**What's your Twitter username?:** smseleem
 
-What are your web site, blog, Google Profile, and/or professional URLs?: **http://www.sumonselim.com** 
+**What are your web site, blog, Google Profile, and/or professional URLs?:** http://www.sumonselim.com 
 
 **Your Coding Skills:**
 
