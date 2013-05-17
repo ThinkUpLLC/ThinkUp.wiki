@@ -27,32 +27,35 @@ I would like to work on developing the YouTube Plugin for ThinkUp.
 
 YouTube is world’s top video streaming portal. It has turned itself as a source of major income for lots of people. And by lots I mean millions. So when people want to go for earning this way, they would surely want someone or something to keep track of what’s happening to their videos. I feel the following insights will be of great interest to the people :
 
-1. Upload Frequency
+1.Money Twister
 
-2. Popularity
-    *  Based on Likes
-    *  Based on Shares
-    *  Based on location of likers
+What is your biggest source of income. Which videos tend to lose subscribers. Which seem to attract more people. This is necessary to know as this will tell you what genre of videos your target audience likes the most or hates the most.
 
-3. Gross revenue rate
+![Money Twister](http://i.imgur.com/LnlPFb6.png)
 
-4. Most devoted viewers
-    *  Based on likes.
-    *  Based on Time spent watching videos.
+2.Global Popularity
 
-5. Biggest Helpers(People who led to you recieving the maximum income) 
+What part of the world do your major viewers come from. Which videos do they like more. What are the most favoring countries. This one insight will tell them all.
 
-6. Most devoted age group 
-    *  Based on location
-    *  Based on gender
-    *  Overall 
+![Global Popularity Insight](http://i.imgur.com/bKCTySE.png)
 
-7. Most devoted Gender.
-    *  Based on location
-    *  Based on age group
-    *  Overall
+3.Best allies
 
-8. Time devotion (Time people spent wacthing your videos)
+Who are your best allies. Which sites get your videos the maximum hits , shares, likes etc. Are all your allies faithful to you. This little detective will tell them all...
+
+![Best allies insight](http://i.imgur.com/NWvtk16.png)
+
+4.Rush Hour
+
+Which source get create the maximum rush(traffic) for your videos. Do you need to rethink your strategies...may be yes. All traffic sources do not work alike. Videos under YouTube referrals seem to always get more hits. So are you wasting your resources by engagin into other sources of traffics....may be it is time to rethink your strategies.
+
+![Rush Hour insight](http://i.imgur.com/yGnuqYd.png) 
+
+5.Viral Fever
+
+Who is your target audience. Is it the same age group of people who watch your video the most as you think. Is there some other elder generation who find your videos more interesting than the youngsters...Do you need to focus your attention on developing videos from them?? Of Course you should. This insight will tell you for which group you need to do it for. This is a trivial necessity as you need to have your target audience in your grip.  
+
+![Viral Fever insight](http://i.imgur.com/b0CsbFV.png)
 
 You can check out some sample implementations here : [Sample Insight Visual implementations](http://donhubz.in/youtube/) .I have implemented some raw insight visuals here. YouTube Analytics API and YouTube Data API together has been used here for this purpose. The analytics API is the actual a goodie here. It provides all the demographics required for our apps plugin like geo-location density of viewers, viewer platform etc. Finally the user will have his cumulative analysis based on all his videos given to him.
 
