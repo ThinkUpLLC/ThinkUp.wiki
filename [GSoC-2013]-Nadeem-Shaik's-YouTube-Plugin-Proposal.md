@@ -29,19 +29,21 @@ YouTube is world’s top video streaming portal. It has turned itself as a sourc
 
 1.Money Twister
 
-What is your biggest source of income. Which videos tend to lose subscribers. Which seem to attract more people. This is necessary to know as this will tell you what genre of videos your target audience likes the most or hates the most.
+What is your biggest source of your income. Which videos tend to lose subscribers. Which seem to attract more people. It is necessary to know all this info as this will tell you what genre of videos your target audience like the most or hate the most. This will help you rethink about your strategies of producing and uploading videos because in this situation, it is more necessary to fulfill the audiences desire than yours....
 
 ![Money Twister](http://i.imgur.com/LnlPFb6.png)
 
 2.Global Popularity
 
-What part of the world do your major viewers come from. Which videos do they like more. What are the most favoring countries. This one insight will tell them all.
+What part of the world do your major viewers come from. Which videos do they like more. What are the most favoring countries. This one insight will tell them all. 
+
+You have foreign viewers...that means you have foreign outreach which can help spread your videos even more. Reorganize your strategies to help maintain this outreach..  
 
 ![Global Popularity Insight](http://i.imgur.com/bKCTySE.png)
 
 3.Best allies
 
-Who are your best allies. Which sites get your videos the maximum hits , shares, likes etc. Are all your allies faithful to you. This little detective will tell them all...
+Who are your best allies. Which sites get your videos the maximum hits , shares, likes etc. Are all your allies faithful to you. This little detective will tell them all...You might be relying on wrong source for publicity of your videos. Your might be wasting your valuable resources on the one you should never have trusted...but not anymore...
 
 ![Best allies insight](http://i.imgur.com/NWvtk16.png)
 
