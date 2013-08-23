@@ -1,10 +1,14 @@
+Insights are the individual messages that ThinkUp delivers as a stream to users, giving them information about their activity. The name "insight" was chosen because that's exactly what a person should get from looking at one -- some insight into what their activity, or their interactions with their connections, really _means_.
+
+Insights should be created with a mind to what emotion they are attempting to evoke, and it's critically important that the design, writing and experience of interacting with insights stay true to ThinkUp's values of being positive, encouraging, challenging, smart and unexpectedly delightful.
+
 An insight consists of three parts: a prefix, a body, and an optional attachment. [See a screenshot.](https://www.evernote.com/shard/s1/sh/25d84d9c-f006-481e-95c2-571228ef1564/983f17c9e9db0cac9bdc2280a76214f5/res/8e55f61c-d178-4512-a5e8-0c3a73d58a64/skitch.png)
 
 This guide explains how to structure and write insights.
 
 ## Insight Prefix
 
-Insight prefixes consist of 2 to 4 words, are non-capital case, typically end in a colon (rarely an exclamation point) and wherever possible, are unique to that particular insight. They serve as the insight title. The prefix should capture the essence of the insight's purpose with personality and flair, and differentiate insights to make the stream easy to scan.
+Insight prefixes consist of 2 to 4 words, are non-capital case, typically end in a colon (rarely an exclamation point) and should be unique to that particular insight. They serve as the title to the insight. The prefix should capture the essence of the insight's purpose with personality and flair, and differentiate insights to make the stream easy to scan, but they're deliberately designed to be somewhat secondary to the actual body of the insight, so prefixes should be assumed to be slightly subordinate to the body of the insight, even though they precede it.
 
 Examples include:
 
@@ -14,14 +18,19 @@ Examples include:
 * Stuff you liked:
 * Post of the week:
 
+The "7-day record" insight shows the rare use of an exclamation point, illustrating a moment that can happen at most once per week.
+
 ### Color
 
-TODO: Discuss prefix label colors here (green and blue's relationship to insight emphasis)
+Insight prefixes are blue by default, though it's possible to define a higher level of emphasis in an insight for particularly important or exciting achievements and announcements. High-emphasis insight prefixes are shown in green, to contrast from the usual blue prefixes.
+
+By default, green high-emphasis prefixes should be for events or insights which occur so rarely that a user would never see more than one per day.
 
 ### Icon
 
-TODO: Discuss icon choices here, include link to Glyphicons possibilities.
+The most evocative way to distinguish insight prefixes is by the use of the small icons which begin each prefix. ThinkUp uses the Font Awesome icon library to provide hundreds of choices for insight creators to use to illustrate their insights. These icons are particularly critical on mobile devices, where insight prefix icons are isolated in a prominent area of ThinkUp's stream display.
 
+Take a look at the [full list of Font Awesome icons](http://fortawesome.github.io/Font-Awesome/icons/) to see the choices. And of course, insight prefix icons should be chosen with a mind to minimizing the re-use of icons already incorporated into other insights.
 ## Insight Body
 
 An insight's body copy should be 1 or 2 sentences summarizing a point that makes the user _feel_ something or offers a call to action. The following are guidelines for writing effective insight body copy that matches existing insights.
