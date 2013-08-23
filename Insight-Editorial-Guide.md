@@ -1,11 +1,13 @@
 Insight copy should be 1 or 2 sentences summarizing a point that makes the user _feel_ something or offers a call to action.
 
-## Use third-person, and refer to the user by name. This makes insights shareable/readable to the outside world.
+## Use third-person.
+
+Refer to the user to whom the insight applies by network user name. This makes insights shareable/readable to the outside world.
 
 * Do: dougw is on a new list, awesome-developers.
 * Don't: You are on a new list, awesome-developers.
 
-## Link usernames to the source network wherever possible.
+Link usernames to the source network wherever possible. Preface Twitter handles with an @ sign.
 
 ## Localize network-specific terms appropriately
 
