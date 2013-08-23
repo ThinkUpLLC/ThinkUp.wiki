@@ -2,7 +2,7 @@ Insights are the individual messages that ThinkUp delivers as a stream to users,
 
 Insights should be created with a mind to what emotion they are attempting to evoke, and it's critically important that the design, writing and experience of interacting with insights stay true to ThinkUp's values of being positive, encouraging, challenging, smart and unexpectedly delightful.
 
-An insight consists of three parts: a prefix, a body, and an optional attachment. [See a screenshot.](https://www.evernote.com/shard/s1/sh/25d84d9c-f006-481e-95c2-571228ef1564/983f17c9e9db0cac9bdc2280a76214f5/res/8e55f61c-d178-4512-a5e8-0c3a73d58a64/skitch.png)
+An insight consists of three parts: a prefix, a body, and an optional attachment. [See a screenshot with a sample of existing insights.]https://dl.dropboxusercontent.com/u/2301382/Gina_Trapani_s_ThinkUp-2%203.png)
 
 This guide explains how to structure and write insights.
 
