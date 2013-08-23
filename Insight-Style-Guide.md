@@ -18,8 +18,6 @@ Examples include:
 * Stuff you liked:
 * Post of the week:
 
-The "7-day record" insight shows the rare use of an exclamation point, illustrating a moment that can happen at most once per week.
-
 ### Color
 
 Insight prefixes are blue by default, though it's possible to define a higher level of emphasis in an insight for particularly important or exciting achievements and announcements. High-emphasis insight prefixes are shown in green, to contrast from the usual blue prefixes.
