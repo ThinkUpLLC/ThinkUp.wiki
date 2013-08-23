@@ -1,4 +1,10 @@
-An insight consists of three parts: a prefix, a body, and an optional attachment.
+An insight consists of three parts: a prefix, a body, and an optional attachment. 
+
+Insights look like this:
+
+![ThinkUp insights](https://www.evernote.com/shard/s1/sh/25d84d9c-f006-481e-95c2-571228ef1564/983f17c9e9db0cac9bdc2280a76214f5)
+
+This guide explains how to structure and write insights.
 
 ## Insight Prefix
 
