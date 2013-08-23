@@ -9,9 +9,9 @@ Refer to the user to whom the insight applies by network user name. This makes i
 
 Link usernames to the source network wherever possible. Preface Twitter handles with an @ sign.
 
-## Localize network-specific terms appropriately
+## Localize network terms.
 
-Examples: tweet/post/status update/checkin, retweet/reshare/reblog, liked/faved/+1'ed, comment/reply. Developers: the InsightTerms class does this for you.
+An insight should use network-specific verbs and nouns. You don't tweet on Facebook, and you don't like on Twitter. Examples: tweet/post/status update/checkin, retweet/reshare/reblog, liked/faved/+1'ed, comment/reply. Developers: the InsightTerms class does this conversion for you.
 
 ## Use numerals, not words. 
 
