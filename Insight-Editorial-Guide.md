@@ -4,11 +4,9 @@ This guide explains how to structure and write insights.
 
 ## Insight Prefix
 
-Insight prefixes consist of 2 to 4 words, are non-capital case, typically end in a colon (rarely an exclamation point) and wherever possible, are unique to that particular insight. They serve as the insight title.
+Insight prefixes consist of 2 to 4 words, are non-capital case, typically end in a colon (rarely an exclamation point) and wherever possible, are unique to that particular insight. They serve as the insight title. The prefix should capture the essence of the insight's purpose with personality and flair, and differentiate insights to make the stream easy to scan.
 
-These words should capture the essence of the insight's purpose with personality and flair, and differentiate insights to make the stream easy to scan.
-
-Example prefixes include:
+Examples include:
 
 * Time machine:
 * Made the list:
@@ -26,7 +24,7 @@ TODO: Discuss icon choices here, include link to Glyphicons possibilities.
 
 ## Insight Body
 
-An insight's body copy should be 1 or 2 sentences summarizing a point that makes the user _feel_ something or offers a call to action.
+An insight's body copy should be 1 or 2 sentences summarizing a point that makes the user _feel_ something or offers a call to action. The following are guidelines for writing effective insight body copy that will match existing insights.
 
 ### Write complete sentences.
 
