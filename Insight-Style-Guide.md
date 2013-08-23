@@ -68,7 +68,7 @@ Similarly, be sure to avoid using the their/themselves plural form to refer to p
 
 ### Localize network terms.
 
-An insight should use network-specific verbs and nouns. You don't tweet on Facebook, and you don't like on Twitter. Examples: tweet/post/status update/checkin, retweet/reshare/reblog, liked/faved/+1'ed, comment/reply. Developers: the InsightTerms class does this conversion for you.
+An insight should use network-specific verbs and nouns. You don't tweet on Facebook, and you don't like on Twitter. Examples: tweet/post/status update/checkin, retweet/reshare/reblog, liked/faved/+1'd, comment/reply. Developers: the InsightTerms class does this conversion for you.
 
 ### Use numerals, not words. 
 
