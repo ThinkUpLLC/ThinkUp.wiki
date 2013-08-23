@@ -84,4 +84,9 @@ Humans have an innate emotional response to faces, especially ones they recogniz
 
 ## Insight Attachment
 
-Discuss user, post, and list links here, as well as charts and other visuals (Google Charts API, D3).
+TODO - Discuss: 
+
+* user, post, and list links 
+* charts and other visuals (Google Charts API, D3)
+* attachment expansion while showing top item and not.
+* setting the expansion button icon
