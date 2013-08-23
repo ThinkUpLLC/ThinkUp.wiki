@@ -8,7 +8,7 @@ This guide explains how to structure and write insights.
 
 ## Insight Prefix
 
-Insight prefixes consist of 2 to 4 words, are non-capital case, typically end in a colon (rarely an exclamation point) and should be unique to that particular insight. They serve as the title to the insight. The prefix should capture the essence of the insight's purpose with personality and flair, and differentiate insights to make the stream easy to scan, but they're deliberately designed to be somewhat secondary to the actual body of the insight, so prefixes should be assumed to be slightly subordinate to the body of the insight, even though they precede it.
+Insight prefixes consist of 2 to 4 words, are non-capital case, typically end in a colon (rarely an exclamation point) and should be unique to that particular insight. They serve as the title to the insight. The prefix should capture the essence of the insight's purpose with personality and flair, and differentiate insights to make the stream easy to scan. They're deliberately designed to be secondary to the insight body, so assume prefixes are slightly subordinate to the body of the insight, even though they precede it.
 
 Examples include:
 
@@ -40,10 +40,10 @@ An insight's body copy should be 1 or 2 sentences summarizing a point that makes
 
 Avoid sentence fragments. Each sentence should be a complete thought which ends in the appropriate punctuation (such as a period).
 
-* Do: Lamarr Wilson's video touched a nerve! 55% of viewers liked it and 45% disliked it.
 * Don't: Lamarr Wilson's video touched a nerve 55% of viewers liked it and 45% disliked it 
+* Do: Lamarr Wilson's video touched a nerve! 55% of viewers liked it and 45% disliked it.
 
-There is one exception to this rule: When the insight text prefaces an insight attachment, like a list of posts or user. In that case, it can be a fragment that ends in a colon. An example might read "5 interesting users followed @capndesign:" followed by a list of those users in the insight attachment.
+There is one exception to this rule: When the insight text prefaces an insight attachment, like a list of posts or users. In that case, it can be a fragment that ends in a colon. An example might read "On this day in years past, @ginatrapani liked:" followed by a list of posts in the insight attachment.
 
 Use exclamation points sparingly, and only for truly unusual, exciting insights. 
 
@@ -51,8 +51,8 @@ Use exclamation points sparingly, and only for truly unusual, exciting insights.
 
 Refer to the user to whom the insight applies by network user name. This makes insights shareable/readable to the outside world.
 
-* Do: @dougw is on a new list, awesome-developers.
 * Don't: You are on a new list, awesome-developers.
+* Do: @dougw is on a new list, awesome-developers.
 
 Link usernames, posts, list names, etc to the source network wherever possible. Preface Twitter handles with an @ sign. Insights use network user name of the account because an individual ThinkUp user might have several different services connected to their ThinkUp login.
 
@@ -60,13 +60,13 @@ Link usernames, posts, list names, etc to the source network wherever possible. 
 
 One of the tricky parts of writing without using second-person words like "you" is that ThinkUp does not capture information about gender, if any, of the network user to whom the insight refers. So, find phrasings which avoid this issue instead of calling attention to it.
 
-* Do: @dougw is on a new list, awesome-developers, which makes a grand total of 411 lists.
 * Don't: @dougq is on a new list, awesome-developers, which is his/her 411th list membership.
+* Do: @dougw is on a new list, awesome-developers, which makes a grand total of 411 lists.
 
-Similarly, be sure to avoid using the their/themself plural form to refer to people, because it sounds really awkward:
+Similarly, be sure to avoid using the their/themselves plural form to refer to people, because it sounds really awkward:
 
-* Do: @dougw's tweet got 15 favorites today, double the 30-day average.
 * Don't: @dougw's tweet got 15 favorites today, double their 30-day average.
+* Do: @dougw's tweet got 15 favorites today, double the 30-day average.
 
 ### Localize network terms.
 
@@ -74,32 +74,32 @@ An insight should use network-specific verbs and nouns. You don't tweet on Faceb
 
 ### Use numerals, not words. 
 
-* Do: @ginatrapani's tweets averaged 1 reply every 7 days last week.
 * Don't: @ginatrapani's tweets averaged one reply every 7 days last week.
+* Do: @ginatrapani's tweets averaged 1 reply every 7 days last week.
 
 An exception to this is that insights which use multiples should use words to spell them out, if possible.
 
-* Do: @dougw's tweet got 15 favorites today, double the 30-day average.
 * Don't: @dougw's tweet got 15 favorites today, 2x the 30-day average.
+* Do: @dougw's tweet got 15 favorites today, double the 30-day average.
 
 ### Bold key stats.
 
-* Do: @anildash favorited **15 tweets yesterday**.
-* Don't @anildash favorited 15 tweets yesterday.
+* Don't @anildash favorited 157 tweets yesterday.
+* Do: @anildash favorited **157 tweets** yesterday.
 
 ### Write conversationally. 
 
 Communicate an insight the way you'd tell a friend (versus a robot reciting statistics). Don't be afraid to be funny or lighthearted.
 
-* Do: @jack favorited 1 tweet every hour yesterday.
 * Don't: @jack favorited 1 tweet every 1 hour 1 day ago.
+* Do: @jack favorited 1 tweet every hour yesterday.
 
 ### Be positive and encouraging.
 
 This is one of the most fundamental aspects of ThinkUp's "personality" as an application. Not every bit of feedback is going to be information that a user wants to hear about their social networking activity, so insights should phrase things affirmatively where possible.
 
-* Do: John's status update got 13 likes, almost as many likes as the high of 15 last week.
 * Don't: John's status update got 13 likes, down from 15 on last week's best update.
+* Do: John's status update got 13 likes, almost as many likes as the high of 15 last week.
 
 ### Be brief.
 
