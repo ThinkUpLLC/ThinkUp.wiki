@@ -31,6 +31,7 @@ By default, green high-emphasis prefixes should be for events or insights which 
 The most evocative way to distinguish insight prefixes is by the use of the small icons which begin each prefix. ThinkUp uses the Font Awesome icon library to provide hundreds of choices for insight creators to use to illustrate their insights. These icons are particularly critical on mobile devices, where insight prefix icons are isolated in a prominent area of ThinkUp's stream display.
 
 Take a look at the [full list of Font Awesome icons](http://fortawesome.github.io/Font-Awesome/icons/) to see the choices. And of course, insight prefix icons should be chosen with a mind to minimizing the re-use of icons already incorporated into other insights.
+
 ## Insight Body
 
 An insight's body copy should be 1 or 2 sentences summarizing a point that makes the user _feel_ something or offers a call to action. The following are guidelines for writing effective insight body copy that matches existing insights.
@@ -53,7 +54,19 @@ Refer to the user to whom the insight applies by network user name. This makes i
 * Do: @dougw is on a new list, awesome-developers.
 * Don't: You are on a new list, awesome-developers.
 
-Link usernames, posts, list names, etc to the source network wherever possible. Preface Twitter handles with an @ sign.
+Link usernames, posts, list names, etc to the source network wherever possible. Preface Twitter handles with an @ sign. Insights use network user name of the account because an individual ThinkUp user might have several different services connected to their ThinkUp login.
+
+### Avoid gender pronouns.
+
+One of the tricky parts of writing without using second-person words like "you" is that ThinkUp does not capture information about gender, if any, of the network user to whom the insight refers. So, find phrasings which avoid this issue instead of calling attention to it.
+
+* Do: @dougw is on a new list, awesome-developers, which makes a grand total of 411 lists.
+* Don't: @dougq is on a new list, awesome-developers, which is his/her 411th list membership.
+
+Similarly, be sure to avoid using the their/themself plural form to refer to people, because it sounds really awkward:
+
+* Do: @dougw's tweet got 15 favorites today, double the 30-day average.
+* Don't: @dougw's tweet got 15 favorites today, double their 30-day average.
 
 ### Localize network terms.
 
@@ -64,6 +77,11 @@ An insight should use network-specific verbs and nouns. You don't tweet on Faceb
 * Do: @ginatrapani's tweets averaged 1 reply every 7 days last week.
 * Don't: @ginatrapani's tweets averaged one reply every 7 days last week.
 
+An exception to this is that insights which use multiples should use words to spell them out, if possible.
+
+* Do: @dougw's tweet got 15 favorites today, double the 30-day average.
+* Don't: @dougw's tweet got 15 favorites today, 2x the 30-day average.
+
 ### Bold key stats.
 
 * Do: @anildash favorited **15 tweets yesterday**.
@@ -71,17 +89,17 @@ An insight should use network-specific verbs and nouns. You don't tweet on Faceb
 
 ### Write conversationally. 
 
-Communicate an insight the way you'd tell a friend (versus a robot reciting statistics).
+Communicate an insight the way you'd tell a friend (versus a robot reciting statistics). Don't be afraid to be funny or lighthearted.
 
-* Do: @soandso favorited 1 tweet every hour yesterday.
-* Don't: @soandso favorited 1 tweet every 1 hour 1 day ago.
+* Do: @jack favorited 1 tweet every hour yesterday.
+* Don't: @jack favorited 1 tweet every 1 hour 1 day ago.
 
-### Avoid gender pronouns.
+### Be positive and encouraging.
 
-Not all networks provide gender information about its users, and using the non-gendered plural (them/themself) is awkward.
+This is one of the most fundamental aspects of ThinkUp's "personality" as an application. Not every bit of feedback is going to be information that a user wants to hear about their social networking activity, so insights should phrase things affirmatively where possible.
 
-* Do: dougw's tweet got 15 favorites today, 2x dougw's 30-day average.
-* Don't: dougw's tweet got 15 favorites today, 2x their 30-day average.
+* Do: John's status update got 13 likes, almost as many likes as the high of 15 last week.
+* Don't: John's status update got 13 likes, down from 15 on last week's best update.
 
 ### Be brief.
 
