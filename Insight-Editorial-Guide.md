@@ -2,7 +2,7 @@ An insight consists of three parts: a prefix, a body, and an optional attachment
 
 ## Insight Prefix
 
-Insight prefixes are 1 or two words, non-capital case, and wherever possible, unique to that particular insight. These words should capture the essence of the insight's purpose, and differentiate insights to make the stream easy to scan.
+Insight prefixes are 1 or 2 words, non-capital case, and wherever possible, unique to that particular insight. These words should capture the essence of the insight's purpose with personality and flair, and differentiate insights to make the stream easy to scan.
 
 ### Color
 
