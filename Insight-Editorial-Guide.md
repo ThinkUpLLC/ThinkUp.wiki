@@ -24,7 +24,7 @@ TODO: Discuss icon choices here, include link to Glyphicons possibilities.
 
 ## Insight Body
 
-An insight's body copy should be 1 or 2 sentences summarizing a point that makes the user _feel_ something or offers a call to action. The following are guidelines for writing effective insight body copy that will match existing insights.
+An insight's body copy should be 1 or 2 sentences summarizing a point that makes the user _feel_ something or offers a call to action. The following are guidelines for writing effective insight body copy that matches existing insights.
 
 ### Write complete sentences.
 
