@@ -47,12 +47,18 @@ Use exclamation points sparingly, and only for truly unusual, exciting insights.
 
 ### Use third person.
 
-Refer to the user to whom the insight applies by network user name. This makes insights shareable/readable to the outside world.
+Refer to the user to whom the insight applies by network user name. 
 
 * Don't: You are on a new list, awesome-developers.
 * Do: @dougw is on a new list, awesome-developers.
 
-Link usernames, posts, list names, etc to the source network wherever possible. Preface Twitter handles with an @ sign. Insights use network user name of the account because an individual ThinkUp user might have several different services connected to their ThinkUp login.
+Preface Twitter handles with an @ sign. 
+
+Insights use network user name of the account because an individual ThinkUp user might have several different services connected to their ThinkUp login. Also, it makes insights shareable/readable to the outside world.
+
+### Link to the source network.
+
+Wherever possible, link usernames, posts, lists/groups, etc, to the source network. 
 
 ### Avoid gender pronouns.
 
@@ -61,7 +67,7 @@ One of the tricky parts of writing without using second-person words like "you" 
 * Don't: @dougq is on a new list, awesome-developers, which is his/her 411th list membership.
 * Do: @dougw is on a new list, awesome-developers, which makes a grand total of 411 lists.
 
-Similarly, be sure to avoid using the their/themselves plural form to refer to people, because it sounds really awkward:
+Also avoid using the their/themselves plural form to refer to people, because it sounds really awkward:
 
 * Don't: @dougw's tweet got 15 favorites today, double their 30-day average.
 * Do: @dougw's tweet got 15 favorites today, double the 30-day average.
@@ -74,6 +80,11 @@ An insight should use network-specific verbs and nouns. You don't tweet on Faceb
 
 * Don't: @ginatrapani's tweets averaged one reply every 7 days last week.
 * Do: @ginatrapani's tweets averaged 1 reply every 7 days last week.
+
+Format potentially large numbers.
+
+* Don't: @ginatrapani is on a new list, bloggers, bringing the total to 4854 lists.
+* Do: @ginatrapani is on a new list, bloggers, bringing the total to 4,854 lists.
 
 An exception to this is that insights which use multiples should use words to spell them out, if possible.
 
@@ -115,3 +126,10 @@ TODO - Discuss:
 * charts and other visuals (Google Charts API, D3)
 * attachment expansion while showing top item and not.
 * setting the expansion button icon
+
+## Insight Scheduling and Other Metadata
+
+TODO - Discuss:
+
+* Scheduling insights
+* Writing the name and description for the plugin settings page
