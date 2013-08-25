@@ -1,10 +1,10 @@
-Insights are the individual messages that ThinkUp delivers as a stream to users, giving them information about their activity. The name "insight" was chosen because that's exactly what a person should get from looking at one -- some insight into what their activity, or their interactions with their connections, really _means_.
+This guide explains how to structure and write insights.
+
+Insights are the individual messages that ThinkUp delivers as a stream to users, giving them information about their activity. The name "insight" was chosen because that's exactly what a person should get from looking at one: some insight into what their activity, or their interactions with their connections, really _means_.
 
 Insights should be created with a mind to what emotion they are attempting to evoke, and it's critically important that the design, writing and experience of interacting with insights stay true to ThinkUp's values of being positive, encouraging, challenging, smart and unexpectedly delightful.
 
-An insight consists of three parts: a prefix, a body, and an optional attachment. [See a screenshot with a sample of existing insights.](https://dl.dropboxusercontent.com/u/2301382/Gina_Trapani_s_ThinkUp-2%203.png)
-
-This guide explains how to structure and write insights.
+An insight consists of three parts: a [prefix](#insight-prefix), a [body](#insight-body), and an optional [attachment](#insight-attachment). [See a screenshot with a sample of existing insights.](https://dl.dropboxusercontent.com/u/2301382/Gina_Trapani_s_ThinkUp-2%203.png)
 
 ## Insight Prefix
 
@@ -54,7 +54,7 @@ Refer to the user to whom the insight applies by network user name.
 
 Preface Twitter handles with an @ sign. 
 
-Insights use network user name of the account because an individual ThinkUp user might have several different services connected to their ThinkUp login. Also, it makes insights shareable/readable to the outside world.
+Insights use the network user name of the account because an individual ThinkUp user might have several different services connected to their ThinkUp login. Also, it makes insights shareable/readable to the outside world.
 
 ### Link to the source network.
 
