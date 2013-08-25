@@ -150,5 +150,5 @@ Developer guidelines for coding insights.
 
 ### Available chart APIs
 
-* D3
-* Google Charts
+* [D3](http://d3js.org/)
+* [Google Charts](https://developers.google.com/chart/interactive/docs/index)
