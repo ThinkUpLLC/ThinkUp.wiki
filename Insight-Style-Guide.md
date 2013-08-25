@@ -4,7 +4,7 @@ Insights are the individual messages that ThinkUp delivers as a stream to users,
 
 Insights should be created with a mind to what emotion they are attempting to evoke, and it's critically important that the design, writing and experience of interacting with insights stay true to ThinkUp's values of being positive, encouraging, challenging, smart and unexpectedly delightful.
 
-An insight consists of three parts: a [prefix](#insight-prefix), a [body](#insight-body), and an optional [attachment](#insight-attachment). [See a screenshot with a sample of existing insights.](https://dl.dropboxusercontent.com/u/2301382/Gina_Trapani_s_ThinkUp-2%203.png)
+An insight consists of three parts: a [prefix](https://github.com/ginatrapani/ThinkUp/wiki/Insight-Style-Guide#insight-prefix), a [body](https://github.com/ginatrapani/ThinkUp/wiki/Insight-Style-Guide#insight-body), and an optional [attachment](https://github.com/ginatrapani/ThinkUp/wiki/Insight-Style-Guide#insight-attachment). [See a screenshot with a sample of existing insights.](https://dl.dropboxusercontent.com/u/2301382/Gina_Trapani_s_ThinkUp-2%203.png)
 
 ## Insight Prefix
 
