@@ -131,19 +131,24 @@ TODO - Discuss:
 
 Developer guidelines for coding insights.
 
-### File structure:
+### File structure
 
 * insightname.php and insightname.tpl
 * Available view templates that list users, posts
 * TestOfInsightName.php and all_plugin_tests.php
 
-### Performance: 
+### Performance 
 
-* Discuss checking if insight has already been generated
-* SQL optimization
-* Curb the number of queries the insight runs to generate
+* If there is no possibility of new data since last crawl, check if insight has already been generated before generating it.
+* Optimize your SQL. Run EXPLAIN, consider indexes, and larger data sets.
+* Curb the number of queries the insight runs to generate.
 
-### Insight Metadata
+### Metadata
 
 * Title and description for Insights Generator settings page
 * Scheduling insights
+
+### Available chart APIs
+
+* D3
+* Google Charts
