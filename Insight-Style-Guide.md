@@ -32,7 +32,7 @@ Take a look at the [full list of Font Awesome icons](http://fortawesome.github.i
 
 ## Insight Body
 
-An insight's body copy should be 1 or 2 sentences summarizing a point that makes the user _feel_ something or offers a call to action. The following are guidelines for writing effective insight body copy that matches existing insights.
+An insight's body copy should be 1 or 2 sentences summarizing a point that makes the user _feel_ something or offers a call to action. The following are guidelines for writing effective insight body copy that matches existing insights. Note that examples below are intended to address isolated details and may lack features illustrated by other examples, eg. bolding.
 
 ### Write complete sentences.
 
@@ -58,7 +58,7 @@ Insights use the network user name of the account because an individual ThinkUp 
 
 ### Link to the source network.
 
-Wherever possible, link usernames, posts, lists/groups, etc, to the source network. 
+Wherever possible, link usernames, posts, lists/groups, etc, to the relevant URLs (profile page, permalink, etc.) at the source network. 
 
 ### Avoid gender pronouns.
 
@@ -82,7 +82,7 @@ An insight should use network-specific verbs and nouns. You don't tweet on Faceb
 * liked/faved/+1'd
 * comment/reply. 
 
-The InsightTerms class does this conversion for you.
+The [InsightTerms](https://github.com/ginatrapani/ThinkUp/blob/master/webapp/_lib/class.InsightTerms.php) class does this conversion for you.
 
 ### Use numerals, not words. 
 
