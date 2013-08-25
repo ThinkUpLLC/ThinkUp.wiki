@@ -127,9 +127,23 @@ TODO - Discuss:
 * attachment expansion while showing top item and not.
 * setting the expansion button icon
 
-## Insight Scheduling and Other Metadata
+## Best Practices for Coding Insights
 
-TODO - Discuss:
+Developer guidelines for coding insights.
 
+### File structure:
+
+* insightname.php and insightname.tpl
+* Available view templates that list users, posts
+* TestOfInsightName.php and all_plugin_tests.php
+
+### Performance: 
+
+* Discuss checking if insight has already been generated
+* SQL optimization
+* Curb the number of queries the insight runs to generate
+
+### Insight Metadata
+
+* Title and description for Insights Generator settings page
 * Scheduling insights
-* Writing the name and description for the plugin settings page
