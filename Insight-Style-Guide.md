@@ -111,6 +111,11 @@ Communicate an insight the way you'd tell a friend (versus a robot reciting stat
 * Don't: @jack favorited 1 tweet every 1 hour 1 day ago.
 * Do: @jack favorited 1 tweet every hour yesterday.
 
+### Avoid passive voice.
+
+* Don't: 2 tweets were favorited by 10 users.
+* Do: 10 users favorited 2 tweets.
+
 ### Be positive and encouraging.
 
 This is one of the most fundamental aspects of ThinkUp's "personality" as an application. Not every bit of feedback is going to be information that a user wants to hear about their social networking activity, so insights should phrase things affirmatively where possible.
