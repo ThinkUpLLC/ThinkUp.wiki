@@ -135,6 +135,7 @@ Humans have an innate emotional response to faces, especially ones they recogniz
 
 TODO - Discuss: 
 
+* [color palette](https://dl.dropboxusercontent.com/u/2301382/ThinkUp-color-palette.png)
 * user, post, and list links 
 * charts and other visuals (Google Charts API, D3)
 * attachment expansion while showing top item and not.
