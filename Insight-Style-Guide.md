@@ -129,13 +129,28 @@ Drop unnecessary words (without sacrificing clarity).
 
 ### Show user icons where applicable.
 
-Humans have an innate emotional response to faces, especially ones they recognize.
+Humans have an innate emotional response to faces, especially ones they recognize. If you can show avatars or user pictures inline to tell the story of an insight, do it!
+
+### Colors
+
+ThinkUp has a defined palette for details within Insights and their attachments; These should apply to any charts, graphs or visualizations you generate.
+
+* [color palette](https://dl.dropboxusercontent.com/u/2301382/ThinkUp-color-palette.png)
+
+<table>
+  <tr><td>ThinkUp Blue</td><td bgcolor="00aeef">#00aeef</tr>
+  <tr><td>ThinkUp Green</td><td bgcolor="31c22d">#31c22d</td></tr>
+  <tr><td>purple</td><td>#a923b5</td></tr>
+  <tr><td>gray</td><td>#7d7d7d</td></tr>
+  <tr><td>black</td><td>#000000</td></tr>
+  <tr><td>yellow</td><td>#f8f8b1</td></tr>
+  <tr><td>dark gray</td><td>#979795</td></tr>
+  <tr><td>off-white</td><td>#faf9f2</td></tr>
+</table>
 
 ## Insight Attachment
 
 TODO - Discuss: 
-
-* [color palette](https://dl.dropboxusercontent.com/u/2301382/ThinkUp-color-palette.png)
 * user, post, and list links 
 * charts and other visuals (Google Charts API, D3)
 * attachment expansion while showing top item and not.
