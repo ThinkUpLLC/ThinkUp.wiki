@@ -135,8 +135,6 @@ Humans have an innate emotional response to faces, especially ones they recogniz
 
 ThinkUp has a defined palette for details within Insights and their attachments; These should apply to any charts, graphs or visualizations you generate.
 
-* [color palette](https://dl.dropboxusercontent.com/u/2301382/ThinkUp-color-palette.png)
-
 <table>
   <tr><td>ThinkUp Blue</td><td bgcolor="00aeef">#00aeef</tr>
   <tr><td>ThinkUp Green</td><td bgcolor="31c22d">#31c22d</td></tr>
@@ -147,6 +145,8 @@ ThinkUp has a defined palette for details within Insights and their attachments;
   <tr><td>dark gray</td><td>#979795</td></tr>
   <tr><td>off-white</td><td>#faf9f2</td></tr>
 </table>
+
+![Color Palette](https://dl.dropboxusercontent.com/u/2301382/ThinkUp-color-palette.png)
 
 ## Insight Attachment
 
