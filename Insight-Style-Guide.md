@@ -136,20 +136,20 @@ Humans have an innate emotional response to faces, especially ones they recogniz
 ThinkUp has a defined palette for details within Insights and their attachments; These should apply to any charts, graphs or visualizations you generate.
 
 <table>
-  <tr><th>Color Name</th><th>Hex Value</th><th>Uses</th></tr>
-  <tr><td>ThinkUp Blue</td><td>#00aeef</td><td></td></tr>
-  <tr><td>ThinkUp Green</td><td>#31c22d</td><td></td></tr>
-  <tr><td>purple</td><td>#a923b5</td><td></td></tr>
-  <tr><td>gray</td><td>#7d7d7d</td><td></td></tr>
-  <tr><td>black</td><td>#000000</td><td>Insight prefix text</td></tr>
-  <tr><td>yellow</td><td>#f8f8b1</td><td></td></tr>
-  <tr><td>dark gray</td><td>#979795</td><td></td></tr>
-  <tr><td>off-white</td><td>#faf9f2</td><td></td></tr>
-  <tr><td>&nbsp;</td><td>#cccccc</td><td>Insight body text; insight prefix emphasis</td></tr>
-  <tr><td>&nbsp;</td><td>#3A87AD</td><td>Default insight prefix background</td></tr>
-  <tr><td>&nbsp;</td><td>#468847</td><td>Emphasized insight prefix background</td></tr>
-  <tr><td>&nbsp;</td><td>#0088CC</td><td>Insight links</td></tr>
-  <tr><td>&nbsp;</td><td>#005580</td><td>Insight links, hovered</td></tr>
+  <tr><th>Color Name</th><th>Hex Value</th><th>Swatch</th><th>Sample Uses</th></tr>
+  <tr><td>ThinkUp Blue</td><td>#00aeef</td><td><img src="http://placehold.it/100x16/00aeef/00aeef"></td><td></td></tr>
+  <tr><td>ThinkUp Green</td><td>#31c22d</td><td><img src="http://placehold.it/100x16/31c22d/31c22d"></td><td></td></tr>
+  <tr><td>purple</td><td>#a923b5</td><td><img src="http://placehold.it/100x16/a923b5/a923b5"></td><td></td></tr>
+  <tr><td>gray</td><td>#7d7d7d</td><td><img src="http://placehold.it/100x16/7d7d7d/7d7d7d"></td><td></td></tr>
+  <tr><td>black</td><td>#000000</td><td><img src="http://placehold.it/100x16/000000/000000"></td><td>Insight prefix text</td></tr>
+  <tr><td>yellow</td><td>#f8f8b1</td><td><img src="http://placehold.it/100x16/f8f8b1/f8f8b1"></td><td></td></tr>
+  <tr><td>dark gray</td><td>#979795</td><td><img src="http://placehold.it/100x16/979795/979795"></td><td></td></tr>
+  <tr><td>off-white</td><td>#faf9f2</td><td><img src="http://placehold.it/100x16/faf9f2/faf9f2"></td><td></td></tr>
+  <tr><td>&nbsp;</td><td>#cccccc</td><td><img src="http://placehold.it/100x16/cccccc/cccccc"></td><td>Insight body text; insight prefix emphasis</td></tr>
+  <tr><td>&nbsp;</td><td>#3A87AD</td><td><img src="http://placehold.it/100x16/3A87AD/3A87AD"></td><td>Default insight prefix background</td></tr>
+  <tr><td>&nbsp;</td><td>#468847</td><td><img src="http://placehold.it/100x16/468847/468847"></td><td>Emphasized insight prefix background</td></tr>
+  <tr><td>&nbsp;</td><td>#0088CC</td><td><img src="http://placehold.it/100x16/0088CC/0088CC"></td><td>Insight links</td></tr>
+  <tr><td>&nbsp;</td><td>#005580</td><td><img src="http://placehold.it/100x16/005580/005580"></td><td>Insight links, hovered</td></tr>
 </table>
 
 ![Color Palette](https://dl.dropboxusercontent.com/u/2301382/ThinkUp-color-palette.png)
