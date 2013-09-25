@@ -133,7 +133,8 @@ Humans have an innate emotional response to faces, especially ones they recogniz
 
 ### Colors
 
-ThinkUp has a defined palette for details within Insights and their attachments; These should apply to any charts, graphs or visualizations you generate.
+ThinkUp has a defined palette for details within Insights and their attachments; These should apply to any charts, graphs or visualizations you generate.  
+(Note: The table below has largely been extracted from the CSS and may need clean-up.)
 
 <table>
   <tr><th>Color Name</th><th>Hex Value</th><th>Swatch</th><th>Sample Uses</th></tr>
@@ -150,6 +151,25 @@ ThinkUp has a defined palette for details within Insights and their attachments;
   <tr><td>&nbsp;</td><td>#468847</td><td><img src="http://placehold.it/100x16/468847/468847"></td><td>Emphasized insight prefix background</td></tr>
   <tr><td>&nbsp;</td><td>#0088CC</td><td><img src="http://placehold.it/100x16/0088CC/0088CC"></td><td>Insight links</td></tr>
   <tr><td>&nbsp;</td><td>#005580</td><td><img src="http://placehold.it/100x16/005580/005580"></td><td>Insight links, hovered</td></tr>
+  <tr><td></td><td>#ffffff</td><td><img src="http://placehold.it/100x16/ffffff/ffffff"></td><td></td></tr>
+  <tr><td></td><td>#ffb300</td><td><img src="http://placehold.it/100x16/ffb300/ffb300"></td><td></td></tr>
+  <tr><td></td><td>#f5f5f5</td><td><img src="http://placehold.it/100x16/f5f5f5/f5f5f5"></td><td></td></tr>
+  <tr><td></td><td>#f5ac00</td><td><img src="http://placehold.it/100x16/f5ac00/f5ac00"></td><td></td></tr>
+  <tr><td></td><td>#ebebeb</td><td><img src="http://placehold.it/100x16/ebebeb/ebebeb"></td><td></td></tr>
+  <tr><td></td><td>#e41b17</td><td><img src="http://placehold.it/100x16/e41b17/e41b17"></td><td></td></tr>
+  <tr><td></td><td>#e2e2e2</td><td><img src="http://placehold.it/100x16/e2e2e2/e2e2e2"></td><td></td></tr>
+  <tr><td></td><td>#dff0d8</td><td><img src="http://placehold.it/100x16/dff0d8/dff0d8"></td><td></td></tr>
+  <tr><td></td><td>#dddddd</td><td><img src="http://placehold.it/100x16/dddddd/dddddd"></td><td></td></tr>
+  <tr><td></td><td>#cacaca</td><td><img src="http://placehold.it/100x16/cacaca/cacaca"></td><td></td></tr>
+  <tr><td></td><td>#b94a48</td><td><img src="http://placehold.it/100x16/b94a48/b94a48"></td><td></td></tr>
+  <tr><td></td><td>#aa0033</td><td><img src="http://placehold.it/100x16/aa0033/aa0033"></td><td></td></tr>
+  <tr><td></td><td>#999999</td><td><img src="http://placehold.it/100x16/999999/999999"></td><td></td></tr>
+  <tr><td></td><td>#89cff1</td><td><img src="http://placehold.it/100x16/89cff1/89cff1"></td><td></td></tr>
+  <tr><td></td><td>#6699cc</td><td><img src="http://placehold.it/100x16/6699cc/6699cc"></td><td></td></tr>
+  <tr><td></td><td>#666666</td><td><img src="http://placehold.it/100x16/666666/666666"></td><td></td></tr>
+  <tr><td></td><td>#333333</td><td><img src="http://placehold.it/100x16/333333/333333"></td><td></td></tr>
+  <tr><td></td><td>#009dd6</td><td><img src="http://placehold.it/100x16/009dd6/009dd6"></td><td></td></tr>
+  <tr><td></td><td>#008000</td><td><img src="http://placehold.it/100x16/008000/008000"></td><td></td></tr>
 </table>
 
 ![Color Palette](https://dl.dropboxusercontent.com/u/2301382/ThinkUp-color-palette.png)
