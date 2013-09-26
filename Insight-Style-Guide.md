@@ -172,7 +172,7 @@ ThinkUp has a defined palette for details within Insights and their attachments;
   <tr><td></td><td>#008000</td><td><img src="http://placehold.it/100x16/008000/008000"></td><td></td></tr>
 </table>
 
-![Color Palette](https://dl.dropboxusercontent.com/u/2301382/ThinkUp-color-palette.png)
+<!-- Color Palette https://dl.dropboxusercontent.com/u/2301382/ThinkUp-color-palette.png -->
 
 ## Insight Attachment
 
