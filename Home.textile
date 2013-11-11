@@ -35,6 +35,7 @@ h2. Help
 
 h1. ThinkUp for Developers
 
+* "Insight Style Guide" for developers:https://github.com/ginatrapani/ThinkUp/wiki/Insight-Style-Guide
 * "ThinkUp developer mailing list":http://groups.google.com/a/expertlabs.org/group/thinkup-dev
 * "ThinkUp IRC channel":https://github.com/ginatrapani/ThinkUp/wiki/IRC
 * "ThinkUp code repository":http://github.com/ginatrapani/thinkup
