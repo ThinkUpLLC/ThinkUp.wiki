@@ -24,9 +24,9 @@ Installation instructions
 
 ::
 
-   rm -rf php`
+   rm -rf php
    git submodule add https://github.com/youraccount/ThinkUp.git php # to clone your personal fork as php directory
-   cd php ; git checkout -b configuration`
+   cd php ; git checkout -b configuration
    curl -L -o configuration.patch https://gist.github.com/mcepl/8236591/raw/gistfile1.diff
    git apply configuration.patch
    # modify webapp/config.inc.php (especially in the database area) to suit your needs
