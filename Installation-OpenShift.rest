@@ -16,7 +16,7 @@ Installation instructions
 .. _documentation:
    https://www.openshift.com/get-started
 
-* fork_ https://github.com/ginatrapani/ThinkUp.git repository
+* fork_ Gina’s repository
 * Then do these steps
 
 .. _fork:
