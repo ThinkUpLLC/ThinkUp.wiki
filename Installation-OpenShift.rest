@@ -19,6 +19,9 @@ Installation instructions
 * fork_ https://github.com/ginatrapani/ThinkUp.git repository
 * Then do these steps
 
+.. _fork:
+  https://github.com/ginatrapani/ThinkUp/fork
+
 ::
 
    rm -rf php`
