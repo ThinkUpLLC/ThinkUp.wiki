@@ -30,9 +30,9 @@ h3. Port ThinkUp's test suite from SimpleTest to PHPUnit.
 
 ThinkUp's current test suite is built on SimpleTest. This project includes:
 
-* Porting over 15,000 tests over to PHPUnit
-* Modifying the Travis build to use PHPUnit
-* Implementing PHPUnit clover files in Scrutinizer to measure test coverage
+* Port over 15,000 existing tests over to PHPUnit.
+* Modify the "ThinkUp Travis build":https://travis-ci.org/ginatrapani/ThinkUp to use PHPUnit.
+* Implement "PHPUnit clover files in Scrutinizer":https://scrutinizer-ci.com/docs/tools/external-code-coverage/ and produce code coverage reports.
 
 h3. Create backend and frontend performance profiling and tests.
 
