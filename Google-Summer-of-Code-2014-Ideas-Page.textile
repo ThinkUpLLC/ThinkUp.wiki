@@ -1,4 +1,4 @@
-"ThinkUp":https://thinkup.com/ has applied to be "a mentor organization in Google Summer of Code 2014":http://www.google-melange.com/gsoc/homepage/google/gsoc2014!
+"ThinkUp":https://thinkup.com/ is "a mentor organization in Google Summer of Code 2014":http://www.google-melange.com/gsoc/homepage/google/gsoc2014!
 
 Potential GSoC students can review this list of possible ThinkUp projects to get some ideas.
 
