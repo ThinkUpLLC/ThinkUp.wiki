@@ -50,14 +50,14 @@ Google provides instructions to integrate GCM inside ThinkUp's PHP code. I sugge
 ###Android App Design
 The app will contain a single activity containing a series of fragments, an action bar and a drawer menu. The menu will include at least 3 rows but can expand if multiple accounts are used. I will take care of the design (layouts, colors, general aspect, etc.) which will be flat and sober, as recommended in the Google design guidelines.
 
-*The main fragment will be the **Timeline** fragment. Similarly to the web interface, the timeline will display a series of **insights**. The insights in the ThinkUp app will need to behave exactly like on the website and be built from the same code. The timeline will include a **"pull to refresh"** feature.
-*The second fragment will be the **Browse** fragment, for when the user wants to look at a friend's timeline.
-*The third fragment will be the **Settings** fragment. Only a few settings will be available, we don't want to overwhelm the user with choice.
-*If the user is logged out (or when the app is launched for the first time) the user will see a nice & slick login screen.
-*The ThinkUp app will support **Multiple Sign-Ins**. To sign in with another account, the user will press the "+ Add Account" row inside the drawer menu. Each account will take one row in the menu. On the right, the number of new insights is displayed. This means the size of the menu may vary.
-*It will be necessary to create a custom view : InsightView.java. Possibly based off of [cardslib](https://github.com/gabrielemariotti/cardslib).
-*Some insights include an iFrame to display contents (e.g. tweets). Those will probably need to be displayed using webviews.
-*The web version of ThinkUp uses the Google Graph API to illustrate various insights. This app will need to implement a Java API to properly reproduce those graphs in native code. Such APIs can be found on GitHub. Before that's implemented, the graphs will simply be displayed using using webviews.
+* The main fragment will be the **Timeline** fragment. Similarly to the web interface, the timeline will display a series of **insights**. The insights in the ThinkUp app will need to behave exactly like on the website and be built from the same code. The timeline will include a **"pull to refresh"** feature.
+* The second fragment will be the **Browse** fragment, for when the user wants to look at a friend's timeline.
+* The third fragment will be the **Settings** fragment. Only a few settings will be available, we don't want to overwhelm the user with choice.
+* If the user is logged out (or when the app is launched for the first time) the user will see a nice & slick login screen.
+* The ThinkUp app will support **Multiple Sign-Ins**. To sign in with another account, the user will press the "+ Add Account" row inside the drawer menu. Each account will take one row in the menu. On the right, the number of new insights is displayed. This means the size of the menu may vary.
+* It will be necessary to create a custom view : InsightView.java. Possibly based off of [cardslib](https://github.com/gabrielemariotti/cardslib).
+* Some insights include an iFrame to display contents (e.g. tweets). Those will probably need to be displayed using webviews.
+* The web version of ThinkUp uses the Google Graph API to illustrate various insights. This app will need to implement a Java API to properly reproduce those graphs in native code. Such APIs can be found on GitHub. Before that's implemented, the graphs will simply be displayed using using webviews.
 
 Here are some *really* quick sketches I made with The Gimp :
 
