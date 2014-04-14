@@ -155,7 +155,7 @@ ThinkUp has a defined palette for details within Insights and their attachments;
   <tr><td>&nbsp;</td><td>#F0F0F0</td><td><img src="http://placehold.it/100x16/F0F0F0/F0F0F0"></td></tr>
 </table>
 
-<h4>System Themes</h4>
+<h4>ThinkUp Themes</h4>
 <table>
   <tr><th>Color Name</th><th>Hex Value</th><th>Swatch</th></tr>
   <tr><td>Pea</td><td>#9DD767</td><td><img src="http://placehold.it/100x16/9DD767/9DD767"></td></tr>
