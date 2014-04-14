@@ -135,11 +135,9 @@ Humans have an innate emotional response to faces, especially ones they recogniz
 
 ThinkUp has a defined palette for details within Insights and their attachments; These should apply to any charts, graphs or visualizations you generate. 
 
+<h4>System Colors</h4>
 <table>
   <tr><th>Color Name</th><th>Hex Value</th><th>Swatch</th></tr>
-
-  <tr><th><h4>System Colors</h4></th><td>&nbsp;</td><td>&nbsp;</td></tr>
-
   <tr><td>ThinkUp Blue</td><td>#46BCFF</td><td><img src="http://placehold.it/100x16/46BCFF/46BCFF"></td></tr>
   <tr><td>&nbsp;</td><td>#3EA5CF</td><td><img src="http://placehold.it/100x16/3EA5CF/3EA5CF"></td></tr>
   <tr><td>&nbsp;</td><td>#2785D3</td><td><img src="http://placehold.it/100x16/2785D3/2785D3"></td></tr>
@@ -155,9 +153,11 @@ ThinkUp has a defined palette for details within Insights and their attachments;
   <tr><td>&nbsp;</td><td>#999</td><td><img src="http://placehold.it/100x16/999/999"></td></tr>
   <tr><td>&nbsp;</td><td>#DBDBDB</td><td><img src="http://placehold.it/100x16/DBDBDB/DBDBDB"></td></tr>
   <tr><td>&nbsp;</td><td>#F0F0F0</td><td><img src="http://placehold.it/100x16/F0F0F0/F0F0F0"></td></tr>
+</table>
 
-  <tr><th><h4>System Themes</h4></th><td>&nbsp;</td><td>&nbsp;</td></tr>
-
+<h4>System Themes</h4>
+<table>
+  <tr><th>Color Name</th><th>Hex Value</th><th>Swatch</th></tr>
   <tr><td>Pea</td><td>#9DD767</td><td><img src="http://placehold.it/100x16/9DD767/9DD767"></td></tr>
   <tr><td>&nbsp;</td><td>#5FAC1C</td><td><img src="http://placehold.it/100x16/5FAC1C/5FAC1C"></td></tr>
   <tr><td>&nbsp;</td><td>#417505</td><td><img src="http://placehold.it/100x16/417505/417505"></td></tr>
