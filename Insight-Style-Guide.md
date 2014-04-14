@@ -133,7 +133,43 @@ Humans have an innate emotional response to faces, especially ones they recogniz
 
 ### Colors
 
-ThinkUp has a defined palette for details within Insights and their attachments; These should apply to any charts, graphs or visualizations you generate.  
+ThinkUp has a defined palette for details within Insights and their attachments; These should apply to any charts, graphs or visualizations you generate. 
+
+<table>
+  <tr><th>Color Name</th><th>Hex Value</th><th>Swatch</th></tr>
+  <tr><th>System Colors</th><td>&nbsp;</td><td>&nbsp;</td></tr>
+  <tr><td>ThinkUp Blue</td><td>#46BCFF</td><td><img src="http://placehold.it/100x16/46BCFF/46BCFF"></td></tr>
+  <tr><td>&nbsp;</td><td>#3EA5CF</td><td><img src="http://placehold.it/100x16/3EA5CF/3EA5CF"></td></tr>
+  <tr><td>&nbsp;</td><td>#2785D3</td><td><img src="http://placehold.it/100x16/2785D3/2785D3"></td></tr>
+  <tr><td>&nbsp;</td><td>#CFDEE6</td><td><img src="http://placehold.it/100x16/CFDEE6/CFDEE6"></td></tr>
+  <tr><td>&nbsp;</td><td>#B9C7CE</td><td><img src="http://placehold.it/100x16/B9C7CE/B9C7CE"></td></tr>
+  <tr><td>Blue Actions</td><td>#125C9C</td><td><img src="http://placehold.it/100x16/125C9C/125C9C"></td></tr>
+  <tr><td>Red Warning</td><td>#D0021B</td><td><img src="http://placehold.it/100x16/D0021B/D0021B"></td></tr>
+  <tr><td>Green Success</td><td>#4CD764</td><td><img src="http://placehold.it/100x16/4CD764/4CD764"></td></tr>
+  <tr><td>&nbsp;</td><td>#417505</td><td><img src="http://placehold.it/100x16/417505/417505"></td></tr>
+  <tr><td>Gray</td><td>#666</td><td><img src="http://placehold.it/100x16/666/666"></td></tr>
+  <tr><td>&nbsp;</td><td>#999</td><td><img src="http://placehold.it/100x16/999/999"></td></tr>
+  <tr><td>&nbsp;</td><td>#dbdbdb</td><td><img src="http://placehold.it/100x16/dbdbdb/dbdbdb"></td></tr>
+  <tr><td>&nbsp;</td><td>#f0f0f0</td><td><img src="http://placehold.it/100x16/f0f0f0/f0f0f0"></td></tr>
+  <tr><th>System Themes</th><td>&nbsp;</td><td>&nbsp;</td></tr>
+  <tr><td>Pea</td><td>#9DD767</td><td><img src="http://placehold.it/100x16/9DD767/9DD767"></td></tr>
+  <tr><td>&nbsp;</td><td>#5FAC1C</td><td><img src="http://placehold.it/100x16/5FAC1C/5FAC1C"></td></tr>
+  <tr><td>&nbsp;</td><td>#417505</td><td><img src="http://placehold.it/100x16/417505/417505"></td></tr>
+  <tr><td>Salmon</td><td>#FC939E</td><td><img src="http://placehold.it/100x16/FC939E/FC939E"></td></tr>
+  <tr><td>&nbsp;</td><td>#DA6070</td><td><img src="http://placehold.it/100x16/DA6070/DA6070"></td></tr>
+  <tr><td>&nbsp;</td><td>#d0374b</td><td><img src="http://placehold.it/100x16/d0374b/d0374b"></td></tr>
+  <tr><td>Creamsicle</td><td>#FFBB4E</td><td><img src="http://placehold.it/100x16/FFBB4E/FFBB4E"></td></tr>
+  <tr><td>&nbsp;</td><td>#ff8f41</td><td><img src="http://placehold.it/100x16/ff8f41/ff8f41"></td></tr>
+  <tr><td>&nbsp;</td><td>#f36400</td><td><img src="http://placehold.it/100x16/f36400/f36400"></td></tr>
+  <tr><td>Sepia</td><td>#c0bdaf</td><td><img src="http://placehold.it/100x16/c0bdaf/c0bdaf"></td></tr>
+  <tr><td>&nbsp;</td><td>#a19f8b</td><td><img src="http://placehold.it/100x16/a19f8b/a19f8b"></td></tr>
+  <tr><td>&nbsp;</td><td>#8a876f</td><td><img src="http://placehold.it/100x16/8a876f/8a876f"></td></tr>
+
+</table>
+
+### Old Colors
+
+Prior to the launch of thinkup.com, an older palette was used to define colors in the app; These are listed here for reference for any legacy insights or UI elements but are deprecated. 
 (Note: The table below has largely been extracted from the CSS and may need clean-up.)
 
 <table>
