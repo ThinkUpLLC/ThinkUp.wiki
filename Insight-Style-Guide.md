@@ -137,33 +137,70 @@ ThinkUp has a defined palette for details within Insights and their attachments;
 
 <table>
   <tr><th>Color Name</th><th>Hex Value</th><th>Swatch</th></tr>
-  <tr><th>System Colors</th><td>&nbsp;</td><td>&nbsp;</td></tr>
+
+  <tr><th><h4>System Colors</h4></th><td>&nbsp;</td><td>&nbsp;</td></tr>
+
   <tr><td>ThinkUp Blue</td><td>#46BCFF</td><td><img src="http://placehold.it/100x16/46BCFF/46BCFF"></td></tr>
   <tr><td>&nbsp;</td><td>#3EA5CF</td><td><img src="http://placehold.it/100x16/3EA5CF/3EA5CF"></td></tr>
   <tr><td>&nbsp;</td><td>#2785D3</td><td><img src="http://placehold.it/100x16/2785D3/2785D3"></td></tr>
   <tr><td>&nbsp;</td><td>#CFDEE6</td><td><img src="http://placehold.it/100x16/CFDEE6/CFDEE6"></td></tr>
   <tr><td>&nbsp;</td><td>#B9C7CE</td><td><img src="http://placehold.it/100x16/B9C7CE/B9C7CE"></td></tr>
+
   <tr><td>Blue Actions</td><td>#125C9C</td><td><img src="http://placehold.it/100x16/125C9C/125C9C"></td></tr>
   <tr><td>Red Warning</td><td>#D0021B</td><td><img src="http://placehold.it/100x16/D0021B/D0021B"></td></tr>
   <tr><td>Green Success</td><td>#4CD764</td><td><img src="http://placehold.it/100x16/4CD764/4CD764"></td></tr>
   <tr><td>&nbsp;</td><td>#417505</td><td><img src="http://placehold.it/100x16/417505/417505"></td></tr>
+
   <tr><td>Gray</td><td>#666</td><td><img src="http://placehold.it/100x16/666/666"></td></tr>
   <tr><td>&nbsp;</td><td>#999</td><td><img src="http://placehold.it/100x16/999/999"></td></tr>
-  <tr><td>&nbsp;</td><td>#dbdbdb</td><td><img src="http://placehold.it/100x16/dbdbdb/dbdbdb"></td></tr>
-  <tr><td>&nbsp;</td><td>#f0f0f0</td><td><img src="http://placehold.it/100x16/f0f0f0/f0f0f0"></td></tr>
-  <tr><th>System Themes</th><td>&nbsp;</td><td>&nbsp;</td></tr>
+  <tr><td>&nbsp;</td><td>#DBDBDB</td><td><img src="http://placehold.it/100x16/DBDBDB/DBDBDB"></td></tr>
+  <tr><td>&nbsp;</td><td>#F0F0F0</td><td><img src="http://placehold.it/100x16/F0F0F0/F0F0F0"></td></tr>
+
+  <tr><th><h4>System Themes</h4></th><td>&nbsp;</td><td>&nbsp;</td></tr>
+
   <tr><td>Pea</td><td>#9DD767</td><td><img src="http://placehold.it/100x16/9DD767/9DD767"></td></tr>
   <tr><td>&nbsp;</td><td>#5FAC1C</td><td><img src="http://placehold.it/100x16/5FAC1C/5FAC1C"></td></tr>
   <tr><td>&nbsp;</td><td>#417505</td><td><img src="http://placehold.it/100x16/417505/417505"></td></tr>
+
   <tr><td>Salmon</td><td>#FC939E</td><td><img src="http://placehold.it/100x16/FC939E/FC939E"></td></tr>
   <tr><td>&nbsp;</td><td>#DA6070</td><td><img src="http://placehold.it/100x16/DA6070/DA6070"></td></tr>
-  <tr><td>&nbsp;</td><td>#d0374b</td><td><img src="http://placehold.it/100x16/d0374b/d0374b"></td></tr>
+  <tr><td>&nbsp;</td><td>#D0374B</td><td><img src="http://placehold.it/100x16/D0374B/D0374B"></td></tr>
+
   <tr><td>Creamsicle</td><td>#FFBB4E</td><td><img src="http://placehold.it/100x16/FFBB4E/FFBB4E"></td></tr>
-  <tr><td>&nbsp;</td><td>#ff8f41</td><td><img src="http://placehold.it/100x16/ff8f41/ff8f41"></td></tr>
-  <tr><td>&nbsp;</td><td>#f36400</td><td><img src="http://placehold.it/100x16/f36400/f36400"></td></tr>
-  <tr><td>Sepia</td><td>#c0bdaf</td><td><img src="http://placehold.it/100x16/c0bdaf/c0bdaf"></td></tr>
-  <tr><td>&nbsp;</td><td>#a19f8b</td><td><img src="http://placehold.it/100x16/a19f8b/a19f8b"></td></tr>
-  <tr><td>&nbsp;</td><td>#8a876f</td><td><img src="http://placehold.it/100x16/8a876f/8a876f"></td></tr>
+  <tr><td>&nbsp;</td><td>#ff8f41</td><td><img src="http://placehold.it/100x16/FF8F41/FF8F41"></td></tr>
+  <tr><td>&nbsp;</td><td>#F36400</td><td><img src="http://placehold.it/100x16/F36400/F36400"></td></tr>
+
+  <tr><td>Sepia</td><td>#C0BDAF</td><td><img src="http://placehold.it/100x16/C0BDAF/C0BDAF"></td></tr>
+  <tr><td>&nbsp;</td><td>#A19F8B</td><td><img src="http://placehold.it/100x16/A19F8B/A19F8B"></td></tr>
+  <tr><td>&nbsp;</td><td>#8A876F</td><td><img src="http://placehold.it/100x16/8A876F/8A876F"></td></tr>
+
+  <tr><td>Purple</td><td>#B690E2</td><td><img src="http://placehold.it/100x16/B690E2/B690E2"></td></tr>
+  <tr><td>&nbsp;</td><td>#8E69C2</td><td><img src="http://placehold.it/100x16/8E69C2/8E69C2"></td></tr>
+  <tr><td>&nbsp;</td><td>#7348B0</td><td><img src="http://placehold.it/100x16/7348B0/7348B0"></td></tr>
+
+  <tr><td>Mint</td><td>#41DAB3</td><td><img src="http://placehold.it/100x16/41DAB3/41DAB3"></td></tr>
+  <tr><td>&nbsp;</td><td>#24B98F</td><td><img src="http://placehold.it/100x16/24B98F/24B98F"></td></tr>
+  <tr><td>&nbsp;</td><td>#1C8E6E</td><td><img src="http://placehold.it/100x16/1C8E6E/1C8E6E"></td></tr>
+
+  <tr><td>Bubblegum</td><td>#F576B5</td><td><img src="http://placehold.it/100x16/F576B5/F576B5"></td></tr>
+  <tr><td>&nbsp;</td><td>#B3487C</td><td><img src="http://placehold.it/100x16/B3487C/B3487C"></td></tr>
+  <tr><td>&nbsp;</td><td>#8F3963</td><td><img src="http://placehold.it/100x16/8F3963/8F3963"></td></tr>
+
+  <tr><td>Seabreeze</td><td>#44C9D7</td><td><img src="http://placehold.it/100x16/44C9D7/44C9D7"></td></tr>
+  <tr><td>&nbsp;</td><td>#198A9C</td><td><img src="http://placehold.it/100x16/198A9C/198A9C"></td></tr>
+  <tr><td>&nbsp;</td><td>#126370</td><td><img src="http://placehold.it/100x16/126370/126370"></td></tr>
+
+  <tr><td>Dijon</td><td>#E4BF28</td><td><img src="http://placehold.it/100x16/E4BF28/E4BF28"></td></tr>
+  <tr><td>&nbsp;</td><td>#C59301</td><td><img src="http://placehold.it/100x16/C59301/C59301"></td></tr>
+  <tr><td>&nbsp;</td><td>#926D01</td><td><img src="http://placehold.it/100x16/926D01/926D01"></td></tr>
+
+  <tr><td>Sandalwood</td><td>#FD8560</td><td><img src="http://placehold.it/100x16/FD8560/FD8560"></td></tr>
+  <tr><td>&nbsp;</td><td>#D13A0A</td><td><img src="http://placehold.it/100x16/D13A0A/D13A0A"></td></tr>
+  <tr><td>&nbsp;</td><td>#A02C08</td><td><img src="http://placehold.it/100x16/A02C08/A02C08"></td></tr>
+
+  <tr><td>Caramel</td><td>#DD814B</td><td><img src="http://placehold.it/100x16/DD814B/DD814B"></td></tr>
+  <tr><td>&nbsp;</td><td>#9E5E14</td><td><img src="http://placehold.it/100x16/9E5E14/9E5E14"></td></tr>
+  <tr><td>&nbsp;</td><td>#71430E</td><td><img src="http://placehold.it/100x16/71430E/71430E"></td></tr>
 
 </table>
 
