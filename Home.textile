@@ -31,7 +31,7 @@ h2. Help
 
 * "Troubleshooting Common Problems and Solutions":http://thinkupapp.com/docs/troubleshoot/index.html
 * [[IRC]]
-* "ThinkUp community mailing list":http://groups.google.com/group/thinkupapp
+* "ThinkUp community mailing list":http://groups.google.com/group/thinkup
 
 h1. ThinkUp for Developers
 
