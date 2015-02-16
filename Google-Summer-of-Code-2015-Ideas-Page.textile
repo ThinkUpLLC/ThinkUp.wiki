@@ -21,13 +21,12 @@ Insight prompts:
 Insights are discrete plugin code files which perform calculations on ThinkUp's existing data sets. Students would be expected to create 1 to 2 new insights (with tests and documentation) per week, about 6-8 before midterm evaluations, and another 8-12 before final evaluations.
 
 
-h3. Build new ThinkUp plugin that sends push notifications of new insights.
-
-Create a plugin which pushes new insight notifications to a cloud service which can notify listening clients. 
-
 h3. Create a ThinkUp Android or iOS app with push notifications about new insights.
 
-Ideally built in concert with the previous project idea, ThinkUp's new mobile app should alert ThinkUp users when they have new insights via push notifications.
+This project has two parts:
+
+1. Create a new plugin which sends push notifications of new insights to a cloud messaging service which can notify listening clients.
+2. Build mobile app which alerts ThinkUp users when they have new insights via push notifications.
 
 h3. Port ThinkUp's test suite from SimpleTest to PHPUnit.
 
@@ -36,6 +35,11 @@ ThinkUp's current test suite is built on SimpleTest. This project includes:
 * Port over 15,000 existing tests over to PHPUnit.
 * Modify the "ThinkUp Travis build":https://travis-ci.org/ThinkUpLLC/ThinkUp to use PHPUnit.
 * Implement "PHPUnit clover files in Scrutinizer":https://scrutinizer-ci.com/docs/tools/external-code-coverage/ and produce code coverage reports.
+
+h3. Upgrade ThinkUp's view templates to Smarty 3.
+
+See "this ticket":https://github.com/ThinkUpLLC/ThinkUp/issues/2048
+
 
 h3. Create backend and frontend performance profiling and tests.
 
